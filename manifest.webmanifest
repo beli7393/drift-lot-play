@@ -1,0 +1,34 @@
+{
+  "id": "./",
+  "name": "DRIFT LOT",
+  "short_name": "DRIFT LOT",
+  "description": "A 3D drift game. 90 seconds. Twelve tracks. Fourteen cars. Keep the slide alive.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060911",
+  "theme_color": "#060911",
+  "categories": ["games", "racing"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Run",
+      "short_name": "Quick",
+      "description": "Jump into a free run",
+      "url": "./?run=quick",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Career",
+      "short_name": "Career",
+      "description": "Open the career circuit",
+      "url": "./?screen=career",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

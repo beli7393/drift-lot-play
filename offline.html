@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060911">
+<title>DRIFT LOT — Offline</title>
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #060911;
+  color: #f4f7fb;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+}
+main { display: grid; gap: 20px; justify-items: center; }
+p { margin: 0; font-size: 17px; line-height: 1.4; }
+button {
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #060911;
+  background: #ffb703;
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 30px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:focus-visible { outline: 2px solid #f4f7fb; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<p>Offline. Open DRIFT LOT once with the network on.</p>
+<button type="button" onclick="location.reload()">TRY AGAIN</button>
+</main>
+</body>
+</html>

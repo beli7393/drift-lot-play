@@ -1,0 +1,908 @@
+<!doctype html>
+<!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
+     Numbers match game code at commit 428f13f078e00fd20f1069962c2debd6084da192
+     (Merge feat/perf6), build v31, written 2026-12-15. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DRIFT LOT — Player Guide</title>
+<meta name="description" content="DRIFT LOT player guide: how to play, controls, modes, credits and upgrades, 14 cars, 10 tracks, career events, achievements and tips.">
+<meta name="theme-color" content="#060911">
+<meta name="commit" content="428f13f078e00fd20f1069962c2debd6084da192">
+<style>
+  :root {
+    --ink: #060911;
+    --ink-2: #0c1322;
+    --surface: rgba(12, 19, 34, 0.72);
+    --card: rgba(18, 23, 27, 0.88);
+    --line: rgba(154, 167, 189, 0.24);
+    --paper: #f4f7fb;
+    --dim: #9aa7bd;
+    --accent: #ffb703;
+    --accent-hot: #ffd166;
+    --accent-deep: #8a4f00;
+    --red: #ff3b30;
+    --display: "Archivo Black", Impact, "Arial Black", sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --glow: 0 0 20px rgba(255, 183, 3, 0.45);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(255, 183, 3, 0.14), transparent 55%),
+      radial-gradient(ellipse at 85% 30%, rgba(226, 59, 46, 0.08), transparent 45%),
+      var(--ink);
+    color: var(--paper);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: anywhere;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 16px 56px;
+  }
+
+  header.hero {
+    padding: 12px 0 20px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 20px;
+  }
+
+  .kicker {
+    margin: 0 0 6px;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    color: var(--accent);
+    text-shadow: 0 0 16px rgba(255, 183, 3, 0.55);
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(38px, 10vw, 76px);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    color: var(--paper);
+    text-shadow: 0 0 34px rgba(255, 183, 3, 0.35), 4px 4px 0 var(--accent);
+  }
+
+  h1 .accent-word {
+    color: var(--accent);
+    text-shadow: 0 0 34px rgba(255, 183, 3, 0.6), 4px 4px 0 rgba(226, 59, 46, 0.85);
+  }
+
+  .lede {
+    max-width: 60ch;
+    margin: 14px 0 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #c7d1d8;
+  }
+
+  .commit {
+    margin: 14px 0 0;
+    padding: 8px 11px;
+    border-left: 3px solid var(--accent);
+    background: rgba(255, 183, 3, 0.08);
+    font-family: var(--mono);
+    font-size: 11px;
+    line-height: 1.55;
+    color: var(--dim);
+  }
+
+  .commit code {
+    color: var(--accent-hot);
+    white-space: nowrap;
+  }
+
+  nav.toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0 0;
+  }
+
+  nav.toc a {
+    display: inline-block;
+    padding: 7px 11px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: rgba(11, 14, 16, 0.55);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  nav.toc a:hover,
+  nav.toc a:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+    outline: none;
+  }
+
+  section {
+    margin: 0 0 16px;
+    padding: 20px 18px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background:
+      linear-gradient(180deg, rgba(12, 19, 34, 0.82), rgba(8, 12, 20, 0.82));
+    scroll-margin-top: 12px;
+  }
+
+  h2 {
+    margin: 0 0 12px;
+    padding-left: 11px;
+    border-left: 4px solid var(--accent);
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(20px, 4.6vw, 28px);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    color: var(--paper);
+    text-shadow: 0 0 20px rgba(255, 183, 3, 0.25);
+  }
+
+  h3 {
+    margin: 18px 0 8px;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+
+  h3:first-of-type { margin-top: 8px; }
+
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol {
+    margin: 0 0 10px;
+    padding-left: 20px;
+  }
+  li { margin: 0 0 5px; }
+  li:last-child { margin-bottom: 0; }
+
+  strong { color: var(--paper); }
+  .amber { color: var(--accent); }
+  .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+  .note {
+    margin: 12px 0 0;
+    padding: 9px 12px;
+    border: 1px solid rgba(255, 183, 3, 0.35);
+    border-radius: 4px;
+    background: rgba(255, 183, 3, 0.07);
+    font-size: 13px;
+    line-height: 1.5;
+    color: #d8e0ea;
+  }
+
+  .note.warn {
+    border-color: rgba(255, 59, 48, 0.5);
+    background: rgba(255, 59, 48, 0.08);
+  }
+
+  .note b { color: var(--accent-hot); }
+  .note.warn b { color: #ff7a72; }
+
+  /* ---------- Tables ---------- */
+
+  table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  thead th {
+    padding: 8px 8px;
+    border-bottom: 2px solid rgba(255, 183, 3, 0.5);
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-align: left;
+    color: var(--dim);
+    text-transform: uppercase;
+    vertical-align: bottom;
+  }
+
+  tbody td {
+    padding: 9px 8px;
+    border-bottom: 1px solid rgba(154, 167, 189, 0.14);
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.025); }
+  tbody tr:last-child td { border-bottom: 0; }
+
+  td.num, th.num {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  td.money {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    color: var(--accent);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  td.lead {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--paper);
+  }
+
+  td.lead .sub {
+    display: block;
+    margin-top: 3px;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: var(--dim);
+  }
+
+  .swatch {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin-right: 6px;
+    border-radius: 50%;
+    border: 1px solid rgba(244, 247, 251, 0.45);
+    vertical-align: baseline;
+  }
+
+  .diff {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    background: var(--accent);
+    white-space: nowrap;
+  }
+  .diff.medium { background: #ff9f1c; }
+  .diff.hard { background: #ff7a3c; }
+  .diff.expert { background: var(--red); color: var(--paper); }
+
+  .num-detail { display: block; color: var(--dim); font-size: 10px; }
+
+  /* ---------- Stacked tables on phones ---------- */
+
+  @media (max-width: 760px) {
+    .wrap { padding: 16px 12px 44px; }
+    section { padding: 16px 13px; }
+
+    table.stack,
+    .stack tbody,
+    .stack tr,
+    .stack td {
+      display: block;
+      width: 100%;
+    }
+
+    .stack thead { display: none; }
+
+    .stack tr {
+      margin: 0 0 10px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--card);
+    }
+
+    .stack tr:last-child { margin-bottom: 0; }
+    .stack tbody tr:nth-child(even) td { background: none; }
+
+    .stack td {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 4px 0;
+      border: 0;
+      text-align: right;
+      white-space: normal;
+    }
+
+    .stack td::before {
+      content: attr(data-label);
+      flex: 0 0 auto;
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--dim);
+      text-align: left;
+      text-transform: uppercase;
+    }
+
+    .stack td.num,
+    .stack td.money {
+      font-size: 12px;
+      text-align: right;
+    }
+
+    .stack td.money { font-size: 14px; }
+
+    .stack td.lead {
+      display: block;
+      padding: 2px 0 7px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid rgba(154, 167, 189, 0.16);
+      text-align: left;
+      font-size: 16px;
+    }
+
+    .stack td.lead::before { display: none; }
+    .stack td.track-look,
+    .stack td.long { display: block; text-align: left; }
+    .stack td.track-look::before,
+    .stack td.long::before { display: block; margin-bottom: 3px; }
+  }
+
+  @media (min-width: 761px) {
+    .wrap { padding: 32px 24px 64px; }
+    section { padding: 24px 26px; }
+    table.tracks td.lead { white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">Player Guide · 10 tracks · 14 cars · 90 seconds</p>
+    <h1>DRIFT <span class="accent-word">LOT</span></h1>
+    <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide explains how to play, the controls, the four modes, and how to spend your credits.</p>
+    <p class="commit">Numbers match game code at commit <code>428f13f</code>, build <code>v31</code> ("Merge feat/perf6"), written 15 Dec 2026.</p>
+    <nav class="toc" aria-label="Guide sections">
+      <a href="#how-to-play">How to play</a>
+      <a href="#controls">Controls</a>
+      <a href="#modes">Modes</a>
+      <a href="#credits">Credits &amp; upgrades</a>
+      <a href="#cars">Cars</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#career">Career events</a>
+      <a href="#achievements">Achievements &amp; pay</a>
+      <a href="#tips">Tips</a>
+    </nav>
+  </header>
+
+  <section id="how-to-play">
+    <h2>How to play</h2>
+    <p>A normal run is <strong>90 seconds</strong>. It opens with a <strong>2-second countdown</strong> (<span class="mono">2, 1, GO</span>). The car cannot move until GO, and GO stays on screen for 0.5 seconds. Career and daily events start without a countdown.</p>
+
+    <h3>Steer and slide</h3>
+    <ul>
+      <li><strong>Steer</strong> with the steering input, then add <strong>gas</strong> to build speed.</li>
+      <li>The car drifts when it moves faster than <strong>5 m/s</strong> (18 km/h) and its slide angle is more than <strong>0.22 rad</strong> (about 13°).</li>
+      <li>Use the <strong>handbrake</strong> to break rear grip and start a slide. The handbrake also turns faster. On touch and tilt, hold <strong>BRAKE</strong> and steer to drift.</li>
+      <li>Each track has a speed where tires start to lose grip. It is printed in the <a href="#tracks" style="color:var(--accent)">Tracks</a> table.</li>
+    </ul>
+
+    <h3>Build the chain and multiplier</h3>
+    <ul>
+      <li>While you drift, the chain grows by up to <strong>150 points per second</strong> before the multiplier. A steeper slide angle (up to 0.9 rad, about 52°) and more speed (up to 26 m/s, about 94 km/h) raise the rate toward that cap.</li>
+      <li>The multiplier rises by one step every <strong>1.4 seconds</strong> of continuous drift, from <strong>×1 to ×8</strong>. All chain points use the current multiplier.</li>
+    </ul>
+
+    <h3>Bank the chain</h3>
+    <ul>
+      <li>When you stop drifting for <strong>0.32 seconds</strong>, the chain banks into your score. A bank before the clock reaches 0 also adds a <strong>12% clean-exit bonus</strong>. The chain also banks when the 90-second clock reaches 0.</li>
+      <li>A bank fires a <strong>bank boost</strong>: it adds the car's nitro power for the car's nitro time, and raises the top speed cap while it lasts.</li>
+      <li>If you hit a wall with an impact speed above <strong>4 m/s</strong>, the whole chain is lost, the multiplier resets to ×1, and scoring stops for <strong>0.32 seconds</strong>.</li>
+    </ul>
+
+    <h3>NOS burst</h3>
+    <ul>
+      <li>The <strong>NOS</strong> button needs a <strong>full gauge</strong>. The gauge starts at <strong>60%</strong> and fills when you drift and when you make a near miss (pass close to a wall or rival).</li>
+      <li>A full gauge gives <strong>18 m/s²</strong> for <strong>1.8 seconds</strong>. The gauge then empties, and there is a <strong>1.6-second</strong> cool-down before the next burst.</li>
+      <li>Bank boosts and the NOS burst can add up. Both raise the top speed cap while active.</li>
+    </ul>
+
+    <h3>Laps and tracks</h3>
+    <ul>
+      <li>Each track has <strong>three checkpoints</strong> at 25%, 50% and 75% of the loop, then the finish line. Pass them in order to record a full lap and a lap time.</li>
+      <li>A new track opens when you finish the track before it, or score that track's unlock score on the track before it.</li>
+      <li>Tap the <strong>pause</strong> button to pause. The game also pauses when the page is hidden. Resume at the same time and speed from the pause menu.</li>
+    </ul>
+  </section>
+
+  <section id="controls">
+    <h2>Controls</h2>
+    <p>Pick the scheme in <strong>Settings → Controls</strong>: <strong>TOUCH</strong>, <strong>TILT</strong> or <strong>KEYBOARD</strong>. A touch device starts on TOUCH; a computer starts on KEYBOARD.</p>
+
+    <h3>Keyboard</h3>
+    <table class="stack">
+      <thead>
+        <tr><th>Action</th><th>Keys</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="lead" data-label="Action">Gas</td><td class="mono" data-label="Keys">W or ArrowUp</td></tr>
+        <tr><td class="lead" data-label="Action">Brake / reverse</td><td class="mono" data-label="Keys">S or ArrowDown</td></tr>
+        <tr><td class="lead" data-label="Action">Steer left / right</td><td class="mono" data-label="Keys">A / D or ArrowLeft / ArrowRight</td></tr>
+        <tr><td class="lead" data-label="Action">Drift (handbrake)</td><td class="mono" data-label="Keys">Space</td></tr>
+        <tr><td class="lead" data-label="Action">NOS</td><td class="mono" data-label="Keys">Shift</td></tr>
+        <tr><td class="lead" data-label="Action">Start, select, retry</td><td class="mono" data-label="Keys">Enter</td></tr>
+        <tr><td class="lead" data-label="Action">Back, close menu</td><td class="mono" data-label="Keys">Esc</td></tr>
+        <tr><td class="lead" data-label="Action">Mute or unmute sound</td><td class="mono" data-label="Keys">M</td></tr>
+        <tr><td class="lead" data-label="Action">Photo mode</td><td class="mono" data-label="Keys">P</td></tr>
+        <tr><td class="lead" data-label="Action">Menus</td><td class="long" data-label="Keys">Tab and arrows move. Enter or Space presses a button. ArrowLeft / ArrowRight switch cars in the garage. In Settings you can change the six driving keys.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Touch</h3>
+    <table class="stack">
+      <thead>
+        <tr><th>Button</th><th>What it does</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="lead" data-label="Button">GAS</td><td data-label="Action">Accelerate</td></tr>
+        <tr><td class="lead" data-label="Button">BRAKE</td><td data-label="Action">Slow down. Hold BRAKE and steer to make a handbrake slide.</td></tr>
+        <tr><td class="lead" data-label="Button">◀ / ▶</td><td data-label="Action">Steer left / right (hidden in tilt mode)</td></tr>
+        <tr><td class="lead" data-label="Button">NOS</td><td data-label="Action">Fire the NOS burst when the gauge is full</td></tr>
+        <tr><td class="lead" data-label="Button">On-screen buttons</td><td class="long" data-label="Action">Tap to start, pick a car, track and mode, open the garage, career or stats, pause, and resume.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Tilt (phone)</h3>
+    <ul>
+      <li>Tilt the phone to steer: 24° from level is full lock, with a 3° dead zone around level.</li>
+      <li>GAS, BRAKE and NOS stay on screen. The steer buttons are hidden. BRAKE is still the handbrake.</li>
+      <li>The game asks for motion access when you pick TILT. If the phone denies it or does not support it, pick TOUCH or KEYBOARD.</li>
+    </ul>
+
+    <h3>Game pad</h3>
+    <p>Game pad support is on by default. Use the <strong>Game pad</strong> switch in Settings to turn it on or off. The game uses the standard game pad mapping:</p>
+    <table class="stack">
+      <thead>
+        <tr><th>Action</th><th>Button</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="lead" data-label="Action">Steer</td><td data-label="Button">Left stick</td></tr>
+        <tr><td class="lead" data-label="Action">Gas</td><td data-label="Button">RT</td></tr>
+        <tr><td class="lead" data-label="Action">Drift (handbrake)</td><td data-label="Button">LT or B (hold and steer)</td></tr>
+        <tr><td class="lead" data-label="Action">NOS</td><td data-label="Button">A</td></tr>
+        <tr><td class="lead" data-label="Action">Pause or resume</td><td data-label="Button">Start</td></tr>
+        <tr><td class="lead" data-label="Action">Photo mode</td><td data-label="Button">Back</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The game pad drives the car and handles pause and photo mode. Use touch, mouse or the keyboard for menus.</p>
+  </section>
+
+  <section id="modes">
+    <h2>Game modes</h2>
+    <p>There are <strong>4 modes</strong>. Pick one on the title screen or the track screen. Every mode pays normal run credits; the three timed modes also pay a first-win bonus on each track.</p>
+    <table class="stack">
+      <thead>
+        <tr><th>Mode</th><th>Rules</th><th class="num">First-win bonus</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="lead" data-label="Mode">FREE RUN</td><td class="long" data-label="Rules">90 seconds. Drift to build the chain and bank it for score.</td><td class="money" data-label="First-win bonus">None</td></tr>
+        <tr><td class="lead" data-label="Mode">TIME ATTACK</td><td class="long" data-label="Rules">One lap against a target time. Splits show at every checkpoint. The target is track length in metres ÷ 15, plus 4 seconds.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">CHECKPOINT RUSH</td><td class="long" data-label="Rules">Start with 15 seconds. Each gate adds 5 seconds. The run ends when the clock reaches 0.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">ELIMINATION</td><td class="long" data-label="Rules">A rival starts 6 m behind you and gets faster. If it passes you, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
+      </tbody>
+    </table>
+    <p class="note">A first-win bonus pays <b>once per track and mode</b>. Time attack needs a completed lap at or under the target time. Checkpoint rush pays its bonus when you reach 6 gates in one run. Elimination pays when you survive 90 seconds without being passed.</p>
+  </section>
+
+  <section id="credits">
+    <h2>Credits and upgrades</h2>
+    <p>Credits are one wallet for cars and upgrades. A normal run (free run or any mode) pays:</p>
+    <p class="mono amber"><strong>credits = round(score / 100 + distance × 0.5)</strong></p>
+    <p><span class="mono">distance</span> is the metres you covered in the run. For example, a 12,000-point run that covers 2,000 m pays 120 + 1,000 = 1,120 credits. Career and daily runs do not use this formula; they pay the event reward instead (see <a href="#career" style="color:var(--accent)">Career events</a>).</p>
+
+    <h3>Upgrade lines</h3>
+    <p>Each owned car has its own upgrades. Every line has 3 levels. The price below is the cost of each level.</p>
+    <table class="stack">
+      <thead>
+        <tr>
+          <th>Upgrade</th>
+          <th>Effect per level</th>
+          <th class="num">Level 1</th>
+          <th class="num">Level 2</th>
+          <th class="num">Level 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="lead" data-label="Upgrade">ENGINE</td>
+          <td data-label="Effect per level">Top speed +5%, accel +6%</td>
+          <td class="money" data-label="Level 1">250 CR</td>
+          <td class="money" data-label="Level 2">600 CR</td>
+          <td class="money" data-label="Level 3">1,200 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Upgrade">TYRES</td>
+          <td data-label="Effect per level">Grip +4%</td>
+          <td class="money" data-label="Level 1">200 CR</td>
+          <td class="money" data-label="Level 2">480 CR</td>
+          <td class="money" data-label="Level 3">960 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Upgrade">NOS</td>
+          <td data-label="Effect per level">Bank boost power +12%, bank boost time +15%</td>
+          <td class="money" data-label="Level 1">300 CR</td>
+          <td class="money" data-label="Level 2">700 CR</td>
+          <td class="money" data-label="Level 3">1,400 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Upgrade">BODY</td>
+          <td data-label="Effect per level">Weight −5%, sharper turns and drifts</td>
+          <td class="money" data-label="Level 1">240 CR</td>
+          <td class="money" data-label="Level 2">560 CR</td>
+          <td class="money" data-label="Level 3">1,100 CR</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">The NOS upgrade changes the <b>bank boost</b> only. The button NOS burst stays at 18 m/s² for 1.8 seconds. Upgrades are stored per car, so a new car starts at level 0 on every line.</p>
+  </section>
+
+  <section id="cars">
+    <h2>Cars</h2>
+    <p>There are <strong>14 cars</strong>. The <strong>LOT HATCH</strong> is free and is the starter car. Each car has a class: <strong>DRIFT</strong> slides easier, <strong>GRIP</strong> holds the line, and <strong>MUSCLE</strong> is heavy and fast.</p>
+    <p>Numbers below are raw stock numbers as the car file stores them, before class tuning and upgrades: top speed in km/h, accel, grip, drift, weight, bank-boost power and bank-boost time in seconds.</p>
+    <table class="stack">
+      <thead>
+        <tr>
+          <th>Car</th>
+          <th class="num">Top speed</th>
+          <th class="num">Accel</th>
+          <th class="num">Grip</th>
+          <th class="num">Drift</th>
+          <th class="num">Weight</th>
+          <th class="num">Nitro power</th>
+          <th class="num">Nitro time</th>
+          <th class="num">Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#e23b2e"></span>LOT HATCH<span class="sub">Starter · FWD · DRIFT class</span></td>
+          <td class="num" data-label="Top speed">100 km/h</td>
+          <td class="num" data-label="Accel">19.2</td>
+          <td class="num" data-label="Grip">10</td>
+          <td class="num" data-label="Drift">4.0</td>
+          <td class="num" data-label="Weight">0.90</td>
+          <td class="num" data-label="Nitro power">5.0</td>
+          <td class="num" data-label="Nitro time">1.6 s</td>
+          <td class="money" data-label="Price">0 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#2f7fd8"></span>STREET COUPE<span class="sub">Rookie · RWD · GRIP class</span></td>
+          <td class="num" data-label="Top speed">110 km/h</td>
+          <td class="num" data-label="Accel">19.5</td>
+          <td class="num" data-label="Grip">10</td>
+          <td class="num" data-label="Drift">8.5</td>
+          <td class="num" data-label="Weight">1.12</td>
+          <td class="num" data-label="Nitro power">5.8</td>
+          <td class="num" data-label="Nitro time">1.75 s</td>
+          <td class="money" data-label="Price">900 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#1fa890"></span>DELIVERY VAN<span class="sub">Heavy · FWD · MUSCLE class</span></td>
+          <td class="num" data-label="Top speed">102 km/h</td>
+          <td class="num" data-label="Accel">17.0</td>
+          <td class="num" data-label="Grip">10</td>
+          <td class="num" data-label="Drift">5.5</td>
+          <td class="num" data-label="Weight">1.11</td>
+          <td class="num" data-label="Nitro power">5.6</td>
+          <td class="num" data-label="Nitro time">2.4 s</td>
+          <td class="money" data-label="Price">1,800 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#ff7a1a"></span>MUSCLE 440<span class="sub">Drift · RWD · MUSCLE class</span></td>
+          <td class="num" data-label="Top speed">96 km/h</td>
+          <td class="num" data-label="Accel">17.8</td>
+          <td class="num" data-label="Grip">10.5</td>
+          <td class="num" data-label="Drift">5.9</td>
+          <td class="num" data-label="Weight">0.97</td>
+          <td class="num" data-label="Nitro power">6.5</td>
+          <td class="num" data-label="Nitro time">1.6 s</td>
+          <td class="money" data-label="Price">3,200 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#f2c21a"></span>APEX GT<span class="sub">Grip · AWD · GRIP class</span></td>
+          <td class="num" data-label="Top speed">128 km/h</td>
+          <td class="num" data-label="Accel">23.0</td>
+          <td class="num" data-label="Grip">6.5</td>
+          <td class="num" data-label="Drift">8.0</td>
+          <td class="num" data-label="Weight">0.87</td>
+          <td class="num" data-label="Nitro power">7.2</td>
+          <td class="num" data-label="Nitro time">1.9 s</td>
+          <td class="money" data-label="Price">5,600 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#8b5cf6"></span>MIDNIGHT X<span class="sub">Top · AWD · DRIFT class</span></td>
+          <td class="num" data-label="Top speed">138 km/h</td>
+          <td class="num" data-label="Accel">23.5</td>
+          <td class="num" data-label="Grip">12</td>
+          <td class="num" data-label="Drift">4.0</td>
+          <td class="num" data-label="Weight">0.86</td>
+          <td class="num" data-label="Nitro power">8.5</td>
+          <td class="num" data-label="Nitro time">2.1 s</td>
+          <td class="money" data-label="Price">9,500 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#c98a2e"></span>CLASSIC COUPE<span class="sub">Classic · RWD · DRIFT class</span></td>
+          <td class="num" data-label="Top speed">112 km/h</td>
+          <td class="num" data-label="Accel">18.8</td>
+          <td class="num" data-label="Grip">12</td>
+          <td class="num" data-label="Drift">4.5</td>
+          <td class="num" data-label="Weight">1.04</td>
+          <td class="num" data-label="Nitro power">6.2</td>
+          <td class="num" data-label="Nitro time">1.7 s</td>
+          <td class="money" data-label="Price">12,500 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#34a853"></span>RALLY HATCH<span class="sub">Rally · AWD · GRIP class</span></td>
+          <td class="num" data-label="Top speed">116 km/h</td>
+          <td class="num" data-label="Accel">21.2</td>
+          <td class="num" data-label="Grip">14</td>
+          <td class="num" data-label="Drift">8.5</td>
+          <td class="num" data-label="Weight">0.90</td>
+          <td class="num" data-label="Nitro power">7.2</td>
+          <td class="num" data-label="Nitro time">2.0 s</td>
+          <td class="money" data-label="Price">16,500 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#d9583b"></span>DRIFT PICKUP<span class="sub">Drift · RWD · DRIFT class</span></td>
+          <td class="num" data-label="Top speed">110 km/h</td>
+          <td class="num" data-label="Accel">19.2</td>
+          <td class="num" data-label="Grip">12</td>
+          <td class="num" data-label="Drift">4.0</td>
+          <td class="num" data-label="Weight">1.16</td>
+          <td class="num" data-label="Nitro power">6.8</td>
+          <td class="num" data-label="Nitro time">1.9 s</td>
+          <td class="money" data-label="Price">21,500 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#2bb3c0"></span>VOLT SEDAN<span class="sub">Electric · AWD · GRIP class</span></td>
+          <td class="num" data-label="Top speed">132 km/h</td>
+          <td class="num" data-label="Accel">25.0</td>
+          <td class="num" data-label="Grip">9</td>
+          <td class="num" data-label="Drift">8.5</td>
+          <td class="num" data-label="Weight">1.08</td>
+          <td class="num" data-label="Nitro power">8.0</td>
+          <td class="num" data-label="Nitro time">2.2 s</td>
+          <td class="money" data-label="Price">27,500 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#e7e9f2"></span>STRATOS GT<span class="sub">Supercar · RWD · GRIP class</span></td>
+          <td class="num" data-label="Top speed">148 km/h</td>
+          <td class="num" data-label="Accel">26.2</td>
+          <td class="num" data-label="Grip">9</td>
+          <td class="num" data-label="Drift">8.5</td>
+          <td class="num" data-label="Weight">0.88</td>
+          <td class="num" data-label="Nitro power">9.2</td>
+          <td class="num" data-label="Nitro time">2.0 s</td>
+          <td class="money" data-label="Price">36,000 CR</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Car"><span class="swatch" style="background:#c2185b"></span>TITAN X<span class="sub">Hypercar · AWD · MUSCLE class</span></td>
+          <td class="num" data-label="Top speed">158 km/h</td>
+          <td class="num" data-label="Accel">28.2</td>
+          <td class="num" data-label="Grip">11</td>
+          <td class="num" data-label="Drift">5.5</td>
+          <td class="num" data-label="Weight">0.82</td>
+          <td class="num" data-label="Nitro power">10.5</td>
+          <td class="num" data-label="Nitro time">2.4 s</td>
+          <td class="money" data-label="Price">47,000 CR</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Quick read: <b>RALLY HATCH</b> has the highest raw grip (14). <b>TITAN X</b> has the highest top speed (158 km/h), accel (28.2) and nitro power (10.5), and shares the longest nitro time (2.4 s) with <b>DELIVERY VAN</b>. The next car after the starter is <b>STREET COUPE</b> at 900 CR.</p>
+  </section>
+
+  <section id="tracks">
+    <h2>Tracks</h2>
+    <p>There are <strong>10 tracks</strong>. You start with NEON DISTRICT open. Each next track opens when you finish the track before it, or reach its unlock score on the track before it.</p>
+    <table class="stack tracks">
+      <thead>
+        <tr>
+          <th>Track</th>
+          <th>Difficulty</th>
+          <th class="num">Width</th>
+          <th class="num">Grip loss above</th>
+          <th>Unlock</th>
+          <th class="num">Stars 1 / 2 / 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#f2b705"></span>NEON DISTRICT<span class="sub">Night streets</span></td>
+          <td data-label="Difficulty"><span class="diff">EASY · 1/8</span></td>
+          <td class="num" data-label="Width">15 m</td>
+          <td class="num" data-label="Grip loss above">26 m/s</td>
+          <td class="long" data-label="Unlock">Open from the start</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">9,500 / 12,500 / 15,000</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#ff8a3c"></span>SUNSET COAST<span class="sub">Coastal road at sunset</span></td>
+          <td data-label="Difficulty"><span class="diff medium">MEDIUM · 2/8</span></td>
+          <td class="num" data-label="Width">13 m</td>
+          <td class="num" data-label="Grip loss above">20 m/s</td>
+          <td class="long" data-label="Unlock">Finish NEON DISTRICT, or score 4,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">6,500 / 9,000 / 11,500</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#5cc8ff"></span>RIDGE PASS<span class="sub">Mountain pass</span></td>
+          <td data-label="Difficulty"><span class="diff hard">HARD · 3/8</span></td>
+          <td class="num" data-label="Width">10 m</td>
+          <td class="num" data-label="Grip loss above">15 m/s</td>
+          <td class="long" data-label="Unlock">Finish SUNSET COAST, or score 9,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">1,800 / 2,600 / 3,300</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#ff9f1c"></span>DOCKYARD RUN<span class="sub">Industrial dock</span></td>
+          <td data-label="Difficulty"><span class="diff expert">EXPERT · 4/8</span></td>
+          <td class="num" data-label="Width">12 m</td>
+          <td class="num" data-label="Grip loss above">12 m/s</td>
+          <td class="long" data-label="Unlock">Finish RIDGE PASS, or score 16,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">6,500 / 8,000 / 9,700</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#ff7a3c"></span>DUST HIGHWAY<span class="sub">Desert highway</span></td>
+          <td data-label="Difficulty"><span class="diff expert">PRO · 5/8</span></td>
+          <td class="num" data-label="Width">16 m</td>
+          <td class="num" data-label="Grip loss above">22 m/s</td>
+          <td class="long" data-label="Unlock">Finish DOCKYARD RUN, or score 24,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">5,200 / 6,000 / 7,000</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#4ad7ff"></span>RAIN HARBOR<span class="sub">Rain-soaked harbor</span></td>
+          <td data-label="Difficulty"><span class="diff expert">ELITE · 6/8</span></td>
+          <td class="num" data-label="Width">14 m</td>
+          <td class="num" data-label="Grip loss above">10 m/s</td>
+          <td class="long" data-label="Unlock">Finish DUST HIGHWAY, or score 34,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">7,500 / 9,000 / 10,800</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#3fa9f5"></span>FROST PASS<span class="sub">Snow pass</span></td>
+          <td data-label="Difficulty"><span class="diff expert">MASTER · 7/8</span></td>
+          <td class="num" data-label="Width">9 m</td>
+          <td class="num" data-label="Grip loss above">6 m/s</td>
+          <td class="long" data-label="Unlock">Finish RAIN HARBOR, or score 46,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">1,800 / 2,300 / 3,200</td>
+        </tr>
+        <tr>
+          <td class="lead" data-label="Track"><span class="swatch" style="background:#ff2e88"></span>NIGHT RING<span class="sub">Motorway ring at night</span></td>
+          <td data-label="Difficulty"><span class="diff expert">LEGEND · 8/8</span></td>
+          <td class="num" data-label="Width">18 m</td>
+          <td class="num" data-label="Grip loss above">18 m/s</td>
+          <td class="long" data-label="Unlock">Finish FROST PASS, or score 60,000 on it</td>
+          <td class="num" data-label="Stars 1 / 2 / 3">3,000 / 3,600 / 4,500</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">The star targets are for a normal run score. Each track also has its own look, theme and track record. FROST PASS is the narrowest track at 9 m; NIGHT RING is the widest at 18 m.</p>
+  </section>
+
+  <section id="career">
+    <h2>Career events</h2>
+    <p>Open <strong>CAREER</strong> from the start screen. The career has <strong>3 chapters</strong> with <strong>4 events</strong> each (12 events) and up to <strong>36 stars</strong>. Chapter 1 is open. Chapter 2 opens at <strong>4 total career stars</strong>; chapter 3 opens at <strong>12 total career stars</strong>. Stars count across all chapters.</p>
+    <p>Each event has a fixed car and track. You must own the car to enter. A win needs your score to reach the <strong>target</strong> and also be at least the <strong>rival's score</strong>. Stars come from your score against the event's target, silver and gold medal scores (shown on the event card). A first win pays the event reward. A later win can raise your stars or best time, but pays no extra credits. Career runs do not pay normal run credits.</p>
+
+    <h3>Chapter 1 · STREET CLASS</h3>
+    <p>Car: <strong>LOT HATCH</strong> (free starter). Open from the start.</p>
+    <table class="stack">
+      <thead>
+        <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Target</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="num" data-label="Event #">01</td><td class="lead" data-label="Event">FIRST SLIDE</td><td data-label="Track">NEON DISTRICT</td><td class="num" data-label="Target">2,000</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">ROOK</td><td class="money" data-label="Reward">150 CR</td></tr>
+        <tr><td class="num" data-label="Event #">02</td><td class="lead" data-label="Event">TIRE WARMUP</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Target">3,200</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">ROOK</td><td class="money" data-label="Reward">200 CR</td></tr>
+        <tr><td class="num" data-label="Event #">03</td><td class="lead" data-label="Event">BACK LOT</td><td data-label="Track">NEON DISTRICT</td><td class="num" data-label="Target">4,800</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">260 CR</td></tr>
+        <tr><td class="num" data-label="Event #">04</td><td class="lead" data-label="Event">MIDWAY DRIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Target">6,500</td><td class="num" data-label="Time">55 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">320 CR</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Chapter 2 · GRIP CLASS</h3>
+    <p>Car: <strong>STREET COUPE</strong> (900 CR in the garage). Opens at 4 total career stars.</p>
+    <table class="stack">
+      <thead>
+        <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Target</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="num" data-label="Event #">05</td><td class="lead" data-label="Event">NIGHT SHIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Target">8,000</td><td class="num" data-label="Time">55 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">400 CR</td></tr>
+        <tr><td class="num" data-label="Event #">06</td><td class="lead" data-label="Event">RED LINE</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Target">9,800</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">480 CR</td></tr>
+        <tr><td class="num" data-label="Event #">07</td><td class="lead" data-label="Event">WALL KISS</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Target">11,500</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">560 CR</td></tr>
+        <tr><td class="num" data-label="Event #">08</td><td class="lead" data-label="Event">SMOKE SHOW</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Target">13,200</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">650 CR</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Chapter 3 · MUSCLE CLASS</h3>
+    <p>Car: <strong>DELIVERY VAN</strong> (1,800 CR in the garage). Opens at 12 total career stars.</p>
+    <table class="stack">
+      <thead>
+        <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Target</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="num" data-label="Event #">09</td><td class="lead" data-label="Event">FULL LOCK</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Target">15,000</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">750 CR</td></tr>
+        <tr><td class="num" data-label="Event #">10</td><td class="lead" data-label="Event">OVERDRIVE</td><td data-label="Track">DUST HIGHWAY</td><td class="num" data-label="Target">16,800</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">850 CR</td></tr>
+        <tr><td class="num" data-label="Event #">11</td><td class="lead" data-label="Event">LAST LAP</td><td data-label="Track">RAIN HARBOR</td><td class="num" data-label="Target">18,600</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">12</td><td class="lead" data-label="Event">LOT LEGEND</td><td data-label="Track">NIGHT RING</td><td class="num" data-label="Target">20,500</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,200 CR</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Daily challenge</h3>
+    <ul>
+      <li>One <strong>DAY</strong> card sits at the top of the career screen and is always open.</li>
+      <li>It runs for <strong>60 seconds</strong>. The target is between <strong>6,000 and 14,000</strong> in steps of 1,000. The rival is one of ROOK, NOVA, VEX, JUNO, KADE or SABLE. The reward is between <strong>800 and 1,200 credits</strong> in steps of 100.</li>
+      <li>The target, rival and reward are fixed by the UTC date. It runs on your selected car and track. A win pays the reward <strong>once per UTC date</strong>. A second win on the same date shows "Already paid today" and pays nothing.</li>
+    </ul>
+    <p class="note">A career or daily run does not also pay the normal run credits. Only the event reward is paid, and only on the first win.</p>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements and what pays</h2>
+    <p>There are <strong>36 achievements</strong>. Each one unlocks once and pays its credit reward once into your wallet. Rewards range from <strong>100 to 1,500 credits</strong> (17,450 credits in total). Open <strong>Stats</strong> from the title or results screen to see your lifetime numbers and the full achievement list.</p>
+    <p>Examples: <strong>First turn</strong> pays 100 for finishing your first run. <strong>Max multiplier</strong> pays 300 for reaching ×8. <strong>Full garage</strong> pays 1,000 for owning all 14 cars. <strong>Career star</strong> pays 1,000 for winning 5 career events. <strong>No brakes</strong> pays 1,500 for driving 200,000 m in total.</p>
+    <h3>What does pay</h3>
+    <ul>
+      <li><strong>Normal run or mode run:</strong> <span class="mono">round(score / 100 + distance × 0.5)</span> credits.</li>
+      <li><strong>First win in a mode on a track:</strong> 200 credits for time attack, 200 for checkpoint rush, 250 for elimination, once per track and mode.</li>
+      <li><strong>Career event first win:</strong> the event reward from the tables above (150 to 1,200 credits). Repeat wins pay nothing extra.</li>
+      <li><strong>Daily challenge win:</strong> 800 to 1,200 credits, once per UTC date.</li>
+      <li><strong>Achievement unlock:</strong> its reward, once each (100 to 1,500 credits).</li>
+    </ul>
+    <h3>Star rating (no credits)</h3>
+    <p>The results screen gives up to 3 stars from the run score, using the per-track targets in the <a href="#tracks" style="color:var(--accent)">Tracks</a> table. Stars are a rating only; they do not pay credits. Career events have their own stars, which open chapters.</p>
+  </section>
+
+  <section id="tips">
+    <h2>Tips</h2>
+    <ul>
+      <li><strong>Start the slide with the handbrake, hold it with the gas.</strong> The handbrake breaks grip and turns faster, then throttle keeps the chain alive.</li>
+      <li><strong>Keep the drift for at least 1.4 seconds.</strong> That is one multiplier step. The cap is ×8.</li>
+      <li><strong>A longer slide pays more per second.</strong> More angle up to 0.9 rad and more speed up to 26 m/s both raise the chain rate toward the 150 points-per-second cap.</li>
+      <li><strong>Straighten for 0.32 seconds to bank.</strong> Do it before the wall or before the clock reaches 0. A bank before time runs out gets a 12% clean-exit bonus and fires a bank boost.</li>
+      <li><strong>Do not touch the wall above 4 m/s impact.</strong> That loses the whole chain, resets the multiplier to ×1, and blocks scoring for 0.32 seconds.</li>
+      <li><strong>NOS needs a full gauge.</strong> Drift and make near misses to fill it. A burst gives 18 m/s² for 1.8 seconds, then the gauge is empty and there is a 1.6-second cool-down.</li>
+      <li><strong>Upgrades are per car.</strong> Buy a car first, then its upgrades. The NOS line boosts bank boosts only; the button burst stays the same.</li>
+      <li><strong>Use the track width.</strong> FROST PASS is the narrowest at 9 m and starts losing grip above 6 m/s. NIGHT RING is widest at 18 m; NEON DISTRICT holds grip to 26 m/s.</li>
+      <li><strong>Need credits for a new car?</strong> Every normal or mode run pays score and distance credits. Career events pay fixed rewards on the first win; replay them to raise stars and best time.</li>
+      <li><strong>On a phone, BRAKE is also the handbrake.</strong> Hold BRAKE and steer to slide, tap GAS to keep going, and use NOS when the gauge is full.</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
