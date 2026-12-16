@@ -266,7 +266,8 @@ html, body {
 #coach.show { display: flex; }
 
 @media (max-width: 700px) {
-  #coach { top: max(188px, calc(env(safe-area-inset-top) + 178px)); }
+  /* Sits just below the start-gantry light pod and the minimap. */
+  #coach { top: max(262px, calc(env(safe-area-inset-top) + 252px)); }
 }
 #coach b {
   font-family: var(--display);
@@ -349,6 +350,11 @@ body.sweeping #minimap,
 body.sweeping #chainBar,
 body.sweeping #coach,
 body.sweeping #nitroGlow { display: none !important; }
+
+/* The countdown is a clean start-line view: the gantry lights and the road
+   stay in sight. Minimap and coach return when the GO text clears. */
+body:has(.countdown:not(.hidden)) #minimap,
+body:has(.countdown:not(.hidden)) #coach { display: none !important; }
 
 /* ---------- Career win / loss banner ---------- */
 
