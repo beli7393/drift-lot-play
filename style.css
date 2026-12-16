@@ -266,8 +266,8 @@ html, body {
 #coach.show { display: flex; }
 
 @media (max-width: 700px) {
-  /* Sits just below the start-gantry light pod and the minimap. */
-  #coach { top: max(262px, calc(env(safe-area-inset-top) + 252px)); }
+  /* Sits just below the start-gantry light pod, and tracks screen height. */
+  #coach { top: max(clamp(184px, 31vh, 262px), calc(env(safe-area-inset-top) + 174px)); }
 }
 #coach b {
   font-family: var(--display);
@@ -352,9 +352,13 @@ body.sweeping #coach,
 body.sweeping #nitroGlow { display: none !important; }
 
 /* The countdown is a clean start-line view: the gantry lights and the road
-   stay in sight. Minimap and coach return when the GO text clears. */
+   stay in sight. Minimap, coach and the tutorial card return when GO clears. */
 body:has(.countdown:not(.hidden)) #minimap,
-body:has(.countdown:not(.hidden)) #coach { display: none !important; }
+body:has(.countdown:not(.hidden)) #coach,
+body:has(.countdown:not(.hidden)) #tutorialCard { display: none !important; }
+
+/* Keep the minimap off the fifth green light until the car leaves the gate. */
+body.startline #minimap { display: none !important; }
 
 /* ---------- Career win / loss banner ---------- */
 
