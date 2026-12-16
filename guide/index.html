@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 15b911e408e8546554dc868e99090799d1f72d10
-     (game v46), build v49, written 2026-12-16. -->
+     Numbers match game code at commit dd3567c894589aa178a6dd66b6267c987a419cde
+     (game v50), build v50, written 2026-12-16. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -9,7 +9,7 @@
 <title>DRIFT LOT — Player Guide</title>
 <meta name="description" content="DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 14 cars, 12 tracks, six-chapter career, achievements and tips.">
 <meta name="theme-color" content="#060911">
-<meta name="commit" content="15b911e408e8546554dc868e99090799d1f72d10">
+<meta name="commit" content="dd3567c894589aa178a6dd66b6267c987a419cde">
 <style>
   :root {
     --ink: #060911;
@@ -390,7 +390,7 @@
     <p class="kicker">Player Guide · Phone play · 12 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 12 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>15b911e</code>, build <code>v49</code>, written 16 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>dd3567c</code>, build <code>v50</code>, written 16 Dec 2026.</p>
     <nav class="toc" aria-label="Guide sections">
       <a href="#how-to-play">How to play</a>
       <a href="#controls">Phone &amp; controls</a>
@@ -513,7 +513,7 @@
 
   <section id="modes">
     <h2>Game modes</h2>
-    <p>There are <strong>six modes</strong>. Tap <strong>Play</strong>, choose a mode, then pick an unlocked track. Every mode pays normal run credits. <strong>Time attack</strong>, <strong>Checkpoint rush</strong>, <strong>Elimination</strong> and <strong>Knockout</strong> also pay a first-win bonus once per track and mode; Free run and Rush have no first-win bonus.</p>
+    <p>There are <strong>six modes</strong>. Tap <strong>Play</strong>, choose a mode, then pick an unlocked track. Every mode pays normal run credits plus a small mode run bonus (see <a href="#credits" style="color:var(--accent)">Credits and upgrades</a>). <strong>Time attack</strong>, <strong>Checkpoint rush</strong>, <strong>Elimination</strong> and <strong>Knockout</strong> also pay a first-win bonus once per track and mode; Free run and Rush have no first-win bonus.</p>
     <table class="stack">
       <thead>
         <tr><th>Mode</th><th>Rules</th><th class="num">First-win bonus</th></tr>
@@ -522,7 +522,7 @@
         <tr><td class="lead" data-label="Mode">Free run</td><td class="long" data-label="Rules">90 seconds. Drift to build the chain and bank it for score.</td><td class="money" data-label="First-win bonus">None</td></tr>
         <tr><td class="lead" data-label="Mode">Time attack</td><td class="long" data-label="Rules">One lap against a target time: round((length ÷ 15 + 4) × 100) ÷ 100 seconds, where length is the track length in metres. Splits show at each checkpoint and the finish. Finish at or under the target to win; the normal run clock still applies (DNF if it expires first).</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Checkpoint rush</td><td class="long" data-label="Rules">Start with 15 seconds. Each gate (a checkpoint or the lap line; 4 gates per lap) adds 5 seconds. Reach 6 gates before the clock reaches 0 to win. The run ends when the clock reaches 0.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Elimination</td><td class="long" data-label="Rules">A rival starts 6 m behind you. Its speed cap starts at 12.5 m/s and rises 0.08 m/s each second (max 18 m/s); it accelerates at 4.5 m/s². If it takes the lead, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">Elimination</td><td class="long" data-label="Rules">A rival starts 6 m behind you and drives with the same physics and racing line as the career rival: skill 0.48, corner grip 5.5, top speed 15.5 m/s. It slows for corners and recovers after a crash. If it takes the lead, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Knockout</td><td class="long" data-label="Rules">8 cars: you and 7 rivals. The last car across the line each lap is out. Be the last car left to win. The race has a 300-second limit.</td><td class="money" data-label="First-win bonus">300 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Rush</td><td class="long" data-label="Rules">60 seconds in heavy traffic: 10 to 20 traffic cars depending on track length. Speed above 9 m/s scores (speed − 9) × 5 points per second. A close pass within 4.6 m at 9 m/s or more scores 120 + round(speed × 4). A traffic hit within 2.6 m loses the chain and resets the multiplier; hits lock for 1.6 seconds.</td><td class="money" data-label="First-win bonus">None</td></tr>
       </tbody>
@@ -534,7 +534,16 @@
     <h2>Credits and upgrades</h2>
     <p>Credits are one wallet for cars, upgrades, paints and decals. A normal run (Free run or any mode) pays:</p>
     <p class="mono amber"><strong>credits = round(score / 100 + distance × 0.5)</strong></p>
-    <p><span class="mono">distance</span> is the metres you covered in the run. For example, a 12,000-point run that covers 2,000 m pays 120 + 1,000 = 1,120 credits. Career, daily and weekly runs do not use this formula; they pay the event reward instead (see <a href="#career" style="color:var(--accent)">Career &amp; events</a>).</p>
+    <p><span class="mono">distance</span> is the metres you covered in the run. For example, a 12,000-point run that covers 2,000 m pays 120 + 1,000 = 1,120 credits. Career, daily and weekly runs do not use this formula or the mode run bonus; they pay the event reward instead (see <a href="#career" style="color:var(--accent)">Career &amp; events</a>).</p>
+    <p>Every normal mode run also pays a <strong>mode run bonus</strong> on top of the formula, so short tight tracks and close races still pay fairly:</p>
+    <ul>
+      <li><strong>Time attack:</strong> +150 credits if you beat the target time, otherwise +50.</li>
+      <li><strong>Checkpoint rush:</strong> +25 credits for each gate, up to +300.</li>
+      <li><strong>Elimination:</strong> +200 credits if you survive, otherwise +25.</li>
+      <li><strong>Knockout:</strong> +400 for 1st, +250 for 2nd, +150 for 3rd, +80 for 4th–5th, +40 for 6th–8th.</li>
+      <li><strong>Rush:</strong> +15 credits per close pass, up to +300.</li>
+      <li><strong>Free run:</strong> no extra mode run bonus.</li>
+    </ul>
 
     <h3>Upgrade lines</h3>
     <p>Each owned car has its own upgrades. Every line has 3 levels. The price below is the cost of each level.</p>
@@ -742,7 +751,7 @@
           <td class="num" data-label="Weight">0.76</td>
           <td class="num" data-label="Nitro power">8.2</td>
           <td class="num" data-label="Nitro time">2.0 s</td>
-          <td class="money" data-label="Price">56,000 CR</td>
+          <td class="money" data-label="Price">48,000 CR</td>
         </tr>
         <tr>
           <td class="lead" data-label="Car"><span class="swatch" style="background:#5d6b78"></span>IRON BULL<span class="sub">Brute · RWD · MUSCLE class</span></td>
@@ -753,7 +762,7 @@
           <td class="num" data-label="Weight">1.26</td>
           <td class="num" data-label="Nitro power">10.8</td>
           <td class="num" data-label="Nitro time">2.3 s</td>
-          <td class="money" data-label="Price">74,000 CR</td>
+          <td class="money" data-label="Price">52,000 CR</td>
         </tr>
       </tbody>
     </table>
@@ -891,8 +900,8 @@
       <tbody>
         <tr><td class="num" data-label="Event #">01</td><td class="lead" data-label="Event">FIRST SLIDE</td><td data-label="Track">NEON DISTRICT</td><td class="num" data-label="Stars 1 / 2 / 3">2,000 / 2,600 / 3,300</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">ROOK</td><td class="money" data-label="Reward">150 CR</td></tr>
         <tr><td class="num" data-label="Event #">02</td><td class="lead" data-label="Event">TIRE WARMUP</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Stars 1 / 2 / 3">3,200 / 4,150 / 5,300</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">ROOK</td><td class="money" data-label="Reward">200 CR</td></tr>
-        <tr><td class="num" data-label="Event #">03</td><td class="lead" data-label="Event">BACK LOT</td><td data-label="Track">NEON DISTRICT</td><td class="num" data-label="Stars 1 / 2 / 3">4,800 / 6,250 / 7,950</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">260 CR</td></tr>
-        <tr><td class="num" data-label="Event #">04</td><td class="lead" data-label="Event">MIDWAY DRIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Stars 1 / 2 / 3">6,500 / 8,450 / 10,750</td><td class="num" data-label="Time">55 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">320 CR</td></tr>
+        <tr><td class="num" data-label="Event #">03</td><td class="lead" data-label="Event">BACK LOT</td><td data-label="Track">NEON DISTRICT</td><td class="num" data-label="Stars 1 / 2 / 3">4,000 / 5,200 / 6,800</td><td class="num" data-label="Time">60 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">260 CR</td></tr>
+        <tr><td class="num" data-label="Event #">04</td><td class="lead" data-label="Event">MIDWAY DRIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Stars 1 / 2 / 3">4,400 / 5,200 / 6,800</td><td class="num" data-label="Time">55 s</td><td data-label="Rival">NOVA</td><td class="money" data-label="Reward">320 CR</td></tr>
       </tbody>
     </table>
 
@@ -903,10 +912,10 @@
         <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Stars 1 / 2 / 3</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
       </thead>
       <tbody>
-        <tr><td class="num" data-label="Event #">05</td><td class="lead" data-label="Event">NIGHT SHIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Stars 1 / 2 / 3">8,000 / 10,400 / 13,200</td><td class="num" data-label="Time">55 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">400 CR</td></tr>
-        <tr><td class="num" data-label="Event #">06</td><td class="lead" data-label="Event">RED LINE</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Stars 1 / 2 / 3">9,800 / 12,750 / 16,150</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">480 CR</td></tr>
-        <tr><td class="num" data-label="Event #">07</td><td class="lead" data-label="Event">WALL KISS</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Stars 1 / 2 / 3">11,500 / 14,950 / 19,000</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">560 CR</td></tr>
-        <tr><td class="num" data-label="Event #">08</td><td class="lead" data-label="Event">SMOKE SHOW</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Stars 1 / 2 / 3">13,200 / 17,150 / 21,800</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">650 CR</td></tr>
+        <tr><td class="num" data-label="Event #">05</td><td class="lead" data-label="Event">RED LINE</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Stars 1 / 2 / 3">900 / 1,150 / 1,450</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">400 CR</td></tr>
+        <tr><td class="num" data-label="Event #">06</td><td class="lead" data-label="Event">SMOKE SHOW</td><td data-label="Track">RIDGE PASS</td><td class="num" data-label="Stars 1 / 2 / 3">950 / 1,200 / 1,500</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">480 CR</td></tr>
+        <tr><td class="num" data-label="Event #">07</td><td class="lead" data-label="Event">NIGHT SHIFT</td><td data-label="Track">SUNSET COAST</td><td class="num" data-label="Stars 1 / 2 / 3">3,200 / 4,000 / 5,000</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">VEX</td><td class="money" data-label="Reward">560 CR</td></tr>
+        <tr><td class="num" data-label="Event #">08</td><td class="lead" data-label="Event">WALL KISS</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Stars 1 / 2 / 3">3,600 / 4,500 / 5,600</td><td class="num" data-label="Time">50 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">650 CR</td></tr>
       </tbody>
     </table>
 
@@ -917,10 +926,10 @@
         <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Stars 1 / 2 / 3</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
       </thead>
       <tbody>
-        <tr><td class="num" data-label="Event #">09</td><td class="lead" data-label="Event">FULL LOCK</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Stars 1 / 2 / 3">15,000 / 19,500 / 24,750</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">750 CR</td></tr>
-        <tr><td class="num" data-label="Event #">10</td><td class="lead" data-label="Event">OVERDRIVE</td><td data-label="Track">DUST HIGHWAY</td><td class="num" data-label="Stars 1 / 2 / 3">16,800 / 21,850 / 27,700</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">850 CR</td></tr>
-        <tr><td class="num" data-label="Event #">11</td><td class="lead" data-label="Event">LAST LAP</td><td data-label="Track">RAIN HARBOR</td><td class="num" data-label="Stars 1 / 2 / 3">18,600 / 24,200 / 30,700</td><td class="num" data-label="Time">45 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,000 CR</td></tr>
-        <tr><td class="num" data-label="Event #">12</td><td class="lead" data-label="Event">LOT LEGEND</td><td data-label="Track">NIGHT RING</td><td class="num" data-label="Stars 1 / 2 / 3">20,500 / 26,650 / 33,850</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,200 CR</td></tr>
+        <tr><td class="num" data-label="Event #">09</td><td class="lead" data-label="Event">LOT LEGEND</td><td data-label="Track">NIGHT RING</td><td class="num" data-label="Stars 1 / 2 / 3">1,000 / 1,300 / 1,600</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">750 CR</td></tr>
+        <tr><td class="num" data-label="Event #">10</td><td class="lead" data-label="Event">OVERDRIVE</td><td data-label="Track">DUST HIGHWAY</td><td class="num" data-label="Stars 1 / 2 / 3">1,500 / 1,900 / 2,400</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">850 CR</td></tr>
+        <tr><td class="num" data-label="Event #">11</td><td class="lead" data-label="Event">LAST LAP</td><td data-label="Track">RAIN HARBOR</td><td class="num" data-label="Stars 1 / 2 / 3">1,800 / 2,300 / 2,900</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">12</td><td class="lead" data-label="Event">FULL LOCK</td><td data-label="Track">DOCKYARD RUN</td><td class="num" data-label="Stars 1 / 2 / 3">2,200 / 2,800 / 3,500</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">1,200 CR</td></tr>
       </tbody>
     </table>
 
@@ -931,33 +940,33 @@
         <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Stars 1 / 2 / 3</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
       </thead>
       <tbody>
-        <tr><td class="num" data-label="Event #">13</td><td class="lead" data-label="Event">CANYON CUT</td><td data-label="Track">RED CANYON</td><td class="num" data-label="Stars 1 / 2 / 3">270 / 350 / 450</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">1,220 CR</td></tr>
-        <tr><td class="num" data-label="Event #">14</td><td class="lead" data-label="Event">HIGH RIM</td><td data-label="Track">RED CANYON</td><td class="num" data-label="Stars 1 / 2 / 3">290 / 380 / 480</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">1,250 CR</td></tr>
-        <tr><td class="num" data-label="Event #">15</td><td class="lead" data-label="Event">QUARRY PULL</td><td data-label="Track">STONE QUARRY</td><td class="num" data-label="Stars 1 / 2 / 3">720 / 940 / 1,190</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">1,280 CR</td></tr>
+        <tr><td class="num" data-label="Event #">13</td><td class="lead" data-label="Event">CANYON CUT</td><td data-label="Track">RED CANYON</td><td class="num" data-label="Stars 1 / 2 / 3">270 / 350 / 450</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">17,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">14</td><td class="lead" data-label="Event">HIGH RIM</td><td data-label="Track">RED CANYON</td><td class="num" data-label="Stars 1 / 2 / 3">290 / 380 / 480</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">KADE</td><td class="money" data-label="Reward">18,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">15</td><td class="lead" data-label="Event">QUARRY PULL</td><td data-label="Track">STONE QUARRY</td><td class="num" data-label="Stars 1 / 2 / 3">720 / 940 / 1,190</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">JUNO</td><td class="money" data-label="Reward">19,000 CR</td></tr>
       </tbody>
     </table>
 
     <h3>Chapter 5 · NIMBLE CLASS</h3>
-    <p>Car: <strong>SPRINT LITE</strong> (56,000 CR). Opens at <strong>24</strong> total career stars.</p>
+    <p>Car: <strong>SPRINT LITE</strong> (48,000 CR). Opens at <strong>24</strong> total career stars.</p>
     <table class="stack">
       <thead>
         <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Stars 1 / 2 / 3</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
       </thead>
       <tbody>
-        <tr><td class="num" data-label="Event #">16</td><td class="lead" data-label="Event">MARKET SPRINT</td><td data-label="Track">OLD TOWN</td><td class="num" data-label="Stars 1 / 2 / 3">23,000 / 29,900 / 37,950</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,300 CR</td></tr>
-        <tr><td class="num" data-label="Event #">17</td><td class="lead" data-label="Event">VALLEY SWEEP</td><td data-label="Track">SUNRISE VALLEY</td><td class="num" data-label="Stars 1 / 2 / 3">25,500 / 33,150 / 42,075</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,400 CR</td></tr>
+        <tr><td class="num" data-label="Event #">16</td><td class="lead" data-label="Event">VALLEY SWEEP</td><td data-label="Track">SUNRISE VALLEY</td><td class="num" data-label="Stars 1 / 2 / 3">450 / 580 / 720</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">22,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">17</td><td class="lead" data-label="Event">MARKET SPRINT</td><td data-label="Track">OLD TOWN</td><td class="num" data-label="Stars 1 / 2 / 3">750 / 950 / 1,200</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">24,000 CR</td></tr>
       </tbody>
     </table>
 
     <h3>Chapter 6 · BRUTE CLASS</h3>
-    <p>Car: <strong>IRON BULL</strong> (74,000 CR). Opens at <strong>32</strong> total career stars.</p>
+    <p>Car: <strong>IRON BULL</strong> (52,000 CR). Opens at <strong>32</strong> total career stars.</p>
     <table class="stack">
       <thead>
         <tr><th>#</th><th>Event</th><th>Track</th><th class="num">Stars 1 / 2 / 3</th><th class="num">Time</th><th>Rival</th><th class="num">Reward</th></tr>
       </thead>
       <tbody>
-        <tr><td class="num" data-label="Event #">18</td><td class="lead" data-label="Event">IRON RUN</td><td data-label="Track">SUNRISE VALLEY</td><td class="num" data-label="Stars 1 / 2 / 3">28,500 / 37,050 / 47,025</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,550 CR</td></tr>
-        <tr><td class="num" data-label="Event #">19</td><td class="lead" data-label="Event">OLD TOWN BRUTE</td><td data-label="Track">OLD TOWN</td><td class="num" data-label="Stars 1 / 2 / 3">32,000 / 41,600 / 52,800</td><td class="num" data-label="Time">35 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">1,700 CR</td></tr>
+        <tr><td class="num" data-label="Event #">18</td><td class="lead" data-label="Event">IRON RUN</td><td data-label="Track">SUNRISE VALLEY</td><td class="num" data-label="Stars 1 / 2 / 3">450 / 580 / 720</td><td class="num" data-label="Time">40 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">26,000 CR</td></tr>
+        <tr><td class="num" data-label="Event #">19</td><td class="lead" data-label="Event">OLD TOWN BRUTE</td><td data-label="Track">OLD TOWN</td><td class="num" data-label="Stars 1 / 2 / 3">650 / 820 / 1,000</td><td class="num" data-label="Time">35 s</td><td data-label="Rival">SABLE</td><td class="money" data-label="Reward">28,000 CR</td></tr>
       </tbody>
     </table>
 
@@ -983,9 +992,9 @@
     <p>Examples: <strong>First turn</strong> pays 100 for finishing your first run. <strong>Max multiplier</strong> pays 300 for reaching ×8. <strong>Full garage</strong> pays 1,000 for owning all 14 cars. <strong>Career star</strong> pays 1,000 for winning 5 career events. <strong>No brakes</strong> pays 1,500 for driving 200,000 m in total.</p>
     <h3>What does pay</h3>
     <ul>
-      <li><strong>Normal run or mode run (all six modes):</strong> <span class="mono">round(score / 100 + distance × 0.5)</span> credits.</li>
+      <li><strong>Normal run or mode run (all six modes):</strong> <span class="mono">round(score / 100 + distance × 0.5)</span> credits, plus the mode run bonus above.</li>
       <li><strong>First win in a mode on a track:</strong> 200 credits for Time attack, 200 for Checkpoint rush, 250 for Elimination and 300 for Knockout, once per track and mode. Free run and Rush pay no first-win bonus.</li>
-      <li><strong>Career event first win:</strong> the event reward from the tables above (150 to 1,700 credits). Repeat wins pay nothing extra.</li>
+      <li><strong>Career event first win:</strong> the event reward from the tables above (150 to 28,000 credits). Repeat wins pay nothing extra.</li>
       <li><strong>Daily challenge win:</strong> 800 to 1,200 credits, once per UTC date.</li>
       <li><strong>Weekly event win:</strong> 1,800 to 2,800 credits, once per ISO week.</li>
       <li><strong>Achievement unlock:</strong> its reward, once each (100 to 1,500 credits).</li>
@@ -1031,7 +1040,7 @@
       <li><strong>NOS needs a full gauge.</strong> It starts at 60%, fills from drifting and near misses, then a burst gives 18 m/s² for 1.8 seconds with a 1.6-second cool-down. Save it for a straight.</li>
       <li><strong>Upgrades are per car.</strong> Buy a car first, then its Engine, Tyres or Weight upgrades. Engine raises the bank boost; the button NOS burst stays at 18 m/s² for 1.8 seconds.</li>
       <li><strong>Check track width and grip loss.</strong> FROST PASS is the narrowest at 9 m and starts losing grip above 6 m/s. NIGHT RING is widest at 18 m; SUNRISE VALLEY holds grip to 30 m/s and NEON DISTRICT to 26 m/s.</li>
-      <li><strong>Need credits for a new car?</strong> Every normal or mode run pays score and distance credits. Time attack, Checkpoint rush, Elimination and Knockout pay a first-win bonus once per track and mode. Career, daily and weekly events pay fixed rewards on the first win; replay career events to raise stars and best time.</li>
+      <li><strong>Need credits for a new car?</strong> Every normal or mode run pays score and distance credits plus a mode run bonus. Time attack, Checkpoint rush, Elimination and Knockout pay a first-win bonus once per track and mode. Career, daily and weekly events pay fixed rewards on the first win; replay career events to raise stars and best time.</li>
       <li><strong>On a phone, BRAKE is also the handbrake.</strong> Hold BRAKE and steer to slide with 45% gas, lift to brake, and use NOS when the gauge is full. With Tilt, hold BRAKE and tilt to drift.</li>
       <li><strong>Stuck on an event?</strong> Lower the difficulty to Easy in Settings; it only changes rivals, not cash. Turn Steering help or Braking hint on or off in Settings to match your feel.</li>
     </ul>
