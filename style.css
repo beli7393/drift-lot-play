@@ -4224,3 +4224,20 @@ body:not(.gatezone):has(#tutorialCard:not(.hidden)) .brake-hint { display: none 
   text-align: left;
 }
 body:has(.screen:not(.hidden)) #hud { display: none !important; }
+
+/* ---------- v49: speed readability and clean HUD slots ----------
+   Speed lines and the edge vignette stay visible when the frame guard lowers
+   effects. The mode line stays on one line and long labels are short.
+   A win banner stays over the result screen only; other screens are clean. */
+body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !important; }
+.mode-line { white-space: nowrap; }
+.mode-line .label { flex: 0 0 auto; }
+#modeValue { white-space: nowrap; font-size: clamp(13px, 3.4vw, 19px); line-height: 1; }
+@media (max-width: 420px) {
+  .mode-line { gap: 4px; padding: 2px 5px; }
+  .mode-line .label { letter-spacing: 0.08em; }
+  #modeValue { font-size: 13px; }
+}
+/* Unlock toasts stay off full screens with a top header; the result and
+   garage screens show the same achievement line in their own note line. */
+body:has(.screen:not(.hidden):not(#screen-start)) .ach-toast { display: none !important; }
