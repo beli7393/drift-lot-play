@@ -3047,7 +3047,7 @@ body.photo-mode #photoPause { display: none !important; }
 .big#garageAction { min-height: 50px; width: 100%; }
 
 /* Career, settings, help, stats, tutorial: same base and accents. */
-.career-screen, .screen.stats, #screen-help, #screen-settings, #screen-keymap {
+#screen-career, .screen.stats, #screen-help, #screen-settings, #screen-keymap {
   background:
     radial-gradient(circle at 78% 0%, rgba(56, 214, 255, 0.09), transparent 42%),
     linear-gradient(180deg, #070b14 0%, #05070d 100%);
@@ -4166,3 +4166,61 @@ body.photo-mode #replayHud,
 body.photo-mode #resultsCountdown,
 body.photo-mode #raceBanner,
 body.photo-mode .ach-toast { display: none !important; }
+
+/* ---------- v48: clear phone HUD and overlay slots ----------
+   One slot layout keeps overlays from stacking on each other on a phone.
+   The minimap and tutorial card share the row under the HUD. The pause button
+   and the default toast sit in the belt under the minimap. When the coach or
+   tutorial card shows, the toast drops below it. The first-run tutorial waits
+   until the gantry is behind the camera. */
+:root {
+  --hud-safe-top: max(10px, env(safe-area-inset-top));
+  --hud-row-top: calc(var(--hud-safe-top) + 128px);
+  --minimap-size: 86px;
+  --minimap-top: var(--hud-row-top);
+  --belt-top: calc(var(--minimap-top) + var(--minimap-size) + 8px);
+  --pause-top: var(--belt-top);
+  --tutorial-top: var(--hud-row-top);
+  --coach-mobile-top: max(clamp(184px, 31vh, 262px), var(--belt-top), calc(env(safe-area-inset-top) + 174px));
+}
+#minimap { top: var(--minimap-top); }
+.pause-open { top: var(--pause-top); right: 12px; }
+#tutorialCard {
+  top: var(--tutorial-top);
+  left: 16px;
+  width: min(300px, calc(100vw - 128px));
+}
+/* Keep the minimap and first-run card off the gantry lights and the HUD
+   during launch, until the gantry is fully behind the phone camera. */
+body.startline #tutorialCard,
+body.gatezone #tutorialCard,
+body.gatezone #minimap { display: none !important; }
+/* Default feedback toast sits in the belt under the minimap. Its right edge
+   stays 12 px clear of the pause button on every phone width. */
+#toast {
+  top: var(--belt-top);
+  max-width: min(420px, calc(100vw - 144px));
+}
+/* While the coach card shows, the toast sits below it. The coach top clears
+   the minimap row and notch safe area, so the pause button never covers it. */
+#coach.show ~ #toast { top: 200px; }
+@media (max-width: 700px) {
+  #coach { top: var(--coach-mobile-top); }
+  #coach.show ~ #toast { top: calc(var(--coach-mobile-top) + 68px); }
+}
+@media (max-width: 340px) {
+  .pause-open { right: 4px; }
+}
+/* While the tutorial card shows (after the gate zone), the toast sits below
+   the card and the duplicate braking hint stays off. */
+body:not(.gatezone):has(#tutorialCard:not(.hidden)) #toast { top: calc(var(--tutorial-top) + 176px); }
+body:not(.gatezone):has(#tutorialCard:not(.hidden)) .brake-hint { display: none !important; }
+/* Full screens hide the race HUD so it never shows through translucent panels. */
+/* System quality note sits on a thin line under the HUD, not on the speed. */
+#fxNote {
+  top: calc(var(--hud-row-top) - 20px);
+  left: 14px;
+  right: auto;
+  text-align: left;
+}
+body:has(.screen:not(.hidden)) #hud { display: none !important; }
