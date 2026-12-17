@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit a7e9dda6e9a5243af1e11c9cbdc66c5f425f0abf
-     (game v51), build v51, written 2026-12-16. -->
+     Numbers match game code at commit 8acba179cff40926155fa612edf7aabf92dc8bff
+     (game v52), build v52, written 2026-12-17. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -9,7 +9,7 @@
 <title>DRIFT LOT — Player Guide</title>
 <meta name="description" content="DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 14 cars, 12 tracks, six-chapter career, achievements and tips.">
 <meta name="theme-color" content="#060911">
-<meta name="commit" content="a7e9dda6e9a5243af1e11c9cbdc66c5f425f0abf">
+<meta name="commit" content="8acba179cff40926155fa612edf7aabf92dc8bff">
 <style>
   :root {
     --ink: #060911;
@@ -390,7 +390,7 @@
     <p class="kicker">Player Guide · Phone play · 12 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 12 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>a7e9dda</code>, build <code>v51</code>, written 16 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>8acba17</code>, build <code>v52</code>, written 17 Dec 2026.</p>
     <nav class="toc" aria-label="Guide sections">
       <a href="#how-to-play">How to play</a>
       <a href="#controls">Phone &amp; controls</a>
@@ -522,9 +522,9 @@
         <tr><td class="lead" data-label="Mode">Free run</td><td class="long" data-label="Rules">90 seconds. Drift to build the chain and bank it for score.</td><td class="money" data-label="First-win bonus">None</td></tr>
         <tr><td class="lead" data-label="Mode">Time attack</td><td class="long" data-label="Rules">One lap against a target time: round((length ÷ 15 + 4) × 100) ÷ 100 seconds, where length is the track length in metres. Splits show at each checkpoint and the finish. Finish at or under the target to win; the normal run clock still applies (DNF if it expires first).</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Checkpoint rush</td><td class="long" data-label="Rules">Start with 15 seconds. Each gate (a checkpoint or the lap line; 4 gates per lap) adds 5 seconds. Reach 6 gates before the clock reaches 0 to win. The run ends when the clock reaches 0.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Elimination</td><td class="long" data-label="Rules">A rival starts 6 m behind you and drives with the same physics and racing line as the career rival: skill 0.48, corner grip 5.5, top speed 15.5 m/s. It slows for corners and recovers after a crash. If it takes the lead, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Knockout</td><td class="long" data-label="Rules">8 cars: you and 7 rivals. The last car across the line each lap is out. Be the last car left to win. The race has a 300-second limit.</td><td class="money" data-label="First-win bonus">300 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Rush</td><td class="long" data-label="Rules">60 seconds in heavy traffic: 10 to 20 traffic cars depending on track length. Speed above 9 m/s scores (speed − 9) × 5 points per second. A close pass within 4.6 m at 9 m/s or more scores 120 + round(speed × 4). A traffic hit within 2.6 m loses the chain and resets the multiplier; hits lock for 1.6 seconds.</td><td class="money" data-label="First-win bonus">None</td></tr>
+        <tr><td class="lead" data-label="Mode">Elimination</td><td class="long" data-label="Rules">A rival starts 6 m behind you and drives with the same physics and racing line as the career rival. On Normal: skill 0.48, corner grip 5.5, top speed 15.5 m/s. Easy and Hard scale the rival's pace (0.88× / 1.14×) and skill (−0.08 / +0.08): top speed 13.6 / 15.5 / 17.67 m/s, corner grip 4.86 / 5.5 / 6.14. It slows for corners and recovers after a crash. If it takes the lead, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">Knockout</td><td class="long" data-label="Rules">8 cars: you and 7 rivals. The last car across the line each lap is out. Be the last car left to win. The race has a 300-second limit. Rivals are solid: rear-ending one slows you and nudges it forward, a rival hitting you from behind bumps you forward and slows itself, and side contact pushes both cars apart. Rival pace scales with difficulty (Easy 0.88×, Normal 1×, Hard 1.14×); the pack's grip, acceleration and braking also follow difficulty.</td><td class="money" data-label="First-win bonus">300 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">Rush</td><td class="long" data-label="Rules">60 seconds in heavy traffic: 10 to 20 traffic cars depending on track length. Speed above 9 m/s scores (speed − 9) × 5 points per second. A close pass within 4.6 m at 9 m/s or more scores 120 + round(speed × 4). A traffic hit within 2.6 m loses the chain and resets the multiplier; hits lock for 1.6 seconds. Traffic is solid: contact shoves both cars apart, including during the hit lock. Traffic speed scales with difficulty (Easy 0.88×, Normal 1×, Hard 1.14×).</td><td class="money" data-label="First-win bonus">None</td></tr>
       </tbody>
     </table>
     <p class="note">A first-win bonus pays <b>once per track and mode</b>. Time attack needs a completed lap at or under the target time. Checkpoint rush pays when you reach 6 gates in one run. Elimination pays when you survive 90 seconds without being passed. Knockout pays when you are the last car left. Free run and Rush pay only normal run credits.</p>
@@ -594,6 +594,7 @@
   <section id="cars">
     <h2>Cars</h2>
     <p>There are <strong>14 cars</strong>. The <strong>LOT HATCH</strong> is free and is the starter car. Each car has a class: <strong>DRIFT</strong> slides easier, <strong>GRIP</strong> holds the line, and <strong>MUSCLE</strong> is heavy and fast (+5% top speed, +8% accel, +8% weight).</p>
+    <p>Every car has its own 3D model: shaped front and rear bumpers, flush headlights and tail lamps, rounded tyres with split-spoke rims, mirrors, spoilers and (on some cars) racing stripes. The garage preview is a lit studio with reflections on the paint and glass; tail lamps brighten when you brake and headlights glow at night.</p>
     <p>Numbers below are raw stock numbers as the car file stores them, before class tuning and upgrades: top speed in km/h, accel, grip, drift, weight, nitro power and nitro time in seconds (the bank boost), and price.</p>
     <table class="stack">
       <thead>
@@ -1008,8 +1009,8 @@
     <h2>Settings and extras</h2>
     <h3>Difficulty</h3>
     <ul>
-      <li><strong>Easy:</strong> rivals score 16% less (0.84×) and drive with less skill. <strong>Normal:</strong> standard rivals (1×). <strong>Hard:</strong> rivals score 20% more (1.2×) and drive sharper.</li>
-      <li>Difficulty changes rivals only. Event cash stays the same at every level. Pick it on the first run; change it in Settings.</li>
+      <li><strong>Easy:</strong> rivals score 16% less (0.84×), run slower (0.88× pace) and drive with less skill (−0.08). <strong>Normal:</strong> standard rivals (1×). <strong>Hard:</strong> rivals score 20% more (1.2×), run faster (1.14× pace) and drive sharper (+0.08).</li>
+      <li>Difficulty changes rivals in Career, Elimination, Knockout and Rush. Free run, Time attack and Checkpoint rush have no opponents. Event cash stays the same at every level. Pick it on the first run; change it in Settings.</li>
     </ul>
     <h3>Assists</h3>
     <ul>
