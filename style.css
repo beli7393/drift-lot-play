@@ -5426,11 +5426,7 @@ html, body {
 }
 
 @media (max-width: 480px) {
-  #screen-garage .garage-head h2 { font-size: 17px; white-space: nowrap; }
   #screen-stats .stats-head h2 { font-size: 21px; }
-  .garage-wallet { padding: 4px 8px; }
-  .garage-wallet b { font-size: 16px; }
-  .garage-wallet span { font-size: 10px; }
 }
 
 @media (max-width: 819px) {
@@ -5483,6 +5479,19 @@ html, body {
   font-weight: 400;
   line-height: 1.05;
   color: var(--u-ink-text);
+}
+
+/* v55: phone garage header — a 7-digit wallet balance must never cover the
+   "Choose a car" heading. The heading keeps its text width and the wallet
+   stays compact; only a 9-digit balance wraps the wallet to its own row.
+   These rules sit after the UI3 garage rules so they win on phones. */
+@media (max-width: 480px) {
+  #screen-garage .garage-head { flex-wrap: wrap; row-gap: 8px; }
+  #screen-garage .garage-head > .flow-title { flex: 1 1 auto; min-width: max-content; }
+  #screen-garage .garage-head h2 { font-size: 17px; white-space: nowrap; }
+  #screen-garage .garage-wallet { flex: none; margin-left: auto; padding: 4px 6px; }
+  #screen-garage .garage-wallet b { font-size: 15px; }
+  #screen-garage .garage-wallet span { font-size: 10px; }
 }
 .garage-flow { gap: 12px; }
 .garage-flow .big { min-height: 58px; }
