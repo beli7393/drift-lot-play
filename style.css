@@ -5111,13 +5111,12 @@ html, body {
 .mode-card::before {
   content: "";
   position: absolute;
-  left: 0;
+  right: 0;
   top: 0;
   bottom: 0;
-  width: 14px;
-  border-right: 3px solid var(--u-ink-deep);
-  background: repeating-linear-gradient(180deg, currentColor 0 8px, transparent 8px 16px);
-  opacity: 0.24;
+  width: 150px;
+  background: repeating-conic-gradient(rgba(7, 4, 26, 0.24) 0% 25%, transparent 0% 50%) 0 0 / 18px 18px;
+  clip-path: polygon(32% 0, 100% 0, 100% 100%, 0 100%);
   pointer-events: none;
 }
 .mode-card[data-mode="free"] { --card-bg: var(--u-cyan); --card-ink: #08122b; }
@@ -5198,7 +5197,7 @@ html, body {
     border-radius: 14px;
     box-shadow: 4px 4px 0 var(--u-ink-deep);
   }
-  .mode-card::before { width: 12px; }
+  .mode-card::before { width: 120px; background-size: 15px 15px; }
   .mode-card b { font-size: 20px; }
   .mode-card .mode-card-best { max-width: 44vw; padding: 3px 8px 2px; font-size: 12px; }
   .mode-card .mode-card-blurb { font-size: 14px; line-height: 1.22; }
@@ -6533,19 +6532,6 @@ html, body {
   background: var(--card-bg);
   isolation: isolate;
 }
-.mode-list .mode-card::before {
-  left: auto;
-  right: -36px;
-  top: -48px;
-  bottom: auto;
-  width: 164px;
-  height: 164px;
-  border-right: 0;
-  background: repeating-conic-gradient(rgba(7, 4, 26, 0.24) 0% 25%, transparent 0% 50%) 0 0 / 18px 18px;
-  opacity: 1;
-  transform: rotate(14deg);
-  z-index: 0;
-}
 .mode-list .mode-card > * {
   position: relative;
   z-index: 1;
@@ -6599,13 +6585,34 @@ html, body {
     max-width: 37vw;
     padding: 3px 7px 2px;
   }
-  .mode-list .mode-card::before {
-    right: -42px;
-    top: -54px;
-    width: 146px;
-    height: 146px;
-    background-size: 15px 15px;
+}
+@media (max-width: 380px) {
+  .mode-list {
+    gap: 8px;
   }
+  .mode-list .mode-card {
+    grid-template-columns: 46px minmax(0, 1fr);
+    grid-template-areas: "art label" "art best" "blurb blurb";
+    column-gap: 10px;
+    row-gap: 2px;
+    padding: 9px 12px 10px 10px;
+  }
+  .mode-card .mode-card-art {
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+  }
+  .mode-card .mode-card-art svg {
+    width: 32px;
+    height: 32px;
+  }
+  .mode-card .mode-card-best {
+    grid-area: best;
+    justify-self: start;
+    max-width: 100%;
+    padding: 2px 7px 1px;
+  }
+  .mode-card .mode-card-blurb { grid-area: blurb; }
 }
 
 /* ---------- Motion ---------- */
