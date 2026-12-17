@@ -26,6 +26,7 @@
   #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffd400; animation: bootslide 1s ease-in-out infinite; }
   #boot.failed .boot-bar { display: none; }
   #boot .boot-msg { margin: 0; font-size: 12px; color: #c9c1ea; }
+  #boot:not(.hidden) ~ #screen-start .title-hero img { visibility: hidden; }
   @keyframes bootslide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
