@@ -6,7 +6,8 @@
 /* v60: hero-first LCP paint and finish line results look. The new cache name
    updates old workers and drops the old bundles. */
 /* v60 polish: this byte change makes the installed worker refresh the
-   v60 cache with the same-frame boot hide and the hero paint guard. */
+   v60 cache with the same-frame boot hide, the display-none hero guard and
+   the title screen fade removed so the hero paints at full opacity. */
 const CACHE = "driftlot-v60";
 const SCOPE = self.registration.scope;
 const FILES = [
