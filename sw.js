@@ -5,6 +5,8 @@
    Old caches are deleted when the new worker activates. */
 /* v60: hero-first LCP paint and finish line results look. The new cache name
    updates old workers and drops the old bundles. */
+/* v60 polish: this byte change makes the installed worker refresh the
+   v60 cache with the same-frame boot hide for the hero paint. */
 const CACHE = "driftlot-v60";
 const SCOPE = self.registration.scope;
 const FILES = [
