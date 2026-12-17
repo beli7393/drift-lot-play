@@ -7,23 +7,25 @@
 <meta name="description" content="A 3D drift game. 90 seconds to slide, build the multiplier and bank the chain before you hit a wall.">
 <meta name="theme-color" content="#060911">
 <meta name="color-scheme" content="dark">
-<style>html,body{background:#060911;color:#f4f7fb}</style>
+<style>html,body{background:#07041a;color:#fff7e6}</style>
 <meta property="og:title" content="DRIFT LOT">
 <meta property="og:description" content="A 3D drift game. 90 seconds. Twelve tracks. Fourteen cars. Keep the slide alive.">
 <meta property="og:type" content="website">
-<link rel="modulepreload" href="game-v53.js">
+<link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
+<link rel="modulepreload" href="game-v54.js">
 <link rel="stylesheet" href="style.css">
 <style>
-  #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #060911; color: #f4f7fb; font-family: system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
+  #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
   #boot.done { opacity: 0; pointer-events: none; }
   #boot.hidden { display: none; }
   #boot .boot-box { padding: 24px; }
-  #boot .boot-kicker { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; color: #ffb703; font-weight: 700; }
+  #boot .boot-kicker { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; color: #ffd400; font-weight: 700; }
   #boot .boot-title { margin: 0 0 16px; font-size: 24px; font-weight: 800; letter-spacing: 0.04em; }
   #boot .boot-bar { width: 180px; height: 6px; margin: 0 auto 12px; background: rgba(255,255,255,0.14); overflow: hidden; border-radius: 3px; }
-  #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffb703; animation: bootslide 1s ease-in-out infinite; }
+  #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffd400; animation: bootslide 1s ease-in-out infinite; }
   #boot.failed .boot-bar { display: none; }
-  #boot .boot-msg { margin: 0; font-size: 12px; color: #9aa7bd; }
+  #boot .boot-msg { margin: 0; font-size: 12px; color: #c9c1ea; }
   @keyframes bootslide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -165,6 +167,12 @@
 
 <div id="screen-start" class="screen">
   <canvas id="titleArt" aria-hidden="true"></canvas>
+  <div class="title-hero" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 819px)" srcset="assets/ui3/hero-apex-tall.webp">
+      <img src="assets/ui3/hero-apex.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
   <p class="kicker">12 tracks · 14 cars</p>
   <p id="rankBadge" class="rank-badge" aria-label="Player rank">Level 1 · ROOKIE</p>
   <h1>DRIFT<br><span class="accent-word">LOT</span></h1>
@@ -194,7 +202,7 @@
   <div class="flow-head">
     <button id="modesBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">Play · step 1 of 1</p>
+      <p class="kicker">Play · step 1 of 2</p>
       <h2>Choose a mode</h2>
     </div>
   </div>
@@ -233,8 +241,8 @@
   <p id="modeResult" class="mode-result"></p>
   <p id="newBest" hidden>New best</p>
   <div id="stars" class="stars" aria-label="0 of 3 stars"><span>★</span><span>★</span><span>★</span></div>
-  <div class="results-hero">
-    <div class="result-hero-card">
+  <div class="results-hero" id="resultsHero">
+    <div class="result-hero-card" id="placeCard">
       <span class="label">Place</span>
       <b id="finalPlace">1st</b>
     </div>
@@ -248,7 +256,7 @@
     </div>
   </div>
   <p id="finalBest" class="result-best">Best 0</p>
-  <p id="finalCredits">+0 credits</p>
+  <p id="finalCredits">Run +0 · Balance 0</p>
   <div class="results-grid results-secondary">
     <div><span class="label">Your time</span><b id="finalTime">--</b></div>
     <div><span class="label">Best lap</span><b id="finalLap">--</b></div>
@@ -263,11 +271,14 @@
   <div class="btn-row result-actions">
     <button id="againBtn" class="big" type="button">Retry</button>
     <button id="nextRaceBtn" class="big solid" type="button">Next race</button>
+    <button id="shareBtn" class="big ghost" type="button">Share</button>
+    <button id="overMoreBtn" class="big ghost" type="button" aria-expanded="false" aria-controls="overMore">More</button>
+  </div>
+  <div id="overMore" class="result-more" hidden>
     <button id="overPlayBtn" class="big ghost" type="button">Back to play</button>
     <button id="tracksBtn" class="big ghost" type="button">Change track</button>
     <button id="replayBtn" class="big ghost" type="button">Replay</button>
     <button id="raceReplayBtn" class="big ghost" type="button">Race replay</button>
-    <button id="shareBtn" class="big ghost" type="button">Share</button>
     <button id="overPhotoBtn" class="big ghost" type="button">Photo mode</button>
     <button id="overGarageBtn" class="big ghost" type="button">Garage</button>
     <button id="overStatsBtn" class="big ghost" type="button">Stats</button>
@@ -623,7 +634,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v53.js"></script>
+<script type="module" src="game-v54.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
