@@ -3,10 +3,9 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v59 audit polish: this byte change makes the installed worker refresh the
-   v59 cache with the contained chequered card paint and mode art module. */
-const CACHE = "driftlot-v59";
-/* v59 changes the mode screen paint; the new cache name updates old workers. */
+/* v60: hero-first LCP paint and finish line results look. The new cache name
+   updates old workers and drops the old bundles. */
+const CACHE = "driftlot-v60";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -30,11 +29,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v59.js",
-  "game-v59-engine.js",
-  "game-v59-career.js",
-  "game-v59-modes.js",
-  "game-v59-tracks.js"
+  "game-v60.js",
+  "game-v60-engine.js",
+  "game-v60-career.js",
+  "game-v60-modes.js",
+  "game-v60-tracks.js"
 ];
 
 function url(path) {
