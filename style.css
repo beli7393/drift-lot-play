@@ -4241,3 +4241,16 @@ body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !im
 /* Unlock toasts stay off full screens with a top header; the result and
    garage screens show the same achievement line in their own note line. */
 body:has(.screen:not(.hidden):not(#screen-start)) .ach-toast { display: none !important; }
+
+/* ---------- v51: sound mute toggle in the race HUD belt ----------
+   The mute button shares the pause button style and sits one 48 px row below
+   it (8 px gap). It hides with pause during sweep and photo mode, and clears
+   the coach, tutorial and toast slots by staying in the right-hand column. */
+.mute-open { top: calc(var(--pause-top) + 56px); }
+.mute-open svg { display: block; margin: 0 auto; pointer-events: none; }
+.mute-open .mute-slash { display: none; }
+.mute-open.muted { color: #ff7a6b; border-color: rgba(255, 122, 107, 0.75); }
+.mute-open.muted .mute-wave { display: none; }
+.mute-open.muted .mute-slash { display: block; }
+body.sweeping #muteBtn, body.photo-mode #muteBtn { display: none !important; }
+body.sweeping #pauseBtn, body.photo-mode #pauseBtn { display: none !important; }
