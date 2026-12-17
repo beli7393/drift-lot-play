@@ -6520,6 +6520,94 @@ html, body {
 }
 .replay-hud .big.ghost { border-radius: 10px; }
 
+/* ---------- v59: pit pass mode cards ---------- */
+
+/* Each mode is a race pass: an ink art plate with the mode pictogram, the
+   same bold colour panel and type, and a diagonal chequered corner behind
+   the text. CSS paint only: no image request, no canvas and no new motion. */
+.mode-list .mode-card {
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  grid-template-areas: "art label best" "art blurb blurb";
+  column-gap: 12px;
+  padding: 12px 14px 13px 12px;
+  background: var(--card-bg);
+  isolation: isolate;
+}
+.mode-list .mode-card::before {
+  left: auto;
+  right: -36px;
+  top: -48px;
+  bottom: auto;
+  width: 164px;
+  height: 164px;
+  border-right: 0;
+  background: repeating-conic-gradient(rgba(7, 4, 26, 0.24) 0% 25%, transparent 0% 50%) 0 0 / 18px 18px;
+  opacity: 1;
+  transform: rotate(14deg);
+  z-index: 0;
+}
+.mode-list .mode-card > * {
+  position: relative;
+  z-index: 1;
+}
+.mode-card .mode-card-art {
+  grid-area: art;
+  grid-row: 1 / span 2;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  color: var(--card-bg);
+  background: var(--u-ink-deep);
+  border: 2px solid var(--u-ink-deep);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 rgba(7, 4, 26, 0.32);
+  transition: transform 150ms cubic-bezier(.2, .8, .2, 1);
+}
+.mode-card .mode-card-art svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+.mode-card:hover .mode-card-art {
+  transform: rotate(-5deg) scale(1.05);
+}
+.mode-card.selected .mode-card-art {
+  box-shadow: 0 0 0 2px var(--u-cream), 3px 3px 0 rgba(7, 4, 26, 0.42);
+}
+@media (max-width: 819px) {
+  .mode-list .mode-card {
+    grid-template-columns: 52px minmax(0, 1fr) auto;
+    column-gap: 10px;
+    padding: 10px 12px 11px 10px;
+  }
+  .mode-card .mode-card-art {
+    width: 52px;
+    height: 52px;
+    border-radius: 11px;
+  }
+  .mode-card .mode-card-art svg {
+    width: 36px;
+    height: 36px;
+  }
+  .mode-card b {
+    font-size: 19px;
+  }
+  .mode-card .mode-card-best {
+    max-width: 37vw;
+    padding: 3px 7px 2px;
+  }
+  .mode-list .mode-card::before {
+    right: -42px;
+    top: -54px;
+    width: 146px;
+    height: 146px;
+    background-size: 15px 15px;
+  }
+}
+
 /* ---------- Motion ---------- */
 
 @keyframes ui3-spin {
@@ -6563,8 +6651,12 @@ html, body {
   }
   .big, .ghost, .flow-back, .mode-card, .track-card, .car-chip, .atmo-btn, .mode-summary,
   .event-row, .up-buy, .paint-opt, .toggle, .seg-btn, .key-btn, .danger, .difficulty-choice,
-  .install-btn, .install-dismiss, .title-hero img, #screen-start::before, .flow-back {
+  .install-btn, .install-dismiss, .title-hero img, #screen-start::before, .flow-back,
+  .mode-card-art {
     transition: none !important;
+  }
+  .mode-card:hover .mode-card-art {
+    transform: none !important;
   }
   .big:hover, .big:active, .ghost:hover, .ghost:active, .flow-back:hover, .flow-back:active,
   .mode-card:hover, .mode-card:active, .track-card:hover:not(.locked), .track-card:active:not(.locked),
