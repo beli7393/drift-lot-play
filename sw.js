@@ -4,6 +4,7 @@
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
 const CACHE = "driftlot-v58";
+/* Refreshed bundle bytes for v58; the cache name stays driftlot-v58. */
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
