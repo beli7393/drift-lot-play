@@ -3,7 +3,7 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-const CACHE = "driftlot-v52";
+const CACHE = "driftlot-v53";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -17,11 +17,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v52.js",
-  "game-v52-engine.js",
-  "game-v52-career.js",
-  "game-v52-modes.js",
-  "game-v52-tracks.js"
+  "game-v53.js",
+  "game-v53-engine.js",
+  "game-v53-career.js",
+  "game-v53-modes.js",
+  "game-v53-tracks.js"
 ];
 
 function url(path) {
