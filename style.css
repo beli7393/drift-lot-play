@@ -8231,3 +8231,51 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #impactRing.hit { animation: none !important; opacity: 0; }
   #chain.bump, #mult.bump { transform: none !important; }
 }
+
+/* ---------- v67: portrait camera, guide controls and star progress ---------- */
+.guide-controls {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: -4px 0 14px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+}
+.guide-controls span {
+  color: #ffb703;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.guide-controls b {
+  color: #f4f7fb;
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+}
+#screen-over .rating-track {
+  display: block;
+  flex-basis: 100%;
+  height: 5px;
+  margin: 3px 0 1px;
+  border-radius: 999px;
+  background: rgba(255, 247, 230, 0.16);
+  overflow: hidden;
+}
+#screen-over .rating-track[hidden] { display: none; }
+#screen-over .rating-track i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--u-cyan), var(--u-yellow));
+  transition: width 0.35s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  #screen-over .rating-track i { transition: none; }
+}
