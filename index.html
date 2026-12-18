@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v64.js">
+<link rel="modulepreload" href="game-v65.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -178,7 +178,11 @@
   <p class="kicker">12 tracks · 14 cars</p>
   <p id="rankBadge" class="rank-badge" aria-label="Player rank">Level 1 · ROOKIE</p>
   <h1>DRIFT<br><span class="accent-word">LOT</span></h1>
-  <p class="lede">Pick a mode, a car and a track. Hold the slide. Build the multiplier. Bank the combo before you hit a wall.</p>
+  <p class="lede">Pick a mode, a car and a track. Hold the slide. Bank the combo.</p>
+  <div class="title-modes-wrap">
+    <div class="title-modes-head"><span class="title-modes-label">Choose your race</span><span class="title-modes-count">6 modes</span></div>
+    <div id="titleModes" class="title-mode-rack" role="group" aria-label="Race modes"></div>
+  </div>
   <div class="btn-row title-actions">
     <button id="startBtn" class="big" type="button">Play</button>
     <button id="garageBtn" class="big ghost" type="button">Garage</button>
@@ -644,7 +648,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v64.js"></script>
+<script type="module" src="game-v65.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
