@@ -6615,6 +6615,52 @@ html, body {
   .mode-card .mode-card-blurb { grid-area: blurb; }
 }
 
+/* ---------- v61: fresh-eyes clarity ---------- */
+
+/* Phone tutorial card sits above the touch controls and left of NOS so the road ahead stays clear. */
+@media (hover: none), (pointer: coarse) {
+  #tutorialCard {
+    top: auto;
+    bottom: calc(max(16px, env(safe-area-inset-bottom)) + 100px);
+    left: 12px;
+    width: min(280px, calc(100vw - 112px));
+    transform: none;
+    padding: 6px 10px 8px;
+  }
+  #tutorialCard .tutorial-top { justify-content: flex-start; }
+  #tutorialSkip {
+    position: absolute;
+    top: 2px;
+    right: 6px;
+    min-height: 44px;
+    padding: 4px 6px;
+  }
+  body:not(.gatezone):has(#tutorialCard:not(.hidden)) #toast { top: var(--belt-top); }
+}
+
+/* Rating label and next target explain the star medal plate. */
+#screen-over .rating-note {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 12px;
+  margin: 0;
+  padding: 3px 12px 2px;
+  background: rgba(7, 4, 26, 0.58);
+  border: 2px solid rgba(255, 247, 230, 0.14);
+  border-left: 5px solid var(--u-cyan);
+  border-radius: 8px;
+  color: var(--u-cream);
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+#screen-over .rating-note[hidden] { display: none; }
+#screen-over .rating-note b { color: var(--u-yellow); font-weight: 800; }
+#screen-over .rating-note span { color: var(--u-cream); font-weight: 700; }
+
 /* ---------- v60: finish line results ---------- */
 
 /* Purple track night with cyan and pink corner light plus faint podium rays. */
