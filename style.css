@@ -100,10 +100,13 @@ html, body {
 #chain {
   font-size: clamp(26px, 7vw, 46px);
   color: var(--accent);
-  text-shadow: 0 0 22px rgba(255, 183, 3, 0.55), 0 2px 10px rgba(0, 0, 0, 0.8);
+  text-shadow:
+    0 0 10px rgba(255, 240, 180, 0.75),
+    0 0 26px rgba(255, 183, 3, 0.7),
+    0 2px 10px rgba(0, 0, 0, 0.85);
   transition: transform 140ms ease-out;
 }
-#chain.bump { transform: scale(1.14); }
+#chain.bump { transform: scale(1.2); }
 #time {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
@@ -164,10 +167,10 @@ html, body {
   background: linear-gradient(180deg, var(--accent-hot), var(--accent));
   padding: 2px 6px;
   border-radius: 3px;
-  box-shadow: 0 0 14px rgba(255, 183, 3, 0.5);
+  box-shadow: 0 0 14px rgba(255, 209, 102, 0.75);
   transition: transform 120ms ease-out;
 }
-#mult.bump { transform: scale(1.22); }
+#mult.bump { transform: scale(1.28); }
 
 /* Nitro gauge: fills with the drift boost */
 .nitro {
@@ -2588,8 +2591,8 @@ body.photo-mode #photoPause { display: none !important; }
   transition: opacity 120ms ease-out, transform 120ms ease-out;
   white-space: nowrap;
 }
-.combo-tag.show { opacity: 1; transform: translateY(0); }
-.combo-tag.clean { color: var(--accent); text-shadow: 0 0 12px rgba(255, 183, 3, 0.55); }
+.combo-tag.show { opacity: 1; transform: translateY(0); text-shadow: 0 0 12px rgba(56, 214, 255, 0.7); }
+.combo-tag.clean { color: var(--accent); text-shadow: 0 0 14px rgba(255, 209, 102, 0.85); }
 
 /* Nitro gauge: clear, sharp and cyan so it reads apart from the amber score. */
 .nitro { gap: 6px; margin-top: 4px; }
@@ -8139,4 +8142,92 @@ html, body {
     transform: none !important;
   }
   #screen-start .title-actions #startBtn::before { display: none; }
+}
+
+/* ---------- v66: race feel layer: bright drift popups, clean crash ring, stronger speed read ---------- */
+
+/* Live drift score popup: big amber points with a cyan multiplier line. */
+#driftPop {
+  position: fixed;
+  left: 50%;
+  top: clamp(118px, 18vh, 168px);
+  z-index: 7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  margin: 0;
+  pointer-events: none;
+  text-align: center;
+  opacity: 0;
+  transform: translate(-50%, 0);
+  will-change: transform, opacity;
+}
+#driftPop b {
+  font-family: var(--display);
+  font-size: clamp(32px, 6.4vw, 58px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: #ffe066;
+  text-shadow:
+    0 0 8px rgba(255, 240, 180, 0.95),
+    0 0 26px rgba(255, 183, 3, 0.9),
+    0 4px 0 rgba(70, 28, 0, 0.85);
+}
+#driftPop span {
+  font-family: var(--mono);
+  font-size: clamp(11px, 1.8vw, 15px);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #8eeaff;
+  text-shadow: 0 0 12px rgba(56, 214, 255, 0.85), 0 2px 0 rgba(4, 16, 24, 0.8);
+}
+#driftPop.show { animation: v66-drift-pop 700ms cubic-bezier(0.16, 0.9, 0.3, 1) both; }
+@keyframes v66-drift-pop {
+  0% { opacity: 0; transform: translate(-50%, 18px) scale(0.7) rotate(-3deg); }
+  18% { opacity: 1; transform: translate(-50%, 0) scale(1.16) rotate(-1deg); }
+  34% { opacity: 1; transform: translate(-50%, -6px) scale(1) rotate(0deg); }
+  74% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -28px) scale(0.94); }
+}
+body.sweeping #driftPop,
+body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
+
+/* Clean crash impact ring at the car, on top of the edge flash. */
+#impactRing {
+  position: fixed;
+  left: 50%;
+  top: 57%;
+  z-index: 5;
+  width: 132px;
+  height: 132px;
+  margin: -66px 0 0 -66px;
+  --ring: 0.8;
+  border: 4px solid rgba(255, 224, 150, calc(0.95 * var(--ring)));
+  border-radius: 50%;
+  box-shadow:
+    0 0 26px rgba(255, 160, 60, calc(0.85 * var(--ring))),
+    inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
+  pointer-events: none;
+  opacity: 0;
+}
+#impactRing.hit { animation: v66-impact-ring 460ms cubic-bezier(0.12, 0.72, 0.25, 1) both; }
+@keyframes v66-impact-ring {
+  0% { opacity: 0.95; transform: scale(0.3); }
+  55% { opacity: 0.78; }
+  100% { opacity: 0; transform: scale(2.5); }
+}
+
+/* v66 reduced-motion guards for the live combo and race effects. */
+@media (max-width: 700px) {
+  #driftPop { top: 122px; }
+  #impactRing { top: 59%; width: 108px; height: 108px; margin: -54px 0 0 -54px; }
+  #driftPop b { font-size: clamp(30px, 11vw, 44px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #driftPop.show { animation: none !important; opacity: 0; }
+  #impactRing.hit { animation: none !important; opacity: 0; }
+  #chain.bump, #mult.bump { transform: none !important; }
 }

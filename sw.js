@@ -3,10 +3,10 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v65: showroom main menu with a quick mode rack, chunky controls, and a
-   garage with a display price tag and telemetry bars. The cache name updates
-   workers and drops old bundles. */
-const CACHE = "driftlot-v65";
+/* v66: race feel layer with stronger tire smoke and skid marks, brighter
+   speed lines, a boost FOV kick and shake, live drift score popups and a
+   clean crash ring. The cache name updates workers and drops old bundles. */
+const CACHE = "driftlot-v66";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -30,11 +30,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v65.js",
-  "game-v65-engine.js",
-  "game-v65-career.js",
-  "game-v65-modes.js",
-  "game-v65-tracks.js"
+  "game-v66.js",
+  "game-v66-engine.js",
+  "game-v66-career.js",
+  "game-v66-modes.js",
+  "game-v66-tracks.js"
 ];
 
 function url(path) {

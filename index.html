@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v65.js">
+<link rel="modulepreload" href="game-v66.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -52,6 +52,7 @@
 <canvas id="speedLines" aria-hidden="true"></canvas>
 <div id="edgeBlur" aria-hidden="true"></div>
 <div id="hitFlash" aria-hidden="true"></div>
+<div id="impactRing" aria-hidden="true"></div>
 <div id="chainBar" aria-hidden="true"><i></i></div>
 <div id="nitroGlow" aria-hidden="true"></div>
 <div id="countdown" class="countdown hidden" aria-live="assertive" aria-atomic="true"></div>
@@ -89,6 +90,7 @@
 <div id="brakeHint" class="brake-hint hidden" role="status" aria-live="polite"><b>BRAKE</b><span>Slow for the corner</span></div>
 
 <div id="toast" role="status" aria-live="polite"><b id="toastMain"></b><span id="toastSub"></span></div>
+<div id="driftPop" aria-hidden="true"><b id="driftPopVal"></b><span id="driftPopSub"></span></div>
 
 <div id="modeIntro" class="mode-intro hidden" aria-hidden="true">
   <b id="modeIntroTitle"></b>
@@ -648,7 +650,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v65.js"></script>
+<script type="module" src="game-v66.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
