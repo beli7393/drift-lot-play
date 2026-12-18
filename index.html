@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v61.js">
+<link rel="modulepreload" href="game-v62.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -413,7 +413,13 @@
   </div>
 
   <div id="carRail" class="car-rail" role="group" aria-label="Cars"></div>
-  <p class="garage-hint" id="garageHint">Tap a car to preview it. Scroll the car list. Tap Back to leave.</p>
+  <div class="garage-nav">
+    <p class="garage-hint" id="garageHint">Tap a car to preview it. Scroll for upgrades and paint.</p>
+    <div class="garage-jump" role="group" aria-label="Garage sections">
+      <button id="garageUpgradesBtn" class="garage-jump-btn" type="button" aria-controls="upgradeCard">Upgrades</button>
+      <button id="garagePaintBtn" class="garage-jump-btn" type="button" aria-controls="paintCard">Paint shop</button>
+    </div>
+  </div>
 
   <div class="garage-main">
     <section class="garage-card" aria-label="Car details">
@@ -428,13 +434,13 @@
       <p id="garageNote" class="garage-note" role="status" aria-live="polite"></p>
     </section>
 
-    <section class="garage-card" aria-label="Upgrades">
-      <h3 class="panel-title">Upgrades <span id="garageUpLevels" class="panel-car"></span></h3>
+    <section class="garage-card" id="upgradeCard" aria-label="Upgrades">
+      <h3 class="panel-title" id="upgradesTitle" tabindex="-1">Upgrades <span id="garageUpLevels" class="panel-car"></span></h3>
       <div id="upgradeList" class="upgrade-list"></div>
     </section>
 
     <section class="garage-card" id="paintCard" aria-label="Paint shop">
-      <h3 class="panel-title">Paint shop <span id="paintShopCar" class="panel-car"></span></h3>
+      <h3 class="panel-title" id="paintTitle" tabindex="-1">Paint shop <span id="paintShopCar" class="panel-car"></span></h3>
       <div id="paintShop" class="paint-shop"></div>
       <p id="paintNote" class="garage-note" role="status" aria-live="polite"></p>
     </section>
@@ -637,7 +643,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v61.js"></script>
+<script type="module" src="game-v62.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {

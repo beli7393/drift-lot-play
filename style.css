@@ -6615,6 +6615,77 @@ html, body {
   .mode-card .mode-card-blurb { grid-area: blurb; }
 }
 
+/* ---------- v62: garage jump links and readable combo tag ---------- */
+
+/* Keep the Upgrades and Paint shop jump buttons on the first view without
+   pushing the Drive button or the car note off a 390x844 screen. */
+#screen-garage { gap: 10px; }
+.car-rail { padding-bottom: 6px; }
+.garage-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.garage-nav .garage-hint {
+  flex: 1 1 150px;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  line-height: 1.25;
+}
+.garage-jump {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  margin-left: auto;
+}
+.garage-jump-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 12px;
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--u-cream);
+  background: var(--u-ink-2);
+  border: 2px solid var(--u-cyan);
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 var(--u-ink-deep);
+  white-space: nowrap;
+  touch-action: manipulation;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+#garagePaintBtn { border-color: var(--u-yellow); }
+.garage-jump-btn:hover {
+  background: var(--u-ink-3);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--u-ink-deep);
+}
+.garage-jump-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--u-ink-deep);
+}
+#upgradeCard, #paintCard { scroll-margin-top: 12px; }
+.panel-title[tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--u-cyan);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* The live combo tag must stay readable at a glance while driving. */
+.combo-tag {
+  font-size: 12px;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  min-height: 14px;
+}
+
 /* ---------- v61: fresh-eyes clarity ---------- */
 
 /* Phone tutorial card sits above the touch controls and left of NOS so the road ahead stays clear. */
