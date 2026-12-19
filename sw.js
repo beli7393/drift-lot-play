@@ -3,12 +3,12 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v76: daily challenge card on the title screen. It shows today's UTC daily
-   event, track, target, 60-second run and reward from the title, starts it
-   in one tap, refreshes at UTC midnight, and switches to Done today with New
-   challenge tomorrow after the win. Rules, controls, scores, payouts and star
-   thresholds stay locked. */
-const CACHE = "driftlot-v76";
+/* v77: track picker progress. Each open track card shows the best star rating
+   from the saved track best score and the best lap time, so progress is
+   visible before the run starts. The stars read each track's existing 1, 2
+   and 3 star targets. Rules, controls, scores, payouts and star thresholds
+   stay locked. */
+const CACHE = "driftlot-v77";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -32,11 +32,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v76.js",
-  "game-v76-engine.js",
-  "game-v76-career.js",
-  "game-v76-modes.js",
-  "game-v76-tracks.js"
+  "game-v77.js",
+  "game-v77-engine.js",
+  "game-v77-career.js",
+  "game-v77-modes.js",
+  "game-v77-tracks.js"
 ];
 
 function url(path) {

@@ -8501,6 +8501,37 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .title-daily-go { min-width: 48px; min-height: 34px; font-size: 11px; }
 }
 
+/* ---------- v77: track picker progress (best stars and best time) ---------- */
+.track-progress {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.25;
+  color: var(--paper);
+}
+.track-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+.track-stars .on { color: var(--amber); }
+.track-stars .off { color: rgba(238, 242, 245, 0.4); }
+.track-time {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 /* ---------- v72: landscape phone layout ----------
    Short landscape phones use a compact title, keep every race touch control
    clear of the HUD, pause, mute and first-run card, and keep Results actions
@@ -8570,7 +8601,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     box-shadow: 2px 2px 0 var(--u-ink-deep);
   }
   #screen-start h1 {
-    margin: 24px 0 2px;
+    margin: 16px 0 2px;
     font-size: clamp(40px, 7.8vw, 54px);
     line-height: 0.84;
     text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep);
@@ -8579,7 +8610,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start h1 .accent-word { text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep); }
   #screen-start .lede {
     max-width: min(46ch, 52vw);
-    margin: 0 0 5px;
+    margin: 0 0 3px;
     font-size: clamp(11px, 1.7vw, 13px);
     line-height: 1.2;
     color: var(--u-cream);
@@ -8589,7 +8620,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start .title-modes-wrap {
     width: min(54vw, 500px);
     max-width: min(54vw, 500px);
-    margin: 0 0 5px;
+    margin: 0 0 3px;
   }
   .title-modes-head { display: none; }
   .title-mode-rack {
@@ -8633,7 +8664,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     gap: 6px;
     width: min(54vw, 500px);
     max-width: min(54vw, 500px);
-    margin: 0 0 5px;
+    margin: 0 0 3px;
   }
   #screen-start .title-actions .big {
     min-height: 44px;
@@ -8662,7 +8693,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     width: min(54vw, 500px);
     max-width: min(54vw, 500px);
     min-height: 44px;
-    margin: 0 0 5px;
+    margin: 0 0 3px;
     padding: 5px 10px;
     font-size: 12px;
     border-radius: 9px;
@@ -8671,7 +8702,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start .install-hint {
     width: min(54vw, 500px);
     max-width: min(54vw, 500px);
-    margin: 0 0 2px;
+    margin: 0;
     padding: 2px 8px;
     gap: 6px;
     border-width: 2px;
@@ -8683,7 +8714,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #installHint .install-copy span { font-size: 10px; line-height: 1.15; }
   #installHint .install-btn, #installHint .install-dismiss { min-height: 44px; min-width: 44px; padding: 4px 8px; font-size: 11px; }
   #screen-start > .keys { width: min(54vw, 500px); max-width: min(54vw, 500px); margin: 0 0 4px; padding: 4px 8px; font-size: 10px; }
-  #screen-start > .best { font-size: 11px; }
+  #screen-start > .best { padding: 2px 10px 1px; font-size: 11px; }
 
   /* Race HUD slots: pause and mute sit side by side under the full HUD, the
      toast and coach sit below the HUD between the pause/mute column, and NOS
@@ -8892,6 +8923,11 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     padding: 3px 14px 2px;
     font-size: 22px;
   }
+
+  /* v77: keep the track card progress row compact in the landscape list. */
+  .track-progress { gap: 1px 6px; }
+  .track-stars { font-size: 12px; }
+  .track-time { font-size: 9px; }
 
   /* v76: the daily challenge card sits on the right over the hero and keeps
      the left title column and install hint above the fold. */
