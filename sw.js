@@ -3,12 +3,11 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v73: first-run mode goal cards. The first run of each mode shows one short
-   MODE GOAL card with the goal and one tactic, after the tutorial and launch
-   gantry, for 7 seconds or until Got it. It shows once per mode and stays out
-   of events. Rules, controls, run length, scores and star thresholds stay
-   locked. The cache name updates workers and drops old bundles. */
-const CACHE = "driftlot-v73";
+/* v74: next-run goal and coaching card. Both results screens show a NEXT RUN
+   card with the closest real target and a short tip after a rough run. Rules,
+   controls, run length, scores, payouts and star thresholds stay locked. The
+   cache name updates workers and drops old bundles. */
+const CACHE = "driftlot-v74";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -32,11 +31,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v73.js",
-  "game-v73-engine.js",
-  "game-v73-career.js",
-  "game-v73-modes.js",
-  "game-v73-tracks.js"
+  "game-v74.js",
+  "game-v74-engine.js",
+  "game-v74-career.js",
+  "game-v74-modes.js",
+  "game-v74-tracks.js"
 ];
 
 function url(path) {

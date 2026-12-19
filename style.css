@@ -8283,6 +8283,68 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-over .rating-track i { transition: none; }
 }
 
+/* ---------- v74: next run goal and coaching card ---------- */
+.next-goal {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1px 10px;
+  width: min(100%, 440px);
+  max-width: 440px;
+  margin: 0;
+  padding: 5px 12px 6px;
+  background: rgba(7, 4, 26, 0.62);
+  border: 2px solid rgba(255, 247, 230, 0.14);
+  border-left: 5px solid var(--u-cyan);
+  border-radius: 9px;
+  color: var(--u-cream);
+  font-family: var(--font);
+  text-align: left;
+}
+.next-goal[hidden] { display: none !important; }
+.next-goal-kicker {
+  grid-column: 1;
+  grid-row: 1;
+  color: var(--u-cyan);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.next-goal-detail {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+  color: var(--u-cream);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: right;
+  opacity: 0.86;
+}
+.next-goal-title {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  color: var(--u-yellow);
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: 0.01em;
+}
+.next-goal-tip {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  color: var(--u-cyan);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.next-goal-tip:empty, .next-goal-detail:empty { display: none; }
+.next-goal[data-tone="win"], .next-goal[data-tone="top"] { border-left-color: var(--u-yellow); }
+.next-goal[data-tone="win"] .next-goal-kicker, .next-goal[data-tone="top"] .next-goal-kicker { color: var(--u-yellow); }
+
 /* ---------- v72: landscape phone layout ----------
    Short landscape phones use a compact title, keep every race touch control
    clear of the HUD, pause, mute and first-run card, and keep Results actions
@@ -8642,4 +8704,19 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-result .results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; margin: 0; }
   #screen-result .results-grid > div { padding: 4px; }
   #screen-result .results-grid b { font-size: 14px; }
+
+  /* v74: compact next-run goal card inside the single landscape block. */
+  #screen-over > .next-goal,
+  #screen-result > .next-goal {
+    width: 100%;
+    max-width: none;
+    padding: 2px 8px 3px;
+    gap: 0 8px;
+    border-left-width: 4px;
+    border-radius: 7px;
+  }
+  .next-goal-kicker { font-size: 10px; line-height: 1.1; }
+  .next-goal-detail { font-size: 11px; line-height: 1.1; }
+  .next-goal-title { font-size: 13px; line-height: 1.12; }
+  .next-goal-tip { font-size: 11px; line-height: 1.12; }
 }
