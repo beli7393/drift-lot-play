@@ -3,12 +3,12 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v77: track picker progress. Each open track card shows the best star rating
-   from the saved track best score and the best lap time, so progress is
-   visible before the run starts. The stars read each track's existing 1, 2
-   and 3 star targets. Rules, controls, scores, payouts and star thresholds
-   stay locked. */
-const CACHE = "driftlot-v77";
+/* v78: share card for finished runs. After a run ends, Share draws a portrait
+   run card with track name, mode, stars, best lap, total time and play link.
+   Phones use the browser share sheet when it can send the PNG; other browsers
+   save the image and say so. The card stays hidden until Share is tapped.
+   Rules, controls, scores, payouts and star thresholds stay locked. */
+const CACHE = "driftlot-v78";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -32,11 +32,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v77.js",
-  "game-v77-engine.js",
-  "game-v77-career.js",
-  "game-v77-modes.js",
-  "game-v77-tracks.js"
+  "game-v78.js",
+  "game-v78-engine.js",
+  "game-v78-career.js",
+  "game-v78-modes.js",
+  "game-v78-tracks.js"
 ];
 
 function url(path) {

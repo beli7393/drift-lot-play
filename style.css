@@ -8961,3 +8961,97 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .title-daily-sub { font-size: 9px; }
   .title-daily-go { min-width: 44px; min-height: 32px; font-size: 10px; }
 }
+
+/* ---------- v78: share card panel and phone results share button ---------- */
+.share-panel { padding: 12px; overflow-y: auto; overscroll-behavior: contain; }
+.share-card {
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+}
+#shareImage {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 140px);
+  max-height: calc(100dvh - 140px);
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid rgba(255, 247, 230, 0.18);
+}
+
+/* Portrait phones put the result actions before the extra stats so Retry,
+   Next race, Share and More stay visible and clear of each other. Career
+   results use a two-column action grid so Share sits above the fold. */
+@media (max-width: 480px) and (orientation: portrait) {
+  #screen-over, #screen-result {
+    gap: 6px;
+    padding-top: max(10px, env(safe-area-inset-top));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+  #screen-over > .flow-head { order: 1; }
+  #screen-over > #overFirstPlace { order: 2; }
+  #screen-over > #finalTitle { order: 3; }
+  #screen-over > #modeResult { order: 4; }
+  #screen-over > #newBest { order: 5; }
+  #screen-over > #stars { order: 6; }
+  #screen-over > #ratingNote { order: 7; }
+  #screen-over > .result-actions { order: 8; width: 100%; max-width: 420px; }
+  #screen-over > #overMore { order: 9; }
+  #screen-over > #overNextGoal { order: 10; }
+  #screen-over > .results-hero { order: 11; }
+  #screen-over > #finalBest { order: 12; }
+  #screen-over > #finalCredits { order: 13; }
+  #screen-over > .results-secondary { order: 14; }
+  #screen-over > #finalCarBest { order: 15; }
+  #screen-over > #finalBanks { order: 16; }
+  #screen-over > #unlockNote { order: 17; }
+  #screen-over > #overHint { order: 18; }
+  #screen-result .result-actions { grid-template-columns: 1fr 1fr; gap: 6px; }
+  #screen-result .result-actions .big,
+  #screen-result .result-actions .ghost {
+    grid-column: auto;
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 13px;
+  }
+  #screen-result .result-actions #retryBtn,
+  #screen-result .result-actions #resultNextBtn { grid-column: auto; }
+}
+
+/* Short desktop windows show the win actions before the extra stats so Retry,
+   Next race, Share and More are in the first view at 1280x720. Career
+   results use a two-column action grid so Share sits in the first view. */
+@media (min-width: 1024px) and (max-height: 780px) {
+  #screen-over, #screen-result {
+    gap: 6px;
+    padding-top: max(10px, env(safe-area-inset-top));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+  #screen-over > .flow-head { order: 1; }
+  #screen-over > #overFirstPlace { order: 2; }
+  #screen-over > #finalTitle { order: 3; }
+  #screen-over > #modeResult { order: 4; }
+  #screen-over > #newBest { order: 5; }
+  #screen-over > #stars { order: 6; }
+  #screen-over > #ratingNote { order: 7; }
+  #screen-over > .result-actions { order: 8; }
+  #screen-over > #overMore { order: 9; }
+  #screen-over > #overNextGoal { order: 10; }
+  #screen-over > .results-hero { order: 11; }
+  #screen-over > #finalBest { order: 12; }
+  #screen-over > #finalCredits { order: 13; }
+  #screen-over > .results-secondary { order: 14; }
+  #screen-over > #finalCarBest { order: 15; }
+  #screen-over > #finalBanks { order: 16; }
+  #screen-over > #unlockNote { order: 17; }
+  #screen-over > #overHint { order: 18; }
+  #screen-result .result-actions { grid-template-columns: 1fr 1fr; gap: 6px; }
+  #screen-result .result-actions .big,
+  #screen-result .result-actions .ghost {
+    grid-column: auto;
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 13px;
+  }
+  #screen-result .result-actions #retryBtn,
+  #screen-result .result-actions #resultNextBtn { grid-column: auto; }
+}
