@@ -1392,6 +1392,40 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
   color: var(--dim);
   white-space: pre-line;
 }
+/* v75: progress pips, cue line and completion pulse for the first-run cards. */
+.tutorial-meta { display: inline-flex; align-items: center; gap: 7px; }
+.tutorial-pips { display: inline-flex; align-items: center; gap: 3px; }
+.tutorial-pips:empty { display: none; }
+.tutorial-pip {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(242, 183, 5, 0.24);
+  transition: width 0.18s ease, background 0.18s ease;
+}
+.tutorial-pip.current { width: 14px; background: var(--amber); }
+.tutorial-pip.done { background: var(--secondary); }
+.tutorial-cue {
+  margin: 1px 0 0;
+  font-family: var(--display);
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.tutorial-cue[hidden] { display: none !important; }
+#tutorialCard.mode-goal .tutorial-pips,
+#tutorialCard.mode-goal .tutorial-cue { display: none; }
+#tutorialCard.tutorial-beat { animation: tutorialBeat 0.55s ease-out; }
+@keyframes tutorialBeat {
+  0% { box-shadow: 0 0 0 0 rgba(242, 183, 5, 0.55); border-color: var(--amber); }
+  100% { box-shadow: 0 0 0 9px rgba(242, 183, 5, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tutorialCard.tutorial-beat { animation: none; }
+}
 
 /* Help from the pause cover. Hidden while the cover is hidden. */
 #pauseHelp {
@@ -8719,4 +8753,21 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .next-goal-detail { font-size: 11px; line-height: 1.1; }
   .next-goal-title { font-size: 13px; line-height: 1.12; }
   .next-goal-tip { font-size: 11px; line-height: 1.12; }
+
+  /* v75: when the first-place banner and new best ribbon show together on a
+     win result, tighten the gap, banner and star row so the next-run goal
+     card stays above the fold with Retry and Next race still in view. */
+  #screen-over:has(#overFirstPlace:not(.hidden)) {
+    row-gap: 4px;
+    padding-top: 6px;
+  }
+  #screen-over:has(#overFirstPlace:not(.hidden)) .first-place-banner {
+    padding: 2px 9px;
+  }
+  #screen-over:has(#overFirstPlace:not(.hidden)) .first-place-banner b { font-size: 16px; }
+  #screen-over:has(#overFirstPlace:not(.hidden)) .first-place-banner span { font-size: 8px; }
+  #screen-over:has(#overFirstPlace:not(.hidden)) #stars {
+    padding: 3px 14px 2px;
+    font-size: 22px;
+  }
 }
