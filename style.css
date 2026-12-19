@@ -8006,7 +8006,6 @@ html, body {
   #screen-start .install-hint { width: 100%; max-width: none; margin-bottom: 8px; padding: 8px 10px; }
   #screen-start > .keys { width: 100%; max-width: none; }
   #screen-start > .best { align-self: flex-start; }
-
   /* Phone garage keeps Upgrades, Paint shop, Drive and the note on the first view. */
   #screen-garage {
     gap: 8px;
@@ -8378,6 +8377,129 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 .next-goal-tip:empty, .next-goal-detail:empty { display: none; }
 .next-goal[data-tone="win"], .next-goal[data-tone="top"] { border-left-color: var(--u-yellow); }
 .next-goal[data-tone="win"] .next-goal-kicker, .next-goal[data-tone="top"] .next-goal-kicker { color: var(--u-yellow); }
+
+/* ---------- v76: daily challenge card on the title screen ---------- */
+#screen-start > .title-daily {
+  position: absolute;
+  z-index: 4;
+  right: clamp(24px, 5vw, 88px);
+  bottom: clamp(24px, 5vh, 56px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: min(330px, 38vw);
+  min-height: 58px;
+  padding: 8px 10px 8px 13px;
+  font-family: var(--font);
+  text-align: left;
+  color: var(--u-ink-text);
+  background: var(--u-cyan);
+  border: 3px solid var(--u-ink-deep);
+  border-radius: 12px;
+  box-shadow: 5px 5px 0 var(--u-pink);
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms ease;
+}
+#screen-start > .title-daily:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--u-pink); filter: brightness(1.04); }
+#screen-start > .title-daily:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--u-pink); }
+#screen-start > .title-daily:focus-visible { outline: 3px solid var(--u-cream); outline-offset: 3px; }
+#screen-start > .title-daily[data-state="done"] { background: var(--u-lime); box-shadow: 5px 5px 0 var(--u-ink-deep); }
+.title-daily-copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 auto; }
+.title-daily-head { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+.title-daily-kicker { font-size: 10px; font-weight: 800; letter-spacing: 0.09em; line-height: 1.1; text-transform: uppercase; }
+.title-daily-state {
+  padding: 2px 5px 1px;
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--u-cream);
+  background: var(--u-ink-deep);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.title-daily-main {
+  display: block;
+  overflow: hidden;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.title-daily-sub {
+  display: block;
+  overflow: hidden;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.9;
+}
+.title-daily-go {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 52px;
+  min-height: 36px;
+  padding: 4px 8px;
+  font-family: var(--display);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--u-ink-text);
+  background: var(--u-yellow);
+  border: 2px solid var(--u-ink-deep);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--u-ink-deep);
+}
+@media (prefers-reduced-motion: reduce) {
+  #screen-start > .title-daily { transition: none; }
+}
+@media (max-width: 819px) and (orientation: portrait) {
+  #screen-start { padding-top: clamp(134px, 16.8vh, 166px); }
+  #screen-start > h1,
+  #screen-start > .lede,
+  #screen-start > .title-modes-wrap,
+  #screen-start > .title-daily,
+  #screen-start > .title-actions,
+  #screen-start > #settingsBtn,
+  #screen-start > .install-hint,
+  #screen-start > .keys { flex-shrink: 0; }
+  #screen-start .title-modes-wrap { margin-bottom: 10px; }
+  .title-mode-rack { padding: 2px 2px 6px; }
+  .title-mode-card { min-height: 62px; padding: 6px 8px; }
+  #screen-start .title-actions { gap: 8px; margin-bottom: 8px; }
+  #screen-start .title-actions .big { min-height: 48px; padding: 8px 6px; }
+  #screen-start .title-actions #startBtn { min-height: 60px; }
+  #screen-start > .title-daily {
+    position: relative;
+    z-index: 3;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    min-height: 48px;
+    margin: 0 0 8px;
+    padding: 6px 8px 6px 10px;
+    border-width: 2px;
+    border-radius: 11px;
+    box-shadow: 3px 3px 0 var(--u-pink);
+  }
+  #screen-start > .title-daily[data-state="done"] { box-shadow: 3px 3px 0 var(--u-ink-deep); }
+  #screen-start > .title-daily:hover { transform: none; box-shadow: 3px 3px 0 var(--u-pink); }
+  #screen-start > .title-daily[data-state="done"]:hover { box-shadow: 3px 3px 0 var(--u-ink-deep); }
+  #screen-start > #settingsBtn { margin-bottom: 8px; }
+  #screen-start .install-hint { margin-bottom: 8px; padding: 8px 10px; }
+  .title-daily-sub { display: none; }
+  .title-daily-main { font-size: 13px; }
+  .title-daily-go { min-width: 48px; min-height: 34px; font-size: 11px; }
+}
 
 /* ---------- v72: landscape phone layout ----------
    Short landscape phones use a compact title, keep every race touch control
@@ -8770,4 +8892,30 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     padding: 3px 14px 2px;
     font-size: 22px;
   }
+
+  /* v76: the daily challenge card sits on the right over the hero and keeps
+     the left title column and install hint above the fold. */
+  #screen-start > .title-daily {
+    position: absolute;
+    z-index: 4;
+    right: 10px;
+    bottom: 8px;
+    width: min(36vw, 280px);
+    min-height: 52px;
+    margin: 0;
+    padding: 5px 7px 5px 10px;
+    border-width: 2px;
+    border-radius: 9px;
+    box-shadow: 3px 3px 0 var(--u-pink);
+  }
+  #screen-start > .title-daily[data-state="done"] { box-shadow: 3px 3px 0 var(--u-ink-deep); }
+  #screen-start > .title-daily:hover,
+  #screen-start > .title-daily:active { transform: none; box-shadow: 3px 3px 0 var(--u-pink); }
+  #screen-start > .title-daily[data-state="done"]:hover,
+  #screen-start > .title-daily[data-state="done"]:active { box-shadow: 3px 3px 0 var(--u-ink-deep); }
+  .title-daily-kicker { font-size: 9px; }
+  .title-daily-state { font-size: 8px; }
+  .title-daily-main { font-size: 11.5px; }
+  .title-daily-sub { font-size: 9px; }
+  .title-daily-go { min-width: 44px; min-height: 32px; font-size: 10px; }
 }
