@@ -3,11 +3,12 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v71: live star and personal-best chase. The HUD shows the next star target,
-   and a toast marks each star and a new saved best. Rules, controls, run length,
-   scores and star thresholds stay locked. v70 keeps the countdown and run clock
-   on real time. The cache name updates workers and drops old bundles. */
-const CACHE = "driftlot-v71";
+/* v72: landscape phone layout. Short landscape phones keep Play and every
+   title button above the fold, keep touch controls clear of the HUD, pause and
+   mute, and keep Results actions visible without scrolling. Rules, controls, run
+   length, scores and star thresholds stay locked. v71 keeps the next star target
+   and best-score chase. The cache name updates workers and drops old bundles. */
+const CACHE = "driftlot-v72";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -31,11 +32,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v71.js",
-  "game-v71-engine.js",
-  "game-v71-career.js",
-  "game-v71-modes.js",
-  "game-v71-tracks.js"
+  "game-v72.js",
+  "game-v72-engine.js",
+  "game-v72-career.js",
+  "game-v72-modes.js",
+  "game-v72-tracks.js"
 ];
 
 function url(path) {

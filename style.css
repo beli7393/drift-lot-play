@@ -8279,3 +8279,364 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   #screen-over .rating-track i { transition: none; }
 }
+
+/* ---------- v72: landscape phone layout ----------
+   Short landscape phones use a compact title, keep every race touch control
+   clear of the HUD, pause, mute and first-run card, and keep Results actions
+   visible without scrolling. Portrait, tablet and desktop keep their old rules. */
+@media (orientation: landscape) and (max-height: 480px) and (max-width: 960px) {
+  /* Title: copy on the left, hero on the right, Play and every title button
+     above the fold. */
+  #screen-start {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 10px 14px 4px 24px;
+    overflow: hidden auto;
+  }
+  #screen-start::after { width: 10px; background-size: 10px 10px; border-right-width: 2px; }
+  #screen-start::before { opacity: 0.6; }
+  #screen-start h1,
+  #screen-start .lede,
+  #screen-start .title-modes-wrap,
+  #screen-start .title-actions,
+  #screen-start > #settingsBtn { animation: none !important; }
+  #screen-start > .title-hero {
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: 42vw;
+    height: 100%;
+    aspect-ratio: auto;
+    transform: none;
+    overflow: hidden;
+    opacity: 0.94;
+  }
+  #screen-start > .title-hero::before { opacity: 0.45; filter: blur(18px); }
+  #screen-start > .title-hero::after { display: none; }
+  .title-hero picture { height: 100%; aspect-ratio: auto; }
+  .title-hero img {
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: 58% 50%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 16%, #000 100%);
+    animation: none;
+  }
+  #titleArt { opacity: 0.12; }
+  #screen-start > .kicker {
+    position: absolute;
+    top: 10px;
+    left: 24px;
+    padding: 3px 9px 2px;
+    font-size: 10px;
+    box-shadow: 2px 2px 0 var(--u-ink-deep);
+  }
+  #screen-start > #rankBadge {
+    top: 10px;
+    right: 12px;
+    padding: 4px 9px 3px;
+    font-size: 10px;
+    border-width: 2px;
+    box-shadow: 2px 2px 0 var(--u-ink-deep);
+  }
+  #screen-start h1 {
+    margin: 24px 0 2px;
+    font-size: clamp(40px, 7.8vw, 54px);
+    line-height: 0.84;
+    text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep);
+    filter: none;
+  }
+  #screen-start h1 .accent-word { text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep); }
+  #screen-start .lede {
+    max-width: min(46ch, 52vw);
+    margin: 0 0 5px;
+    font-size: clamp(11px, 1.7vw, 13px);
+    line-height: 1.2;
+    color: var(--u-cream);
+    opacity: 0.9;
+    text-shadow: 0 2px 10px rgba(7, 4, 26, 0.85);
+  }
+  #screen-start .title-modes-wrap {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    margin: 0 0 5px;
+  }
+  .title-modes-head { display: none; }
+  .title-mode-rack {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    margin: 0;
+    padding: 2px 2px 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 calc(100% - 18px), transparent 100%);
+    mask-image: linear-gradient(90deg, #000 0%, #000 calc(100% - 18px), transparent 100%);
+  }
+  .title-mode-rack::-webkit-scrollbar { display: none; }
+  .title-mode-card {
+    flex: 0 0 124px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 6px;
+    min-height: 44px;
+    padding: 4px 7px;
+    text-align: left;
+    border-width: 2px;
+    border-radius: 9px;
+    box-shadow: 2px 2px 0 var(--u-ink-deep);
+    scroll-snap-align: start;
+  }
+  .title-mode-card::before { width: 10px; height: 10px; background-size: 5px 5px; }
+  .title-mode-art { flex: 0 0 26px; width: 26px; height: 26px; border-radius: 6px; }
+  .title-mode-art svg { width: 20px; height: 20px; }
+  .title-mode-label { font-size: 11px; line-height: 1.03; text-align: left; }
+  .title-mode-card:hover { transform: none; border-color: var(--u-ink-deep); box-shadow: 2px 2px 0 var(--u-ink-deep); }
+  .title-mode-card:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--u-ink-deep); }
+  .title-mode-card.selected { border-color: var(--u-yellow); box-shadow: 2px 2px 0 var(--u-yellow); }
+  #screen-start .title-actions {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1fr 1fr 1fr;
+    gap: 6px;
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    margin: 0 0 5px;
+  }
+  #screen-start .title-actions .big {
+    min-height: 44px;
+    padding: 4px 3px;
+    font-size: clamp(11px, 1.8vw, 14px);
+    white-space: nowrap;
+    border-width: 2px;
+    border-radius: 9px;
+    box-shadow: 2px 2px 0 var(--u-ink-deep);
+  }
+  #screen-start .title-actions #startBtn {
+    grid-column: auto;
+    min-height: 46px;
+    padding: 4px 2px;
+    font-size: clamp(17px, 3vw, 24px);
+    letter-spacing: 0.01em;
+    border-width: 2px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 0 var(--u-pink);
+  }
+  #screen-start .title-actions #startBtn::after { margin-left: 4px; }
+  #screen-start .title-actions .big:hover { transform: none; box-shadow: 2px 2px 0 var(--u-ink-deep); }
+  #screen-start .title-actions #startBtn:hover { transform: none; box-shadow: 3px 3px 0 var(--u-pink); }
+  #screen-start .title-actions .big:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--u-ink-deep); }
+  #screen-start > #settingsBtn {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    min-height: 44px;
+    margin: 0 0 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 9px;
+    box-shadow: 2px 2px 0 rgba(7, 4, 26, 0.6);
+  }
+  #screen-start .install-hint {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    margin: 0 0 2px;
+    padding: 2px 8px;
+    gap: 6px;
+    border-width: 2px;
+    border-radius: 9px;
+    box-shadow: 3px 3px 0 var(--u-pink);
+    font-size: 11px;
+  }
+  #screen-start .install-hint b { font-size: 12px; }
+  #installHint .install-copy span { font-size: 10px; line-height: 1.15; }
+  #installHint .install-btn, #installHint .install-dismiss { min-height: 44px; min-width: 44px; padding: 4px 8px; font-size: 11px; }
+  #screen-start > .keys { width: min(54vw, 500px); max-width: min(54vw, 500px); margin: 0 0 4px; padding: 4px 8px; font-size: 10px; }
+  #screen-start > .best { font-size: 11px; }
+
+  /* Race HUD slots: pause and mute sit side by side under the full HUD, the
+     toast and coach sit below the HUD between the pause/mute column, and NOS
+     shares the bottom row beside BRAKE so it never covers pause or mute. */
+  :root {
+    --hud-safe-top: 6px;
+    --hud-row-top: calc(var(--hud-safe-top) + 98px);
+    --minimap-size: 0px;
+    --minimap-top: var(--hud-row-top);
+    --belt-top: calc(var(--hud-safe-top) + 156px);
+    --pause-top: calc(var(--hud-safe-top) + 156px);
+    --tutorial-top: var(--hud-row-top);
+    --coach-mobile-top: calc(var(--hud-safe-top) + 156px);
+  }
+  #minimap { display: none !important; }
+  #fxNote { top: calc(var(--hud-safe-top) + 88px); }
+  .pause-open {
+    top: var(--pause-top);
+    right: 10px;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    font-size: 13px;
+  }
+  .mute-open { top: var(--pause-top); right: 60px; }
+  #toast { top: var(--belt-top); max-width: min(420px, calc(100vw - 224px)); }
+  #coach { top: var(--coach-mobile-top); max-width: min(420px, calc(100vw - 224px)); }
+  #coach.show ~ #toast { top: calc(var(--coach-mobile-top) + 58px); }
+  #tutorialCard {
+    top: auto;
+    bottom: calc(max(6px, env(safe-area-inset-bottom)) + 84px);
+    left: 12px;
+    width: min(280px, calc(100vw - 112px));
+    transform: none;
+    padding: 4px 8px 6px;
+  }
+  body:not(.gatezone):has(#tutorialCard:not(.hidden)) #toast { display: none !important; }
+  #touch { padding: 0 10px max(6px, env(safe-area-inset-bottom)); }
+  .touch-side { gap: 8px; }
+  .tbtn { width: 58px; height: 58px; font-size: 17px; }
+  .tbtn.small { width: 48px; height: 48px; font-size: 10px; }
+  .tbtn.gas { width: 68px; height: 68px; font-size: 14px; }
+  .tbtn.nitro {
+    right: calc(10px + 68px + 8px + 48px + 8px);
+    bottom: max(6px, env(safe-area-inset-bottom));
+    width: 50px;
+    height: 50px;
+    font-size: 10px;
+  }
+  .tbtn::before { inset: -3px; }
+
+  /* Modes: show all six cards with no scrolling at 844x390 and 667x375. */
+  #screen-modes { padding: 8px 14px 8px; gap: 5px; }
+  #screen-modes .flow-back { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+  #screen-modes .flow-head h2 { font-size: 20px; }
+  #screen-modes h2 { font-size: 20px; }
+  #screen-modes .flow-title .kicker { padding: 2px 8px 1px; font-size: 10px; }
+  #screen-modes .flow-head { flex: 0 0 auto; }
+  #modesHint { display: none; }
+  .mode-list { grid-template-columns: 1fr 1fr; gap: 7px; max-width: none; margin-top: 0; }
+  .mode-card { min-height: 68px; padding: 6px 10px; }
+
+  /* Results: two independent columns with dense packing. Every direct child
+     has a column; hidden rows close up, so the win banner, new-best ribbon,
+     stars, rating note and place card can never overlap the track tag. Retry,
+     Next race, Share and More stay at the top of the right column. */
+  #screen-over,
+  #screen-result {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    grid-auto-flow: row dense;
+    grid-auto-rows: max-content;
+    column-gap: 12px;
+    row-gap: 5px;
+    align-content: start;
+    align-items: start;
+    justify-content: center;
+    padding: 8px 14px max(8px, env(safe-area-inset-bottom));
+    overflow-y: auto;
+  }
+  #screen-over > *,
+  #screen-result > * {
+    grid-column: 1;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  #screen-over .first-place-banner,
+  #screen-result .first-place-banner {
+    justify-self: start;
+    width: auto;
+    margin: 0;
+    padding: 4px 10px;
+    gap: 0;
+  }
+  #screen-over .first-place-banner b,
+  #screen-result .first-place-banner b { font-size: 18px; }
+  #screen-over .first-place-banner span,
+  #screen-result .first-place-banner span { font-size: 9px; }
+
+  #screen-over > .flow-head,
+  #screen-result > .flow-head { gap: 8px; align-items: center; margin: 0; }
+  #screen-over .flow-head h2,
+  #screen-result .flow-head h2 { font-size: clamp(22px, 4.6vw, 30px); }
+  #screen-over .flow-head .kicker,
+  #screen-result .flow-head .kicker { padding: 2px 8px 1px; font-size: 10px; }
+  #screen-over .flow-back,
+  #screen-result .flow-back { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+
+  #screen-over > .result-actions,
+  #screen-over > .results-hero,
+  #screen-over > #finalBest,
+  #screen-over > #finalCredits,
+  #screen-over > #finalCarBest,
+  #screen-over > #unlockNote,
+  #screen-over > #overMore { grid-column: 2; }
+  #screen-over > .result-actions {
+    grid-row: 1 / span 2;
+    align-self: start;
+    gap: 6px;
+  }
+  #screen-over > #overMore {
+    grid-row: 3 / span 4;
+    align-self: start;
+    gap: 6px;
+  }
+  #screen-over .result-actions .big { min-height: 46px; padding: 8px 6px; font-size: 14px; border-radius: 8px; }
+  #screen-over .result-more .big { min-height: 44px; padding: 6px; font-size: 12px; border-radius: 8px; }
+  #screen-over #finalTitle { justify-self: start; width: auto; max-width: 100%; padding: 3px 11px 2px; font-size: 12px; border-width: 2px; box-shadow: 2px 2px 0 var(--u-pink); }
+  #screen-over #modeResult { padding: 4px 10px 4px; font-size: 12px; border-width: 2px; border-left-width: 4px; border-radius: 7px; }
+  #screen-over #newBest { padding: 3px 10px; margin: 0; font-size: 10px; width: auto; justify-self: start; }
+  #screen-over .stars { justify-self: start; width: auto; padding: 4px 16px 3px; gap: 6px; font-size: 24px; border-width: 2px; box-shadow: 0 0 0 2px rgba(255, 247, 230, 0.16), 3px 3px 0 var(--u-pink); }
+  #screen-over .rating-note { padding: 4px 8px; margin: 0; font-size: 11px; gap: 4px; }
+  #screen-over .results-hero { max-width: none; gap: 7px; }
+  #screen-over .results-hero > * { padding: 6px 4px; gap: 2px; border-width: 2px; border-radius: 10px; box-shadow: 3px 3px 0 var(--u-ink-deep); }
+  #screen-over .results-hero .final { box-shadow: 3px 3px 0 var(--u-pink); }
+  #screen-over .results-hero .label { font-size: 9px; }
+  #screen-over #finalScore { font-size: clamp(22px, 4.8vw, 30px); }
+  #screen-over .results-hero .result-hero-card b { font-size: clamp(15px, 3vw, 20px); }
+  #screen-over #finalBest, #screen-over .result-best { padding: 4px 10px; margin: 0; font-size: 12px; }
+  #screen-over #finalCredits { margin: 0; font-size: 12px; }
+  #screen-over .results-grid { width: 100%; max-width: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin: 0; }
+  #screen-over .results-grid > div { padding: 4px 4px; }
+  #screen-over .results-grid b { font-size: 13px; }
+  #screen-over #finalCarBest, #screen-over #finalBanks, #screen-over #unlockNote, #screen-over #overHint { margin: 0; font-size: 11px; }
+
+  #screen-result > .result-actions {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: start;
+    margin: 0;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  #screen-result .result-actions .big,
+  #screen-result .result-actions .ghost {
+    grid-column: auto;
+    width: 100%;
+    min-height: 46px;
+    margin: 0;
+    padding: 8px 6px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+  #screen-result #retryBtn, #screen-result #resultNextBtn { grid-column: auto; }
+  #screen-result .result-line, #screen-result #resultCarBest, #screen-result #resultCredits,
+  #screen-result #resultUnlockNote, #screen-result #resultHint {
+    margin: 0;
+    padding: 3px 8px;
+    font-size: 12px;
+  }
+  #screen-result .results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; margin: 0; }
+  #screen-result .results-grid > div { padding: 4px; }
+  #screen-result .results-grid b { font-size: 14px; }
+}
