@@ -8532,6 +8532,12 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   white-space: nowrap;
 }
 
+/* v77: fit the returning player best line under the install hint on portrait phones. */
+@media (max-width: 819px) and (orientation: portrait) {
+  #screen-start { gap: 4px; padding-top: clamp(128px, 15.6vh, 160px); }
+  #screen-start > .best { padding: 2px 10px 1px; }
+}
+
 /* ---------- v72: landscape phone layout ----------
    Short landscape phones use a compact title, keep every race touch control
    clear of the HUD, pause, mute and first-run card, and keep Results actions
