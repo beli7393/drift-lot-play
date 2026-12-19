@@ -1343,6 +1343,9 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 #tutorialCard.hidden { display: none; }
+#tutorialCard.mode-goal { border-color: rgba(56, 214, 255, 0.55); }
+#tutorialCard.mode-goal #tutorialStep { color: var(--secondary); }
+#tutorialCard.mode-goal #tutorialSkip { min-width: 44px; padding-left: 8px; padding-right: 8px; }
 .tutorial-top {
   display: flex;
   align-items: center;
