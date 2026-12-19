@@ -3,11 +3,11 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v70: keep the start countdown and 90 s run clock on real time when slow
-   frames hit the 20 fps physics clamp. Rules, controls, run length, scores and
-   star thresholds stay locked. v69 added visible showroom upgrade parts. The
-   cache name updates workers and drops old bundles. */
-const CACHE = "driftlot-v70";
+/* v71: live star and personal-best chase. The HUD shows the next star target,
+   and a toast marks each star and a new saved best. Rules, controls, run length,
+   scores and star thresholds stay locked. v70 keeps the countdown and run clock
+   on real time. The cache name updates workers and drops old bundles. */
+const CACHE = "driftlot-v71";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -31,11 +31,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v70.js",
-  "game-v70-engine.js",
-  "game-v70-career.js",
-  "game-v70-modes.js",
-  "game-v70-tracks.js"
+  "game-v71.js",
+  "game-v71-engine.js",
+  "game-v71-career.js",
+  "game-v71-modes.js",
+  "game-v71-tracks.js"
 ];
 
 function url(path) {
