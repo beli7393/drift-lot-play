@@ -4,7 +4,7 @@
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
 /* v78: share card for finished runs. After a run ends, Share draws a portrait
-   run card with track name, mode, stars, best lap, total time and play link.
+   run card with track name, car, mode, stars, best lap, total time and play link.
    Phones use the browser share sheet when it can send the PNG; other browsers
    save the image and say so. The card stays hidden until Share is tapped.
    Rules, controls, scores, payouts and star thresholds stay locked. */
