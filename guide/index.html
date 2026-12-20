@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 8439207af1682680802e923c5dec09a698b9b9f2
-     (game v79), build v79, written 2026-12-20. -->
+     Numbers match game code at commit e65a5735657f0b3455d17011ef660d3e104cb26d
+     (game v80), build v80, written 2026-12-20. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="8439207af1682680802e923c5dec09a698b9b9f2">
+<meta name="commit" content="e65a5735657f0b3455d17011ef660d3e104cb26d">
 <style>
   :root {
     --ink: #060911;
@@ -441,7 +441,7 @@
     <p class="kicker">Player Guide · Phone play · 13 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 13 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>8439207</code>, build <code>v79</code>, written 20 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>e65a573</code>, build <code>v80</code>, written 20 Dec 2026.</p>
     <nav class="toc" aria-label="Guide sections">
       <a href="#how-to-play">How to play</a>
       <a href="#controls">Phone &amp; controls</a>
@@ -1041,6 +1041,7 @@
       <li>The track, car, target, rival and reward are fixed by the UTC date. The target is <strong>65%</strong> of a measured stock-car careful 60-second run on that track and car, rounded to the nearest 10 (minimum 10). The rival is one of ROOK, NOVA, VEX, JUNO, KADE or SABLE. The reward is <strong>800, 900, 1,000, 1,100 or 1,200 credits</strong>.</li>
       <li>A win needs the target and at least the rival's score. It pays the reward <strong>once per UTC date</strong>. A second win on the same date pays only the run credits (no daily reward) and shows "Already paid today"; the card shows "Done today".</li>
       <li>The daily run goal uses the UTC date to pick one track and one car, so every player gets the same pick that day with no server and while offline. Your best lap on that daily is saved in local storage, shown on the title daily card and on today's track card as <strong>Daily goal · Best lap</strong> (open or locked), and resets when the UTC date changes.</li>
+      <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the share card shows <strong>DAILY STREAK</strong> with <strong>N DAYS</strong> in place of the stars row and the caption adds <strong>Streak N days</strong>.</li>
     </ul>
     <p class="note">The title screen also has a Daily challenge card with today's track, target, 60-second run and reward. Tap it to start the same 60-second run; after the win it shows Done today and New challenge tomorrow, and it stays available for a replay with no second daily reward.</p>
 
@@ -1085,7 +1086,8 @@
     <h3>Ghost, quality and sound</h3>
     <ul>
       <li><strong>Best-lap ghost:</strong> on by default. A see-through car replays your best lap on each track. Turn it off in Settings. Settings also lets you get a ghost code to share and import a friend's ghost code.</li>
-      <li><strong>Quality:</strong> High, Low or Auto. High uses shadows, tire smoke and a sharp picture; Low removes shadows and tire smoke and lowers resolution; Auto keeps full effects while the frame rate is good and drops effects to stay smooth. The title backdrop is a light cached animation (20 fps) and menu screens, pause overlays and results pages do not redraw the hidden 3D world. Opening the garage paints the garage screen and its 2D car first, loads only the showroom module in the next frames for the 3D preview, and builds the track world at the first race. On software rendering the garage showroom keeps the same 3D car and lights but drops its redraw rate to 1 fps and its pixel ratio to 0.75.</li>
+      <li><strong>Daily ghost:</strong> on by default. The best lap of today's daily run is saved in local storage as a compact 5 Hz trace (about 2 KB for a 60-second lap, capped at 6,000 characters). It replays as a translucent ghost on today's daily run, and a new best lap replaces it. Turn it off with the <strong>Daily ghost</strong> switch in Settings. Missing or corrupt ghost data is ignored, so it never breaks a run.</li>
+      <li><strong>Quality:</strong> High, Low or Auto. High uses shadows, tire smoke and a sharp picture; Low removes shadows and tire smoke, lowers resolution to 1x, cuts the speed-line overlay to 35 percent of its streaks and skips the dark outline pass; Auto keeps full effects while the frame rate is good and drops effects to stay smooth. The title backdrop is a light cached animation (20 fps) and menu screens, pause overlays and results pages do not redraw the hidden 3D world. Opening the garage paints the garage screen and its 2D car first, loads only the showroom module in the next frames for the 3D preview, and builds the track world at the first race. On software rendering the garage showroom keeps the same 3D car and lights but drops its redraw rate to 1 fps and its pixel ratio to 0.75.</li>
       <li><strong>Sound:</strong> on/off switch and volume sliders for master, engine, music and sound effects. A round mute button sits under Pause in the race HUD; it saves your choice. The synth engine follows speed, gear and throttle, tyres squeal on a slide and a short chime marks the finish. Six generated music beds give each screen and mode its own mood: calm menus, a garage groove, the upbeat run bed (Free run, Time attack, Checkpoint rush), a faster rush bed (Knockout and Rush), a tense bed (Elimination and Career) and a warm results theme. Audio starts only after you tap to play. On phones that let a page set its audio session, game sound uses the ambient category and follows the ring/silent switch. <strong>Vibration:</strong> on by default where the phone supports it, with a switch in Settings.</li>
       <li><strong>Reset save:</strong> clears progress, bests and settings. <strong>Stats</strong> shows lifetime numbers and achievements.</li>
     </ul>
@@ -1093,7 +1095,7 @@
     <ul>
       <li><strong>Photo mode:</strong> press <strong>P</strong> during a run, or use the Photo mode button during a run or from results. Drag or use the arrow keys to swing the camera; <strong>P</strong> or <strong>Esc</strong> leaves. Game pad Back opens photo mode.</li>
       <li><strong>Results buttons:</strong> Retry, Next race, Share and More. A NEXT RUN card near the top of both result screens shows the closest next target and a short coaching tip. More opens Back to play, Change track, Replay, Race replay, Photo mode, Garage and Stats. Results open at once; use Replay or Race replay to watch the finish again. Place shows only in Knockout and Elimination. Career results show stars; career, daily and weekly results show the event outcome and reward.</li>
-      <li><strong>Share card:</strong> after a run ends, tap Share to draw a portrait run card with the track name, car, mode, stars, best lap, total time, game name and play link. Phones use the browser share sheet when it can send the image; other browsers save the PNG and say so. The card stays hidden until you tap Share and shows no prize, payout or rating claims. On a daily run the card and caption also show the daily goal as a yellow DAILY GOAL badge with the target score. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
+      <li><strong>Share card:</strong> after a run ends, tap Share to draw a portrait run card with the track name, car, mode, stars, best lap, total time, game name and play link. Phones use the browser share sheet when it can send the image; other browsers save the PNG and say so. The card stays hidden until you tap Share and shows no prize, payout or rating claims. On a daily run the card and caption also show the daily goal as a yellow DAILY GOAL badge with the target score, and a daily streak above zero replaces the stars row with a DAILY STREAK pill and adds Streak N days to the caption. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
     </ul>
   </section>
 

@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v79.js">
+<link rel="modulepreload" href="game-v80.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -197,6 +197,7 @@
       </span>
       <b id="titleDailyMain" class="title-daily-main">Today's daily challenge</b>
       <span id="titleDailySub" class="title-daily-sub">Loading today's run...</span>
+      <span id="titleDailyStreak" class="title-daily-streak">No streak yet</span>
     </span>
     <span id="titleDailyGo" class="title-daily-go">Play</span>
   </button>
@@ -588,6 +589,11 @@
         <button id="ghostToggle" class="toggle on" type="button" aria-pressed="true">On</button>
       </div>
       <p class="set-note">Your best lap on each track plays as a see-through car. Turn off to hide it.</p>
+      <div class="set-row">
+        <span>Daily ghost</span>
+        <button id="dailyGhostToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+      </div>
+      <p class="set-note">Your best lap from today's daily run plays as a see-through car on your next daily run.</p>
       <div class="ghost-share">
         <p class="set-note" id="ghostShareInfo">Share a best lap as a short code. Paste a friend's code to race their line.</p>
         <button id="ghostExportBtn" class="ghost" type="button">Get ghost code</button>
@@ -678,7 +684,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v79.js"></script>
+<script type="module" src="game-v80.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
