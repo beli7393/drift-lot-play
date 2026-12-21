@@ -3,7 +3,9 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v98: short friend share line with track link; share module loads on tap.
+/* v99: best run ghost per track saved in local storage, replayed as a
+   see-through car; the ghost module loads on demand when a race starts.
+   v98: short friend share line with track link; share module loads on tap.
    v87: daily challenge pace ghost now builds from the loaded track, so the
    gap line shows "Ahead/Behind" for daily runs. Throttle no longer sticks a
    car at 0 km/h against a wall.
@@ -11,7 +13,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v98";
+const CACHE = "driftlot-v99";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -35,12 +37,13 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v98.js",
-  "game-v98-engine.js",
-  "game-v98-career.js",
-  "game-v98-modes.js",
-  "game-v98-tracks.js",
-  "game-v98-share.js"
+  "game-v99.js",
+  "game-v99-engine.js",
+  "game-v99-career.js",
+  "game-v99-modes.js",
+  "game-v99-tracks.js",
+  "game-v99-share.js",
+  "game-v99-ghost.js"
 ];
 
 function url(path) {
