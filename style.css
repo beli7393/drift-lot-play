@@ -9148,3 +9148,49 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .title-daily-meta { font-size: 8.5px; gap: 2px 4px; }
   .title-daily-goal { padding: 0 3px; }
 }
+
+/* v90: bold, clean phone layout for the mode picker and result card (390 px).
+   One accent (yellow), large numbers, clear buttons, no per-mode colour blocks. */
+@media (max-width: 480px) {
+  .mode-card,
+  .mode-card[data-mode] {
+    --card-bg: var(--u-ink-deep);
+    --card-ink: var(--u-cream);
+    background: var(--u-ink-deep);
+    color: var(--u-cream);
+    border: 2px solid rgba(255, 212, 0, 0.35);
+    box-shadow: 0 4px 0 var(--u-ink-deep);
+  }
+  .mode-card::before { display: none; }
+  .mode-card b { font-size: 22px; color: var(--u-yellow); }
+  .mode-card .mode-card-blurb { color: var(--u-cream); opacity: 0.85; }
+  .mode-card .mode-card-best {
+    background: var(--u-yellow);
+    color: var(--u-ink-deep);
+  }
+  .mode-card .mode-card-art {
+    background: var(--u-yellow);
+    color: var(--u-ink-deep);
+  }
+  .mode-card .mode-card-art svg { color: var(--u-ink-deep); }
+  .mode-card.selected {
+    border-color: var(--u-yellow);
+    box-shadow: 0 0 0 3px var(--u-yellow), 0 4px 0 var(--u-ink-deep);
+  }
+  .mode-card.selected .mode-card-blurb { color: var(--u-cream); opacity: 0.9; }
+  .mode-card.selected .mode-card-best { color: var(--u-ink-deep); }
+
+  #resultScore {
+    font-size: 40px;
+    line-height: 1;
+    color: var(--u-yellow);
+  }
+  .result-line { font-size: 14px; letter-spacing: 0.04em; }
+  .result-line b { color: var(--u-cream); }
+  .car-best { font-size: 13px; }
+  #screen-over .big,
+  #screen-over .ghost {
+    min-height: 52px;
+    font-size: 16px;
+  }
+}
