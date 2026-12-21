@@ -11901,3 +11901,408 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 .records-empty[hidden]{display:none!important}
 #screen-over > .result-actions #raceAgainBtn{grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
 #screen-result > .result-actions #raceAgainResultBtn{order:1;grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
+
+/* ---------- v101: landscape phone fit at 844x390 and 640x360 ----------
+   Keeps the title, race HUD and result screens inside a short landscape
+   viewport after the v97 livery. Buttons stay 44px or larger and never cut
+   off; secondary result stats fold away while the score, best, next goal and
+   every action stay in view. */
+@media (max-width: 960px) and (max-height: 480px) and (orientation: landscape) {
+  #screen-start {
+    padding: 8px 14px 4px 24px;
+    overflow: hidden;
+  }
+  #screen-modes { padding: 6px 14px; gap: 4px; }
+  #screen-modes .flow-head {
+    flex: 0 0 auto;
+    min-height: 44px;
+    max-height: 44px;
+    margin: 0;
+    align-items: center;
+    gap: 8px;
+  }
+  #screen-modes .flow-head h2 { font-size: 17px; line-height: 1; }
+  #screen-modes .flow-title .kicker { margin: 0 0 1px; padding: 0; font-size: 9px; }
+  #screen-modes .flow-back { min-height: 44px; padding: 4px 10px; font-size: 12px; }
+  #screen-modes .mode-list { gap: 5px; margin: 0; }
+  #screen-modes .mode-list .mode-card {
+    grid-template-columns: 30px minmax(0, 1fr) auto;
+    grid-template-areas: "art label best" "art blurb blurb";
+    column-gap: 7px;
+    min-height: 58px;
+    padding: 4px 8px;
+    border-width: 2px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 0 var(--u-ink-deep);
+  }
+  #screen-modes .mode-card .mode-card-art { width: 28px; height: 28px; border-radius: 6px; box-shadow: none; }
+  #screen-modes .mode-card .mode-card-art svg { width: 18px; height: 18px; }
+  #screen-modes .mode-card b { font-size: 14px; line-height: 1.05; }
+  #screen-modes .mode-card .mode-card-best { max-width: none; padding: 1px 5px; font-size: 9px; }
+  #screen-modes .mode-card .mode-card-blurb {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 10px;
+    line-height: 1.1;
+  }
+  #screen-start > .title-hero {
+    top: 0;
+    right: 0;
+    bottom: auto;
+    left: auto;
+    width: 42vw;
+    height: 100%;
+    opacity: 0.94;
+    mix-blend-mode: normal;
+  }
+  #screen-start h1 {
+    margin: 22px 0 2px;
+    font-size: clamp(32px, 6.2vw, 44px);
+    line-height: 0.82;
+    text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep);
+    filter: none;
+  }
+  #screen-start h1 .accent-word { text-shadow: 3px 3px 0 var(--u-pink), 5px 5px 0 var(--u-ink-deep); }
+  #screen-start > .title-start-strip { display: none; }
+  #screen-start .lede {
+    max-width: 52vw;
+    margin: 0 0 2px;
+    font-size: 11px;
+    line-height: 1.15;
+  }
+  #screen-start .title-modes-wrap { margin-bottom: 2px; }
+  #screen-start .title-actions {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    gap: 5px;
+    margin-bottom: 3px;
+  }
+  #screen-start .title-actions .big { min-height: 44px; padding: 3px 2px; font-size: clamp(11px, 1.7vw, 13px); }
+  #screen-start .title-actions #startBtn { min-height: 44px; font-size: clamp(16px, 2.8vw, 22px); }
+  #screen-start > #settingsBtn {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    min-height: 44px;
+    margin-bottom: 3px;
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+  #screen-start .install-hint {
+    width: min(54vw, 500px);
+    max-width: min(54vw, 500px);
+    min-height: 44px;
+    margin: 0;
+    padding: 0 6px 0 8px;
+    gap: 5px;
+    border-width: 2px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 0 var(--u-pink);
+  }
+  #screen-start .install-hint b { font-size: 11px; }
+  #installHint .install-copy span { font-size: 9.5px; line-height: 1.1; }
+  #installHint .install-btn, #installHint .install-dismiss { min-height: 44px; min-width: 44px; padding: 3px 6px; font-size: 10px; }
+  #screen-start > .best {
+    margin: 0;
+    padding: 1px 8px;
+    font-size: 10px;
+    line-height: 1.1;
+  }
+  #screen-start > .title-daily {
+    position: absolute;
+    z-index: 4;
+    right: 10px;
+    bottom: 8px;
+    width: min(36vw, 280px);
+    min-height: 52px;
+    margin: 0;
+    padding: 5px 7px 5px 10px;
+    border-width: 2px;
+    border-radius: 9px;
+    box-shadow: 3px 3px 0 var(--u-pink);
+  }
+  #screen-start > .title-daily:hover,
+  #screen-start > .title-daily:active { transform: none; box-shadow: 3px 3px 0 var(--u-pink); }
+  #screen-start > #titleRecords {
+    position: absolute;
+    z-index: 4;
+    right: 10px;
+    bottom: 68px;
+    width: min(36vw, 280px);
+    max-width: none;
+    margin: 0;
+  }
+  #titleRecords .record-list { max-height: 96px; }
+  #screen-start > .promo-line { display: none; }
+
+  /* Results: two wrapped columns so the score, next goal and every action
+     stay inside a 360px tall screen, with More expanded as well. */
+  #screen-over,
+  #screen-result {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: stretch;
+    gap: 3px 12px;
+    padding: 6px 14px;
+    overflow: hidden;
+  }
+  #screen-over > *,
+  #screen-result > * {
+    flex: 0 0 auto;
+    width: calc(50% - 6px) !important;
+    max-width: none !important;
+    min-width: 0;
+    margin: 0;
+    grid-column: auto;
+    grid-row: auto;
+    box-sizing: border-box;
+  }
+  #screen-over > .flow-head,
+  #screen-result > .flow-head {
+    order: 1;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+  }
+  #screen-over .flow-back,
+  #screen-result .flow-back {
+    min-width: 56px;
+    min-height: 44px;
+    padding: 0 8px;
+    font-size: 11px;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-over .flow-head h2,
+  #screen-result .flow-head h2 { font-size: 16px; line-height: 1.02; }
+  #screen-over .flow-head .kicker,
+  #screen-result .flow-head .kicker { font-size: 8.5px; margin: 0 0 1px; }
+  #screen-over > .first-place-banner:not(.hidden),
+  #screen-result > .first-place-banner:not(.hidden) {
+    order: 2;
+    justify-self: start;
+    width: auto;
+    padding: 2px 8px;
+    gap: 5px;
+    margin: 0;
+    box-shadow: 2px 2px 0 var(--v97-flame);
+  }
+  #screen-over > .first-place-banner b,
+  #screen-result > .first-place-banner b { font-size: 12px; }
+  #screen-over > .first-place-banner span,
+  #screen-result > .first-place-banner span { font-size: 8.5px; }
+  #screen-over > #finalTitle { order: 3; width: auto; max-width: 100%; padding: 1px 8px; font-size: 11px; }
+  #screen-over > #modeResult { order: 4; padding: 2px 6px; font-size: 10px; }
+  #screen-over > #finalCrashTip,
+  #screen-result > #resultCrashTip { order: 5; display: none; }
+  #screen-over > #bestGhostRow { order: 6; width: 100%; padding: 2px 6px; }
+  #bestGhostLine { font-size: 10px; }
+  #bestGhostClearBtn { min-height: 32px; font-size: 10px; }
+  #screen-over > #newBest { order: 7; width: auto; justify-self: start; padding: 1px 7px; margin: 0; font-size: 9px; }
+  #screen-over > #stars { order: 8; width: auto; justify-self: start; padding: 1px 10px; margin: 0; gap: 4px; font-size: 18px; box-shadow: 2px 2px 0 var(--u-pink); }
+  #screen-over > #ratingNote {
+    order: 9;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 6px;
+    margin: 0;
+    font-size: 9.5px;
+    line-height: 1.15;
+  }
+  #screen-over #ratingNext { font-size: 9px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #screen-over #ratingLabel { font-size: 9.5px; }
+  #screen-over .rating-track { flex: 1 1 30px; min-width: 20px; height: 4px; }
+  #screen-over > #overNextGoal,
+  #screen-result > #resultNextGoal {
+    order: 10;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    min-height: 44px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    padding: 2px 6px;
+    border-left-width: 4px;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #overNextGoal .next-goal-kicker,
+  #resultNextGoal .next-goal-kicker { font-size: 8px; line-height: 1.05; }
+  #overNextGoal .next-goal-title,
+  #resultNextGoal .next-goal-title { font-size: 11px; line-height: 1.08; }
+  #overNextGoal .next-goal-detail,
+  #resultNextGoal .next-goal-detail { font-size: 9px; line-height: 1.12; }
+  #overNextGoal .next-goal-tip,
+  #resultNextGoal .next-goal-tip { font-size: 9px; line-height: 1.12; }
+
+  #screen-over > .results-hero { order: 101; gap: 2px 4px; }
+  #screen-over > .results-hero .final { padding: 3px 8px; border-left-width: 6px; box-shadow: 2px 2px 0 #000; }
+  #screen-over > .results-hero .final .label { font-size: 8px; }
+  #screen-over #finalScore { font-size: 28px; line-height: 0.9; text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.35); }
+  #screen-over > .results-hero .result-hero-card { padding: 2px 6px; box-shadow: 1px 1px 0 #000; }
+  #screen-over > .results-hero .result-hero-card .label { font-size: 8px; }
+  #screen-over #finalPlace,
+  #screen-over #finalCreditsEarned { font-size: 13px; }
+  #screen-over > #finalBest {
+    order: 102;
+    margin: 0;
+    padding: 3px 7px;
+    font-size: 18px;
+    border-left-width: 5px;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-over > .result-actions {
+    order: 103;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    margin: 0;
+    max-width: none;
+  }
+  #screen-over > .result-actions > button,
+  #screen-over > .result-actions #againBtn,
+  #screen-over > .result-actions #raceAgainBtn,
+  #screen-over > .result-actions #nextRaceBtn,
+  #screen-over > .result-actions #shareBtn,
+  #screen-over > .result-actions #overMoreBtn {
+    grid-column: auto;
+    min-height: 44px;
+    padding: 2px 3px;
+    font-size: 10.5px;
+    line-height: 1.05;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-over > .result-actions #againBtn { font-size: 14px; box-shadow: 2px 2px 0 var(--v97-flame); }
+  #screen-over > #overMore {
+    order: 104;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+  }
+  #screen-over > #overMore > button {
+    min-height: 44px;
+    padding: 2px 2px;
+    font-size: 9px;
+    line-height: 1.05;
+    box-shadow: 1px 1px 0 #000;
+  }
+  #screen-over > .results-grid,
+  #screen-over > #finalCredits,
+  #screen-over > #finalCarBest,
+  #screen-over > #finalBanks,
+  #screen-over > #unlockNote,
+  #screen-over > #overHint,
+  #screen-result > #resultCrashTip,
+  #screen-result > #resultCredits,
+  #screen-result > #resultUnlockNote,
+  #screen-result > #resultHint,
+  #screen-result > #resultPromo { display: none; }
+
+  #screen-result > .result-score-line {
+    order: 3;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 7px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    padding: 3px 8px;
+    border-left-width: 6px;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-result .result-score-label { margin: 0; font-size: 8.5px; }
+  #screen-result #resultScore { font-size: 28px !important; line-height: 0.9 !important; text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.35) !important; }
+  #screen-result > .result-target-line {
+    order: 4;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    padding: 2px 6px;
+    font-size: 10px;
+  }
+  #screen-result > .result-time-line {
+    order: 5;
+    align-items: baseline;
+    gap: 5px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    padding: 2px 6px;
+    border-left-width: 5px;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-result .result-time-label,
+  #screen-result .result-stars-label { font-size: 8.5px; }
+  #screen-result #resultBestTime { font-size: 24px; line-height: 0.9; }
+  #screen-result #resultStarsText { font-size: 11px; }
+  #screen-result > #dailyGoalsResult,
+  #screen-result > #resultStreak,
+  #screen-result > #resultLadder {
+    order: 6;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    padding: 1px 4px;
+    font-size: 9px;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #screen-result > .result-actions {
+    order: 103;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    margin: 0;
+    max-width: none;
+  }
+  #screen-result > .result-actions > button,
+  #screen-result > .result-actions #retryBtn,
+  #screen-result > .result-actions #resultNextBtn,
+  #screen-result > .result-actions #raceReplayResultBtn,
+  #screen-result > .result-actions #raceAgainResultBtn {
+    order: 0;
+    grid-column: auto;
+    min-height: 44px;
+    padding: 2px 3px;
+    font-size: 10.5px;
+    line-height: 1.05;
+    box-shadow: 2px 2px 0 #000;
+  }
+  #screen-result > .result-actions #resultCopyBtn,
+  #screen-result > .result-actions #resultPhotoBtn { display: none !important; }
+  #screen-result > .result-actions #retryBtn {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    box-shadow: 2px 2px 0 var(--v97-flame);
+  }
+  #screen-result > .results-grid {
+    order: 7;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3px;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+  }
+  #screen-result > .results-grid > div { padding: 1px 4px; }
+  #screen-result > .results-grid .label { font-size: 8px; }
+  #screen-result > .results-grid b { font-size: 11px; }
+  #screen-result > #resultCarBest {
+    order: 8;
+    width: calc(50% - 6px);
+    max-width: none;
+    margin: 0;
+    font-size: 9px;
+    line-height: 1.1;
+  }
+}
