@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 933627954d25b8aae50c9135b648063c85a09c18
-     (game v97), build v97, written 2026-12-21. -->
+     Numbers match game code at commit 824356c35c88e2c1b8139013bb888096c1970e94
+     (game v98), build v98, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="933627954d25b8aae50c9135b648063c85a09c18">
+<meta name="commit" content="824356c35c88e2c1b8139013bb888096c1970e94">
 <style>
   :root {
     --ink: #060911;
@@ -460,16 +460,15 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>9336279</code>, build <code>v97</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>824356c</code>, build <code>v98</code>, written 21 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
-        <li>Title, garage and result screens now share one night-race pit board look: asphalt panels, signal yellow, flame red and chalk type. No game rules, tracks, cars or payouts changed.</li>
-        <li>Title: the DRIFT LOT logo is stacked on a live road and a moving hero car. The main Play button is one large yellow bar. A start-line strip, mode cards, daily card, install card, first-move hint ("Hold GAS. Steer with ◀ ▶. Don't hit the walls."), Add to home screen card and promo link still work.</li>
-        <li>Garage: each car card shows its name and three numbers (SPD, ACC, DRIFT). The picked car is yellow and says Selected. A locked car is dark and says Locked with its price.</li>
-        <li>Result: the score and best time lead in large readouts, with Retry and Race replay right below. The same cards, goal lines and promo link stay on the page below.</li>
-        <li>Phone checks pass at 390x844 and 360x640. Tap targets stay at least 44x44 px, no screen scrolls sideways and no text is under 10 px. The game still loads offline.</li>
-        <li>First load (HTML, CSS and core script) is 170,724 bytes gzip, up from 162,714 bytes at v96. No new images, fonts or scripts were added.</li>
+        <li>Share button: after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The share module loads only when you tap Share.</li>
+        <li>Share line: "I scored 4,750 on the Coast track in DRIFT LOT. Can you beat it?" plus beli7393.github.io/drift-lot-play/?track=coast&amp;score=4750. The link opens the game on the same track. No prize, money or result claim.</li>
+        <li>Friend score on the title: open that link and the title shows "Your friend scored 4,750 on Coast. Try to beat it." once, with a Play button and a Close button. Play starts Free run on the same track. A normal visit or a bad link shows no card.</li>
+        <li>The night-race pit board look stays on title, garage and result. Garage cards still show SPD, ACC, DRIFT numbers. Result screens keep Retry and Race replay below the score. First load (HTML, CSS and core script) is 168,782 bytes gzip, down from 170,724 at v97; the share chunk is 6,582 bytes gzip and loads on tap.</li>
+        <li>Phone checks pass at 390x844 and 360x640. Tap targets stay at least 44x44 px, no screen scrolls sideways and no text is under 10 px. The first-move hint ("Hold GAS. Steer with ◀ ▶. Don't hit the walls."), Add to home screen card, promo link and offline play stay in place.</li>
       </ul>
     </aside>
     <nav class="toc" aria-label="Guide sections">
@@ -1088,7 +1087,7 @@
       <li>The track, car, target, rival and reward are fixed by the UTC date. The target is <strong>65%</strong> of a measured stock-car careful 60-second run on that track and car, rounded to the nearest 10 (minimum 10). The rival is one of ROOK, NOVA, VEX, JUNO, KADE or SABLE. The reward is <strong>800, 900, 1,000, 1,100 or 1,200 credits</strong>.</li>
       <li>A win needs the target and at least the rival's score. It pays the reward <strong>once per UTC date</strong>. A second win on the same date pays only the run credits (no daily reward) and shows "Already paid today"; the card shows "Done today".</li>
       <li>The daily run goal uses the UTC date to pick one track and one car, so every player gets the same pick that day with no server and while offline. Your best lap on that daily is saved in local storage, shown on the title daily card and on today's track card as <strong>Daily goal · Best lap</strong> (open or locked), and resets when the UTC date changes.</li>
-      <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the share card shows <strong>DAILY STREAK</strong> with <strong>N DAYS</strong> in place of the stars row and the caption adds <strong>Streak N days</strong>. The daily result card also shows <strong>Daily streak N</strong>. The <strong>Copy score line</strong> button copies a short line with your score, the track, the mode and the play link.</li>
+      <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the <strong>Copy score line</strong> button adds <strong>Daily goal</strong> and <strong>Streak N days</strong> when they apply. The daily result card also shows <strong>Daily streak N</strong>. The <strong>Copy score line</strong> button copies a short line with your score, the track, the mode and the play link.</li>
       <li><strong>Three daily goals:</strong> Finish (complete a lap in the 60-second run), Under the set time (a lap at or under the track's time attack target) and Beat ghost (a lap faster than today's saved daily ghost; on the first run of a new UTC day, a steady pace ghost set at 8% over the track's time attack target runs instead, so every player has a ghost to beat in one run). Goals save locally for the UTC date, stay met for that day and reset on the next UTC date. After a daily run the results screen lists the three goals and marks the ones you met.</li>
     </ul>
     <p class="note">The title screen also has a Daily challenge card with today's track, target, 60-second run and reward. Tap it to start the same 60-second run; after the win it shows Done today and New challenge tomorrow, and it stays available for a replay with no second daily reward. A small line on the card shows each daily goal and a countdown to the next UTC day in HH:MM:SS. When storage is blocked the game saves nothing, and the card, countdown and daily run still work.</p>
@@ -1145,7 +1144,7 @@
     <ul>
       <li><strong>Photo mode:</strong> press <strong>P</strong> during a run, or use the Photo mode button during a run or from results. Drag or use the arrow keys to swing the camera; <strong>P</strong> or <strong>Esc</strong> leaves. Game pad Back opens photo mode.</li>
       <li><strong>Results buttons:</strong> Retry, Next race, Share and More. A NEXT RUN card near the top of both result screens shows the closest next target and a short coaching tip. More opens Back to play, Change track, Replay, Race replay, Photo mode, Garage and Stats. Results open at once; use Replay or Race replay to watch the finish again. Place shows only in Knockout and Elimination. Career results show stars; career, daily and weekly results show the event outcome and reward.</li>
-      <li><strong>Share card:</strong> after a run ends, tap Share to draw a portrait run card with the track name, car, mode, stars, best lap, total time, game name and play link. Phones use the browser share sheet when it can send the image; other browsers save the PNG and say so. The card stays hidden until you tap Share and shows no prize, payout or rating claims. On a daily run the card and caption also show the daily goal as a yellow DAILY GOAL badge with the target score, and a daily streak above zero replaces the stars row with a DAILY STREAK pill and adds Streak N days to the caption. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
+      <li><strong>Share button:</strong> after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The line reads like "I scored 4,750 on the Coast track in DRIFT LOT. Can you beat it?" and the link opens the same track. A friend who opens that link sees "Your friend scored 4,750 on Coast. Try to beat it." once on the title with a Play button and a Close button. Play starts Free run on the same track. No prize, money or result claim. The share module loads only when Share is tapped. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
     </ul>
   </section>
 

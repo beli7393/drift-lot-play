@@ -11791,3 +11791,86 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start .title-actions #startBtn::after { animation: none !important; }
 }
 
+
+/* ---------- v98: friend score card ---------- */
+#screen-start > .friend-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  width: 100%;
+  max-width: none;
+  margin: 0 0 6px;
+  padding: 7px 8px 7px 10px;
+  font-family: var(--font);
+  color: var(--v97-chalk);
+  background: #15181e;
+  border: 2px solid var(--v97-line);
+  border-left: 4px solid var(--v97-flame);
+  border-radius: 3px;
+  box-shadow: 3px 3px 0 #000;
+  text-align: left;
+}
+#screen-start > .friend-card.hidden { display: none; }
+#screen-start .friend-line {
+  flex: 1 1 160px;
+  min-width: 0;
+  margin: 0;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: 0.01em;
+  color: var(--v97-chalk);
+}
+#screen-start .friend-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 5px;
+  margin-left: auto;
+}
+#screen-start .friend-play {
+  min-width: 76px;
+  min-height: 44px;
+  padding: 0 12px;
+  font-family: var(--font);
+  font-style: italic;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--v97-tar);
+  background: var(--v97-signal);
+  border: 2px solid #000;
+  border-radius: 2px;
+  box-shadow: 2px 2px 0 var(--v97-flame);
+  text-transform: uppercase;
+}
+#screen-start .friend-close {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 7px;
+  font-family: var(--font);
+  font-size: 11.5px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--v97-steel);
+  background: transparent;
+  border: 2px solid #3a3f4b;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+#screen-start .friend-play:hover,
+#screen-start .friend-play:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--v97-flame);
+}
+@media (max-width: 480px) and (orientation: portrait) {
+  #screen-start > .friend-card {
+    gap: 5px 7px;
+    margin: 2px 0 6px;
+    padding: 6px 7px 6px 9px;
+  }
+  #screen-start .friend-line { font-size: 13px; }
+}
