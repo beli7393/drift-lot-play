@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 47822e3c75c581ff91c29cade643e1268d148e76
-     (game v99), build v99, written 2026-12-21. -->
+     Numbers match game code at commit 65ae68c43819713a39344f923bd5a437c660a5d8
+     (game v100), build v100, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="47822e3c75c581ff91c29cade643e1268d148e76">
+<meta name="commit" content="65ae68c43819713a39344f923bd5a437c660a5d8">
 <style>
   :root {
     --ink: #060911;
@@ -460,13 +460,16 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>47822e3</code>, build <code>v99</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>65ae68c</code>, build <code>v100</code>, written 21 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
+        <li>Best runs list: the title screen shows a small Best runs list below the title buttons with one row per track that has a saved best run (track name, run time and score), fastest first. The list shows about two rows and scrolls inside, so Play stays on screen on a small phone. Tap a row to race that track with its best-run ghost on when the toggle is on. Empty, missing, old or corrupt data shows an empty list with a short line and never errors.</li>
+        <li>Race again: a Race again button on the result screens repeats the same track and seed (same mode, car and atmosphere). Retry, Next race, Share and the existing result buttons stay.</li>
+        <li>First load (HTML, CSS and core script) is 171,176 bytes gzip, up 1,031 bytes from 170,145 at v99; the records list chunk is 1,502 bytes gzip and loads on demand, the ghost chunk is 1,857 bytes gzip and loads when a race starts, and the share chunk is 6,582 bytes gzip and loads on tap.</li>
         <li>Best run ghost: each quick race saves your best run for that track on the device (track id, time, score and a compact 5 Hz trace of position and heading, capped at 451 samples and 12 KB, no audio). On a track with a saved best, the Best run ghost switch on the title screen replays one translucent low-poly ghost car along that line with no collision and no effect on the result. The switch is off on a first visit and turns on after a best run exists.</li>
         <li>After a quick race that beats the saved score, the result screen shows one short line, "New best run. Ghost saved.", and a Clear ghost button removes that track's ghost. Old or corrupt ghost data counts as no ghost and never throws. The ghost code (game-v99-ghost.js) loads only when a race starts.</li>
-        <li>First load (HTML, CSS and core script) is 170,145 bytes gzip, up 1,363 bytes from 168,782 at v98; the ghost chunk is 1,857 bytes gzip and loads when a race starts, and the share chunk is 6,582 bytes gzip and loads on tap.</li>
+        <li>Saved best runs: each quick race keeps your best run for that track on the device (track id, time, score and a compact 5 Hz trace of position and heading, capped at 451 samples and 12 KB, no audio). The Best run ghost switch on the title replays one translucent ghost car; after a better run the result shows "New best run. Ghost saved." with a Clear ghost button.</li>
         <li>Share button: after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The share module loads only when you tap Share.</li>
         <li>Share line: "I scored 4,750 on the Coast track in DRIFT LOT. Can you beat it?" plus beli7393.github.io/drift-lot-play/?track=coast&amp;score=4750. The link opens the game on the same track. No prize, money or result claim.</li>
         <li>Friend score on the title: open that link and the title shows "Your friend scored 4,750 on Coast. Try to beat it." once, with a Play button and a Close button. Play starts Free run on the same track. A normal visit or a bad link shows no card.</li>

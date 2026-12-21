@@ -11885,3 +11885,19 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 #bestGhostRow[hidden]{display:none!important}
 #bestGhostLine{flex:1 1 160px;min-width:0;margin:0;font-size:13px;font-weight:800}
 #bestGhostClearBtn{min-width:44px;font-size:12px;margin-left:auto}
+
+/* ---------- v100: title best-run records list and Race again ---------- */
+#titleRecords{position:relative;z-index:3;width:100%;max-width:512px;margin:0 0 8px;font-family:var(--font);color:var(--v97-chalk)}
+.title-records-head{margin:0 0 4px;font-family:var(--font);font-size:11px;font-weight:800;line-height:1.1;letter-spacing:.14em;text-transform:uppercase;color:var(--v97-signal)}
+.record-list{display:flex;flex-direction:column;gap:4px;max-height:102px;padding:1px 2px 1px 0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.record-list[hidden]{display:none!important}
+.record-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;width:100%;min-height:46px;margin:0;padding:5px 8px;font-family:var(--font);color:var(--v97-chalk);background:#15181e;border:2px solid #343945;border-left:4px solid var(--v97-signal);border-radius:3px;text-align:left}
+.record-row:hover,.record-row:active{background:#1d2129;border-color:var(--v97-signal)}
+.record-name{min-width:0;font-size:13px;font-weight:800;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
+.record-cell{display:flex;flex-direction:column;align-items:flex-end;gap:1px;line-height:1.05}
+.record-cell i{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--v97-steel)}
+.record-cell b{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--v97-chalk)}
+.records-empty{margin:0;padding:6px 8px;font-family:var(--font);font-size:12px;font-weight:600;line-height:1.25;color:var(--v97-steel);background:#15181e;border:2px solid #2b2f38;border-left:4px solid #3b404b;border-radius:3px}
+.records-empty[hidden]{display:none!important}
+#screen-over > .result-actions #raceAgainBtn{grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
+#screen-result > .result-actions #raceAgainResultBtn{order:1;grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
