@@ -9008,6 +9008,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .title-daily-sub { font-size: 9px; }
   .title-daily-streak { font-size: 8px; line-height: 1.05; }
   .title-daily-go { min-width: 44px; min-height: 32px; font-size: 10px; }
+  .title-daily-goal-line { margin-top: 0; font-size: 8.5px; line-height: 1.15; }
 }
 
 /* ---------- v78: share card panel and phone results share button ---------- */
@@ -9252,4 +9253,33 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 .ladder-line:empty { display: none; }
 @media (max-width: 480px) {
   #screen-start > .promo-line { margin-top: 2px; margin-bottom: 2px; }
+}
+
+/* v93: one small daily goal on the title daily card, and the comeback line on the daily result card. */
+.title-daily-goal-line {
+  display: block;
+  margin-top: 1px;
+  font-family: var(--font);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--u-ink-deep);
+  white-space: normal;
+  overflow: visible;
+  overflow-wrap: anywhere;
+}
+.title-daily-goal-line:empty { display: none; }
+@media (max-width: 480px) and (orientation: portrait) {
+  .title-daily-goal-line { font-size: 11.5px; line-height: 1.22; }
+}
+
+/* v93 phone title fit at 390x844: the daily card stays in flow above Play, and
+   the goal line wraps in full (one or two lines) with nothing cut off. */
+@media (max-width: 480px) and (orientation: portrait) {
+  #screen-start { padding-top: clamp(120px, 15.4vh, 158px); row-gap: 2px; }
+  #screen-start > .title-daily { position: relative; right: auto; bottom: auto; margin-bottom: 6px; }
+  #screen-start .title-modes-wrap { margin-bottom: 6px; }
+  #screen-start .title-actions { margin-bottom: 6px; }
+  #screen-start > #settingsBtn { margin-bottom: 6px; }
 }
