@@ -10,7 +10,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v88";
+const CACHE = "driftlot-v89";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -34,11 +34,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v88.js",
-  "game-v88-engine.js",
-  "game-v88-career.js",
-  "game-v88-modes.js",
-  "game-v88-tracks.js"
+  "game-v89.js",
+  "game-v89-engine.js",
+  "game-v89-career.js",
+  "game-v89-modes.js",
+  "game-v89-tracks.js"
 ];
 
 function url(path) {
