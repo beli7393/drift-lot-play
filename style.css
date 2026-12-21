@@ -9103,3 +9103,48 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-result .result-actions #retryBtn,
   #screen-result .result-actions #resultNextBtn { grid-column: auto; }
 }
+
+/* ---------- v82: daily goals and countdown on the title card ---------- */
+#screen-result .daily-goals-result {
+  color: var(--amber);
+}
+.title-daily-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  font-family: var(--mono);
+  font-size: 9px;
+  line-height: 1.2;
+}
+.title-daily-goals {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  min-width: 0;
+}
+.title-daily-goal {
+  padding: 1px 4px;
+  border: 1px solid var(--u-ink-deep);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.35);
+  white-space: nowrap;
+  opacity: 0.82;
+}
+.title-daily-goal.done {
+  background: var(--u-ink-deep);
+  color: var(--u-lime);
+  opacity: 1;
+}
+.title-daily-next {
+  margin-left: auto;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.daily-goals-result { color: var(--amber); font-weight: 700; }
+@media (max-width: 819px) and (orientation: portrait) {
+  .title-daily-meta { font-size: 8.5px; gap: 2px 4px; }
+  .title-daily-goal { padding: 0 3px; }
+}

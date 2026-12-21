@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 300839419aa0ace912a05014e55147d22a75635d
-     (game v81), build v81, written 2026-12-21. -->
+     Numbers match game code at commit 0d3b85cd94db509000c262f943666a2533e9605b
+     (game v82), build v82, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="300839419aa0ace912a05014e55147d22a75635d">
+<meta name="commit" content="0d3b85cd94db509000c262f943666a2533e9605b">
 <style>
   :root {
     --ink: #060911;
@@ -441,7 +441,7 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>3008394</code>, build <code>v81</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>0d3b85c</code>, build <code>v82</code>, written 21 Dec 2026.</p>
     <nav class="toc" aria-label="Guide sections">
       <a href="#how-to-play">How to play</a>
       <a href="#controls">Phone &amp; controls</a>
@@ -505,7 +505,7 @@
     <ul>
       <li><strong>No app needed.</strong> Start a run; on a phone the game goes full screen. On an https address (or localhost), the browser can add the game to your home screen; add it with the browser menu (<strong>Add to Home screen</strong>) to play full screen and offline after the first load.</li>
       <li><strong>Touch buttons:</strong> <span class="mono">◀ ▶</span> steer, <span class="mono">GAS</span> drives, <span class="mono">BRAKE</span> slows, and <span class="mono">NOS</span> fires a full gauge. Hold <strong>BRAKE</strong> and steer for a handbrake slide; the car keeps 45% gas. All menus use on-screen buttons.</li>
-      <li><strong>Tilt:</strong> 24° from level is full steering lock and 3° around level is a dead zone. The ◀ ▶ buttons hide; GAS, BRAKE and NOS stay on screen. Hold BRAKE and tilt to drift (same 45% gas). The phone asks for motion access when you pick TILT.</li>
+      <li><strong>Tilt:</strong> 24° from level is full steering lock and 3° around level is a dead zone. Small tilts steer less than before and big tilts stay close to full lock, so the car twitches less; TILT_CURVE in src/input.js is the one number to tune it. Mid tilts blend back to the old curve and tilts of about 17 degrees or more steer exactly as before. The ◀ ▶ buttons hide; GAS, BRAKE and NOS stay on screen. Hold BRAKE and tilt to drift (same 45% gas). The phone asks for motion access when you pick TILT.</li>
       <li><strong>Pause and resume:</strong> tap the pause button. The game also pauses when the page is hidden (tab switch, app switch or screen lock). Tap the cover to resume at the same time and speed.</li>
       <li><strong>Layout:</strong> the game and this guide are laid out for phone screens from 390 px wide. On a short landscape phone the title keeps Play, the mode strip and every title button above the fold, the race touch buttons and pause/mute stay clear of each other and the HUD, the first-run tutorial and mode goal cards clear every control, and results keep the NEXT RUN goal card, Retry and Next race visible without scrolling, including win results with the first-place banner and new best ribbon.</li>
     </ul>
@@ -1059,8 +1059,9 @@
       <li>A win needs the target and at least the rival's score. It pays the reward <strong>once per UTC date</strong>. A second win on the same date pays only the run credits (no daily reward) and shows "Already paid today"; the card shows "Done today".</li>
       <li>The daily run goal uses the UTC date to pick one track and one car, so every player gets the same pick that day with no server and while offline. Your best lap on that daily is saved in local storage, shown on the title daily card and on today's track card as <strong>Daily goal · Best lap</strong> (open or locked), and resets when the UTC date changes.</li>
       <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the share card shows <strong>DAILY STREAK</strong> with <strong>N DAYS</strong> in place of the stars row and the caption adds <strong>Streak N days</strong>.</li>
+      <li><strong>Three daily goals:</strong> Finish (complete a lap in the 60-second run), Under the set time (a lap at or under the track's time attack target) and Beat ghost (a lap faster than today's saved daily ghost; on the first run of a new UTC day, a steady pace ghost set at 8% over the track's time attack target runs instead, so every player has a ghost to beat in one run). Goals save locally for the UTC date, stay met for that day and reset on the next UTC date. After a daily run the results screen lists the three goals and marks the ones you met.</li>
     </ul>
-    <p class="note">The title screen also has a Daily challenge card with today's track, target, 60-second run and reward. Tap it to start the same 60-second run; after the win it shows Done today and New challenge tomorrow, and it stays available for a replay with no second daily reward.</p>
+    <p class="note">The title screen also has a Daily challenge card with today's track, target, 60-second run and reward. Tap it to start the same 60-second run; after the win it shows Done today and New challenge tomorrow, and it stays available for a replay with no second daily reward. A small line on the card shows each daily goal and a countdown to the next UTC day in HH:MM:SS. When storage is blocked the game saves nothing, and the card, countdown and daily run still work.</p>
 
     <h3>Weekly event</h3>
     <ul>
@@ -1098,13 +1099,14 @@
     <h3>Assists</h3>
     <ul>
       <li><strong>Steering help</strong> (default on): gentle steering correction toward the road on Touch and Tilt, plus softer touch slides. Keyboard and game pad stay unchanged.</li>
+      <li><strong>Driving line</strong> (default off): draws a faint racing line on every track from the track data. It sits toward the inside of each bend and stays inside the road. Turn it on or off in Settings.</li>
       <li><strong>Braking hint</strong> (default on): shows <strong>BRAKE</strong> before a corner when your speed is too high. It works in every mode and is a visual cue only.</li>
     </ul>
     <h3>Ghost, quality and sound</h3>
     <ul>
       <li><strong>All ghosts:</strong> on by default. One master switch in Settings covers every ghost: the <strong>Time attack ghost</strong> and the <strong>Daily ghost</strong>. Turn it off to hide every ghost. Each separate switch keeps its own saved state, so turning the master back on restores it. Settings also lets you get a ghost code to share and import a friend's ghost code.</li>
       <li><strong>Time attack ghost:</strong> on by default. Your best lap on each track is saved as a compact 10 Hz trace (about 7 KB for a 60-second lap, capped at 30 KB per track) and replays as a see-through car next time you race that track, on every track. The HUD shows the gap ahead or behind in metres, and the gap resets when you change track. A faster completed lap replaces it. Missing or corrupt ghost data is ignored, so it never breaks a run. If storage is blocked the game saves nothing.</li>
-      <li><strong>Daily ghost:</strong> on by default. The best lap of today's daily run is saved in local storage as a compact 5 Hz trace (about 2 KB for a 60-second lap, capped at 6,000 characters). It replays as a translucent ghost on today's daily run, and a new best lap replaces it. Turn it off with the <strong>Daily ghost</strong> switch in Settings. Missing or corrupt ghost data is ignored, so it never breaks a run.</li>
+      <li><strong>Daily ghost:</strong> on by default. The best lap of today's daily run is saved in local storage as a compact 5 Hz trace (about 2 KB for a 60-second lap, capped at 6,000 characters). It replays as a translucent ghost on today's daily run, and a new best lap replaces it. On the first daily run of a UTC day, before any daily ghost is saved, a steady pace ghost at 8% over the track's time attack target runs instead, so the Beat ghost goal works in one run. Turn it off with the <strong>Daily ghost</strong> switch in Settings. Missing or corrupt ghost data is ignored, so it never breaks a run.</li>
       <li><strong>Quality:</strong> High, Low or Auto. High uses shadows, tire smoke and a sharp picture; Low removes shadows and tire smoke, lowers resolution to 1x, cuts the speed-line overlay to 35 percent of its streaks and skips the dark outline pass; Auto keeps full effects while the frame rate is good and drops effects to stay smooth. The title backdrop is a light cached animation (20 fps) and menu screens, pause overlays and results pages do not redraw the hidden 3D world. Opening the garage paints the garage screen and its 2D car first, loads only the showroom module in the next frames for the 3D preview, and builds the track world at the first race. On software rendering the garage showroom keeps the same 3D car and lights but drops its redraw rate to 1 fps and its pixel ratio to 0.75.</li>
       <li><strong>Sound:</strong> on/off switch and volume sliders for master, engine, music and sound effects. A round mute button sits under Pause in the race HUD; it saves your choice. The synth engine follows speed, gear and throttle, tyres squeal on a slide and a short chime marks the finish. Six generated music beds give each screen and mode its own mood: calm menus, a garage groove, the upbeat run bed (Free run, Time attack, Checkpoint rush), a faster rush bed (Knockout and Rush), a tense bed (Elimination and Career) and a warm results theme. Audio starts only after you tap to play. On phones that let a page set its audio session, game sound uses the ambient category and follows the ring/silent switch. <strong>Vibration:</strong> on by default where the phone supports it, with a switch in Settings.</li>
       <li><strong>Reset save:</strong> clears progress, bests and settings. <strong>Stats</strong> shows lifetime numbers and achievements.</li>

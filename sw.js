@@ -3,11 +3,10 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v81: two real-data tracks (MIDNIGHT BAY and FIRE GORGE), a time attack
-   ghost on every track with one master Settings switch covering all ghosts,
-   real-lap star targets for both tracks and LOW quality frame checks. Rules,
-   controls and upgrade maths stay locked. */
-const CACHE = "driftlot-v81";
+/* v82: daily challenge goals and countdown, a faint driving line on every
+   track, and a softer small-tilt steering curve. Rules, payouts, tracks and
+   upgrade maths stay locked. */
+const CACHE = "driftlot-v82";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -31,11 +30,11 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v81.js",
-  "game-v81-engine.js",
-  "game-v81-career.js",
-  "game-v81-modes.js",
-  "game-v81-tracks.js"
+  "game-v82.js",
+  "game-v82-engine.js",
+  "game-v82-career.js",
+  "game-v82-modes.js",
+  "game-v82-tracks.js"
 ];
 
 function url(path) {
