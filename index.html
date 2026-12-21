@@ -4,16 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>DRIFT LOT — 90 seconds of slide</title>
-<meta name="description" content="A 3D drift game. 90 seconds to slide, build the multiplier and bank the chain before you hit a wall.">
+<meta name="description" content="Drift a 3D car through 15 tracks and 14 cars, 90 seconds at a time. Hold the slide, build the combo multiplier and bank it before you hit a wall. Play free in your browser.">
 <meta name="theme-color" content="#060911">
 <meta name="color-scheme" content="dark">
 <style>html,body{background:#07041a;color:#fff7e6}</style>
-<meta property="og:title" content="DRIFT LOT">
-<meta property="og:description" content="A 3D drift game. 90 seconds. Fifteen tracks. Fourteen cars. Keep the slide alive.">
+<link rel="canonical" href="https://beli7393.github.io/drift-lot-play/">
+<meta property="og:title" content="DRIFT LOT — 90 seconds of slide">
+<meta property="og:description" content="A free 3D drift game in your browser. 90 seconds a run. Fifteen tracks. Fourteen cars. Hold the slide, build the combo and bank it before the wall.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://beli7393.github.io/drift-lot-play/">
+<meta property="og:site_name" content="DRIFT LOT">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DRIFT LOT — 90 seconds of slide">
+<meta name="twitter:description" content="A free 3D drift game in your browser. 90 seconds a run. Fifteen tracks. Fourteen cars. Hold the slide, build the combo and bank it before the wall.">
+<meta name="twitter:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
+<meta name="twitter:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v90.js">
+<link rel="modulepreload" href="game-v91.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -225,6 +239,7 @@
     </div>
   </div>
   <p class="keys" id="controlsHint">Touch: steer with ◀ ▶ · GAS drives · Hold BRAKE and steer to drift · NOS boosts</p>  <p class="best" id="startBest"></p>
+  <p class="promo-line" id="promoLine">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p>
 </div>
 
 <div id="screen-modes" class="screen hidden">
@@ -390,7 +405,8 @@
     <button id="raceReplayResultBtn" class="ghost" type="button">Race replay</button>
     <button id="resultCareerBtn" class="ghost" type="button">Career</button>
   </div>
-  <p class="keys" id="resultHint">Tap Retry to race again.</p></div>
+  <p class="keys" id="resultHint">Tap Retry to race again.</p>
+  <p class="promo-line" id="resultPromo">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p></div>
 
 <div id="screen-help" class="screen help hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
   <div class="help-head flow-head">
@@ -709,7 +725,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v90.js"></script>
+<script type="module" src="game-v91.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {

@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 66cd50e7e382f200d0933f15c93b23bc2a7f1330
-     (game v90), build v90, written 2026-12-21. -->
+     Numbers match game code at commit 666c5126b0fa9c3f60c7602ba65631893b8e4f58
+     (game v91), build v91, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="66cd50e7e382f200d0933f15c93b23bc2a7f1330">
+<meta name="commit" content="666c5126b0fa9c3f60c7602ba65631893b8e4f58">
 <style>
   :root {
     --ink: #060911;
@@ -166,6 +166,25 @@
     flex-wrap: wrap;
     gap: 8px;
     margin: 18px 0 0;
+  }
+
+  .guide-foot .promo-line {
+    flex-basis: 100%;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--dim);
+  }
+
+  .guide-foot .promo-line a {
+    color: var(--accent-hot);
+    text-underline-offset: 2px;
+  }
+
+  .guide-foot .promo-line a:hover,
+  .guide-foot .promo-line a:focus-visible {
+    color: var(--paper);
   }
 
   nav.toc a {
@@ -441,13 +460,13 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>66cd50e</code>, build <code>v90</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>666c512</code>, build <code>v91</code>, written 21 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
-        <li>A car that hits a wall head-on now gets free. Hold throttle and the car pulls away.</li>
-        <li>The daily result card shows your daily streak. The streak is saved on this device.</li>
-        <li>A new Copy score line button copies a short line with your score.</li>
+        <li>A shared link to the game now shows a title, a short description and a racing preview image.</li>
+        <li>Add DRIFT LOT to your home screen on a phone. It opens full screen and plays offline.</li>
+        <li>The title screen, result card and this guide carry a small line for game shops that want to stock Resonance, our co-op sci-fi card game.</li>
         <li>Targets are unchanged. A steady run clears the daily and the career targets.</li>
       </ul>
     </aside>
@@ -1148,6 +1167,7 @@
   <footer class="guide-foot">
     <a class="play-link" href="../index.html">Back to game</a>
     <p>DRIFT LOT · Play free in your browser</p>
+    <p class="promo-line">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p>
   </footer>
 
 </div>

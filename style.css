@@ -9194,3 +9194,26 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     font-size: 16px;
   }
 }
+
+/* v91: small cross-link to Resonance. Shown on the title and result screens only. */
+.promo-line {
+  margin: 10px auto 0;
+  max-width: 420px;
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--u-dim);
+}
+.promo-line a { color: var(--u-yellow); text-decoration: underline; text-underline-offset: 2px; }
+.promo-line a:hover, .promo-line a:focus-visible { color: var(--u-cream); }
+#screen-start > .promo-line { position: relative; z-index: 3; margin-bottom: 14px; }
+#screen-result .promo-line { padding-bottom: 6px; }
+@media (min-width: 820px) {
+  #screen-start > .keys { padding: 5px 12px; margin-bottom: 4px; }
+  #screen-start .title-actions { margin-bottom: 6px; }
+  #screen-start > #settingsBtn { margin-bottom: 6px; }
+  #screen-start > .promo-line { margin: 6px 0 0; }
+}
