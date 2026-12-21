@@ -9217,3 +9217,39 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start > #settingsBtn { margin-bottom: 6px; }
   #screen-start > .promo-line { margin: 6px 0 0; }
 }
+
+/* v92: rival ladder line on the title daily card and on the daily result card. */
+.title-daily-ladder {
+  display: block;
+  overflow: hidden;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--u-ink-deep);
+  opacity: 0.9;
+}
+.title-daily-ladder:empty { display: none; }
+.ladder-line {
+  width: 100%;
+  max-width: 420px;
+  margin: 10px auto 0;
+  padding: 8px 14px;
+  border: 2px solid rgba(255, 212, 0, 0.6);
+  border-radius: 8px;
+  background: rgba(255, 212, 0, 0.1);
+  font-family: var(--font);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--u-yellow);
+}
+.ladder-line:empty { display: none; }
+@media (max-width: 480px) {
+  #screen-start > .promo-line { margin-top: 2px; margin-bottom: 2px; }
+}
