@@ -9283,3 +9283,58 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start .title-actions { margin-bottom: 6px; }
   #screen-start > #settingsBtn { margin-bottom: 6px; }
 }
+
+/* v94: one-line first move under Play for a new player, only when the device
+   has no save yet. Plus the one-line lesson after the first crash ever. */
+.title-first-hint {
+  grid-column: 1 / -1;
+  margin: -2px 0 0;
+  padding: 0 4px;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: center;
+  color: var(--u-cream);
+  overflow-wrap: anywhere;
+}
+.title-first-hint.hidden { display: none; }
+.result-tip {
+  width: 100%;
+  max-width: 448px;
+  margin: 4px auto 0;
+  padding: 7px 12px;
+  background: rgba(7, 4, 26, 0.62);
+  border: 2px solid rgba(255, 247, 230, 0.18);
+  border-left: 5px solid var(--u-yellow);
+  border-radius: 8px;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: left;
+  color: var(--u-cream);
+  overflow-wrap: anywhere;
+}
+.result-tip.hidden { display: none; }
+
+@media (max-width: 480px) and (orientation: portrait) {
+  #screen-start { padding-top: clamp(104px, 13vh, 144px); }
+  #screen-start .title-actions { row-gap: 5px; }
+  .title-first-hint { font-size: 12.5px; }
+  .title-daily-state,
+  .title-daily-streak,
+  .title-daily-ladder,
+  .title-daily-meta { font-size: 10px; }
+  #screen-over .result-tip,
+  #screen-result .result-tip { margin: 0; padding: 5px 9px; font-size: 13px; }
+  #screen-over > #finalCrashTip { order: 5; }
+}
+@media (max-width: 960px) and (max-height: 480px) and (orientation: landscape) {
+  #screen-over > #finalCrashTip { order: 5; }
+  .title-first-hint { margin: 0; padding: 0; font-size: 11px; line-height: 1.1; }
+}
+@media (min-width: 1024px) and (max-height: 780px) {
+  #screen-over > #finalCrashTip { order: 5; }
+}

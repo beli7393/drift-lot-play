@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 31a571bb01f58eda7fc1d939e3a88263a743d232
-     (game v93), build v93, written 2026-12-21. -->
+     Numbers match game code at commit 6b681e607fbeb39acc33fd6d078771d8c2d26ed9
+     (game v94), build v94, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="31a571bb01f58eda7fc1d939e3a88263a743d232">
+<meta name="commit" content="6b681e607fbeb39acc33fd6d078771d8c2d26ed9">
 <style>
   :root {
     --ink: #060911;
@@ -460,14 +460,13 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>31a571b</code>, build <code>v93</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>6b681e6</code>, build <code>v94</code>, written 21 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
-        <li>One small daily goal now sits on the title daily card as one line, such as "Today: score 250 in Free run" or "Today: pass 5 gates". The game picks it each UTC day from your last score and your ladder level.</li>
-        <li>Reach the goal in a quick run of that mode. The title card marks it with a tick, for example "Today: score 250 in Free run ✓", and keeps the streak of days done.</li>
-        <li>The daily result card now shows one line for tomorrow: "Next: 250 to SABLE" when a rival gap is left, or "Come back tomorrow for a new goal" after all three rivals are beaten.</li>
-        <li>The title daily card stays above the Play button on a 390x844 phone, and the goal line wraps in full. The rival ladder, targets and payouts are unchanged.</li>
+        <li>A new player with no save yet sees one short line under the Play button: "Hold GAS. Steer with ◀ ▶. Don't hit the walls." It hides once the player has a save or starts a race.</li>
+        <li>After the first crash ever, the result card shows one short lesson line that names the cause: wall, rival or track edge, such as "You hit the track edge. Stay on the road."</li>
+        <li>Both lines stay under 60 characters and fit a 390 px phone. The title screen still has no sideways scroll, and small title text is at least 10 px.</li>
       </ul>
     </aside>
     <nav class="toc" aria-label="Guide sections">
