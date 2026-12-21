@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v87.js">
+<link rel="modulepreload" href="game-v88.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -384,6 +384,7 @@
     <button id="resultNextBtn" class="big solid" type="button">Next race</button>
     <button id="resultShareBtn" class="ghost" type="button">Share</button>
     <button id="resultCopyBtn" class="ghost" type="button">Copy score line</button>
+    <button id="resultReminderBtn" class="ghost hidden" type="button">Remind me tomorrow</button>
     <button id="resultPhotoBtn" class="ghost" type="button">Photo mode</button>
     <button id="raceReplayResultBtn" class="ghost" type="button">Race replay</button>
     <button id="resultCareerBtn" class="ghost" type="button">Career</button>
@@ -612,6 +613,11 @@
         <button id="dailyGhostToggle" class="toggle on" type="button" aria-pressed="true">On</button>
       </div>
       <p class="set-note">Your best lap from today's daily run plays as a see-through car on your next daily run.</p>
+      <div class="set-row hidden" id="reminderRow">
+        <span>Daily reminder</span>
+        <button id="reminderToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+      </div>
+      <p class="set-note hidden" id="reminderNote">A notification at about 6 pm on the next day, to race the new daily. It shows the next time you open the game after 6 pm.</p>
       <div class="ghost-share">
         <p class="set-note" id="ghostShareInfo">Share a best lap as a short code. Paste a friend's code to race their line.</p>
         <button id="ghostExportBtn" class="ghost" type="button">Get ghost code</button>
@@ -702,7 +708,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v87.js"></script>
+<script type="module" src="game-v88.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
