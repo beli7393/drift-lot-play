@@ -2671,6 +2671,17 @@ body.photo-mode #photoPause { display: none !important; }
 #modeValue { color: var(--paper); }
 #modeValue.good { color: var(--secondary); }
 #modeValue.bad { color: var(--danger); }
+.ghost-line {
+  margin-top: 3px;
+  padding: 1px 6px;
+  border-left: 2px solid var(--secondary);
+  background: rgba(5, 7, 13, 0.55);
+  white-space: nowrap;
+}
+.ghost-line .label { color: var(--secondary); }
+#ghostGap { color: var(--paper); font-size: clamp(12px, 3.2vw, 16px); line-height: 1; }
+#ghostGap.good { color: var(--secondary); }
+#ghostGap.bad { color: var(--danger); }
 .line { display: flex; align-items: baseline; gap: 6px; }
 #rivalName, #rivalScore { color: var(--secondary); }
 #targetScore { color: var(--accent); }
