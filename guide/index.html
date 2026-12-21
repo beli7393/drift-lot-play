@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 7dd143b4b93f623873181e1c7cf14a0e3a36bdd4
-     (game v86), build v86, written 2026-12-21. -->
+     Numbers match game code at commit 862b3d4b86c81f6b5d549da44a77ac707ec98cdb
+     (game v87), build v87, written 2026-12-21. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="7dd143b4b93f623873181e1c7cf14a0e3a36bdd4">
+<meta name="commit" content="862b3d4b86c81f6b5d549da44a77ac707ec98cdb">
 <style>
   :root {
     --ink: #060911;
@@ -441,12 +441,13 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>7dd143b</code>, build <code>v86</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>862b3d4</code>, build <code>v87</code>, written 21 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
         <li>A car that hits a wall head-on now gets free. Hold throttle and the car pulls away.</li>
-        <li>The daily race shows a live ghost gap from start to finish.</li>
+        <li>The daily result card shows your daily streak. The streak is saved on this device.</li>
+        <li>A new Copy score line button copies a short line with your score.</li>
         <li>Targets are unchanged. A steady run clears the daily and the career targets.</li>
       </ul>
     </aside>
@@ -1066,7 +1067,7 @@
       <li>The track, car, target, rival and reward are fixed by the UTC date. The target is <strong>65%</strong> of a measured stock-car careful 60-second run on that track and car, rounded to the nearest 10 (minimum 10). The rival is one of ROOK, NOVA, VEX, JUNO, KADE or SABLE. The reward is <strong>800, 900, 1,000, 1,100 or 1,200 credits</strong>.</li>
       <li>A win needs the target and at least the rival's score. It pays the reward <strong>once per UTC date</strong>. A second win on the same date pays only the run credits (no daily reward) and shows "Already paid today"; the card shows "Done today".</li>
       <li>The daily run goal uses the UTC date to pick one track and one car, so every player gets the same pick that day with no server and while offline. Your best lap on that daily is saved in local storage, shown on the title daily card and on today's track card as <strong>Daily goal · Best lap</strong> (open or locked), and resets when the UTC date changes.</li>
-      <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the share card shows <strong>DAILY STREAK</strong> with <strong>N DAYS</strong> in place of the stars row and the caption adds <strong>Streak N days</strong>.</li>
+      <li><strong>Daily streak:</strong> finishing a daily run builds a local streak. The first finished daily shows <strong>Streak 1 day</strong> on the title daily card. Each new UTC day you finish the daily adds one day; finishing twice on the same day does not add a day, and missing a UTC day resets the streak to 1 on your next finished daily. The streak is stored offline in local storage. When a run is the daily, the share card shows <strong>DAILY STREAK</strong> with <strong>N DAYS</strong> in place of the stars row and the caption adds <strong>Streak N days</strong>. The daily result card also shows <strong>Daily streak N</strong>. The <strong>Copy score line</strong> button copies a short line with your score, the track, the mode and the play link.</li>
       <li><strong>Three daily goals:</strong> Finish (complete a lap in the 60-second run), Under the set time (a lap at or under the track's time attack target) and Beat ghost (a lap faster than today's saved daily ghost; on the first run of a new UTC day, a steady pace ghost set at 8% over the track's time attack target runs instead, so every player has a ghost to beat in one run). Goals save locally for the UTC date, stay met for that day and reset on the next UTC date. After a daily run the results screen lists the three goals and marks the ones you met.</li>
     </ul>
     <p class="note">The title screen also has a Daily challenge card with today's track, target, 60-second run and reward. Tap it to start the same 60-second run; after the win it shows Done today and New challenge tomorrow, and it stays available for a replay with no second daily reward. A small line on the card shows each daily goal and a countdown to the next UTC day in HH:MM:SS. When storage is blocked the game saves nothing, and the card, countdown and daily run still work.</p>
