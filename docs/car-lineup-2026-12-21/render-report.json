@@ -1,128 +1,128 @@
 {
-  "startedAt": "2026-12-22T05:43:54.518Z",
+  "startedAt": "2026-12-22T06:14:40.399Z",
   "gpu": true,
   "chrome": "/usr/bin/google-chrome",
   "cars": [
     {
       "id": "kei_flatbed",
       "name": "KEI FLATBED",
-      "ms": 1730
+      "ms": 1813
     },
     {
       "id": "wedge_86",
       "name": "WEDGE 86",
-      "ms": 256
+      "ms": 278
     },
     {
       "id": "tire_wagon",
       "name": "TIRE WAGON",
-      "ms": 290
+      "ms": 285
     },
     {
       "id": "tube_kart",
       "name": "TUBE KART",
-      "ms": 219
+      "ms": 210
     },
     {
       "id": "boso_sedan",
       "name": "BOSO SEDAN",
-      "ms": 231
+      "ms": 251
     },
     {
       "id": "whale_tail",
       "name": "WHALE TAIL",
-      "ms": 218
+      "ms": 260
     },
     {
       "id": "blower_rod",
       "name": "BLOWER ROD",
-      "ms": 199
+      "ms": 217
     },
     {
       "id": "group_b",
       "name": "GROUP B",
-      "ms": 253
+      "ms": 269
     },
     {
       "id": "rig_18",
-      "name": "RIG 18",
-      "ms": 245
+      "name": "GT3 APEX",
+      "ms": 257
     },
     {
       "id": "prism_zero",
       "name": "PRISM ZERO",
-      "ms": 197
+      "ms": 216
     }
   ],
   "errors": [],
   "webgl": "ANGLE (Intel, Mesa Intel(R) HD Graphics 630 (KBL GT2), OpenGL 4.6)",
   "modelStats": {
     "kei_flatbed": {
-      "meshes": 37,
-      "triangles": 11562,
+      "meshes": 39,
+      "triangles": 5240,
       "wheels": [
         "Steel 8-slot"
       ]
     },
     "wedge_86": {
-      "meshes": 34,
-      "triangles": 9836,
+      "meshes": 38,
+      "triangles": 5358,
       "wheels": [
         "Twin 7-spoke"
       ]
     },
     "tire_wagon": {
-      "meshes": 38,
-      "triangles": 11274,
+      "meshes": 39,
+      "triangles": 5420,
       "wheels": [
         "Five-spoke tourer"
       ]
     },
     "tube_kart": {
       "meshes": 32,
-      "triangles": 8994,
+      "triangles": 4588,
       "wheels": [
         "Center-lock 3-spoke"
       ]
     },
     "boso_sedan": {
-      "meshes": 40,
-      "triangles": 11172,
+      "meshes": 42,
+      "triangles": 5562,
       "wheels": [
         "Deep-dish 5-spoke"
       ]
     },
     "whale_tail": {
-      "meshes": 39,
-      "triangles": 10876,
+      "meshes": 40,
+      "triangles": 5666,
       "wheels": [
         "Five-petal forged"
       ]
     },
     "blower_rod": {
-      "meshes": 34,
-      "triangles": 10810,
+      "meshes": 37,
+      "triangles": 5494,
       "wheels": [
         "Steelie chrome cap"
       ]
     },
     "group_b": {
-      "meshes": 37,
-      "triangles": 9972,
+      "meshes": 39,
+      "triangles": 5278,
       "wheels": [
         "Rally 10-spoke"
       ]
     },
     "rig_18": {
-      "meshes": 50,
-      "triangles": 16504,
+      "meshes": 38,
+      "triangles": 5702,
       "wheels": [
-        "Truck 10-lug steel"
+        "GT3 centre-lock 5-spoke"
       ]
     },
     "prism_zero": {
-      "meshes": 32,
-      "triangles": 10134,
+      "meshes": 34,
+      "triangles": 5148,
       "wheels": [
         "Turbine 9-blade"
       ]
@@ -132,17 +132,17 @@
     "photos": 10,
     "distinctPhotos": 10,
     "hashes": [
-      "ba8c55d24325",
-      "98ff28e4aeb2",
-      "52c2868b7c08",
-      "c9cb41405b0d",
-      "a2e9c569cab5",
-      "44ab60242cbc",
-      "32972a204865",
-      "fcde7e3292c4",
-      "d7a963f10aeb",
-      "d5d930ae4d04"
+      "14885d372192",
+      "02b20b05c1ce",
+      "2311f7704487",
+      "a74282d5cf2c",
+      "02d4548a7c54",
+      "cd34d1b79efc",
+      "50cd98f05fd3",
+      "0f2a480b091e",
+      "41e9ab103a83",
+      "3e5e74b117fa"
     ]
   },
-  "finishedAt": "2026-12-22T05:44:05.365Z"
+  "finishedAt": "2026-12-22T06:14:53.839Z"
 }
