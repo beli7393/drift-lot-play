@@ -4244,11 +4244,8 @@ body.photo-mode #raceBanner,
 body.photo-mode .ach-toast { display: none !important; }
 
 /* ---------- v48: clear phone HUD and overlay slots ----------
-   One slot layout keeps overlays from stacking on each other on a phone.
-   The minimap and tutorial card share the row under the HUD. The pause button
-   and the default toast sit in the belt under the minimap. When the coach or
-   tutorial card shows, the toast drops below it. The first-run tutorial waits
-   until the gantry is behind the camera. */
+   One slot layout keeps the minimap, tutorial, pause, coach and toast from
+   stacking on a phone. */
 :root {
   --hud-safe-top: max(10px, env(safe-area-inset-top));
   --hud-row-top: calc(var(--hud-safe-top) + 128px);
@@ -4298,9 +4295,7 @@ body:not(.gatezone):has(#tutorialCard:not(.hidden)) .brake-hint { display: none 
 body:has(.screen:not(.hidden)) #hud { display: none !important; }
 
 /* ---------- v49: speed readability and clean HUD slots ----------
-   Speed lines and the edge vignette stay visible when the frame guard lowers
-   effects. The mode line stays on one line and long labels are short.
-   A win banner stays over the result screen only; other screens are clean. */
+   Speed lines stay on at low effects; the mode line stays on one line. */
 body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !important; }
 .mode-line { white-space: nowrap; }
 .mode-line .label { flex: 0 0 auto; }
@@ -4316,9 +4311,7 @@ body:has(.screen:not(.hidden):not(#screen-start)) .ach-toast { display: none !im
 body:has(#screen-start:not(.hidden)) .ach-toast { display: none !important; }
 
 /* ---------- v51: sound mute toggle in the race HUD belt ----------
-   The mute button shares the pause button style and sits one 48 px row below
-   it (8 px gap). It hides with pause during sweep and photo mode, and clears
-   the coach, tutorial and toast slots by staying in the right-hand column. */
+   Sits one 48 px row under pause and hides with pause in sweep and photo. */
 .mute-open { top: calc(var(--pause-top) + 56px); }
 .mute-open svg { display: block; margin: 0 auto; pointer-events: none; }
 .mute-open .mute-slash { display: none; }
@@ -4329,11 +4322,9 @@ body.sweeping #muteBtn, body.photo-mode #muteBtn { display: none !important; }
 body.sweeping #pauseBtn, body.photo-mode #pauseBtn { display: none !important; }
 /* =====================================================================
    UI3 — NIGHT LOT ARCADE POSTER
-   The title screen and menus are a race-night poster: midnight indigo
-   with signal yellow, hot pink and electric cyan; Bungee display type
-   over Barlow Condensed UI type; the 4K car shots as hero art; chunky
-   sticker buttons with a hard ink edge; colored mode panels; and motion
-   that answers hover, press and screen entry.
+   Race-night poster: midnight indigo, signal yellow, hot pink, cyan;
+   Bungee over Barlow Condensed; 4K car shots, sticker buttons and mode
+   panels with motion on hover, press and screen entry.
    ===================================================================== */
 
 @font-face {
@@ -12504,3 +12495,6 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 /* v104 */
 #screen-garage .car-chip{grid-template-areas:"art art" "name class" "nums nums" "perk perk";row-gap:3px;padding:6px 6px 7px;background:#131a23;border-color:#27323f;border-top:4px solid #93a3b5;border-radius:0}#screen-garage .car-chip .car-photo{height:84px;border-radius:0}#screen-garage .car-chip .chip-status{position:absolute;top:13px;right:11px;max-width:calc(100% - 22px);padding:1px 4px;white-space:nowrap;font:800 10px/1.3 var(--font);color:#f3f5f7;background:#10141adb;border:1px solid #27323f}#screen-garage .car-chip.selected .chip-status{color:#f2b705;background:#10141a;border-color:#000}#screen-garage .car-chip .chip-name{font-size:15px}#screen-garage .car-chip .chip-class{font-size:10px;color:#f2b705;background:#10141a;border:1px solid #f2b705;border-radius:0}#screen-garage .car-chip .chip-numbers{grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;padding:3px 1px 2px;background:#10141a;border:1px solid #27323f;border-radius:0}#screen-garage .car-chip .chip-numbers i{font-size:10px;letter-spacing:0}#screen-garage .car-chip .chip-numbers b{font-size:11.5px}#screen-garage .car-chip .chip-perk{grid-area:perk;padding-left:5px;border-left:2px solid #f2b705;font:italic 800 10px/1.15 var(--font);color:#f2b705}#screen-garage .car-chip.locked .chip-perk{color:#93a3b5;border-left-color:#5a2118}#screen-garage .car-chip.selected .chip-perk{color:#10141a;border-left-color:#10141a}@media (max-width:420px){#screen-garage .car-chip .car-photo{height:76px}}#hud .hud-plate{display:flex;flex-direction:column;align-items:center;max-width:100%;margin:0 0 1px;padding:2px 8px;line-height:1.05;background:#0d1118c7;border:1px solid #f2b70580;border-top:2px solid #f2b705}#hud .hud-plate b{font:italic 800 12px var(--font);color:#f3f5f7;white-space:nowrap}#hud .hud-plate span{font:800 10px var(--font);color:#93a3b5;white-space:nowrap}#hud #hudLap{font-family:var(--mono);font-size:12px;font-weight:700;line-height:1;color:#f3f5f7;font-variant-numeric:tabular-nums}.time-row{flex-wrap:wrap;row-gap:1px}.lp{display:inline-flex;align-items:baseline;gap:6px}#hud #hudFirstHint{display:none;position:fixed;top:var(--hud-row-top);left:14px;z-index:6;width:calc(100vw - 124px);max-width:420px;margin:0;padding:4px 8px 4px 7px;font:700 11px/1.25 var(--font);color:#f3f5f7;background:#10141adb;border:1px solid #27323f;border-left:3px solid #f2b705}#hud #hudFirstHint.show{display:block}.title-records-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 0 4px}.whats-new-btn{min-height:44px;padding:0 6px;font:800 10px/1.1 var(--font);text-transform:uppercase;color:#f2b705;background:#131a23;border:1px solid #27323f;border-left:3px solid #f2b705;border-radius:0}.whats-new-btn:focus-visible{outline:2px solid #f3f5f7;outline-offset:2px}#screen-whatsnew{z-index:26;align-items:stretch;justify-content:flex-start;gap:8px;padding:max(12px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom));overflow-y:auto;text-align:left;font-family:var(--font);background:linear-gradient(170deg,#17202b,#0b0e13)}#screen-whatsnew.hidden{display:none}.wn-lede,.wn-list{width:100%;max-width:560px;margin:0 auto}.wn-lede{font:600 12px/1.35 var(--font);color:#93a3b5}.wn-list{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px}.wn-row{display:flex;flex-direction:column;padding:5px 7px 5px 9px;background:#131a23;border:1px solid #27323f;border-left:3px solid #f2b705}.wn-row b{font:italic 800 13px/1.15 var(--font);color:#f3f5f7}.wn-row span{font:700 10px/1.25 var(--font);color:#93a3b5}.wn-row i{font:italic 800 10px/1.2 var(--font);color:#f2b705}
 @media (min-width:820px) and (min-height:481px){#screen-start{padding-top:42px}#screen-start>.kicker{display:none}#screen-start h1{font-size:clamp(54px,5vw,80px);margin-bottom:4px}#screen-start .title-start-strip{margin:4px 0}#screen-start .lede{max-width:60ch;margin-bottom:6px}#screen-start .title-modes-wrap{margin-bottom:4px}#screen-start .title-mode-card{min-height:50px;padding:4px 10px}#screen-start>.title-daily{right:auto;bottom:auto;width:min(100%,448px);min-height:0;margin:0 0 6px;padding:4px 10px 4px 13px}#titleDailySub,#titleGoal{display:none}#screen-start .title-actions{margin-bottom:6px}#screen-start .title-actions #startBtn{min-height:60px}#screen-start .title-actions .big{min-height:48px}#screen-start #titleRecords{margin-bottom:2px}#screen-start>#settingsBtn{margin-bottom:0}}
+
+/* v106: small offline badge shown when the cached game runs with no network. */
+#offlineBadge{position:fixed;top:calc(8px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));z-index:60;padding:3px 7px;border:1px solid rgba(244,247,251,.35);border-radius:4px;background:rgba(6,9,17,.86);color:#f4f7fb;font:700 10px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.12em;pointer-events:none}
