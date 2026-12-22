@@ -1,5 +1,4 @@
-/* DRIFT LOT — midnight ink, one amber neon accent, bright paper type.
-   The start screen, the HUD, the pause cover and the run-over screen share one look. */
+
 :root {
   --ink: #060911;
   --ink-2: #0c1322;
@@ -172,7 +171,7 @@ html, body {
 }
 #mult.bump { transform: scale(1.28); }
 
-/* Nitro gauge: fills with the drift boost */
+
 .nitro {
   display: flex;
   align-items: center;
@@ -207,7 +206,7 @@ html, body {
 
 #time.hot { color: var(--danger); }
 
-/* Minimap: track shape and the car in the HUD. */
+
 #minimap {
   position: fixed;
   top: calc(max(10px, env(safe-area-inset-top)) + 78px);
@@ -223,7 +222,7 @@ html, body {
 }
 #minimap.hidden { display: none; }
 
-/* Chain bar: the drift multiplier progress along the top edge */
+
 #chainBar {
   position: fixed;
   left: 0;
@@ -243,8 +242,7 @@ html, body {
   transition: width 100ms linear;
 }
 
-/* First-run coach. One line, under the HUD, that names the only action that scores.
-   It hides itself on the first real slide and never comes back. */
+
 #coach {
   position: fixed;
   left: 50%;
@@ -269,7 +267,7 @@ html, body {
 #coach.show { display: flex; }
 
 @media (max-width: 700px) {
-  /* Sits just below the start-gantry light pod, and tracks screen height. */
+  
   #coach { top: max(clamp(184px, 31vh, 262px), calc(env(safe-area-inset-top) + 174px)); }
 }
 #coach b {
@@ -293,7 +291,7 @@ html, body {
   white-space: nowrap;
 }
 
-/* Small HUD note for the frame budget guard. One line, no repeat spam. */
+
 #fxNote {
   position: fixed;
   right: 16px;
@@ -346,7 +344,7 @@ html, body {
 }
 #toast span:empty { display: none; }
 
-/* The intro sweep hides the race HUD so the track is clear. */
+
 body.sweeping #hud,
 body.sweeping #touch,
 body.sweeping #minimap,
@@ -354,13 +352,12 @@ body.sweeping #chainBar,
 body.sweeping #coach,
 body.sweeping #nitroGlow { display: none !important; }
 
-/* The countdown is a clean start-line view: the gantry lights and the road
-   stay in sight. Minimap, coach and the tutorial card return when GO clears. */
+
 body:has(.countdown:not(.hidden)) #minimap,
 body:has(.countdown:not(.hidden)) #coach,
 body:has(.countdown:not(.hidden)) #tutorialCard { display: none !important; }
 
-/* Keep the minimap off the fifth green light until the car leaves the gate. */
+
 body.startline #minimap { display: none !important; }
 
 /* ---------- Career win / loss banner ---------- */
@@ -387,7 +384,7 @@ body.startline #minimap { display: none !important; }
   transition: opacity 180ms ease-out, transform 180ms ease-out;
 }
 .race-banner.show { opacity: 1; transform: translate(-50%, 0) scale(1); }
-/* A short win banner stays above the result screen and clear of its content. */
+
 body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset-top)); }
 .race-banner.win {
   color: var(--amber);
@@ -464,8 +461,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
 }
 .tbtn.pressed { transform: scale(0.94); filter: brightness(1.25); }
 
-/* A thumb can land just outside the circle. The extra 4px belongs to the button,
-   so the hit area grows and the visible size stays the same. */
+
 .tbtn::before {
   content: "";
   position: absolute;
@@ -496,7 +492,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
 }
 .screen.hidden { display: none; }
 
-/* Start screen: the animated canvas backdrop sits under the words. */
+
 #screen-start {
   background:
     linear-gradient(180deg, rgba(6, 9, 17, 0.22) 0%, rgba(6, 9, 17, 0.42) 45%, rgba(6, 9, 17, 0.92) 100%),
@@ -516,7 +512,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
   z-index: 1;
 }
 
-/* Run-over screen: same ink, same amber, a thin scanline texture for a race-board feel. */
+
 #screen-over {
   background:
     radial-gradient(ellipse at 50% 28%, rgba(255, 183, 3, 0.16), transparent 60%),
@@ -524,7 +520,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
     rgba(6, 9, 17, 0.92);
 }
 
-/* Pause cover. The run is frozen behind it. */
+
 #pause {
   position: fixed;
   inset: 0;
@@ -572,7 +568,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
 }
 #pause:focus { outline: none; }
 #pause:focus-visible { outline: 3px solid var(--accent); outline-offset: -8px; }
-/* Crash cover. The page stays alive and one button restarts the run. */
+
 #crash {
   position: fixed;
   inset: 0;
@@ -723,7 +719,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
   text-transform: uppercase;
 }
 
-/* One bright badge, only when this run beat the saved best. */
+
 #newBest {
   margin: 0;
   padding: 4px 10px;
@@ -1759,7 +1755,7 @@ body:has(.screen:not(.hidden)) .race-banner { top: max(10px, env(safe-area-inset
 
 [hidden] { display: none !important; }
 
-/* Chosen control scheme: hide the buttons the scheme does not use. */
+
 body.controls-keyboard #touch { display: none; }
 body:not(.racing) #touch, body.paused #touch { display: none !important; }
 body.controls-tilt #touch .tbtn[data-input="left"],
@@ -2323,7 +2319,7 @@ body.photo-mode #photoPause { display: none !important; }
 
 /* ---------- Achievements and stats ---------- */
 
-/* Unlock toast: small, under the HUD, never catches taps and stays off the road centre. */
+
 .ach-toast {
   position: fixed;
   z-index: 26;
@@ -2526,11 +2522,7 @@ body.photo-mode #photoPause { display: none !important; }
   .ach-toast { transition: none; }
 }
 
-/* =====================================================================
-   LOOK PASS — modern racing HUD and menus.
-   Dark base, one strong accent (amber) plus one secondary (cyan).
-   Sentence case, sharp buttons, bold condensed speed readout.
-   ===================================================================== */
+
 
 /* ---------- HUD ---------- */
 
@@ -2631,7 +2623,7 @@ body.photo-mode #photoPause { display: none !important; }
 .combo-tag.show { opacity: 1; transform: translateY(0); text-shadow: 0 0 12px rgba(56, 214, 255, 0.7); }
 .combo-tag.clean { color: var(--accent); text-shadow: 0 0 14px rgba(255, 209, 102, 0.85); }
 
-/* Nitro gauge: clear, sharp and cyan so it reads apart from the amber score. */
+
 .nitro { gap: 6px; margin-top: 4px; }
 .nitro-label {
   color: var(--secondary);
@@ -2660,7 +2652,7 @@ body.photo-mode #photoPause { display: none !important; }
   box-shadow: none;
 }
 
-/* Position or gap line for modes that have one. */
+
 .mode-line {
   margin-top: 3px;
   padding: 2px 7px;
@@ -2879,7 +2871,7 @@ body.photo-mode #photoPause { display: none !important; }
   color: var(--secondary);
 }
 
-/* Pause cover. */
+
 #pause {
   gap: 10px;
   background:
@@ -2913,7 +2905,7 @@ body.photo-mode #photoPause { display: none !important; }
 }
 #pauseSettings.pause-settings { padding: 12px 24px; }
 
-/* Results screen. */
+
 #finalScore {
   font-family: var(--display);
   font-weight: 400;
@@ -2969,7 +2961,7 @@ body.photo-mode #photoPause { display: none !important; }
 .stars span { color: rgba(245, 248, 252, 0.16); }
 .stars span.on { color: var(--accent); text-shadow: 0 0 12px rgba(255, 183, 3, 0.5); }
 
-/* Course select. */
+
 #screen-tracks {
   gap: 10px;
   background:
@@ -3040,7 +3032,7 @@ body.photo-mode #photoPause { display: none !important; }
 .track-stats { font-family: var(--mono); font-size: 10px; color: var(--secondary); }
 .track-lock { color: var(--accent); letter-spacing: 0.02em; }
 
-/* Garage. */
+
 #screen-garage {
   gap: 10px;
   background:
@@ -3097,7 +3089,7 @@ body.photo-mode #photoPause { display: none !important; }
 .paint-name { text-transform: none; letter-spacing: 0.01em; }
 .big#garageAction { min-height: 50px; width: 100%; }
 
-/* Career, settings, help, stats, tutorial: same base and accents. */
+
 #screen-career, .screen.stats, #screen-help, #screen-settings, #screen-keymap {
   background:
     radial-gradient(circle at 78% 0%, rgba(56, 214, 255, 0.09), transparent 42%),
@@ -3144,7 +3136,7 @@ body.photo-mode #photoPause { display: none !important; }
 .danger { border-radius: 0; text-transform: none; letter-spacing: 0.01em; }
 .confirm .ghost, .key-btn, .up-buy, .ghost { text-transform: none; }
 
-/* Banners, countdown, coach, tutorial. */
+
 .countdown {
   color: var(--paper);
   text-shadow: 4px 4px 0 var(--accent), 0 0 40px rgba(56, 214, 255, 0.25);
@@ -3181,7 +3173,7 @@ body.photo-mode #photoPause { display: none !important; }
 #tutorialTitle { color: var(--accent); text-transform: none; letter-spacing: 0.01em; }
 #tutorialSkip { text-transform: none; letter-spacing: 0.01em; }
 
-/* Touch controls: sharp, high contrast. */
+
 .tbtn {
   border-radius: 50%;
   border: 1px solid rgba(245, 248, 252, 0.32);
@@ -3220,7 +3212,7 @@ body.photo-mode #photoPause { display: none !important; }
 .track-row { text-transform: none; letter-spacing: 0.02em; }
 .track-row b { color: var(--secondary); }
 
-/* Career result screen. */
+
 .result-line { text-transform: none; letter-spacing: 0.02em; }
 #resultScore { color: var(--accent) !important; }
 #resultCredits.good { color: var(--secondary); }
@@ -3401,10 +3393,10 @@ body.photo-mode #photoPause { display: none !important; }
 
 #screen-over, #screen-result { overflow-y: auto; }
 
-/* The touch pad is for driving only. Hide it while any menu or result screen is open. */
+
 body:has(.screen:not(.hidden)) #touch { display: none; }
 
-/* Desktop sizing. */
+
 @media (min-width: 900px) {
   #hud { padding: 18px 26px 0; }
   #speed { font-size: 84px; }
@@ -3415,7 +3407,7 @@ body:has(.screen:not(.hidden)) #touch { display: none; }
 
 /* ---------- Day 5 menu polish ---------- */
 
-/* No text under 12 px in menus or the HUD. */
+
 .label, .hud-block i, .sub, .nitro-label, #coach .sub, #fxNote, #toast span,
 .banner-name, .tbtn.small, #pause span, #pause .pause-hint, .kicker, .keys, .best,
 #finalBest, #finalBanks, .garage-head .kicker, .garage-wallet span, .chip-name,
@@ -3430,11 +3422,11 @@ body:has(.screen:not(.hidden)) #touch { display: none; }
 .track-row, .ach-mark, .ach-text b, .ach-desc, .ach-reward, .ach-state,
 .speed-block .number-row i { font-size: 12px; }
 
-/* Every button is a touch target of at least 44 px. */
+
 button { min-height: 44px; touch-action: manipulation; }
 .ach-row { min-height: 56px; }
 
-/* One header, one back button on every screen. */
+
 .flow-head {
   display: flex;
   align-items: center;
@@ -3475,7 +3467,7 @@ button { min-height: 44px; touch-action: manipulation; }
 .settings-head.flow-head { max-width: 440px; }
 .flow-title h2 { font-size: clamp(24px, 7vw, 34px); }
 
-/* Title: clear hierarchy and a compact two-column button grid. */
+
 #screen-start {
   justify-content: center;
   gap: 8px;
@@ -3506,7 +3498,7 @@ button { min-height: 44px; touch-action: manipulation; }
   min-height: 48px;
   margin-top: 0;
 }
-/* First-visit Add to home screen hint. Hidden after install or Later. */
+
 .install-hint {
   display: flex;
   align-items: center;
@@ -3568,10 +3560,10 @@ button { min-height: 44px; touch-action: manipulation; }
 }
 .install-btn:focus-visible,
 .install-dismiss:focus-visible { outline: 3px solid var(--paper); outline-offset: 2px; }
-/* The controls hint waits under the install card instead of overlapping it. */
+
 #installHint:not(.hidden) ~ #controlsHint { display: none; }
 
-/* Car pick: quick race and choose track are always one tap away. */
+
 .garage-flow {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -3599,11 +3591,11 @@ button { min-height: 44px; touch-action: manipulation; }
 }
 #screen-garage .flow-title h2 { margin-top: 2px; }
 
-/* Tracks: back button at the top, list scrolls. */
+
 #screen-tracks { padding: max(14px, env(safe-area-inset-top)) 14px max(20px, env(safe-area-inset-bottom)); }
 #screen-tracks .flow-head { max-width: 560px; }
 
-/* Result screens: compact grid of buttons, no overlap. */
+
 #screen-over, #screen-result {
   justify-content: flex-start;
   gap: 8px;
@@ -3656,7 +3648,7 @@ button { min-height: 44px; touch-action: manipulation; }
   font-size: 14px;
 }
 
-/* Pause menu: freezes the race and offers resume, restart, quit, settings and help. */
+
 .pause-open {
   position: fixed;
   z-index: 7;
@@ -3777,7 +3769,7 @@ body.sweeping #pauseBtn, body.photo-mode #pauseBtn { display: none !important; }
   font-size: clamp(14px, 4vw, 17px);
 }
 
-/* Phone touch controls: keep every button separate on a 390 px screen. */
+
 @media (max-width: 430px) {
   #touch { padding-left: 10px; padding-right: 10px; }
   .touch-side { gap: 6px; }
@@ -3786,7 +3778,7 @@ body.sweeping #pauseBtn, body.photo-mode #pauseBtn { display: none !important; }
   .tbtn.gas { width: 76px; height: 76px; font-size: 16px; }
 }
 
-/* Screen fade and first-load screen. */
+
 #screenFade.screen-fade {
   position: fixed;
   inset: 0;
@@ -3947,7 +3939,7 @@ html, body, button, input, select, textarea { font-family: var(--font); }
 .mode-card { border-left-width: 2px; background: rgba(15, 20, 30, 0.9); }
 .mode-card.selected { background: rgba(255, 183, 3, 0.10); box-shadow: none; }
 
-/* Results: place, score, credits and best lead the screen. */
+
 #screen-over {
   justify-content: flex-start;
   gap: 8px;
@@ -4041,7 +4033,7 @@ html, body, button, input, select, textarea { font-family: var(--font); }
 .stars span.on { text-shadow: none; }
 #screen-over .result-actions .big { border-radius: 8px; }
 
-/* Quick crash / wall-hit edge flash. One frame of glow, no layout. */
+
 #hitFlash {
   position: fixed;
   inset: 0;
@@ -4274,19 +4266,16 @@ body.photo-mode .ach-toast { display: none !important; }
   left: 16px;
   width: min(300px, calc(100vw - 128px));
 }
-/* Keep the minimap and first-run card off the gantry lights and the HUD
-   during launch, until the gantry is fully behind the phone camera. */
+
 body.startline #tutorialCard,
 body.gatezone #tutorialCard,
 body.gatezone #minimap { display: none !important; }
-/* Default feedback toast sits in the belt under the minimap. Its right edge
-   stays 12 px clear of the pause button on every phone width. */
+
 #toast {
   top: var(--belt-top);
   max-width: min(420px, calc(100vw - 144px));
 }
-/* While the coach card shows, the toast sits below it. The coach top clears
-   the minimap row and notch safe area, so the pause button never covers it. */
+
 #coach.show ~ #toast { top: 200px; }
 @media (max-width: 700px) {
   #coach { top: var(--coach-mobile-top); }
@@ -4295,12 +4284,11 @@ body.gatezone #minimap { display: none !important; }
 @media (max-width: 340px) {
   .pause-open { right: 4px; }
 }
-/* While the tutorial card shows (after the gate zone), the toast sits below
-   the card and the duplicate braking hint stays off. */
+
 body:not(.gatezone):has(#tutorialCard:not(.hidden)) #toast { top: calc(var(--tutorial-top) + 176px); }
 body:not(.gatezone):has(#tutorialCard:not(.hidden)) .brake-hint { display: none !important; }
-/* Full screens hide the race HUD so it never shows through translucent panels. */
-/* System quality note sits on a thin line under the HUD, not on the speed. */
+
+
 #fxNote {
   top: calc(var(--hud-row-top) - 20px);
   left: 14px;
@@ -4322,10 +4310,9 @@ body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !im
   .mode-line .label { letter-spacing: 0.08em; }
   #modeValue { font-size: 13px; }
 }
-/* Unlock toasts stay off full screens with a top header; the result and
-   garage screens show the same achievement line in their own note line. */
+
 body:has(.screen:not(.hidden):not(#screen-start)) .ach-toast { display: none !important; }
-/* The title kicker stays clear: unlock notes show on the results and garage screens. */
+
 body:has(#screen-start:not(.hidden)) .ach-toast { display: none !important; }
 
 /* ---------- v51: sound mute toggle in the race HUD belt ----------
@@ -4431,8 +4418,7 @@ html, body {
   font-weight: 500;
 }
 
-/* In-race readouts stay condensed instead of Bungee so numbers and
-   controls keep their old width on a phone. */
+
 #hud, .tbtn, #toast, #coach, .race-banner, #tutorialCard, #resultsCountdown, #replayHud, #brakeHint {
   --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
 }
@@ -6572,9 +6558,7 @@ html, body {
 
 /* ---------- v59: pit pass mode cards ---------- */
 
-/* Each mode is a race pass: an ink art plate with the mode pictogram, the
-   same bold colour panel and type, and a diagonal chequered corner behind
-   the text. CSS paint only: no image request, no canvas and no new motion. */
+
 .mode-list .mode-card {
   grid-template-columns: 58px minmax(0, 1fr) auto;
   grid-template-areas: "art label best" "art blurb blurb";
@@ -6668,8 +6652,7 @@ html, body {
 
 /* ---------- v62: garage jump links and readable combo tag ---------- */
 
-/* Keep the Upgrades and Paint shop jump buttons on the first view without
-   pushing the Drive button or the car note off a 390x844 screen. */
+
 #screen-garage { gap: 10px; }
 .car-rail { padding-bottom: 6px; }
 .garage-nav {
@@ -6729,7 +6712,7 @@ html, body {
   border-radius: 4px;
 }
 
-/* The live combo tag must stay readable at a glance while driving. */
+
 .combo-tag {
   font-size: 12px;
   line-height: 1.1;
@@ -6739,7 +6722,7 @@ html, body {
 
 /* ---------- v61: fresh-eyes clarity ---------- */
 
-/* Phone tutorial card sits above the touch controls and left of NOS so the road ahead stays clear. */
+
 @media (hover: none), (pointer: coarse) {
   #tutorialCard {
     top: auto;
@@ -6760,7 +6743,7 @@ html, body {
   body:not(.gatezone):has(#tutorialCard:not(.hidden)) #toast { top: var(--belt-top); }
 }
 
-/* Rating label and next target explain the star medal plate. */
+
 #screen-over .rating-note {
   display: flex;
   flex-wrap: wrap;
@@ -6785,7 +6768,7 @@ html, body {
 
 /* ---------- v60: finish line results ---------- */
 
-/* Purple track night with cyan and pink corner light plus faint podium rays. */
+
 #screen-over, #screen-result {
   justify-content: safe center;
   background:
@@ -6797,7 +6780,7 @@ html, body {
 }
 #screen-over > *, #screen-result > * { flex-shrink: 0; }
 
-/* Track tag and mode line read as a race ticket stub. */
+
 #screen-over #finalTitle {
   margin: 0;
   padding: 4px 15px 3px;
@@ -6825,7 +6808,7 @@ html, body {
   text-align: left;
 }
 
-/* Stars sit in a medal plate instead of floating on the background. */
+
 #screen-over .stars {
   align-items: center;
   gap: 8px;
@@ -6839,7 +6822,7 @@ html, body {
 #screen-over .stars span { color: rgba(255, 247, 230, 0.18); }
 #screen-over .stars span.on { color: var(--u-yellow); text-shadow: 2px 2px 0 var(--u-pink); }
 
-/* Podium cards: cyan place, yellow score, lime credits. */
+
 #screen-over .results-hero { align-items: stretch; }
 .results-hero > * {
   position: relative;
@@ -6894,7 +6877,7 @@ html, body {
   box-shadow: 3px 3px 0 rgba(7, 4, 26, 0.6);
 }
 
-/* Telemetry cards get bright top bars and stronger numbers. */
+
 #screen-over .results-secondary > div,
 #screen-result .results-grid > div {
   padding: 8px 4px 7px;
@@ -6929,7 +6912,7 @@ html, body {
   line-height: 1.15;
 }
 
-/* First place ribbon keeps dark ink text on yellow with a checkered flag tip. */
+
 #screen-over .first-place-banner, #screen-result .first-place-banner {
   position: relative;
   overflow: hidden;
@@ -6963,7 +6946,7 @@ html, body {
   opacity: 0.78;
 }
 
-/* Career result lines use the same ticket strip and big yellow score. */
+
 #screen-result .results-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   max-width: 420px;
@@ -7061,7 +7044,7 @@ html, body {
 
 /* ---------- v65: showroom main menu and garage race telemetry ---------- */
 
-/* Title: full-bleed hero stage, quick mode rack and chunky controls. */
+
 #screen-start {
   padding: 84px clamp(28px, 4.4vw, 68px) 24px;
   overflow: hidden auto;
@@ -7160,7 +7143,7 @@ html, body {
   font-size: clamp(16px, 1.35vw, 19px);
 }
 
-/* Quick mode rack on the title. */
+
 #screen-start .title-modes-wrap {
   width: min(100%, 608px);
   margin: 0 0 14px;
@@ -7370,7 +7353,7 @@ html, body {
 #screen-start .install-hint { width: min(100%, 512px); max-width: 512px; }
 #screen-start > .keys { width: min(100%, 512px); max-width: 512px; }
 
-/* Garage: race bay stage, price tag and telemetry bars. */
+
 #screen-garage {
   gap: 12px;
   padding: max(22px, env(safe-area-inset-top)) clamp(16px, 3.2vw, 40px) max(28px, env(safe-area-inset-bottom));
@@ -8017,7 +8000,7 @@ html, body {
   #screen-start .install-hint { width: 100%; max-width: none; margin-bottom: 8px; padding: 8px 10px; }
   #screen-start > .keys { width: 100%; max-width: none; }
   #screen-start > .best { align-self: flex-start; }
-  /* Phone garage keeps Upgrades, Paint shop, Drive and the note on the first view. */
+  
   #screen-garage {
     gap: 8px;
     padding: max(16px, env(safe-area-inset-top)) 12px max(20px, env(safe-area-inset-bottom));
@@ -8193,7 +8176,7 @@ html, body {
 
 /* ---------- v66: race feel layer: bright drift popups, clean crash ring, stronger speed read ---------- */
 
-/* Live drift score popup: big amber points with a cyan multiplier line. */
+
 #driftPop {
   position: fixed;
   left: 50%;
@@ -8241,7 +8224,7 @@ html, body {
 body.sweeping #driftPop,
 body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 
-/* Clean crash impact ring at the car, on top of the edge flash. */
+
 #impactRing {
   position: fixed;
   left: 50%;
@@ -8266,7 +8249,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   100% { opacity: 0; transform: scale(2.5); }
 }
 
-/* v66 reduced-motion guards for the live combo and race effects. */
+
 @media (max-width: 700px) {
   #driftPop { top: 122px; }
   #impactRing { top: 59%; width: 108px; height: 108px; margin: -54px 0 0 -54px; }
@@ -8589,8 +8572,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
    clear of the HUD, pause, mute and first-run card, and keep Results actions
    visible without scrolling. Portrait, tablet and desktop keep their old rules. */
 @media (orientation: landscape) and (max-height: 480px) and (max-width: 960px) {
-  /* Title: copy on the left, hero on the right, Play and every title button
-     above the fold. */
+  
   #screen-start {
     display: flex;
     flex-direction: column;
@@ -8768,9 +8750,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start > .keys { width: min(54vw, 500px); max-width: min(54vw, 500px); margin: 0 0 4px; padding: 4px 8px; font-size: 10px; }
   #screen-start > .best { padding: 2px 10px 1px; font-size: 11px; }
 
-  /* Race HUD slots: pause and mute sit side by side under the full HUD, the
-     toast and coach sit below the HUD between the pause/mute column, and NOS
-     shares the bottom row beside BRAKE so it never covers pause or mute. */
+  
   :root {
     --hud-safe-top: 6px;
     --hud-row-top: calc(var(--hud-safe-top) + 98px);
@@ -8819,7 +8799,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   }
   .tbtn::before { inset: -3px; }
 
-  /* Modes: show all six cards with no scrolling at 844x390 and 667x375. */
+  
   #screen-modes { padding: 8px 14px 8px; gap: 5px; }
   #screen-modes .flow-back { min-height: 44px; padding: 6px 12px; font-size: 14px; }
   #screen-modes .flow-head h2 { font-size: 20px; }
@@ -8830,10 +8810,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .mode-list { grid-template-columns: 1fr 1fr; gap: 7px; max-width: none; margin-top: 0; }
   .mode-card { min-height: 68px; padding: 6px 10px; }
 
-  /* Results: two independent columns with dense packing. Every direct child
-     has a column; hidden rows close up, so the win banner, new-best ribbon,
-     stars, rating note and place card can never overlap the track tag. Retry,
-     Next race, Share and More stay at the top of the right column. */
+  
   #screen-over,
   #screen-result {
     display: grid;
@@ -8944,7 +8921,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-result .results-grid > div { padding: 4px; }
   #screen-result .results-grid b { font-size: 14px; }
 
-  /* v74: compact next-run goal card inside the single landscape block. */
+  
   #screen-over > .next-goal,
   #screen-result > .next-goal {
     width: 100%;
@@ -8982,8 +8959,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .track-time { font-size: 9px; }
   .track-daily { font-size: 9px; padding: 0 6px; }
 
-  /* v76: the daily challenge card sits on the right over the hero and keeps
-     the left title column and install hint above the fold. */
+  
   #screen-start > .title-daily {
     position: absolute;
     z-index: 4;
@@ -9027,9 +9003,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   border: 2px solid rgba(255, 247, 230, 0.18);
 }
 
-/* Portrait phones put the result actions before the extra stats so Retry,
-   Next race, Share and More stay visible and clear of each other. Career
-   results use a two-column action grid so Share sits above the fold. */
+
 @media (max-width: 480px) and (orientation: portrait) {
   #screen-over, #screen-result {
     gap: 6px;
@@ -9066,9 +9040,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-result .result-actions #resultNextBtn { grid-column: auto; }
 }
 
-/* Short desktop windows show the win actions before the extra stats so Retry,
-   Next race, Share and More are in the first view at 1280x720. Career
-   results use a two-column action grid so Share sits in the first view. */
+
 @media (min-width: 1024px) and (max-height: 780px) {
   #screen-over, #screen-result {
     gap: 6px;
@@ -9196,7 +9168,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   }
 }
 
-/* v91: small cross-link to Resonance. Shown on the title and result screens only. */
+
 .promo-line {
   margin: 10px auto 0;
   max-width: 420px;
@@ -9219,7 +9191,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #screen-start > .promo-line { margin: 6px 0 0; }
 }
 
-/* v92: rival ladder line on the title daily card and on the daily result card. */
+
 .title-daily-ladder {
   display: block;
   overflow: hidden;
@@ -9274,8 +9246,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   .title-daily-goal-line { font-size: 11.5px; line-height: 1.22; }
 }
 
-/* v93 phone title fit at 390x844: the daily card stays in flow above Play, and
-   the goal line wraps in full (one or two lines) with nothing cut off. */
+
 @media (max-width: 480px) and (orientation: portrait) {
   #screen-start { padding-top: clamp(120px, 15.4vh, 158px); row-gap: 2px; }
   #screen-start > .title-daily { position: relative; right: auto; bottom: auto; margin-bottom: 6px; }
@@ -9371,8 +9342,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
 }
 
 /* ---------- v97: night pit board look ---------- */
-/* One racing livery on title, garage and result: asphalt base, signal yellow,
-   flame red, chalk. Strong condensed type, checkered tape, live road. */
+
 #screen-start,
 #screen-garage,
 #screen-over,
@@ -9400,7 +9370,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   to { background-position: 32px 0; }
 }
 
-/* Title: live road behind the logo, tall hero car blended on top. */
+
 #screen-start {
   overflow-x: hidden;
   overflow-y: auto;
@@ -10047,7 +10017,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   }
 }
 
-/* Garage: car cards with numbers, yellow picked card, flame locked card. */
+
 #screen-garage {
   padding: 10px 12px 24px;
   background-color: var(--v97-tar);
@@ -10719,7 +10689,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #garageTitle { font-size: clamp(21px, 6vw, 26px); }
 }
 
-/* Result screens: scoreboard. Score and best first, Retry right below. */
+
 #screen-over,
 #screen-result {
   justify-content: flex-start;
@@ -10880,7 +10850,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   text-align: left;
 }
 
-/* Run over: score panel, big best, Retry, then the rest. */
+
 #screen-over > #overFirstPlace { order: 1; }
 #screen-over > #finalTitle {
   order: 2;
@@ -11371,7 +11341,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   border: 0;
 }
 
-/* Event result: score panel, big best time, Retry and Race replay near the top. */
+
 #screen-result > #resultFirstPlace { order: 1; }
 #screen-result > .result-score-line {
   order: 2;
@@ -12036,8 +12006,7 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   #titleRecords .record-list { max-height: 96px; }
   #screen-start > .promo-line { display: none; }
 
-  /* Results: two wrapped columns so the score, next goal and every action
-     stay inside a 360px tall screen, with More expanded as well. */
+  
   #screen-over,
   #screen-result {
     display: flex;
@@ -12517,3 +12486,16 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
   }
 }
 
+
+
+.car-photo { display: block; overflow: hidden; line-height: 0; background: radial-gradient(ellipse at 50% 62%, #2a3342 0%, #141922 62%, #0b0e14 100%); }
+.car-photo-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.car-photo-pending .car-svg { opacity: 0.55; }
+#screen-garage .car-chip .car-photo { grid-area: art; width: 100%; height: 78px; margin: 0 0 2px; border-radius: 5px; border: 1px solid #2d3340; }
+#screen-garage .car-chip.locked .car-photo { opacity: 0.78; }
+#screen-garage .car-chip.selected .car-photo { opacity: 1; border-color: rgba(242, 183, 5, 0.75); }
+#screen-garage .garage-preview .car-photo { width: min(92%, 480px); height: auto; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: 8px; }
+#screen-garage .garage-preview .car-photo-pending .car-svg { width: 100%; height: auto; }
+@media (max-width: 420px) {
+  #screen-garage .car-chip .car-photo { height: 70px; }
+}
