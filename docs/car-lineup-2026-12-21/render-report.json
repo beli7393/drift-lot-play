@@ -1,57 +1,57 @@
 {
-  "startedAt": "2026-12-22T08:51:13.054Z",
+  "startedAt": "2026-12-22T12:10:36.975Z",
   "gpu": true,
   "chrome": "/usr/bin/google-chrome",
   "cars": [
     {
       "id": "kei_flatbed",
       "name": "KEI FLATBED",
-      "ms": 439
+      "ms": 1763
     },
     {
       "id": "wedge_86",
       "name": "WEDGE 86",
-      "ms": 186
+      "ms": 329
     },
     {
       "id": "tire_wagon",
       "name": "TIRE WAGON",
-      "ms": 195
+      "ms": 202
     },
     {
       "id": "tube_kart",
       "name": "TUBE KART",
-      "ms": 145
+      "ms": 160
     },
     {
       "id": "boso_sedan",
       "name": "BOSO SEDAN",
-      "ms": 175
+      "ms": 210
     },
     {
       "id": "whale_tail",
       "name": "WHALE TAIL",
-      "ms": 145
+      "ms": 160
     },
     {
       "id": "blower_rod",
       "name": "BLOWER ROD",
-      "ms": 145
+      "ms": 137
     },
     {
       "id": "group_b",
       "name": "GROUP B",
-      "ms": 170
+      "ms": 157
     },
     {
       "id": "rig_18",
       "name": "GT3 APEX",
-      "ms": 188
+      "ms": 157
     },
     {
       "id": "prism_zero",
       "name": "PRISM ZERO",
-      "ms": 137
+      "ms": 136
     }
   ],
   "errors": [],
@@ -205,59 +205,17 @@
     "photos": 10,
     "distinctPhotos": 10,
     "hashes": [
-      "b2de13689905",
-      "59fab6ca938f",
-      "3beba121a508",
-      "ddd8f8a71c9e",
-      "6e27e4898a6e",
-      "e6976561051f",
-      "61116e61de3b",
-      "a97449ea5b93",
-      "e4a92926a13a",
-      "72433dfacc04"
-    ],
-    "note": "picker screenshot recaptured separately after the batch shot caught the title tip card; photos verified 10 distinct from the built game"
-  },
-  "finishedAt": "2026-12-22T08:51:21.046Z",
-  "gpuSession": {
-    "adapter": "AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6",
-    "webglRenderer": "ANGLE (AMD, AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6)",
-    "displayGpu": "Intel HD Graphics 630 (left for display only)",
-    "guardLog": "gpu-guard.log",
-    "powerLimitW": 135,
-    "powerCapUwBeforeAfter": 135000000,
-    "fanCurvePwmEnable": 1,
-    "fanPwm": 109,
-    "sampleCount": 8,
-    "tempC": {
-      "min": 31.0,
-      "max": 32.0
-    },
-    "powerW": {
-      "min": 18.86,
-      "max": 23.5
-    },
-    "fanRpm": {
-      "min": 2217,
-      "max": 2244
-    },
-    "busyPctMax": 9.1,
-    "backoffs": 0,
-    "recovers": 0,
-    "faults": 0,
-    "pausedEvents": 0,
-    "guardExitCode": 0,
-    "events": [
-      {
-        "at": "2026-12-22T02:51:12.980-06:00",
-        "kind": "guard",
-        "msg": "start tag=v104-pass4 limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c cd /home/mizeandmagic/drift-lot && DRI_PRIME=1 DRIFTLOT_GPU=1 node tools/car-lineup-render.js --out docs/car-lineup-2026-12-21"
-      },
-      {
-        "at": "2026-12-22T02:51:21.162-06:00",
-        "kind": "guard",
-        "msg": "exit tag=v104-pass4 code=0 samples=8 backoffs=0 recovers=0"
-      }
+      "b8c92386dc6d",
+      "68a7696cbc01",
+      "5ffcb35c0305",
+      "8304be78d5d9",
+      "e5ca1ad1afb5",
+      "dd4ed09faec1",
+      "639a6ba3d599",
+      "bd472adbbfcd",
+      "e1d42110bf67",
+      "99edf9e38d12"
     ]
-  }
+  },
+  "finishedAt": "2026-12-22T12:10:49.664Z"
 }
