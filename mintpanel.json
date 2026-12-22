@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "repo": "beli7393/drift-lot-play",
+  "defaultBranch": "main",
+  "liveUrl": "https://beli7393.github.io/drift-lot-play/",
+  "buildCmd": "",
+  "testCmd": "",
+  "extraChecks": "",
+  "preferredAgents": [
+    "freebuff",
+    "gemini",
+    "ollama"
+  ],
+  "notifyOn": [
+    "push",
+    "pull_request",
+    "workflow_run"
+  ]
+}
