@@ -1,92 +1,93 @@
 {
-  "startedAt": "2026-12-22T06:14:40.399Z",
+  "startedAt": "2026-12-22T08:16:52.167Z",
   "gpu": true,
   "chrome": "/usr/bin/google-chrome",
   "cars": [
     {
       "id": "kei_flatbed",
       "name": "KEI FLATBED",
-      "ms": 1813
+      "ms": 1941
     },
     {
       "id": "wedge_86",
       "name": "WEDGE 86",
-      "ms": 278
+      "ms": 279
     },
     {
       "id": "tire_wagon",
       "name": "TIRE WAGON",
-      "ms": 285
+      "ms": 227
     },
     {
       "id": "tube_kart",
       "name": "TUBE KART",
-      "ms": 210
+      "ms": 239
     },
     {
       "id": "boso_sedan",
       "name": "BOSO SEDAN",
-      "ms": 251
+      "ms": 188
     },
     {
       "id": "whale_tail",
       "name": "WHALE TAIL",
-      "ms": 260
+      "ms": 150
     },
     {
       "id": "blower_rod",
       "name": "BLOWER ROD",
-      "ms": 217
+      "ms": 149
     },
     {
       "id": "group_b",
       "name": "GROUP B",
-      "ms": 269
+      "ms": 167
     },
     {
       "id": "rig_18",
       "name": "GT3 APEX",
-      "ms": 257
+      "ms": 187
     },
     {
       "id": "prism_zero",
       "name": "PRISM ZERO",
-      "ms": 216
+      "ms": 175
     }
   ],
   "errors": [],
-  "webgl": "ANGLE (Intel, Mesa Intel(R) HD Graphics 630 (KBL GT2), OpenGL 4.6)",
+  "webgl": "ANGLE (AMD, AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6)",
+  "webglVendor": "WebKit",
   "modelStats": {
     "kei_flatbed": {
       "meshes": 39,
-      "triangles": 5240,
+      "triangles": 5088,
       "wheels": [
         "Steel 8-slot"
       ]
     },
     "wedge_86": {
       "meshes": 38,
-      "triangles": 5358,
+      "triangles": 5230,
       "wheels": [
         "Twin 7-spoke"
       ]
     },
     "tire_wagon": {
-      "meshes": 39,
-      "triangles": 5420,
+      "meshes": 40,
+      "triangles": 5236,
       "wheels": [
         "Five-spoke tourer"
       ]
     },
     "tube_kart": {
-      "meshes": 32,
+      "meshes": 33,
       "triangles": 4588,
       "wheels": [
         "Center-lock 3-spoke"
       ]
     },
     "boso_sedan": {
-      "meshes": 42,
+      "meshes": 43,
       "triangles": 5562,
       "wheels": [
         "Deep-dish 5-spoke"
@@ -94,55 +95,167 @@
     },
     "whale_tail": {
       "meshes": 40,
-      "triangles": 5666,
+      "triangles": 5698,
       "wheels": [
         "Five-petal forged"
       ]
     },
     "blower_rod": {
-      "meshes": 37,
+      "meshes": 38,
       "triangles": 5494,
       "wheels": [
         "Steelie chrome cap"
       ]
     },
     "group_b": {
-      "meshes": 39,
+      "meshes": 40,
       "triangles": 5278,
       "wheels": [
         "Rally 10-spoke"
       ]
     },
     "rig_18": {
-      "meshes": 38,
-      "triangles": 5702,
+      "meshes": 39,
+      "triangles": 5774,
       "wheels": [
         "GT3 centre-lock 5-spoke"
       ]
     },
     "prism_zero": {
-      "meshes": 34,
-      "triangles": 5148,
+      "meshes": 36,
+      "triangles": 5260,
       "wheels": [
         "Turbine 9-blade"
       ]
+    }
+  },
+  "renderInfo": {
+    "kei_flatbed": {
+      "calls": 50,
+      "triangles": 5872,
+      "geometries": 53,
+      "textures": 7,
+      "programs": 13
+    },
+    "wedge_86": {
+      "calls": 49,
+      "triangles": 6014,
+      "geometries": 50,
+      "textures": 8,
+      "programs": 14
+    },
+    "tire_wagon": {
+      "calls": 51,
+      "triangles": 6020,
+      "geometries": 54,
+      "textures": 7,
+      "programs": 14
+    },
+    "tube_kart": {
+      "calls": 44,
+      "triangles": 5372,
+      "geometries": 47,
+      "textures": 7,
+      "programs": 13
+    },
+    "boso_sedan": {
+      "calls": 54,
+      "triangles": 6346,
+      "geometries": 57,
+      "textures": 8,
+      "programs": 14
+    },
+    "whale_tail": {
+      "calls": 51,
+      "triangles": 6482,
+      "geometries": 54,
+      "textures": 8,
+      "programs": 14
+    },
+    "blower_rod": {
+      "calls": 49,
+      "triangles": 6278,
+      "geometries": 52,
+      "textures": 7,
+      "programs": 13
+    },
+    "group_b": {
+      "calls": 51,
+      "triangles": 6062,
+      "geometries": 52,
+      "textures": 8,
+      "programs": 15
+    },
+    "rig_18": {
+      "calls": 50,
+      "triangles": 6558,
+      "geometries": 53,
+      "textures": 8,
+      "programs": 15
+    },
+    "prism_zero": {
+      "calls": 48,
+      "triangles": 6046,
+      "geometries": 50,
+      "textures": 7,
+      "programs": 13
     }
   },
   "picker": {
     "photos": 10,
     "distinctPhotos": 10,
     "hashes": [
-      "14885d372192",
-      "02b20b05c1ce",
-      "2311f7704487",
-      "a74282d5cf2c",
-      "02d4548a7c54",
-      "cd34d1b79efc",
-      "50cd98f05fd3",
-      "0f2a480b091e",
-      "41e9ab103a83",
-      "3e5e74b117fa"
+      "b8c92386dc6d",
+      "68a7696cbc01",
+      "5ffcb35c0305",
+      "0d8e07a6e5c1",
+      "e5ca1ad1afb5",
+      "dd4ed09faec1",
+      "077fdde657a7",
+      "bd472adbbfcd",
+      "e1d42110bf67",
+      "99edf9e38d12"
     ]
   },
-  "finishedAt": "2026-12-22T06:14:53.839Z"
+  "finishedAt": "2026-12-22T08:17:04.298Z",
+  "gpuSession": {
+    "adapter": "AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6",
+    "webglRenderer": "ANGLE (AMD, AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6)",
+    "displayGpu": "Intel HD Graphics 630 (left for display only)",
+    "guardLog": "gpu-guard.log",
+    "powerLimitW": 135,
+    "powerCapUwBeforeAfter": 135000000,
+    "fanCurvePwmEnable": 1,
+    "sampleCount": 12,
+    "tempC": {
+      "min": 31.0,
+      "max": 32.0
+    },
+    "powerW": {
+      "min": 18.86,
+      "max": 23.26
+    },
+    "fanRpm": {
+      "min": 2223,
+      "max": 2245
+    },
+    "busyPctMax": 7.2,
+    "backoffs": 0,
+    "guardExitCode": 0,
+    "faults": 0,
+    "pausedEvents": 0,
+    "events": [
+      {
+        "at": "2026-12-22T02:16:52.097-06:00",
+        "kind": "guard",
+        "msg": "start tag=v104-pass3 limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c cd /home/mizeandmagic/drift-lo"
+      },
+      {
+        "at": "2026-12-22T02:17:04.453-06:00",
+        "kind": "guard",
+        "msg": "exit tag=v104-pass3 code=0 samples=12 backoffs=0 recovers=0"
+      }
+    ],
+    "recovers": 0
+  }
 }
