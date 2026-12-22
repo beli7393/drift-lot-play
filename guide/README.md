@@ -3,7 +3,7 @@
 A single self-contained page for players: `guide/index.html`.
 All CSS is inline and the icons are local relative files. The page makes no external network requests, so it opens directly from disk.
 
-Current numbers match game code at commit `408c2b4183e58bfb55eddec906f51db759d93e9d` (game v102, build v102, guide written 21 Dec 2026).
+Current numbers match game code at commit `301079d3ccabe739390d3735c9bc9ddb8ba5b708` (game v103, build v103, guide written 22 Dec 2026).
 
 ## Open the page
 

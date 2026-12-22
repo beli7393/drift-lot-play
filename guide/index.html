@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
-     Numbers match game code at commit 408c2b4183e58bfb55eddec906f51db759d93e9d
-     (game v102), build v102, written 2026-12-21. -->
+     Numbers match game code at commit 301079d3ccabe739390d3735c9bc9ddb8ba5b708
+     (game v103), build v103, written 2026-12-22. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060911">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
-<meta name="commit" content="408c2b4183e58bfb55eddec906f51db759d93e9d">
+<meta name="commit" content="301079d3ccabe739390d3735c9bc9ddb8ba5b708">
 <style>
   :root {
     --ink: #060911;
@@ -460,10 +460,13 @@
     <p class="kicker">Player Guide · Phone play · 15 tracks · 14 cars · 6 modes</p>
     <h1>DRIFT <span class="accent-word">LOT</span></h1>
     <p class="lede">Hold the slide. Build the multiplier. Bank the chain before the wall takes it. This guide covers phone play, the controls, all six modes, credits, 14 cars, 15 tracks, the six-chapter career and the current scoring rules.</p>
-    <p class="commit">Numbers match game code at commit <code>408c2b4</code>, build <code>v102</code>, written 21 Dec 2026.</p>
+    <p class="commit">Numbers match game code at commit <code>301079d</code>, build <code>v103</code>, written 22 Dec 2026.</p>
     <aside class="whats-new" aria-labelledby="whats-new-title">
       <h2 id="whats-new-title">What's new</h2>
       <ul>
+        <li>Weekly cup: the mode picker has a Weekly cup entry that shows the week number, the track name and 3 laps. The week number picks one fixed challenge for every player (one seed for the track and the car), and it changes by itself on Monday 00:00 local time. Career, Free run and the daily challenge stay where they were.</li>
+        <li>Weekly best time: the device keeps the best finished weekly cup run for each week (score, time and date). The cup entry shows your best time for this week, or "No time yet this week" before you finish a 3-lap run. Last week's time never counts for this week, even when the phone clock jumps forward or back.</li>
+        <li>Challenge card: the weekly cup result screen has a Challenge card button. It draws a 1080x1080 PNG image on the phone with the track name, your time, the week and the game link, then opens the share sheet or saves the file. It uses the local game fonts and shapes only, with no network calls.</li>
         <li>Share ghost: the best-run ghost row on the result screen has a Share ghost button. It builds a link with the track, score and a compact 5 Hz ghost trace in the hash (a normal 12 s run is about 390 to 410 characters of hash with a sender, under the 900 budget) and opens the phone share sheet, or copies the score line and link when no share sheet is available. The share chunk still loads only on tap.</li>
         <li>Friend ghost link: opening a ghost link cold sets that track and starts Free run with the friend ghost on the line, even on a locked track or a fresh save, with no guide or tutorial in the way. The race HUD names the sender and score, such as "Alex's ghost · 2,400"; a link with no sender reads "A friend's ghost · 2,400". The trace is quantised to 5 cm and 0.01 rad, delta coded and checked, and keeps every 5 Hz sample; a 90 s run is about 2,570 to 2,610 characters of hash, under the 4,200 limit.</li>
         <li>Bad ghost links: a corrupt, too long or wrong-track ghost link shows one short line on the title ("That ghost link is damaged. You can still play normally.", "That ghost link is too long. You can still play normally." or "That ghost link is for another track. You can still play normally.") and the game loads as usual. A normal visit shows no line.</li>
