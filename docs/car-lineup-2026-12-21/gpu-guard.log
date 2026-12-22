@@ -1,0 +1,52 @@
+2026-12-22T06:10:36.897-06:00 [guard] start tag=v104-pass5 limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c cd /home/mizeandmagic/drift-lot && DRI_PRIME=1 DRIFTLOT_GPU=1 node tools/car-lineup-render.js --out docs/car-lineup-2026-12-21
+2026-12-22T06:10:36.898-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2233 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:37.934-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2210 power_w=19.27 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:38.957-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2215 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:39.990-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2232 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:41.027-06:00 [sample] tag=v104-pass5 state=running busy_pct=5.3 busy_raw=0 temp_c=32.0 fan_rpm=2227 power_w=19.75 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:42.049-06:00 [sample] tag=v104-pass5 state=running busy_pct=8.6 busy_raw=0 temp_c=32.0 fan_rpm=2225 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:43.084-06:00 [sample] tag=v104-pass5 state=running busy_pct=6.3 busy_raw=0 temp_c=32.0 fan_rpm=2227 power_w=20.98 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:44.118-06:00 [sample] tag=v104-pass5 state=running busy_pct=9.0 busy_raw=0 temp_c=32.0 fan_rpm=2229 power_w=21.95 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:45.146-06:00 [sample] tag=v104-pass5 state=running busy_pct=7.0 busy_raw=0 temp_c=32.0 fan_rpm=2215 power_w=19.46 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:46.188-06:00 [sample] tag=v104-pass5 state=running busy_pct=4.1 busy_raw=0 temp_c=32.0 fan_rpm=2233 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:47.222-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.2 busy_raw=0 temp_c=32.0 fan_rpm=2232 power_w=20.42 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:48.243-06:00 [sample] tag=v104-pass5 state=running busy_pct=0.3 busy_raw=0 temp_c=32.0 fan_rpm=2227 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:49.277-06:00 [sample] tag=v104-pass5 state=running busy_pct=4.1 busy_raw=0 temp_c=32.0 fan_rpm=2232 power_w=21.04 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:10:49.805-06:00 [guard] exit tag=v104-pass5 code=0 samples=13 backoffs=0 recovers=0
+--- v104-pass5-shots (clean run) ---
+2026-12-22T06:14:35.875-06:00 [guard] start tag=v104-pass5-shots limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c DRI_PRIME=1 DRIFTLOT_GPU=1 node /tmp/v104-shots.mjs
+2026-12-22T06:14:35.875-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2228 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:36.932-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2230 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:37.954-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.0 busy_raw=0 temp_c=33.0 fan_rpm=2227 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:38.994-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.3 busy_raw=0 temp_c=32.0 fan_rpm=2230 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:40.028-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.3 busy_raw=0 temp_c=32.0 fan_rpm=2230 power_w=19.29 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:41.049-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.0 busy_raw=0 temp_c=32.0 fan_rpm=2230 power_w=19.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:42.087-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=0.5 busy_raw=0 temp_c=33.0 fan_rpm=2230 power_w=21.87 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:43.121-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=14.8 busy_raw=11 temp_c=35.0 fan_rpm=2230 power_w=32.25 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:44.109-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=30.1 busy_raw=0 temp_c=34.0 fan_rpm=2215 power_w=22.46 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:45.216-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=19.9 busy_raw=0 temp_c=35.0 fan_rpm=2236 power_w=32.22 pwm=109 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:46.241-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=31.1 busy_raw=0 temp_c=36.0 fan_rpm=2258 power_w=32.79 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:47.281-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=28.4 busy_raw=0 temp_c=35.0 fan_rpm=2312 power_w=25.11 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:48.316-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=11.3 busy_raw=93 temp_c=34.0 fan_rpm=2332 power_w=26.42 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:49.338-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=32.1 busy_raw=44 temp_c=36.0 fan_rpm=2336 power_w=35.48 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:50.377-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=50.7 busy_raw=6 temp_c=36.0 fan_rpm=2336 power_w=35.85 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:51.412-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=30.4 busy_raw=0 temp_c=34.0 fan_rpm=2342 power_w=19.81 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:52.434-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=5.3 busy_raw=0 temp_c=36.0 fan_rpm=2336 power_w=36.22 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:53.470-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=16.7 busy_raw=94 temp_c=37.0 fan_rpm=2335 power_w=35.71 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:54.519-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=32.9 busy_raw=11 temp_c=37.0 fan_rpm=2336 power_w=37.12 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:55.546-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=40.7 busy_raw=15 temp_c=37.0 fan_rpm=2314 power_w=37.28 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:56.585-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=25.3 busy_raw=0 temp_c=37.0 fan_rpm=2313 power_w=36.14 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:57.589-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=23.1 busy_raw=82 temp_c=37.0 fan_rpm=2330 power_w=39.64 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:58.614-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=40.8 busy_raw=9 temp_c=38.0 fan_rpm=2336 power_w=40.20 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:14:59.656-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=49.0 busy_raw=1 temp_c=38.0 fan_rpm=2338 power_w=39.80 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:00.659-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=57.9 busy_raw=99 temp_c=38.0 fan_rpm=2354 power_w=37.01 pwm=115 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:01.687-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=47.1 busy_raw=9 temp_c=40.0 fan_rpm=2369 power_w=44.50 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:02.723-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=40.0 busy_raw=53 temp_c=40.0 fan_rpm=2390 power_w=45.37 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:03.761-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=52.3 busy_raw=26 temp_c=40.0 fan_rpm=2392 power_w=45.95 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:04.788-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=50.6 busy_raw=40 temp_c=40.0 fan_rpm=2400 power_w=44.38 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:05.824-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=52.8 busy_raw=4 temp_c=40.0 fan_rpm=2400 power_w=44.17 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:06.863-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=62.7 busy_raw=3 temp_c=40.0 fan_rpm=2398 power_w=43.63 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:07.887-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=55.8 busy_raw=39 temp_c=40.0 fan_rpm=2398 power_w=43.69 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:08.936-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=35.3 busy_raw=0 temp_c=39.0 fan_rpm=2396 power_w=41.55 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:09.977-06:00 [sample] tag=v104-pass5-shots state=running busy_pct=32.7 busy_raw=1 temp_c=41.0 fan_rpm=2423 power_w=50.58 pwm=119 pwm_enable=1 link=16x2.5GT/s cap=90 mode=normal
+2026-12-22T06:15:10.431-06:00 [guard] exit tag=v104-pass5-shots code=0 samples=34 backoffs=0 recovers=0

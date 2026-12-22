@@ -2,8 +2,12 @@
    Keep the game-vNN.js bundle name in step with CACHE, so a phone with an old
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
-   Old caches are deleted when the new worker activates. */
-/* v103: weekly cup: one fixed 3-lap challenge per local week from a seed
+   Old caches are deleted when the new worker activates.
+   v106: full offline app. Precache the ten car plates, every bundle (all 15
+   tracks, 10 cars and the generated audio), icons and guide in one versioned
+   cache. Install is all or nothing, navigation pages are cached only when
+   their bundle matches CACHE, and a newly activated worker deletes old caches.
+   v103: weekly cup: one fixed 3-lap challenge per local week from a seed
    (track, car), best time kept per week on the device, and a 1080x1080
    challenge card drawn on the phone with no network calls.
    v102: Share ghost link with a compact 5 Hz trace in the hash; a friend ghost
@@ -23,6 +27,7 @@
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
 const CACHE = "driftlot-v103";
+const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -42,6 +47,16 @@ const FILES = [
   "assets/ui3/city-pack.webp",
   "assets/ui3/snow-rally.webp",
   "assets/ui3/muscle-440.webp",
+  "assets/plates/kei_flatbed.png",
+  "assets/plates/wedge_86.png",
+  "assets/plates/tire_wagon.png",
+  "assets/plates/tube_kart.png",
+  "assets/plates/boso_sedan.png",
+  "assets/plates/whale_tail.png",
+  "assets/plates/blower_rod.png",
+  "assets/plates/group_b.png",
+  "assets/plates/rig_18.png",
+  "assets/plates/prism_zero.png",
   "assets/icon-180.png",
   "assets/icon-192.png",
   "assets/icon-512.png",
@@ -61,12 +76,37 @@ function url(path) {
   return new URL(path, SCOPE).href;
 }
 
+const PRECACHED = new Set(FILES.map(function (path) {
+  return url(path).split("?")[0];
+}));
+
+function fitsVersion(html) {
+  const refs = String(html).match(/game-v\d+\.js/g) || [];
+  return refs.length > 0 && refs.every(function (ref) {
+    return ref === "game-" + VERSION + ".js";
+  });
+}
+
+function cacheable(request) {
+  const clean = request.url.split("?")[0];
+  if (!PRECACHED.has(clean)) return false;
+  const match = /game-v(\d+)(?:-[a-z]+)?\.js$/.exec(clean);
+  return !match || match[1] === VERSION;
+}
+
 self.addEventListener("install", function (event) {
   event.waitUntil((async function () {
+    const existed = (await caches.keys()).indexOf(CACHE) !== -1;
     const cache = await caches.open(CACHE);
-    await cache.addAll(FILES.map(function (path) {
-      return new Request(url(path), { cache: "reload" });
-    }));
+    try {
+      await cache.addAll(FILES.map(function (path) {
+        return new Request(url(path), { cache: "reload" });
+      }));
+    } catch (err) {
+      /* All or nothing: a failed first install leaves no partial cache. */
+      if (!existed) await caches.delete(CACHE);
+      throw err;
+    }
     await self.skipWaiting();
   })());
 });
@@ -81,20 +121,17 @@ self.addEventListener("activate", function (event) {
   })());
 });
 
-async function refresh(cache, request) {
-  try {
-    const res = await fetch(request);
-    if (res && res.ok) await cache.put(request, res.clone());
-  } catch (err) {
-    /* Offline: keep the cached copy. */
-  }
-}
-
 async function networkFirst(event, request) {
   const cache = await caches.open(CACHE);
   try {
     const res = await fetch(request);
-    if (res && res.ok) await cache.put(request, res.clone());
+    if (res && res.ok) {
+      const copy = res.clone();
+      let same = true;
+      if (typeof copy.text === "function") same = fitsVersion(await copy.text());
+      /* A newer page is returned online but never saved into the old cache. */
+      if (same) await cache.put(url("./"), res.clone());
+    }
     return res;
   } catch (err) {
     const cached = (await cache.match(request, { ignoreSearch: true })) ||
@@ -112,13 +149,10 @@ async function networkFirst(event, request) {
 async function cacheFirst(event, request) {
   const cache = await caches.open(CACHE);
   const hit = await cache.match(request, { ignoreSearch: true });
-  if (hit) {
-    event.waitUntil(refresh(cache, request));
-    return hit;
-  }
+  if (hit) return hit;
   try {
     const res = await fetch(request);
-    if (res && res.ok) await cache.put(request, res.clone());
+    if (res && res.ok && cacheable(request)) await cache.put(request, res.clone());
     return res;
   } catch (err) {
     return new Response("", { status: 504 });

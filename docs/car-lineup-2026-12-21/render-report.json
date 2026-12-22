@@ -1,0 +1,221 @@
+{
+  "startedAt": "2026-12-22T12:10:36.975Z",
+  "gpu": true,
+  "chrome": "/usr/bin/google-chrome",
+  "cars": [
+    {
+      "id": "kei_flatbed",
+      "name": "KEI FLATBED",
+      "ms": 1763
+    },
+    {
+      "id": "wedge_86",
+      "name": "WEDGE 86",
+      "ms": 329
+    },
+    {
+      "id": "tire_wagon",
+      "name": "TIRE WAGON",
+      "ms": 202
+    },
+    {
+      "id": "tube_kart",
+      "name": "TUBE KART",
+      "ms": 160
+    },
+    {
+      "id": "boso_sedan",
+      "name": "BOSO SEDAN",
+      "ms": 210
+    },
+    {
+      "id": "whale_tail",
+      "name": "WHALE TAIL",
+      "ms": 160
+    },
+    {
+      "id": "blower_rod",
+      "name": "BLOWER ROD",
+      "ms": 137
+    },
+    {
+      "id": "group_b",
+      "name": "GROUP B",
+      "ms": 157
+    },
+    {
+      "id": "rig_18",
+      "name": "GT3 APEX",
+      "ms": 157
+    },
+    {
+      "id": "prism_zero",
+      "name": "PRISM ZERO",
+      "ms": 136
+    }
+  ],
+  "errors": [],
+  "webgl": "ANGLE (AMD, AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6)",
+  "webglVendor": "WebKit",
+  "modelStats": {
+    "kei_flatbed": {
+      "meshes": 39,
+      "triangles": 5088,
+      "wheels": [
+        "Steel 8-slot"
+      ]
+    },
+    "wedge_86": {
+      "meshes": 38,
+      "triangles": 5230,
+      "wheels": [
+        "Twin 7-spoke"
+      ]
+    },
+    "tire_wagon": {
+      "meshes": 40,
+      "triangles": 5236,
+      "wheels": [
+        "Five-spoke tourer"
+      ]
+    },
+    "tube_kart": {
+      "meshes": 30,
+      "triangles": 4914,
+      "wheels": [
+        "Center-lock 3-spoke"
+      ]
+    },
+    "boso_sedan": {
+      "meshes": 43,
+      "triangles": 5562,
+      "wheels": [
+        "Deep-dish 5-spoke"
+      ]
+    },
+    "whale_tail": {
+      "meshes": 40,
+      "triangles": 5698,
+      "wheels": [
+        "Five-petal forged"
+      ]
+    },
+    "blower_rod": {
+      "meshes": 30,
+      "triangles": 4818,
+      "wheels": [
+        "Steelie chrome cap"
+      ]
+    },
+    "group_b": {
+      "meshes": 40,
+      "triangles": 5278,
+      "wheels": [
+        "Rally 10-spoke"
+      ]
+    },
+    "rig_18": {
+      "meshes": 39,
+      "triangles": 5774,
+      "wheels": [
+        "GT3 centre-lock 5-spoke"
+      ]
+    },
+    "prism_zero": {
+      "meshes": 36,
+      "triangles": 5260,
+      "wheels": [
+        "Turbine 9-blade"
+      ]
+    }
+  },
+  "renderInfo": {
+    "kei_flatbed": {
+      "calls": 50,
+      "triangles": 5872,
+      "geometries": 53,
+      "textures": 7,
+      "programs": 13
+    },
+    "wedge_86": {
+      "calls": 49,
+      "triangles": 6014,
+      "geometries": 50,
+      "textures": 8,
+      "programs": 14
+    },
+    "tire_wagon": {
+      "calls": 51,
+      "triangles": 6020,
+      "geometries": 54,
+      "textures": 7,
+      "programs": 14
+    },
+    "tube_kart": {
+      "calls": 41,
+      "triangles": 5698,
+      "geometries": 44,
+      "textures": 7,
+      "programs": 13
+    },
+    "boso_sedan": {
+      "calls": 54,
+      "triangles": 6346,
+      "geometries": 57,
+      "textures": 8,
+      "programs": 14
+    },
+    "whale_tail": {
+      "calls": 51,
+      "triangles": 6482,
+      "geometries": 54,
+      "textures": 8,
+      "programs": 14
+    },
+    "blower_rod": {
+      "calls": 41,
+      "triangles": 5602,
+      "geometries": 44,
+      "textures": 7,
+      "programs": 14
+    },
+    "group_b": {
+      "calls": 51,
+      "triangles": 6062,
+      "geometries": 52,
+      "textures": 8,
+      "programs": 15
+    },
+    "rig_18": {
+      "calls": 50,
+      "triangles": 6558,
+      "geometries": 53,
+      "textures": 8,
+      "programs": 15
+    },
+    "prism_zero": {
+      "calls": 48,
+      "triangles": 6046,
+      "geometries": 50,
+      "textures": 7,
+      "programs": 13
+    }
+  },
+  "picker": {
+    "photos": 10,
+    "distinctPhotos": 10,
+    "hashes": [
+      "b8c92386dc6d",
+      "68a7696cbc01",
+      "5ffcb35c0305",
+      "8304be78d5d9",
+      "e5ca1ad1afb5",
+      "dd4ed09faec1",
+      "639a6ba3d599",
+      "bd472adbbfcd",
+      "e1d42110bf67",
+      "99edf9e38d12"
+    ]
+  },
+  "finishedAt": "2026-12-22T12:10:49.664Z"
+}
