@@ -1,57 +1,57 @@
 {
-  "startedAt": "2026-12-22T08:16:52.167Z",
+  "startedAt": "2026-12-22T08:51:13.054Z",
   "gpu": true,
   "chrome": "/usr/bin/google-chrome",
   "cars": [
     {
       "id": "kei_flatbed",
       "name": "KEI FLATBED",
-      "ms": 1941
+      "ms": 439
     },
     {
       "id": "wedge_86",
       "name": "WEDGE 86",
-      "ms": 279
+      "ms": 186
     },
     {
       "id": "tire_wagon",
       "name": "TIRE WAGON",
-      "ms": 227
+      "ms": 195
     },
     {
       "id": "tube_kart",
       "name": "TUBE KART",
-      "ms": 239
+      "ms": 145
     },
     {
       "id": "boso_sedan",
       "name": "BOSO SEDAN",
-      "ms": 188
+      "ms": 175
     },
     {
       "id": "whale_tail",
       "name": "WHALE TAIL",
-      "ms": 150
+      "ms": 145
     },
     {
       "id": "blower_rod",
       "name": "BLOWER ROD",
-      "ms": 149
+      "ms": 145
     },
     {
       "id": "group_b",
       "name": "GROUP B",
-      "ms": 167
+      "ms": 170
     },
     {
       "id": "rig_18",
       "name": "GT3 APEX",
-      "ms": 187
+      "ms": 188
     },
     {
       "id": "prism_zero",
       "name": "PRISM ZERO",
-      "ms": 175
+      "ms": 137
     }
   ],
   "errors": [],
@@ -80,8 +80,8 @@
       ]
     },
     "tube_kart": {
-      "meshes": 33,
-      "triangles": 4588,
+      "meshes": 30,
+      "triangles": 4914,
       "wheels": [
         "Center-lock 3-spoke"
       ]
@@ -101,8 +101,8 @@
       ]
     },
     "blower_rod": {
-      "meshes": 38,
-      "triangles": 5494,
+      "meshes": 30,
+      "triangles": 4818,
       "wheels": [
         "Steelie chrome cap"
       ]
@@ -152,9 +152,9 @@
       "programs": 14
     },
     "tube_kart": {
-      "calls": 44,
-      "triangles": 5372,
-      "geometries": 47,
+      "calls": 41,
+      "triangles": 5698,
+      "geometries": 44,
       "textures": 7,
       "programs": 13
     },
@@ -173,11 +173,11 @@
       "programs": 14
     },
     "blower_rod": {
-      "calls": 49,
-      "triangles": 6278,
-      "geometries": 52,
+      "calls": 41,
+      "triangles": 5602,
+      "geometries": 44,
       "textures": 7,
-      "programs": 13
+      "programs": 14
     },
     "group_b": {
       "calls": 51,
@@ -205,19 +205,20 @@
     "photos": 10,
     "distinctPhotos": 10,
     "hashes": [
-      "b8c92386dc6d",
-      "68a7696cbc01",
-      "5ffcb35c0305",
-      "0d8e07a6e5c1",
-      "e5ca1ad1afb5",
-      "dd4ed09faec1",
-      "077fdde657a7",
-      "bd472adbbfcd",
-      "e1d42110bf67",
-      "99edf9e38d12"
-    ]
+      "b2de13689905",
+      "59fab6ca938f",
+      "3beba121a508",
+      "ddd8f8a71c9e",
+      "6e27e4898a6e",
+      "e6976561051f",
+      "61116e61de3b",
+      "a97449ea5b93",
+      "e4a92926a13a",
+      "72433dfacc04"
+    ],
+    "note": "picker screenshot recaptured separately after the batch shot caught the title tip card; photos verified 10 distinct from the built game"
   },
-  "finishedAt": "2026-12-22T08:17:04.298Z",
+  "finishedAt": "2026-12-22T08:51:21.046Z",
   "gpuSession": {
     "adapter": "AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6",
     "webglRenderer": "ANGLE (AMD, AMD Radeon RX 580 Series (radeonsi polaris10 ACO), OpenGL 4.6)",
@@ -226,36 +227,37 @@
     "powerLimitW": 135,
     "powerCapUwBeforeAfter": 135000000,
     "fanCurvePwmEnable": 1,
-    "sampleCount": 12,
+    "fanPwm": 109,
+    "sampleCount": 8,
     "tempC": {
       "min": 31.0,
       "max": 32.0
     },
     "powerW": {
       "min": 18.86,
-      "max": 23.26
+      "max": 23.5
     },
     "fanRpm": {
-      "min": 2223,
-      "max": 2245
+      "min": 2217,
+      "max": 2244
     },
-    "busyPctMax": 7.2,
+    "busyPctMax": 9.1,
     "backoffs": 0,
-    "guardExitCode": 0,
+    "recovers": 0,
     "faults": 0,
     "pausedEvents": 0,
+    "guardExitCode": 0,
     "events": [
       {
-        "at": "2026-12-22T02:16:52.097-06:00",
+        "at": "2026-12-22T02:51:12.980-06:00",
         "kind": "guard",
-        "msg": "start tag=v104-pass3 limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c cd /home/mizeandmagic/drift-lo"
+        "msg": "start tag=v104-pass4 limit=90% dynamic=on high_threshold=85% hold=300s high_grace=10s rest_cap=50% rest=300s window=2.0s card=0000:01:00.0 baseline_link=x16@2.5GT/s max_temp=75C cmd=bash -c cd /home/mizeandmagic/drift-lot && DRI_PRIME=1 DRIFTLOT_GPU=1 node tools/car-lineup-render.js --out docs/car-lineup-2026-12-21"
       },
       {
-        "at": "2026-12-22T02:17:04.453-06:00",
+        "at": "2026-12-22T02:51:21.162-06:00",
         "kind": "guard",
-        "msg": "exit tag=v104-pass3 code=0 samples=12 backoffs=0 recovers=0"
+        "msg": "exit tag=v104-pass4 code=0 samples=8 backoffs=0 recovers=0"
       }
-    ],
-    "recovers": 0
+    ]
   }
 }
