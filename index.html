@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DRIFT LOT — 90 seconds of slide</title>
 <meta name="description" content="Drift a 3D car through 15 tracks and 10 cars, 90 seconds at a time. Hold the slide, build the combo multiplier and bank it before you hit a wall. Play free in your browser.">
 <meta name="theme-color" content="#060911">
@@ -61,6 +61,7 @@
     <p id="bootMsg" class="boot-msg">Getting the track ready...</p>
   </div>
 </div>
+<main id="app">
 <div id="offlineBadge" class="offline-badge" hidden>OFFLINE</div>
 <div id="screenFade" class="screen-fade" aria-hidden="true"></div>
 <canvas id="scene" aria-label="3D drift lot"></canvas>
@@ -147,7 +148,7 @@
   </div>
 </div>
 
-<button id="pauseBtn" class="pause-open hidden" type="button" aria-label="Pause">II</button>
+<button id="pauseBtn" class="pause-open hidden" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
 <button id="muteBtn" class="pause-open mute-open hidden" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="mute-wave" d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute-slash" d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <div id="pause" class="pause-menu hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" tabindex="-1">
   <div class="pause-panel">
@@ -672,6 +673,20 @@
       <p id="qualityNote" class="set-note"></p>
     </section>
 
+    <section class="set-group" aria-labelledby="accessTitle">
+      <h3 id="accessTitle">Accessibility</h3>
+      <div class="set-row">
+        <span>Reduce motion</span>
+        <button id="reduceMotionToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+      </div>
+      <p id="reduceMotionNote" class="set-note">Stops camera shake, the menu fan and transition sweeps.</p>
+      <div class="set-row">
+        <span>High contrast</span>
+        <button id="highContrastToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+      </div>
+      <p id="highContrastNote" class="set-note">Solid backs and bright text keep the HUD readable over the road.</p>
+    </section>
+
     <section class="set-group" aria-labelledby="ghostTitle">
       <h3 id="ghostTitle">Ghost</h3>
       <div class="set-row">
@@ -771,6 +786,8 @@
     </div>
   </div>
 </div>
+
+</main>
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
