@@ -12306,3 +12306,17 @@ body:has(.screen:not(.hidden)) #driftPop { display: none !important; }
     line-height: 1.1;
   }
 }
+
+/* ---------- v102: friend ghost link, sender tag and Share ghost ---------- */
+.friend-ghost-line{margin-top:3px;padding:1px 6px;border-left:2px solid var(--accent);background:rgba(5,7,13,.55);color:var(--paper);font-family:var(--font);font-size:clamp(10px,2.6vw,13px);font-weight:800;line-height:1.1;overflow-wrap:anywhere}
+.friend-ghost-line.hidden{display:none!important}
+#screen-start>.ghost-link-note{position:relative;z-index:3;width:100%;max-width:512px;margin:6px auto 8px;padding:5px 10px;font-family:var(--font);font-size:13px;font-weight:800;line-height:1.25;text-align:left;color:var(--v97-chalk);background:#15181e;border:2px solid var(--v97-line);border-left:4px solid var(--v97-signal);border-radius:3px;overflow-wrap:anywhere}
+#screen-start>.ghost-link-note.bad{border-left-color:var(--danger)}
+#screen-start>.ghost-link-note.hidden{display:none!important}
+#bestGhostShareBtn{min-height:44px;min-width:44px;padding:0 12px;font-weight:800;font-size:12px;color:var(--v97-chalk);background:#15181e;border:2px solid #3b404b;border-radius:3px;text-transform:uppercase;margin-left:auto}
+#bestGhostShareBtn[hidden]{display:none!important}
+#bestGhostRow #bestGhostClearBtn{margin-left:0}
+@media (max-width: 960px) and (max-height: 480px) and (orientation: landscape) {
+  #screen-start>.ghost-link-note{max-width:52vw;margin:2px 0 4px;padding:2px 8px;font-size:11px;line-height:1.15}
+  .friend-ghost-line{font-size:10px;line-height:1.05;margin-top:2px;padding:0 4px}
+}

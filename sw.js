@@ -3,7 +3,9 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates. */
-/* v101: one ghost path and one Settings ghost toggle; all ghosts merge into
+/* v102: Share ghost link with a compact 5 Hz trace in the hash; a friend ghost
+   loads cold, replays on its track and stays out of the player's own ghost.
+   v101: one ghost path and one Settings ghost toggle; all ghosts merge into
    the best run per track; landscape fit at 844x390 and 640x360.
    v100: title best-run records list (one row per saved track, fastest first)
    and a Race again button on the result screen. The list code loads on demand.
@@ -17,7 +19,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v101";
+const CACHE = "driftlot-v102";
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -41,14 +43,14 @@ const FILES = [
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-maskable-512.png",
-  "game-v101.js",
-  "game-v101-engine.js",
-  "game-v101-career.js",
-  "game-v101-modes.js",
-  "game-v101-tracks.js",
-  "game-v101-share.js",
-  "game-v101-ghost.js",
-  "game-v101-records.js"
+  "game-v102.js",
+  "game-v102-engine.js",
+  "game-v102-career.js",
+  "game-v102-modes.js",
+  "game-v102-tracks.js",
+  "game-v102-share.js",
+  "game-v102-ghost.js",
+  "game-v102-records.js"
 ];
 
 function url(path) {

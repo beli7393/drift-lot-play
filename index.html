@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v101.js">
+<link rel="modulepreload" href="game-v102.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -96,6 +96,7 @@
     <div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b></div>
     <div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
     <div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
+    <div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
   </div>
 </div>
 
@@ -208,6 +209,7 @@
       <button id="friendCloseBtn" class="friend-close" type="button" aria-label="Hide friend score">Close</button>
     </div>
   </div>
+  <p id="ghostLinkNote" class="ghost-link-note hidden" role="status" aria-live="polite"></p>
   <div class="title-modes-wrap">
     <div class="title-modes-head"><span class="title-modes-label">Choose your race</span><span class="title-modes-count">6 modes</span></div>
     <div id="titleModes" class="title-mode-rack" role="group" aria-label="Race modes"></div>
@@ -303,6 +305,7 @@
   <p id="finalCrashTip" class="result-tip hidden" role="status"></p>
   <div id="bestGhostRow" class="result-ghost-row" hidden>
     <p id="bestGhostLine" class="result-ghost-line" role="status"></p>
+    <button id="bestGhostShareBtn" class="ghost result-ghost-share" type="button" hidden>Share ghost</button>
     <button id="bestGhostClearBtn" class="ghost result-ghost-clear" type="button" hidden>Clear ghost</button>
   </div>
   <p id="newBest" hidden>New best</p>
@@ -740,7 +743,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v101.js"></script>
+<script type="module" src="game-v102.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {

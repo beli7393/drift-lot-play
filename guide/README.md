@@ -3,7 +3,7 @@
 A single self-contained page for players: `guide/index.html`.
 All CSS is inline and the icons are local relative files. The page makes no external network requests, so it opens directly from disk.
 
-Current numbers match game code at commit `cceb46d5b92601343d317783109a6d08bb5b5e44` (game v101, build v101, guide written 21 Dec 2026).
+Current numbers match game code at commit `408c2b4183e58bfb55eddec906f51db759d93e9d` (game v102, build v102, guide written 21 Dec 2026).
 
 ## Open the page
 
@@ -28,6 +28,7 @@ Update the guide when the game changes any of these files or values:
 - `src/achievements.js`: achievement count, requirements and rewards.
 - `src/rank.js`: rank XP and tier thresholds.
 - `src/best-run.js`, `src/lazy-ghost.js`: best run ghost save, replay, clear and storage limits.
+- `src/ghost-share.js`: friend ghost link format, compact 5 Hz trace limits, sender label and bad-link text.
 - `src/records.js`, `src/lazy-records.js`: title best runs list order, formatting and empty state.
 - `src/settings.js`, `src/difficulty.js`, `src/assists.js`, `src/atmosphere.js`, `src/input.js`, `src/keymap.js` and `src/gamepad.js`: control schemes, keys, touch/tilt/game pad mapping, difficulty, assists and atmosphere.
 - Any new feature such as a new mode, car, track, event or achievement system.
