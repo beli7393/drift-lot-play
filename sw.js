@@ -3,8 +3,8 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
-   v107: real CC-BY GLB bodies for six cars on High/Auto, with spinning and
-   steering wheels. Low keeps the flat procedural body and loads no model
+   v107: real CC-BY GLB bodies for all ten cars on High/Auto, with spinning
+   and steering wheels. Low keeps the flat procedural body and loads no model
    files. The GLB files are runtime-cached when a High/Auto player first loads
    them, never precached. Small picker thumbnails rendered from the real cars
    are precached so the picker shows them on every quality without a GLB load.
@@ -73,6 +73,10 @@ const FILES = [
   "assets/cars/thumbs/tube_kart.webp",
   "assets/cars/thumbs/boso_sedan.webp",
   "assets/cars/thumbs/whale_tail.webp",
+  "assets/cars/thumbs/blower_rod.webp",
+  "assets/cars/thumbs/group_b.webp",
+  "assets/cars/thumbs/rig_18.webp",
+  "assets/cars/thumbs/prism_zero.webp",
   "CREDITS.md",
   "game-v103.js",
   "game-v103-engine.js",

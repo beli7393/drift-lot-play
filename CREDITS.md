@@ -2,7 +2,7 @@
 
 ## Real car models
 
-These 3D models come from the `carros` catalogue by pedrosoandre
+These ten 3D models come from the `carros` catalogue by pedrosoandre
 (https://github.com/pedrosoandre/carros). Each model is licensed under
 Creative Commons Attribution 4.0 International (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
@@ -67,6 +67,45 @@ merged by material. Changes are noted under each model.
 - Source: https://sketchfab.com/3d-models/de1ffd344c41481892511f7fd332c136
 - License: CC Attribution 4.0 (CC BY 4.0)
 - Changes: textures resized to 512 px and recompressed; body paint material
+  recoloured by the game; wheels split into four wheel groups so they spin and
+  steer; body and wheel meshes merged by material.
+
+### BLOWER ROD: Ford Model T
+- Title: Ford Model T v2 Downloadable
+- Author: Libau Media (https://sketchfab.com/robinmikart)
+- Source: https://sketchfab.com/3d-models/none-028ff3c03a284216801eb05623c5b2a3
+- License: CC Attribution 4.0 (CC BY 4.0)
+- Changes: floating title text and duplicate rear-right wheel meshes removed;
+  texture resized to 512 px and recompressed; body paint and black metal trim
+  recoloured by the game; wheels split into four wheel groups so they spin and
+  steer; body and wheel meshes merged by material.
+
+### GROUP B: Ford Capri Group B
+- Title: Ford Capri Group B
+- Author: Tiaan.Pretorius (https://sketchfab.com/Tiaan.Pretorius)
+- Source: https://sketchfab.com/3d-models/none-a8821371a98a4ccbad0beee12fd4f3e9
+- License: CC Attribution 4.0 (CC BY 4.0)
+- Changes: textures resized to 256 px and recompressed; body paint textures
+  and cockpit flat paint materials removed; texture maps that need a second
+  UV set removed; body paint recoloured by the game; wheels split into four
+  wheel groups so they spin and steer; body and wheel meshes merged by
+  material.
+
+### RIG 18: Ford Mustang GT3
+- Title: 2024 Ford Mustang GT3
+- Author: kevin (ケビン) (https://sketchfab.com/sohyalebret)
+- Source: https://sketchfab.com/3d-models/none-d2b7823f48f147e99e857ee825d089cc
+- License: CC Attribution 4.0 (CC BY 4.0)
+- Changes: body paint material recoloured by the game; wheels split into four
+  wheel groups so they spin and steer; body and wheel meshes merged by
+  material.
+
+### PRISM ZERO: Lamborghini Countach 25th Anniversary
+- Title: 1989 Lamborghini Countach 25th Anniversary
+- Author: Ddiaz Design (https://sketchfab.com/ddiaz-design)
+- Source: https://sketchfab.com/3d-models/none-75acd9a580574e128c0886d2bc5a2b21
+- License: CC Attribution 4.0 (CC BY 4.0)
+- Changes: textures resized to 256 px and recompressed; body paint material
   recoloured by the game; wheels split into four wheel groups so they spin and
   steer; body and wheel meshes merged by material.
 
