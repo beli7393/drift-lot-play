@@ -47,6 +47,7 @@ const FILES = [
   "assets/ui3/city-pack.webp",
   "assets/ui3/snow-rally.webp",
   "assets/ui3/muscle-440.webp",
+  "assets/hdri/qwantani_puresky_1k.hdr",
   "assets/plates/kei_flatbed.png",
   "assets/plates/wedge_86.png",
   "assets/plates/tire_wagon.png",

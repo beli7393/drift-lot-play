@@ -1,0 +1,5 @@
+File: qwantani_puresky_1k.hdr
+Source: Poly Haven — https://polyhaven.com/a/qwantani_puresky
+Title: Qwantani (Pure Sky), 1k HDR (1024 x 512)
+Authors: Greg Zaal (original), Jarod Guest (sky edits)
+License: CC0 1.0 Universal (public domain)
