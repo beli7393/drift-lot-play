@@ -94,15 +94,19 @@
 
   <div class="hud-block speed-block">
     <span class="label">Speed</span>
-    <div class="number-row"><b id="speed" class="metric">0</b><i>km/h</i></div>
+    <div class="number-row"><b id="speed" class="metric" aria-label="Speed 0 km/h">0</b><i>km/h</i></div>
     <div class="speed-bar" aria-hidden="true"><i id="speedFill"></i></div>
-    <div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap">0.00s</b></span></div>
+    <div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap" aria-label="Lap time 0.00s">0.00s</b></span></div>
     <div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
     <div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
     <div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
   </div>
   <p id="hudFirstHint" class="hud-first-hint"></p>
 </div>
+
+<div id="srSpeed" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="srLap" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="srPlace" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <canvas id="minimap" class="hidden" width="120" height="120" aria-label="Track minimap"></canvas>
 
@@ -622,12 +626,12 @@
       <p id="controlNote" class="set-note"></p>
       <div class="set-row">
         <span>Game pad</span>
-        <button id="gamepadToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+        <button id="gamepadToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Game pad: On">On</button>
       </div>
       <p id="gamepadNote" class="set-note">No game pad connected.</p>
       <div class="set-row">
         <span>Vibration</span>
-        <button id="vibrationToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+        <button id="vibrationToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Vibration: On">On</button>
       </div>
       <p id="vibrationNote" class="set-note"></p>
       <button id="keymapBtn" class="ghost" type="button">Key mapping</button>
@@ -648,17 +652,17 @@
       <h3 id="assistsTitle">Assists</h3>
       <div class="set-row">
         <span>Steering help</span>
-        <button id="assistSteerToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+        <button id="assistSteerToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Steering help: On">On</button>
       </div>
       <p id="assistSteerNote" class="set-note">Gentle steering correction on touch and tilt. Keyboard and game pad stay unchanged.</p>
       <div class="set-row">
         <span>Driving line</span>
-        <button id="drivingLineToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+        <button id="drivingLineToggle" class="toggle" type="button" aria-pressed="false" aria-label="Driving line: Off">Off</button>
       </div>
       <p id="drivingLineNote" class="set-note">Driving line is off. Turn on for a faint racing line on every track.</p>
       <div class="set-row">
         <span>Braking hint</span>
-        <button id="assistBrakeToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+        <button id="assistBrakeToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Braking hint: On">On</button>
       </div>
       <p id="assistBrakeNote" class="set-note">Shows BRAKE before a corner when your speed is too high. Works in every mode.</p>
     </section>
@@ -677,12 +681,12 @@
       <h3 id="accessTitle">Accessibility</h3>
       <div class="set-row">
         <span>Reduce motion</span>
-        <button id="reduceMotionToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+        <button id="reduceMotionToggle" class="toggle" type="button" aria-pressed="false" aria-label="Reduce motion: Off">Off</button>
       </div>
       <p id="reduceMotionNote" class="set-note">Stops camera shake, the menu fan and transition sweeps.</p>
       <div class="set-row">
         <span>High contrast</span>
-        <button id="highContrastToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+        <button id="highContrastToggle" class="toggle" type="button" aria-pressed="false" aria-label="High contrast: Off">Off</button>
       </div>
       <p id="highContrastNote" class="set-note">Solid backs and bright text keep the HUD readable over the road.</p>
     </section>
@@ -691,12 +695,12 @@
       <h3 id="ghostTitle">Ghost</h3>
       <div class="set-row">
         <span>Ghost</span>
-        <button id="ghostToggle" class="toggle on" type="button" aria-pressed="true">On</button>
+        <button id="ghostToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Ghost: On">On</button>
       </div>
       <p class="set-note">Shows your best run on each track as a see-through car. Turn off to hide every ghost.</p>
       <div class="set-row hidden" id="reminderRow">
         <span>Daily reminder</span>
-        <button id="reminderToggle" class="toggle" type="button" aria-pressed="false">Off</button>
+        <button id="reminderToggle" class="toggle" type="button" aria-pressed="false" aria-label="Daily reminder: Off">Off</button>
       </div>
       <p class="set-note hidden" id="reminderNote">A notification at about 6 pm on the next day, to race the new daily. It shows the next time you open the game after 6 pm.</p>
       <div class="ghost-share">
@@ -750,9 +754,9 @@
         <div class="key-row"><span>Steer left</span><button class="key-btn" type="button" data-action="left">A</button></div>
         <div class="key-row"><span>Steer right</span><button class="key-btn" type="button" data-action="right">D</button></div>
         <div class="key-row"><span>Gas</span><button class="key-btn" type="button" data-action="accelerate">W</button></div>
-        <div class="key-row"><span>Brake</span><button class="key-btn" type="button" data-action="brake">S</button></div>
-        <div class="key-row"><span>Drift</span><button class="key-btn" type="button" data-action="drift">SPACE</button></div>
-        <div class="key-row"><span>NOS</span><button class="key-btn" type="button" data-action="nitro">SHIFT</button></div>
+        <div class="key-row"><span>Brake</span><button class="key-btn" type="button" data-action="brake">SPACE</button></div>
+        <div class="key-row"><span>Drift</span><button class="key-btn" type="button" data-action="drift">SHIFT</button></div>
+        <div class="key-row"><span>NOS</span><button class="key-btn" type="button" data-action="nitro">N</button></div>
       </div>
       <p id="keymapNote" class="set-note" role="status" aria-live="polite"></p>
       <button id="keymapReset" class="danger" type="button">Reset to defaults</button>
