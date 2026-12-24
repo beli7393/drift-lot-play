@@ -178,3 +178,26 @@ from the free CC0 library and two are low-poly cars from vinish.dev.
 - File: `assets/cars/mclaren-f1-mcl35m.glb` (original kept in `assets/cars/orig/mclaren-f1-mcl35m.glb`)
 - Triangles: 2,510 in the game stats (1,514 indexed in the GLB file)
 - Changes: none to the model file; body paint material recoloured by the game; wheels split into four wheel groups at runtime.
+
+## Sound effects
+
+Four small CC BY 4.0 samples from vinish.dev sit under the generated Web Audio
+sound. Each file was renamed only; the audio itself is unchanged in the main
+mix, with playback rate, volume and looping set by the game.
+
+- "Car Engine - Cruising (loop)" by vinish.dev (https://vinish.dev/free-sound-effects), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  - Source: https://vinish.dev/free-sound-effects/car-engine-loops
+  - File: `assets/sfx/engine-loop.ogg` and `assets/sfx/engine-loop.mp3`
+  - Changes: file renamed; playback rate, gain and loop start set by the game to follow speed and gear.
+- "Car - Tyre Screech" by vinish.dev (https://vinish.dev/free-sound-effects), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  - Source: https://vinish.dev/free-sound-effects/vehicle-extras
+  - File: `assets/sfx/tire-squeal.ogg` and `assets/sfx/tire-squeal.mp3`
+  - Changes: file renamed; playback rate, gain and loop start set by the game to follow drift slip and hard turns.
+- "Car - Crash" by vinish.dev (https://vinish.dev/free-sound-effects), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  - Source: https://vinish.dev/free-sound-effects/vehicle-extras
+  - File: `assets/sfx/crash.ogg` and `assets/sfx/crash.mp3`
+  - Changes: file renamed; volume and playback rate follow impact power; one crash plays at a time.
+- "Menu - Cursor Move" by vinish.dev (https://vinish.dev/free-sound-effects), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  - Source: https://vinish.dev/free-sound-effects/menu-and-navigation
+  - File: `assets/sfx/menu-click.ogg` and `assets/sfx/menu-click.mp3`
+  - Changes: file renamed; one short click for menu buttons.

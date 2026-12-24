@@ -3,6 +3,9 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
+   v118 (sound, build v105): four small CC BY 4.0 vinish.dev samples under
+   assets/sfx/ for engine, tyre squeal, crash and menu click; generated sound
+   stays as fallback. Cache v105 holds the sample files so offline sound works.
    v117: results-goal.js adds one results panel with place, race time, best
    lap, new best lap or the gap to your best lap, and one next target line.
    v116: first-race-coach.js shows one short goal line and one control hint
@@ -37,7 +40,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v104";
+const CACHE = "driftlot-v105";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -84,15 +87,23 @@ const FILES = [
   "assets/cars/thumbs/rig_18.webp",
   "assets/cars/thumbs/prism_zero.webp",
   "CREDITS.md",
-  "game-v104.js",
-  "game-v104-engine.js",
-  "game-v104-career.js",
-  "game-v104-modes.js",
-  "game-v104-tracks.js",
-  "game-v104-share.js",
-  "game-v104-ghost.js",
-  "game-v104-records.js",
-  "game-v104-weekly.js",
+  "assets/sfx/engine-loop.ogg",
+  "assets/sfx/engine-loop.mp3",
+  "assets/sfx/tire-squeal.ogg",
+  "assets/sfx/tire-squeal.mp3",
+  "assets/sfx/crash.ogg",
+  "assets/sfx/crash.mp3",
+  "assets/sfx/menu-click.ogg",
+  "assets/sfx/menu-click.mp3",
+  "game-v105.js",
+  "game-v105-engine.js",
+  "game-v105-career.js",
+  "game-v105-modes.js",
+  "game-v105-tracks.js",
+  "game-v105-share.js",
+  "game-v105-ghost.js",
+  "game-v105-records.js",
+  "game-v105-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
