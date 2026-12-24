@@ -54,12 +54,12 @@
 </head>
 <body>
 <div id="boot" role="status" aria-live="polite">
-  <div class="boot-box">
-    <p class="boot-kicker">DRIFT LOT</p>
-    <p class="boot-title">Loading the lot</p>
-    <div class="boot-bar" aria-hidden="true"><i></i></div>
-    <p id="bootMsg" class="boot-msg">Getting the track ready...</p>
-  </div>
+<div class="boot-box">
+<p class="boot-kicker">DRIFT LOT</p>
+<p class="boot-title">Loading the lot</p>
+<div class="boot-bar" aria-hidden="true"><i></i></div>
+<p id="bootMsg" class="boot-msg">Getting the track ready...</p>
+</div>
 </div>
 <main id="app">
 <div id="offlineBadge" class="offline-badge" hidden>OFFLINE</div>
@@ -74,34 +74,34 @@
 <div id="countdown" class="countdown hidden" aria-live="assertive" aria-atomic="true"></div>
 
 <div id="hud">
-  <div class="hud-block score-block">
-    <span class="label">Score</span>
-    <b id="score" class="metric">0</b>
-    <span class="sub">Best <b id="hudBest">0</b></span>
-    <span class="sub">Credits <b id="hudCredits">0</b></span>    <div class="line hidden" id="rivalLine"><span class="label" id="rivalName">Rival</span><b id="rivalScore">0</b></div>
-    <div class="line hidden" id="targetLine"><span class="label" id="targetLabel">Target</span><b id="targetScore">0</b></div>
-  </div>
+<div class="hud-block score-block">
+<span class="label">Score</span>
+<b id="score" class="metric">0</b>
+<span class="sub">Best <b id="hudBest">0</b></span>
+<span class="sub">Credits <b id="hudCredits">0</b></span>    <div class="line hidden" id="rivalLine"><span class="label" id="rivalName">Rival</span><b id="rivalScore">0</b></div>
+<div class="line hidden" id="targetLine"><span class="label" id="targetLabel">Target</span><b id="targetScore">0</b></div>
+</div>
 
-  <div class="hud-block chain-block">
-    <div id="hudPlate" class="hud-plate"><b id="hudPlateName">KEI FLATBED</b><span id="hudPlateMeta">KEI TRUCK · RWD</span></div>
-    <span class="label">Combo</span>
-    <div class="number-row"><b id="chain" class="metric">0</b><span id="mult">×1</span></div>
-    <span id="comboTag" class="combo-tag" aria-live="polite"></span>
-    <div id="nitroMeter" class="nitro" role="meter" aria-label="NOS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
-      <span class="nitro-label">NOS</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
-    </div>
-  </div>
+<div class="hud-block chain-block">
+<div id="hudPlate" class="hud-plate"><b id="hudPlateName">KEI FLATBED</b><span id="hudPlateMeta">KEI TRUCK · RWD</span></div>
+<span class="label">Combo</span>
+<div class="number-row"><b id="chain" class="metric">0</b><span id="mult">×1</span></div>
+<span id="comboTag" class="combo-tag" aria-live="polite"></span>
+<div id="nitroMeter" class="nitro" role="meter" aria-label="NOS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
+<span class="nitro-label">NOS</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
+</div>
+</div>
 
-  <div class="hud-block speed-block">
-    <span class="label">Speed</span>
-    <div class="number-row"><b id="speed" class="metric" aria-label="Speed 0 km/h">0</b><i>km/h</i></div>
-    <div class="speed-bar" aria-hidden="true"><i id="speedFill"></i></div>
-    <div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap" aria-label="Lap time 0.00s">0.00s</b></span></div>
-    <div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
-    <div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
-    <div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
-  </div>
-  <p id="hudFirstHint" class="hud-first-hint"></p>
+<div class="hud-block speed-block">
+<span class="label">Speed</span>
+<div class="number-row"><b id="speed" class="metric" aria-label="Speed 0 km/h">0</b><i>km/h</i></div>
+<div class="speed-bar" aria-hidden="true"><i id="speedFill"></i></div>
+<div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap" aria-label="Lap time 0.00s">0.00s</b></span></div>
+<div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
+<div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
+<div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
+</div>
+<p id="hudFirstHint" class="hud-first-hint"></p>
 </div>
 
 <div id="srSpeed" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
@@ -117,133 +117,133 @@
 <div id="driftPop" aria-hidden="true"><b id="driftPopVal"></b><span id="driftPopSub"></span></div>
 
 <div id="modeIntro" class="mode-intro hidden" aria-hidden="true">
-  <b id="modeIntroTitle"></b>
-  <span id="modeIntroText"></span>
+<b id="modeIntroTitle"></b>
+<span id="modeIntroText"></span>
 </div>
 
 <div id="tutorialCard" class="tutorial-card hidden" role="status" aria-live="polite">
-  <div class="tutorial-top">
-    <span class="tutorial-meta">
-      <span id="tutorialStep">1 / 3</span>
-      <span id="tutorialPips" class="tutorial-pips" aria-hidden="true"></span>
-    </span>
-    <button id="tutorialSkip" type="button">Skip tutorial</button>
-  </div>
-  <b id="tutorialTitle">Steer</b>
-  <p id="tutorialBody"></p>
-  <span id="tutorialKeys" class="tutorial-keys"></span>
-  <p id="tutorialCue" class="tutorial-cue">Do the move to continue</p>
+<div class="tutorial-top">
+<span class="tutorial-meta">
+<span id="tutorialStep">1 / 3</span>
+<span id="tutorialPips" class="tutorial-pips" aria-hidden="true"></span>
+</span>
+<button id="tutorialSkip" type="button">Skip tutorial</button>
+</div>
+<b id="tutorialTitle">Steer</b>
+<p id="tutorialBody"></p>
+<span id="tutorialKeys" class="tutorial-keys"></span>
+<p id="tutorialCue" class="tutorial-cue">Do the move to continue</p>
 </div>
 
 <div id="raceBanner" class="race-banner hidden" role="status" aria-live="polite">
-  <span id="bannerName" class="banner-name"></span>
-  <b id="bannerPlace" class="banner-place"></b>
+<span id="bannerName" class="banner-name"></span>
+<b id="bannerPlace" class="banner-place"></b>
 </div>
 
 <div id="touch">
-  <div class="touch-side">
-    <button class="tbtn" data-input="left" aria-label="Steer left">◀</button>
-    <button class="tbtn" data-input="right" aria-label="Steer right">▶</button>
-  </div>
-  <div class="touch-side">
-    <button class="tbtn small" data-input="brake" aria-label="Brake">BRAKE</button>
-    <button class="tbtn gas" data-input="gas" aria-label="Gas">GAS</button>
-    <button class="tbtn small nitro" data-input="nitro" aria-label="NOS">NOS</button>
-  </div>
+<div class="touch-side">
+<button class="tbtn" data-input="left" aria-label="Steer left">◀</button>
+<button class="tbtn" data-input="right" aria-label="Steer right">▶</button>
+</div>
+<div class="touch-side">
+<button class="tbtn small" data-input="brake" aria-label="Brake">BRAKE</button>
+<button class="tbtn gas" data-input="gas" aria-label="Gas">GAS</button>
+<button class="tbtn small nitro" data-input="nitro" aria-label="NOS">NOS</button>
+</div>
 </div>
 
 <button id="pauseBtn" class="pause-open hidden" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
 <button id="muteBtn" class="pause-open mute-open hidden" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="mute-wave" d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute-slash" d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <div id="pause" class="pause-menu hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" tabindex="-1">
-  <div class="pause-panel">
-    <p class="kicker">Race paused</p>
-    <h2 id="pauseTitle">Paused</h2>
-    <p id="pauseHint" class="pause-hint"></p>
-    <div class="pause-actions">
-      <button id="pauseResume" class="big" type="button">Resume</button>
-      <button id="pauseRestart" class="big ghost" type="button">Restart run</button>
-      <button id="pauseQuit" class="big ghost" type="button">Quit to title</button>
-      <div class="btn-row pause-tools">
-        <button id="pauseSettings" class="ghost" type="button">Settings</button>
-        <button id="pauseHelp" class="ghost" type="button">Help</button>
-        <button id="photoPause" class="pause-photo ghost hidden" type="button" aria-label="Photo mode">Photo mode</button>
-      </div>
-    </div>
-  </div>
+<div class="pause-panel">
+<p class="kicker">Race paused</p>
+<h2 id="pauseTitle">Paused</h2>
+<p id="pauseHint" class="pause-hint"></p>
+<div class="pause-actions">
+<button id="pauseResume" class="big" type="button">Resume</button>
+<button id="pauseRestart" class="big ghost" type="button">Restart run</button>
+<button id="pauseQuit" class="big ghost" type="button">Quit to title</button>
+<div class="btn-row pause-tools">
+<button id="pauseSettings" class="ghost" type="button">Settings</button>
+<button id="pauseHelp" class="ghost" type="button">Help</button>
+<button id="photoPause" class="pause-photo ghost hidden" type="button" aria-label="Photo mode">Photo mode</button>
+</div>
+</div>
+</div>
 </div>
 <div id="pauseConfirm" class="pause-confirm hidden" role="alertdialog" aria-modal="true" aria-labelledby="pauseConfirmTitle">
-  <div class="pause-panel">
-    <h3 id="pauseConfirmTitle">Restart run?</h3>
-    <p id="pauseConfirmBody" class="pause-hint">This run will end and start again from the countdown.</p>
-    <div class="btn-row">
-      <button id="pauseConfirmYes" class="big danger solid" type="button">Restart</button>
-      <button id="pauseConfirmNo" class="big ghost" type="button">Cancel</button>
-    </div>
-  </div>
+<div class="pause-panel">
+<h3 id="pauseConfirmTitle">Restart run?</h3>
+<p id="pauseConfirmBody" class="pause-hint">This run will end and start again from the countdown.</p>
+<div class="btn-row">
+<button id="pauseConfirmYes" class="big danger solid" type="button">Restart</button>
+<button id="pauseConfirmNo" class="big ghost" type="button">Cancel</button>
+</div>
+</div>
 </div>
 
 <div id="crash" class="crash hidden" role="alert">
-  <b>Run stopped</b>
-  <span id="crashMsg">Something went wrong. Restart to play again.</span>  <button id="crashBtn" class="big" type="button">Restart run</button>
+<b>Run stopped</b>
+<span id="crashMsg">Something went wrong. Restart to play again.</span>  <button id="crashBtn" class="big" type="button">Restart run</button>
 </div>
 
 <button id="replayStop" class="replay-stop hidden" type="button">Stop replay</button>
 <div id="replayHud" class="replay-hud hidden" role="status" aria-live="polite">
-  <span class="replay-tag">REPLAY · LAST 6s</span>
-  <button id="replaySkip" class="big ghost" type="button">Skip replay</button>
+<span class="replay-tag">REPLAY · LAST 6s</span>
+<button id="replaySkip" class="big ghost" type="button">Skip replay</button>
 </div>
 <div id="resultsCountdown" class="results-countdown hidden" role="status" aria-live="assertive">
-  <span class="label">Results</span>
-  <b id="resultsCountdownNum">3</b>
+<span class="label">Results</span>
+<b id="resultsCountdownNum">3</b>
 </div>
 
 <div id="screen-start" class="screen">
-  <canvas id="titleArt" aria-hidden="true"></canvas>
-  <div class="title-hero" aria-hidden="true">
-    <picture>
-      <source media="(max-width: 819px)" srcset="assets/ui3/hero-apex-tall.webp">
-      <img src="assets/ui3/hero-apex.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
-    </picture>
-  </div>
-  <p class="kicker">15 tracks · 10 cars</p>
-  <p id="rankBadge" class="rank-badge" aria-label="Player rank">Level 1 · ROOKIE</p>
-  <h1>DRIFT<br><span class="accent-word">LOT</span></h1>
-  <div class="title-start-strip" aria-hidden="true"></div>
-  <p class="lede">Pick a mode, a car and a track. Hold the slide. Bank the combo.</p>
-  <div id="friendCard" class="friend-card hidden" role="region" aria-label="Friend score">
-    <p id="friendLine" class="friend-line"></p>
-    <div class="friend-actions">
-      <button id="friendPlayBtn" class="friend-play" type="button">Play</button>
-      <button id="friendCloseBtn" class="friend-close" type="button" aria-label="Hide friend score">Close</button>
-    </div>
-  </div>
-  <p id="ghostLinkNote" class="ghost-link-note hidden" role="status" aria-live="polite"></p>
-  <div class="title-modes-wrap">
-    <div class="title-modes-head"><span class="title-modes-label">Choose your race</span><span class="title-modes-count">6 modes</span></div>
-    <div id="titleModes" class="title-mode-rack" role="group" aria-label="Race modes"></div>
-  </div>
-  <button id="titleDaily" class="title-daily" type="button" data-state="open" aria-label="Daily challenge">
-    <span class="title-daily-copy">
-      <span class="title-daily-head">
-        <span class="title-daily-kicker">Daily challenge</span>
-        <span id="titleDailyState" class="title-daily-state">60s run</span>
-      </span>
-      <b id="titleDailyMain" class="title-daily-main">Today's daily challenge</b>
-      <span id="titleDailySub" class="title-daily-sub">Loading today's run...</span>
-      <span id="titleDailyStreak" class="title-daily-streak">No streak yet</span>
-      <span id="titleLadder" class="title-daily-ladder"></span>
-      <span id="titleGoal" class="title-daily-goal-line"></span>
-      <span class="title-daily-meta">
-        <span id="titleDailyGoals" class="title-daily-goals" aria-label="Daily goals today">0 / 3 goals</span>
-        <span id="titleDailyNext" class="title-daily-next">Next in --:--:--</span>
-      </span>
-    </span>
-    <span id="titleDailyGo" class="title-daily-go">Play</span>
-  </button>
-  <div class="btn-row title-actions">
-    <button id="startBtn" class="big" type="button">Play</button>
-    <p id="titleFirstHint" class="title-first-hint hidden">Hold GAS. Steer with ◀ ▶. Don't hit the walls.</p>
-    <button id="garageBtn" class="big ghost" type="button">Garage</button>
+<canvas id="titleArt" aria-hidden="true"></canvas>
+<div class="title-hero" aria-hidden="true">
+<picture>
+<source media="(max-width: 819px)" srcset="assets/ui3/hero-apex-tall.webp">
+<img src="assets/ui3/hero-apex.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+</picture>
+</div>
+<p class="kicker">15 tracks · 10 cars</p>
+<p id="rankBadge" class="rank-badge" aria-label="Player rank">Level 1 · ROOKIE</p>
+<h1>DRIFT<br><span class="accent-word">LOT</span></h1>
+<div class="title-start-strip" aria-hidden="true"></div>
+<p class="lede">Pick a mode, a car and a track. Hold the slide. Bank the combo.</p>
+<div id="friendCard" class="friend-card hidden" role="region" aria-label="Friend score">
+<p id="friendLine" class="friend-line"></p>
+<div class="friend-actions">
+<button id="friendPlayBtn" class="friend-play" type="button">Play</button>
+<button id="friendCloseBtn" class="friend-close" type="button" aria-label="Hide friend score">Close</button>
+</div>
+</div>
+<p id="ghostLinkNote" class="ghost-link-note hidden" role="status" aria-live="polite"></p>
+<div class="title-modes-wrap">
+<div class="title-modes-head"><span class="title-modes-label">Choose your race</span><span class="title-modes-count">6 modes</span></div>
+<div id="titleModes" class="title-mode-rack" role="group" aria-label="Race modes"></div>
+</div>
+<button id="titleDaily" class="title-daily" type="button" data-state="open" aria-label="Daily challenge">
+<span class="title-daily-copy">
+<span class="title-daily-head">
+<span class="title-daily-kicker">Daily challenge</span>
+<span id="titleDailyState" class="title-daily-state">60s run</span>
+</span>
+<b id="titleDailyMain" class="title-daily-main">Today's daily challenge</b>
+<span id="titleDailySub" class="title-daily-sub">Loading today's run...</span>
+<span id="titleDailyStreak" class="title-daily-streak">No streak yet</span>
+<span id="titleLadder" class="title-daily-ladder"></span>
+<span id="titleGoal" class="title-daily-goal-line"></span>
+<span class="title-daily-meta">
+<span id="titleDailyGoals" class="title-daily-goals" aria-label="Daily goals today">0 / 3 goals</span>
+<span id="titleDailyNext" class="title-daily-next">Next in --:--:--</span>
+</span>
+</span>
+<span id="titleDailyGo" class="title-daily-go">Play</span>
+</button>
+<div class="btn-row title-actions">
+<button id="startBtn" class="big" type="button">Play</button>
+<p id="titleFirstHint" class="title-first-hint hidden">Hold GAS. Steer with ◀ ▶. Don't hit the walls.</p>
+  <button id="garageBtn" class="big ghost" type="button">Garage</button>
     <button id="careerBtn" class="big ghost" type="button">Career</button>
     <button id="statsBtn" class="big ghost" type="button">Stats</button>
     <button id="helpBtn" class="big ghost" type="button">Help</button>
@@ -674,7 +674,7 @@
       <div class="seg" role="group" aria-label="Quality">
         <button class="seg-btn" data-quality="high" type="button" aria-pressed="false">High</button>
         <button class="seg-btn" data-quality="low" type="button" aria-pressed="false">Low</button>
-        <button class="seg-btn" data-quality="auto" type="button" aria-pressed="true">Auto</button>
+        <button class="seg-btn" data-quality="auto" type="button" aria-pressed="true">Medium</button>
       </div>
       <p id="qualityNote" class="set-note"></p>
     </section>
@@ -798,6 +798,7 @@
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
 <script type="module" src="game-v103.js"></script>
+<script type="module" src="quality-probe.js"></script>
 <script>
   setTimeout(function () {
     if (!window.__driftBooted) {
@@ -810,5 +811,5 @@
     }
   }, 8000);
 </script>
-</body>
+<!--eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee--></body>
 </html>
