@@ -1,0 +1,17 @@
+name: drift-deploy
+on:
+  push:
+    paths:
+      - '.github/workflows/drift-deploy.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Deploy archive
+        run: python3 .github/drift-deploy.py
