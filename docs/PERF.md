@@ -78,9 +78,9 @@ Method:
 | Audio files, total raw | 208,267 bytes (203 KB) |
 | Audio files, OGG only (the first choice) | 112,819 bytes (110 KB) |
 | Audio files, MP3 fallback only | 95,448 bytes (93 KB) |
-| First load raw (index.html + style.css + game-v105.js) | 757,344 bytes (+4,107) |
-| First load gzip | 181,409 bytes (+1,305 from 180,104) |
-| Core script gzip | 113,082 bytes |
+| First load raw (index.html + style.css + game-v106.js) | 757,502 bytes (+4,265) |
+| First load gzip | 181,449 bytes (+1,343 from 180,104) |
+| Core script gzip | 113,122 bytes |
 | Audio update cost, sound-check race | 0.0412 ms/frame average, 1.3 ms max |
 | Audio update cost, custom race read after sample load | 0.095 ms/frame average, 3.5 ms max over 60 frames |
 | AudioContext builds | 1 / 1 |
