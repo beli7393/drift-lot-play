@@ -1,0 +1,4459 @@
+{
+  "390x844": {
+    "errors": [],
+    "failed": [],
+    "step1": {
+      "step": "1 / 3",
+      "title": "Steer",
+      "body": "Hold GAS to move. Tap ◀ or ▶ to steer left and right.",
+      "keys": "GAS · ◀ ▶",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 622.8125,
+        "r": 290,
+        "b": 728,
+        "w": 278,
+        "h": 105.1875
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "waits": "1 / 3",
+    "step2Waits": {
+      "step": "2 / 3",
+      "title": "Drift"
+    },
+    "step2": {
+      "step": "2 / 3",
+      "title": "Drift",
+      "body": "Hold BRAKE and steer to slide. The slide builds your combo.",
+      "keys": "Hold BRAKE · ◀ or ▶",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 622.8125,
+        "r": 290,
+        "b": 728,
+        "w": 278,
+        "h": 105.1875
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "step3": {
+      "step": "3 / 3",
+      "title": "Let go to score",
+      "body": "Let go of the controls to bank the drift. A clean exit adds a bonus.",
+      "keys": "Let go · bank",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 607.625,
+        "r": 290,
+        "b": 728,
+        "w": 278,
+        "h": 120.375
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "done": {
+      "hidden": true,
+      "tutorialDone": true,
+      "raceStep": "3 / 3"
+    },
+    "secondRun": {
+      "hidden": true,
+      "display": "none",
+      "title": "Steer"
+    }
+  },
+  "844x390": {
+    "errors": [],
+    "failed": [],
+    "step1": {
+      "step": "1 / 3",
+      "title": "Steer",
+      "body": "Hold GAS to move. Tap ◀ or ▶ to steer left and right.",
+      "keys": "GAS · ◀ ▶",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 197.8125,
+        "r": 292,
+        "b": 300,
+        "w": 280,
+        "h": 102.1875
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "waits": "1 / 3",
+    "step2Waits": {
+      "step": "2 / 3",
+      "title": "Drift"
+    },
+    "step2": {
+      "step": "2 / 3",
+      "title": "Drift",
+      "body": "Hold BRAKE and steer to slide. The slide builds your combo.",
+      "keys": "Hold BRAKE · ◀ or ▶",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 197.8125,
+        "r": 292,
+        "b": 300,
+        "w": 280,
+        "h": 102.1875
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "step3": {
+      "step": "3 / 3",
+      "title": "Let go to score",
+      "body": "Let go of the controls to bank the drift. A clean exit adds a bonus.",
+      "keys": "Let go · bank",
+      "cue": "Do the move to continue",
+      "skip": "Skip",
+      "skipLabel": "Skip guide",
+      "skipSize": {
+        "w": 48,
+        "h": 44
+      },
+      "card": {
+        "l": 12,
+        "t": 182.625,
+        "r": 292,
+        "b": 300,
+        "w": 280,
+        "h": 117.375
+      },
+      "inView": true,
+      "overflow": false,
+      "overflowX": false,
+      "controlsClear": true,
+      "save": {
+        "version": 5,
+        "tutorialDone": false,
+        "modeTips": {},
+        "ladder": {
+          "level": 0,
+          "best": 0
+        },
+        "dailyGoal": {
+          "date": "2026-12-24",
+          "kind": "score",
+          "mode": "free",
+          "target": 250,
+          "done": false,
+          "streak": 0,
+          "lastDone": "",
+          "lastScore": 0
+        },
+        "weeklyCup": {
+          "version": 1,
+          "weeks": {}
+        },
+        "credits": 0,
+        "owned": [
+          "kei_flatbed"
+        ],
+        "selected": "kei_flatbed",
+        "upgrades": {
+          "kei_flatbed": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "wedge_86": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tire_wagon": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "tube_kart": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "boso_sedan": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "whale_tail": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "blower_rod": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "group_b": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "rig_18": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          },
+          "prism_zero": {
+            "engine": 0,
+            "tyres": 0,
+            "weight": 0
+          }
+        },
+        "selectedTrackId": "city",
+        "unlocked": [
+          "city"
+        ],
+        "tracks": {
+          "city": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "coast": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "mountain": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "dock": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "desert": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "harbor": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "snow": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "motorway": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "oldtown": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "valley": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "canyon": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "quarry": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "greenhell": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "midnightbay": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          },
+          "firegorge": {
+            "bestScore": 0,
+            "bestTime": 0,
+            "finished": false,
+            "bestStars": 0
+          }
+        },
+        "carBests": {},
+        "career": {
+          "version": 3,
+          "credits": 0,
+          "done": {},
+          "daily": null,
+          "dailyGoals": {
+            "date": "",
+            "finish": false,
+            "time": false,
+            "ghost": false
+          },
+          "dailyStreak": {
+            "count": 0,
+            "last": ""
+          },
+          "weekly": null,
+          "dailyClaims": [],
+          "dailyStreakClaims": [],
+          "weeklyClaims": [],
+          "clockDay": "",
+          "clockWeek": ""
+        },
+        "ghostOn": true,
+        "ghosts": {},
+        "dailyGhost": null,
+        "looks": {
+          "kei_flatbed": {
+            "paint": "pearl",
+            "rims": "sport",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "pearl"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "wedge_86": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "lip",
+            "decal": "stripe",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "stripe"
+            ]
+          },
+          "tire_wagon": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "tube_kart": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "boso_sedan": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "chevron",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "chevron"
+            ]
+          },
+          "whale_tail": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "racer",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "racer"
+            ]
+          },
+          "blower_rod": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          },
+          "group_b": {
+            "paint": "stock",
+            "rims": "sport",
+            "spoiler": "wing",
+            "decal": "twin",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "twin"
+            ]
+          },
+          "rig_18": {
+            "paint": "stock",
+            "rims": "gold",
+            "spoiler": "stock",
+            "decal": "checker",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none",
+              "checker"
+            ]
+          },
+          "prism_zero": {
+            "paint": "stock",
+            "rims": "dark",
+            "spoiler": "stock",
+            "decal": "none",
+            "ownedPaints": [
+              "stock"
+            ],
+            "ownedDecals": [
+              "none"
+            ]
+          }
+        },
+        "selectedMode": "free",
+        "atmosphere": "base",
+        "modeBests": {
+          "city": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "coast": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "mountain": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "dock": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "desert": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "harbor": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "snow": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "motorway": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "oldtown": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "valley": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "canyon": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "quarry": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "greenhell": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "midnightbay": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          },
+          "firegorge": {
+            "timeAttack": {
+              "bestTime": 0
+            },
+            "checkpointRush": {
+              "bestCheckpoints": 0,
+              "bestScore": 0
+            },
+            "elimination": {
+              "bestTime": 0,
+              "bestGap": 0
+            },
+            "knockout": {
+              "bestPlace": 0,
+              "bestTime": 0
+            },
+            "rush": {
+              "bestScore": 0,
+              "bestClosePasses": 0
+            }
+          }
+        },
+        "modeWins": {},
+        "leaderboards": {},
+        "guideDone": true,
+        "firstCrashSeen": false,
+        "difficulty": "normal",
+        "difficultyPicked": true,
+        "assistSteer": true,
+        "assistBrake": true,
+        "drivingLine": false,
+        "gamepad": true,
+        "vibration": true,
+        "keyMap": {
+          "left": "a",
+          "right": "d",
+          "accelerate": "w",
+          "brake": "space",
+          "drift": "shift",
+          "nitro": "n"
+        },
+        "stats": {
+          "runs": 0,
+          "distance": 0,
+          "scoreTotal": 0,
+          "bestScore": 0,
+          "bestByTrack": {},
+          "longestDrift": 0,
+          "topSpeed": 0,
+          "bestBank": 0,
+          "bestMultiplier": 0,
+          "maxBanks": 0,
+          "bestRunDistance": 0,
+          "cleanRuns": 0,
+          "creditsEarned": 0,
+          "creditsSpent": 0,
+          "playDays": [
+            "2026-12-24"
+          ],
+          "streak": 1,
+          "bestStreak": 1,
+          "tracksFinished": [],
+          "trackNames": {},
+          "careerWins": 0
+        },
+        "achievements": {},
+        "soundOn": true,
+        "masterVolume": 0.8,
+        "engineVolume": 0.75,
+        "musicVolume": 0.6,
+        "sfxVolume": 0.8,
+        "controls": "touch",
+        "quality": "low",
+        "reduceMotion": null,
+        "highContrast": false,
+        "integrity": "dl1-af95ce6ed18db279"
+      }
+    },
+    "done": {
+      "hidden": true,
+      "tutorialDone": true,
+      "raceStep": "3 / 3"
+    },
+    "secondRun": {
+      "hidden": true,
+      "display": "none",
+      "title": "Steer"
+    }
+  },
+  "skip390": {
+    "skipText": "Skip",
+    "skipLabel": "Skip guide",
+    "skipSize": {
+      "w": 48,
+      "h": 44
+    },
+    "beforeInView": true,
+    "after": {
+      "hidden": true,
+      "tutorialDone": true
+    },
+    "second": {
+      "hidden": true
+    },
+    "errors": []
+  },
+  "rush390x844": {
+    "text": "Gate 1 · 95 m",
+    "label": "Next gate left, 100 metres",
+    "role": "status",
+    "dir": "left",
+    "rotate": "rotate(-35deg)",
+    "rect": {
+      "l": 137.4375,
+      "t": 631.609375,
+      "r": 252.5625,
+      "b": 696,
+      "w": 115.125,
+      "h": 64.390625
+    },
+    "inView": true,
+    "controlsClear": true,
+    "overflowX": false,
+    "modeClass": "screen hidden",
+    "errors": []
+  },
+  "rush844x390": {
+    "text": "Gate 1 · 95 m",
+    "label": "Next gate left, 90 metres",
+    "role": "status",
+    "dir": "left",
+    "rotate": "rotate(-34deg)",
+    "rect": {
+      "l": 348.4375,
+      "t": 346,
+      "r": 495.5625,
+      "b": 382,
+      "w": 147.125,
+      "h": 36
+    },
+    "inView": true,
+    "controlsClear": true,
+    "overflowX": false,
+    "modeClass": "screen hidden",
+    "errors": []
+  }
+}

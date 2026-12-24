@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v110.js">
+<link rel="modulepreload" href="game-v111.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -119,6 +119,11 @@
 <div id="modeIntro" class="mode-intro hidden" aria-hidden="true">
 <b id="modeIntroTitle"></b>
 <span id="modeIntroText"></span>
+</div>
+
+<div id="rushGateHint" class="rush-gate-hint hidden" role="status" aria-live="polite" aria-atomic="true" aria-label="Next gate ahead">
+<svg id="rushGateArrow" class="rush-gate-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 L21 20 L12 15.5 L3 20 Z" fill="currentColor"/></svg>
+<span id="rushGateText" class="rush-gate-text">Next gate</span>
 </div>
 
 <div id="tutorialCard" class="tutorial-card hidden" role="status" aria-live="polite">
@@ -809,7 +814,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v110.js"></script>
+<script type="module" src="game-v111.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   setTimeout(function () {
