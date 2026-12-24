@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v109.js">
+<link rel="modulepreload" href="game-v110.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -367,7 +367,7 @@
     <button id="againBtn" class="big" type="button">Retry</button>
     <button id="raceAgainBtn" class="big ghost" type="button">Race again</button>
     <button id="nextRaceBtn" class="big solid" type="button">Next race</button>
-    <button id="shareBtn" class="big ghost" type="button">Share</button>
+    <button id="shareBtn" class="big ghost" type="button">Share card</button>
     <button id="overMoreBtn" class="big ghost" type="button" aria-expanded="false" aria-controls="overMore">More</button>
   </div>
   <div id="overMore" class="result-more" hidden>
@@ -451,6 +451,7 @@
     <button id="retryBtn" class="big" type="button">Retry</button>
     <button id="raceAgainResultBtn" class="ghost" type="button">Race again</button>
     <button id="resultNextBtn" class="big solid" type="button">Next race</button>
+    <button id="resultShareCardBtn" class="ghost" type="button">Share card</button>
     <button id="resultShareBtn" class="ghost" type="button">Share</button>
     <button id="resultCopyBtn" class="ghost" type="button">Copy score line</button>
     <button id="resultReminderBtn" class="ghost hidden" type="button">Remind me tomorrow</button>
@@ -744,8 +745,12 @@
       <h3 id="shareTitle">Share card</h3>
       <button id="shareClose" class="big ghost" type="button">Close</button>
     </div>
-    <img id="shareImage" alt="DRIFT LOT run card with track, car, mode, stars, best lap, total time and play link" width="720" height="900">
-    <p class="share-note">Touch and hold the image to save it. On a computer, right-click it.</p>
+    <img id="shareImage" alt="DRIFT LOT run card with best score, track, mode, car, game link and Made by DRIFT LOT" width="720" height="900">
+    <div class="share-actions">
+      <button id="shareDownloadBtn" class="big" type="button">Download image</button>
+      <button id="shareNativeBtn" class="big ghost hidden" type="button">Share</button>
+    </div>
+    <p id="shareNote" class="share-note" role="status" aria-live="polite">Made by DRIFT LOT. Save the image to your device. Nothing is uploaded.</p>
   </div>
 </div>
 
@@ -804,7 +809,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v109.js"></script>
+<script type="module" src="game-v110.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   setTimeout(function () {

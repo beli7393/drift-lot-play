@@ -78,9 +78,9 @@ Method:
 | Audio files, total raw | 208,267 bytes (203 KB) |
 | Audio files, OGG only (the first choice) | 112,819 bytes (110 KB) |
 | Audio files, MP3 fallback only | 95,448 bytes (93 KB) |
-| First load raw (index.html + style.css + game-v109.js) | 765,969 bytes (+7,647 vs v108) |
-| First load gzip | 183,505 bytes (+1,735 vs v108) |
-| Core script gzip | 114,012 bytes |
+| First load raw (index.html + style.css + game-v110.js) | 769,261 bytes (+3,292 vs v109) |
+| First load gzip | 184,268 bytes (+763 vs v109) |
+| Core script gzip | 114,579 bytes |
 | Audio update cost, sound-check race | 0.0412 ms/frame average, 1.3 ms max |
 | Audio update cost, custom race read after sample load | 0.095 ms/frame average, 3.5 ms max over 60 frames |
 | AudioContext builds | 1 / 1 |
@@ -151,9 +151,9 @@ Method:
 | Combined skids + speed lines, Low | 0.018 ms/frame (about 0.11% of 16.7 ms) |
 | Camera kick cost | one `world.shake` call per chain step, no frame loop |
 | Skid pool memory | fixed 180 marks; 2,396 drops over 6,000 frames kept 152/180 active |
-| First load raw (index.html + style.css + game-v109.js) | 765,969 bytes (+8,467 vs v106) |
-| First load gzip | 183,505 bytes (+2,056 vs v106) |
-| Core script gzip | 114,012 bytes (+1,890 vs v106) |
+| First load raw (index.html + style.css + game-v110.js) | 769,261 bytes (+11,759 vs v106) |
+| First load gzip | 184,268 bytes (+2,819 vs v106) |
+| Core script gzip | 114,579 bytes (+2,457 vs v106) |
 | Page errors in headless drift run | 0 |
 
 Headless run details: High speed lines grew from 11 streaks at 0.27 intensity

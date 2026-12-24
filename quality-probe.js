@@ -1,5 +1,5 @@
 /* DRIFT LOT v111: first-load frame probe and small fps counter.
-   Runs as a module after game-v109.js. Measures 90 frames once on the first
+   Runs as a module after game-v110.js. Measures 90 frames once on the first
    load, picks Low, Medium or High from the result, clicks the matching
    Settings button so the game saves the pick and applies it, then stores a
    small marker so later loads skip the measure. A long-press in the top-left
