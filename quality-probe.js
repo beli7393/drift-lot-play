@@ -5,8 +5,10 @@
    small marker so later loads skip the measure. A long-press in the top-left
    corner toggles a small readout; the next press hides it. The readout shows
    only fps and the quality level. v116 also starts the first-race goal and
-   control hint. No art, no network, no new dependencies. */
+   control hint. v117 starts the results panel with the race result and next
+   target. No art, no network, no new dependencies. */
 import { startFirstRaceCoach } from "./first-race-coach.js";
+import { startResultsGoal } from "./results-goal.js";
 export const FPS_FRAMES = 90;
 export const HIGH_FPS = 55;
 export const MEDIUM_FPS = 30;
@@ -279,4 +281,5 @@ function startProbe() {
 if (typeof window !== "undefined" && typeof document !== "undefined") {
   startProbe();
   startFirstRaceCoach();
+  startResultsGoal();
 }
