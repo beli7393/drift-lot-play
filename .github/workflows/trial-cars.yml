@@ -1,0 +1,16 @@
+name: trial-cars
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/apply-trial.py
+      - run: |
+          git config user.name beli7393
+          git config user.email belisarius7393@gmail.com
+          git add -A
+          git commit -m "Trial car models: 4 mint.gg CC0 + 2 vinish.dev CC BY 4.0, bump to v104"
+          git push
