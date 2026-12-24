@@ -4,21 +4,21 @@
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
    v119: first-run on-track guide, soft start and Rush next-gate arrow.
-   v118 (sound, build v111): four small CC BY 4.0 vinish.dev samples under
+   v118 (sound, build v112): four small CC BY 4.0 vinish.dev samples under
    assets/sfx/ for engine, tyre squeal, crash and menu click; generated sound
-   stays as fallback. Cache v111 holds the sample files so offline sound works.
+   stays as fallback. Cache v112 holds the sample files so offline sound works.
    v117: results-goal.js adds one results panel with place, race time, best
    lap, new best lap or the gap to your best lap, and one next target line.
    v116: first-race-coach.js shows one short goal line and one control hint
    on the first race only; the hint fades after the first turn or 4 s.
-   v111: quality-probe.js measures 90 frames once on first load, picks Low,
+   v112: quality-probe.js measures 90 frames once on first load, picks Low,
    Medium or High and saves it; long-press top-left shows fps and quality.
-   v111: real CC-BY GLB bodies for all ten cars on High/Auto, with spinning
+   v112: real CC-BY GLB bodies for all ten cars on High/Auto, with spinning
    and steering wheels. Low keeps the flat procedural body and loads no model
    files. The GLB files are runtime-cached when a High/Auto player first loads
    them, never precached. Small picker thumbnails rendered from the real cars
    are precached so the picker shows them on every quality without a GLB load.
-   v111: full offline app. Precache the ten car plates, every bundle (all 15
+   v112: full offline app. Precache the ten car plates, every bundle (all 15
    tracks, 10 cars and the generated audio), icons and guide in one versioned
    cache. Install is all or nothing, navigation pages are cached only when
    their bundle matches CACHE, and a newly activated worker deletes old caches.
@@ -41,7 +41,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v111";
+const CACHE = "driftlot-v112";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -96,15 +96,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v111.js",
-  "game-v111-engine.js",
-  "game-v111-career.js",
-  "game-v111-modes.js",
-  "game-v111-tracks.js",
-  "game-v111-share.js",
-  "game-v111-ghost.js",
-  "game-v111-records.js",
-  "game-v111-weekly.js",
+  "game-v112.js",
+  "game-v112-engine.js",
+  "game-v112-career.js",
+  "game-v112-modes.js",
+  "game-v112-tracks.js",
+  "game-v112-share.js",
+  "game-v112-ghost.js",
+  "game-v112-records.js",
+  "game-v112-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

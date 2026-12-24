@@ -49,6 +49,34 @@ changed. The under-load numbers above show the size of the GPU queue effect.
 Raw runs: `live/qa/v83/perf/before-390.json`, `live/qa/v83/perf/after-390.json`
 (local notes, not tracked; `live/` is gitignored).
 
+## NEON DISTRICT night rain, 390x844, High and Low (2026-12-24)
+
+Measured with the `tools/perf.js` harness in headless Chromium (Playwright),
+viewport 390x844 CSS px, device pixel ratio 1.5, software WebGL / SwiftShader.
+NEON DISTRICT only, fresh starter car, real world, car and physics. Draw calls,
+triangles, points and lines are read from three.js `renderer.info` after a real
+`render()` call at race start and mid-race. CPU is the JS game logic time per
+frame over 600 driving frames (scripted driver, two 120 Hz physics steps, chase
+camera, car view); render time is not in that number. Low is quality `low`,
+effects level 2. High is quality `high`, effects level 0.
+
+| Quality | Phase | Draw calls | Triangles | Lines | Points | Shader programs | Render pixels | JS mean (ms) | JS max (ms) |
+|---|---|---:|---:|---:|---:|---:|---|---:|---:|
+| High | start | 100 | 18,234 | 546 | 204 | 30 | 1.25x (488x1055) | 0.090 | 5.0 |
+| High | mid-race | 113 | 21,034 | 546 | 204 | 33 | 1.25x (488x1055) | 0.090 | 5.0 |
+| Low | start | 94 | 14,394 | 0 | 108 | 42 | 1x (390x844) | 0.064 | 5.1 |
+| Low | mid-race | 107 | 16,064 | 0 | 108 | 45 | 1x (390x844) | 0.064 | 5.1 |
+
+The High row draws the 520 light rain streaks plus 26 splashes in one line draw
+(546 line segments, one draw call). The Low row reports 0 lines: Low keeps the
+dark sky, street lamps, lamp pools, neon signs, wet road sheen, puddles, wet-road
+reflections and car headlights, and cuts the rain lines and tyre spray. The High
+screen rain is a static 2D canvas painted once per resize, so it adds no WebGL
+draw calls and no per-frame canvas work. Software WebGL is slow on this VM, so
+these are not real phone FPS figures; no real phone GPU frame time was measured.
+
+Screenshots and raw JSON: `docs/night-rain-2026-12-24/`.
+
 ## Sound samples and audio cost, 390x844, Low (2026-12-24)
 
 Target: add four small CC BY 4.0 vinish.dev samples (engine loop, tyre
@@ -78,9 +106,9 @@ Method:
 | Audio files, total raw | 208,267 bytes (203 KB) |
 | Audio files, OGG only (the first choice) | 112,819 bytes (110 KB) |
 | Audio files, MP3 fallback only | 95,448 bytes (93 KB) |
-| First load raw (index.html + style.css + game-v111.js) | 773,139 bytes (+7,170 vs v109) |
-| First load gzip | 185,434 bytes (+1,929 vs v109) |
-| Core script gzip | 115,265 bytes |
+| First load raw (index.html + style.css + game-v112.js) | 777,121 bytes (+11,152 vs v109) |
+| First load gzip | 186,713 bytes (+3,208 vs v109) |
+| Core script gzip | 116,322 bytes |
 | Audio update cost, sound-check race | 0.0412 ms/frame average, 1.3 ms max |
 | Audio update cost, custom race read after sample load | 0.095 ms/frame average, 3.5 ms max over 60 frames |
 | AudioContext builds | 1 / 1 |
@@ -151,7 +179,7 @@ Method:
 | Combined skids + speed lines, Low | 0.018 ms/frame (about 0.11% of 16.7 ms) |
 | Camera kick cost | one `world.shake` call per chain step, no frame loop |
 | Skid pool memory | fixed 180 marks; 2,396 drops over 6,000 frames kept 152/180 active |
-| First load raw (index.html + style.css + game-v111.js) | 773,139 bytes (+15,637 vs v106) |
+| First load raw (index.html + style.css + game-v112.js) | 773,139 bytes (+15,637 vs v106) |
 | First load gzip | 185,434 bytes (+3,985 vs v106) |
 | Core script gzip | 115,265 bytes (+3,143 vs v106) |
 | Page errors in headless drift run | 0 |

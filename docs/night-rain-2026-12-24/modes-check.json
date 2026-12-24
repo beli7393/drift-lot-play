@@ -1,0 +1,81 @@
+{
+  "modes": {
+    "free": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 Next ★ 5,000 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Time 90 Lap 0.00s",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    },
+    "timeAttack": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 Next ★ 5,000 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Clock 0.00s Lap 0.00s Split --",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    },
+    "checkpointRush": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Time 15 Lap 1:15.00 Gates 0",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    },
+    "elimination": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 Next ★ 5,000 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Time 90 Lap 0.00s Gap +6 m",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    },
+    "knockout": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 Next ★ 5,000 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Cars 8 Lap 0.00s Place 8th",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    },
+    "rush": {
+      "mode": "controls-keyboard racing startline gatezone",
+      "rainOn": true,
+      "hud": "Score 0 Best 0 Credits 0 Next ★ 5,000 KEI FLATBED Kei Truck · RWD Combo 0 ×1 NOS Speed 0 km/h Time 60 Lap 0.00s Passes 0",
+      "canvas": {
+        "w": 487,
+        "h": 1055
+      },
+      "sr": "Speed 0 km/h",
+      "errors": []
+    }
+  },
+  "garage": {
+    "open": true,
+    "action": "Start race",
+    "title": "Choose a car",
+    "errors": []
+  },
+  "keyboard": {
+    "throttle": 1,
+    "speedText": "0",
+    "sr": "Speed 0 km/h"
+  }
+}
