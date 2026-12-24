@@ -555,7 +555,7 @@
 
     <h3>Laps and tracks</h3>
     <ul>
-      <li>Each track has <strong>three checkpoints</strong> at 25%, 50% and 75% of the loop, then the finish line. Pass them in order to record a full lap and a lap time. In Checkpoint rush, every checkpoint and the lap line count as a gate (4 gates per lap).</li>
+      <li>Each track has <strong>three checkpoints</strong> at 25%, 50% and 75% of the loop, then the finish line. Pass them in order to record a full lap and a lap time. In Rush, every checkpoint and the lap line count as a gate (4 gates per lap).</li>
       <li>You start with NEON DISTRICT open. Each next track opens when you finish the track before it, or score that track's unlock score on the track before it. Each open track card on the track picker shows your best star rating from any star-rated run and your best lap time from your saved track record before you start. Older saves fall back to the saved track best score for stars. An open track with no saved time shows Best time --.</li>
       <li>Tap the <strong>pause</strong> button to pause. The game also pauses when the page is hidden. Resume at the same time and speed from the pause cover.</li>
     </ul>
@@ -628,7 +628,7 @@
 
   <section id="modes">
     <h2>Game modes</h2>
-    <p>There are <strong>six modes</strong>. Tap <strong>Play</strong>, choose a mode, then pick an unlocked track. Every mode pays normal run credits plus a small mode run bonus (see <a href="#credits" style="color:var(--accent)">Credits and upgrades</a>). <strong>Time attack</strong>, <strong>Checkpoint rush</strong>, <strong>Elimination</strong> and <strong>Knockout</strong> also pay a first-win bonus once per track and mode; Free run and Rush have no first-win bonus.</p>
+    <p>There are <strong>six modes</strong>. Tap <strong>Play</strong>, choose a mode, then pick an unlocked track. Every mode pays normal run credits plus a small mode run bonus (see <a href="#credits" style="color:var(--accent)">Credits and upgrades</a>). <strong>Time attack</strong>, <strong>Rush</strong>, <strong>Elimination</strong> and <strong>Knockout</strong> also pay a first-win bonus once per track and mode; Free run and Traffic rush have no first-win bonus.</p>
     <p>On your first run of each mode, a short <strong>MODE GOAL</strong> card shows the goal and one tactic. It waits for the tutorial and launch gantry, hides after 7 seconds of play or when you tap <strong>Got it</strong>, and shows once per mode on that device. Career, daily and weekly events do not show it.</p>
     <p>Every results screen has a <strong>NEXT RUN</strong> card. It names the closest next target: points to your first star or the next star, the next track unlock, a personal best, a time attack target, gates to clear the rush, the podium, a career rival or the next medal. It also shows a short coaching tip; after a rough run the tip points to the fix, such as how to straighten up and bank the chain or ease off the brake before a wall. A lost career, daily or weekly run shows the open win reward on the card too.</p>
     <table class="stack">
@@ -638,13 +638,13 @@
       <tbody>
         <tr><td class="lead" data-label="Mode">Free run</td><td class="long" data-label="Rules">90 seconds. Drift to build the chain and bank it for score.</td><td class="money" data-label="First-win bonus">None</td></tr>
         <tr><td class="lead" data-label="Mode">Time attack</td><td class="long" data-label="Rules">One lap against a per-track target time from the balance sim (about 1.10× the best stock-car lap). Splits show at each checkpoint and the finish. Finish at or under the target to win; the normal run clock still applies (DNF if it expires first).</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Checkpoint rush</td><td class="long" data-label="Rules">Start with 15 seconds. Each gate (a checkpoint or the lap line; 4 gates per lap) adds 13 seconds. Reach 6 gates before the clock reaches 0 to win. The run ends when you reach 6 gates or the clock reaches 0.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
+        <tr><td class="lead" data-label="Mode">Rush</td><td class="long" data-label="Rules">Start with 15 seconds. Each gate (a checkpoint or the lap line; 4 gates per lap) adds 13 seconds. Reach 6 gates before the clock reaches 0 to win. The run ends when you reach 6 gates or the clock reaches 0.</td><td class="money" data-label="First-win bonus">200 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Elimination</td><td class="long" data-label="Rules">A rival starts 6 m behind you and drives with the same physics and racing line as the career rival. On Normal: skill 0.48, corner grip 5.5, top speed 15.5 m/s. Easy and Hard scale the rival's pace (0.88× / 1.14×) and skill (−0.08 / +0.08): top speed 13.6 / 15.5 / 17.67 m/s, corner grip 4.86 / 5.5 / 6.14. It slows for corners and recovers after a crash. If it takes the lead, you lose. Stay ahead for 90 seconds to win.</td><td class="money" data-label="First-win bonus">250 CR</td></tr>
         <tr><td class="lead" data-label="Mode">Knockout</td><td class="long" data-label="Rules">8 cars: you and 7 rivals. The last car across the line each lap is out. Be the last car left to win. The race has a 300-second limit. Rivals are solid: rear-ending one slows you and nudges it forward, a rival hitting you from behind bumps you forward and slows itself, and side contact pushes both cars apart. Rival pace scales with difficulty (Easy 0.88×, Normal 1×, Hard 1.14×); the pack's grip, acceleration and braking also follow difficulty.</td><td class="money" data-label="First-win bonus">300 CR</td></tr>
-        <tr><td class="lead" data-label="Mode">Rush</td><td class="long" data-label="Rules">60 seconds in heavy traffic: 10 to 20 traffic cars depending on track length. Speed above 9 m/s scores (speed − 9) × 5 points per second. A close pass within 4.6 m at 9 m/s or more scores 120 + round(speed × 4). A passed car cannot pay again for 6 seconds. A traffic hit within 2.6 m loses the chain and resets the multiplier; hits lock for 1.6 seconds. Traffic is solid: contact shoves both cars apart, including during the hit lock. Traffic speed scales with difficulty (Easy 0.88×, Normal 1×, Hard 1.14×).</td><td class="money" data-label="First-win bonus">None</td></tr>
+        <tr><td class="lead" data-label="Mode">Traffic rush</td><td class="long" data-label="Rules">60 seconds in heavy traffic: 10 to 20 traffic cars depending on track length. Speed above 9 m/s scores (speed − 9) × 5 points per second. A close pass within 4.6 m at 9 m/s or more scores 120 + round(speed × 4). A passed car cannot pay again for 6 seconds. A traffic hit within 2.6 m loses the chain and resets the multiplier; hits lock for 1.6 seconds. Traffic is solid: contact shoves both cars apart, including during the hit lock. Traffic speed scales with difficulty (Easy 0.88×, Normal 1×, Hard 1.14×).</td><td class="money" data-label="First-win bonus">None</td></tr>
       </tbody>
     </table>
-    <p class="note">A first-win bonus pays <b>once per track and mode</b>. Time attack needs a completed lap at or under the target time. Checkpoint rush pays when you reach 6 gates in one run. Elimination pays when you survive 90 seconds without being passed. Knockout pays when you are the last car left. Free run and Rush pay only normal run credits.</p>
+    <p class="note">A first-win bonus pays <b>once per track and mode</b>. Time attack needs a completed lap at or under the target time. Rush pays when you reach 6 gates in one run. Elimination pays when you survive 90 seconds without being passed. Knockout pays when you are the last car left. Free run and Traffic rush pay only normal run credits.</p>
     <p class="note">Time attack targets: NEON DISTRICT 24.94 s, SUNSET COAST 26.27 s, RIDGE PASS 32.36 s, DOCKYARD RUN 32.33 s, DUST HIGHWAY 29.33 s, RAIN HARBOR 29.79 s, FROST PASS 39.78 s, NIGHT RING 29.50 s, OLD TOWN 40.46 s, SUNRISE VALLEY 36.48 s, RED CANYON 49.20 s, STONE QUARRY 43.97 s, GREEN HELL 37.40 s, MIDNIGHT BAY 48.59 s, FIRE GORGE 50.20 s.</p>
   </section>
 
@@ -656,10 +656,10 @@
     <p>Every normal mode run also pays a <strong>mode run bonus</strong> on top of the formula, so short tight tracks and close races still pay fairly:</p>
     <ul>
       <li><strong>Time attack:</strong> +150 credits if you beat the target time, otherwise +50.</li>
-      <li><strong>Checkpoint rush:</strong> +25 credits for each gate, up to +150.</li>
+      <li><strong>Rush:</strong> +25 credits for each gate, up to +150.</li>
       <li><strong>Elimination:</strong> +200 credits if you survive, otherwise +25.</li>
       <li><strong>Knockout:</strong> +400 for 1st, +250 for 2nd, +150 for 3rd, +80 for 4th–5th, +40 for 6th–8th.</li>
-      <li><strong>Rush:</strong> +15 credits per close pass, up to +300.</li>
+      <li><strong>Traffic rush:</strong> +15 credits per close pass, up to +300.</li>
       <li><strong>Free run:</strong> no extra mode run bonus.</li>
     </ul>
 
@@ -1099,14 +1099,14 @@
     <h3>What does pay</h3>
     <ul>
       <li><strong>Normal run or mode run (all six modes):</strong> <span class="mono">round(score / 100 + distance × 0.5)</span> credits, plus the mode run bonus above.</li>
-      <li><strong>First win in a mode on a track:</strong> 200 credits for Time attack, 200 for Checkpoint rush, 250 for Elimination and 300 for Knockout, once per track and mode. Free run and Rush pay no first-win bonus.</li>
+      <li><strong>First win in a mode on a track:</strong> 200 credits for Time attack, 200 for Rush, 250 for Elimination and 300 for Knockout, once per track and mode. Free run and Traffic rush pay no first-win bonus.</li>
       <li><strong>Career event first win:</strong> the event reward from the tables above (1,200 to 28,000 credits). Every run also pays score and distance credits; repeat wins pay only those run credits.</li>
       <li><strong>Daily challenge win:</strong> 800 to 1,200 credits, once per UTC date.</li>
       <li><strong>Weekly event win:</strong> 1,800 to 2,800 credits, once per ISO week.</li>
       <li><strong>Achievement unlock:</strong> its reward, once each (100 to 1,500 credits).</li>
     </ul>
     <h3>Star rating (no credits)</h3>
-    <p>Normal and mode runs give up to 3 stars on the results screen from the run score, using the per-track targets in the <a href="#tracks" style="color:var(--accent)">Tracks</a> table. Checkpoint rush shows no stars. Stars are a rating only; they do not pay credits. The track picker shows your best star rating for each open track from every star-rated mode; older saves fall back to the saved track best score. Career events have their own 3 star targets, which open chapters. During Free run and the other star-rated modes (Time attack, Elimination, Knockout and Rush), the HUD shows the next star target as Next ★. A toast marks each new star and when you pass your saved best score. Checkpoint rush shows no stars, and career events show their own Target line.</p>
+    <p>Normal and mode runs give up to 3 stars on the results screen from the run score, using the per-track targets in the <a href="#tracks" style="color:var(--accent)">Tracks</a> table. Rush shows no stars. Stars are a rating only; they do not pay credits. The track picker shows your best star rating for each open track from every star-rated mode; older saves fall back to the saved track best score. Career events have their own 3 star targets, which open chapters. During Free run and the other star-rated modes (Time attack, Elimination, Knockout and Traffic rush), the HUD shows the next star target as Next ★. A toast marks each new star and when you pass your saved best score. Rush shows no stars, and career events show their own Target line.</p>
   </section>
 
   <section id="extras">
@@ -1114,7 +1114,7 @@
     <h3>Difficulty</h3>
     <ul>
       <li><strong>Easy:</strong> rivals score 16% less (0.84×, Career), run slower (0.88× pace) and drive with less skill (−0.08). <strong>Normal:</strong> standard rivals (1×). <strong>Hard:</strong> rivals score 20% more (1.2×, Career), run faster (1.14× pace) and drive sharper (+0.08).</li>
-      <li>Difficulty changes rivals in Career, Elimination, Knockout and Rush (in Rush it changes traffic speed only). Free run, Time attack and Checkpoint rush have no opponents. Event cash stays the same at every level. It starts on Normal; change it in Settings.</li>
+      <li>Difficulty changes rivals in Career, Elimination, Knockout and Traffic rush (in Traffic rush it changes traffic speed only). Free run, Time attack and Rush have no opponents. Event cash stays the same at every level. It starts on Normal; change it in Settings.</li>
     </ul>
     <h3>Assists</h3>
     <ul>
@@ -1148,7 +1148,7 @@
       <li><strong>NOS needs a full gauge.</strong> It starts at 60%, fills from drifting and near misses, then a burst gives 18 m/s² for 1.8 seconds with a 1.6-second cool-down. Save it for a straight.</li>
       <li><strong>Upgrades are per car.</strong> Buy a car first, then its Engine, Tyres or Weight upgrades. Engine raises the bank boost; the button NOS burst stays at 18 m/s² for 1.8 seconds.</li>
       <li><strong>Check track width and grip loss.</strong> FROST PASS is the narrowest at 9 m and starts losing grip above 6 m/s. NIGHT RING is widest at 18 m; SUNRISE VALLEY holds grip to 30 m/s and NEON DISTRICT to 26 m/s.</li>
-      <li><strong>Need credits for a new car?</strong> Every normal or mode run pays score and distance credits plus a mode run bonus. Time attack, Checkpoint rush, Elimination and Knockout pay a first-win bonus once per track and mode. Career, daily and weekly events pay score and distance credits on every run, even a loss or repeat win, plus a fixed reward on the first win; replay career events to raise stars and best time.</li>
+      <li><strong>Need credits for a new car?</strong> Every normal or mode run pays score and distance credits plus a mode run bonus. Time attack, Rush, Elimination and Knockout pay a first-win bonus once per track and mode. Career, daily and weekly events pay score and distance credits on every run, even a loss or repeat win, plus a fixed reward on the first win; replay career events to raise stars and best time.</li>
       <li><strong>On a phone, BRAKE is also the handbrake.</strong> Hold BRAKE and steer to slide with 45% gas, lift to brake, and use NOS when the gauge is full. With Tilt, hold BRAKE and tilt to drift.</li>
       <li><strong>Stuck on an event?</strong> Lower the difficulty to Easy in Settings; it only changes rivals, not cash. Turn Steering help or Braking hint on or off in Settings to match your feel.</li>
     </ul>
