@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="DRIFT LOT: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v108.js">
+<link rel="modulepreload" href="game-v109.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -541,7 +541,7 @@
 
   <div id="carRail" class="car-rail" role="group" aria-label="Cars"></div>
   <div class="garage-nav">
-    <p class="garage-hint" id="garageHint">Tap a car to preview it. Scroll for upgrades and paint.</p>
+    <p class="garage-hint" id="garageHint">Swipe or use ← → to change car. Scroll for upgrades and paint.</p>
     <div class="garage-jump" role="group" aria-label="Garage sections">
       <button id="garageUpgradesBtn" class="garage-jump-btn" type="button" aria-controls="upgradeCard">Upgrades</button>
       <button id="garagePaintBtn" class="garage-jump-btn" type="button" aria-controls="paintCard">Paint shop</button>
@@ -549,15 +549,22 @@
   </div>
 
   <div class="garage-main">
-    <section class="garage-card" aria-label="Car details">
-      <div id="garagePreview" class="garage-preview" aria-hidden="true"><canvas id="showroom" class="showroom-canvas" aria-hidden="true"></canvas><div id="garagePreviewFallback" class="garage-preview-fallback"></div></div>
+    <section class="garage-card garage-hero-card" aria-label="Car details">
+      <div class="garage-hero">
+        <button id="garagePrev" class="garage-arrow" type="button" aria-label="Previous car">‹</button>
+        <div id="garagePreview" class="garage-preview" aria-hidden="true"><canvas id="showroom" class="showroom-canvas" aria-hidden="true"></canvas><div id="garagePreviewFallback" class="garage-preview-fallback"></div></div>
+        <button id="garageNext" class="garage-arrow" type="button" aria-label="Next car">›</button>
+      </div>
+      <p class="garage-pager"><span id="garageCounter" aria-live="polite"></span><span>Turntable</span></p>
       <div class="garage-name-row">
-        <h3 id="garageCarName">Lot Hatch</h3>
+        <h3 id="garageCarName" aria-live="polite">Lot Hatch</h3>
         <span class="garage-badges"><span id="garageCarClass" class="garage-class">Drift</span><span id="garageCarTag" class="garage-tag">Starter · FWD</span><span id="garageCarPrice" class="garage-price">Free</span></span>
       </div>
+      <p id="garageRaceLine" class="garage-race-line" aria-live="polite"></p>
+      <div id="garageQuickPaints" class="garage-quick-paints" role="group" aria-label="Quick paint colours"></div>
       <p id="garageBlurb" class="car-blurb"></p>
-      <div id="garageStats" class="stat-list"></div>
-      <button id="garageAction" class="big" type="button">Drive this car</button>
+      <div id="garageStats" class="stat-list" aria-label="Quick stats"></div>
+      <button id="garageAction" class="big" type="button">Start race</button>
       <p id="garageNote" class="garage-note" role="status" aria-live="polite"></p>
     </section>
 
@@ -797,7 +804,7 @@
 
 <noscript><p class="fallback">DRIFT LOT needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v108.js"></script>
+<script type="module" src="game-v109.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   setTimeout(function () {
