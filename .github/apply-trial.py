@@ -39,17 +39,12 @@ for root, dirs, files in os.walk("."):
                 open(p, "w", encoding="utf-8", errors="surrogateescape").write(t)
                 print("sed", p)
 
-# Fix group_b thumbnail: it was stored base64-encoded once too many.
 thumb = "assets/cars/thumbs/group_b.webp"
-raw = open(thumb, "rb").read()
-try:
-    raw.decode("ascii")
-    if raw.startswith(b"UklGR"):
-        raw = base64.b64decode(raw)
-        open(thumb, "wb").write(raw)
-        print("thumb fixed", len(raw))
-except UnicodeDecodeError:
-    pass
+raw = open(thumb, "rb").read().strip()
+if raw.startswith(b"UklGR"):
+    raw = base64.b64decode(raw + b"=" * (-len(raw) % 4))
+    open(thumb, "wb").write(raw)
+    print("thumb fixed", len(raw), raw[:4])
 
 credits = open("CREDITS.md", encoding="utf-8").read()
 if "## Trial car models" not in credits:
