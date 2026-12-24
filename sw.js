@@ -3,6 +3,8 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
+   v117: results-goal.js adds one results panel with place, race time, best
+   lap, new best lap or the gap to your best lap, and one next target line.
    v116: first-race-coach.js shows one short goal line and one control hint
    on the first race only; the hint fades after the first turn or 4 s.
    v111: quality-probe.js measures 90 frames once on first load, picks Low,
@@ -92,7 +94,8 @@ const FILES = [
   "game-v103-records.js",
   "game-v103-weekly.js",
   "quality-probe.js",
-  "first-race-coach.js"
+  "first-race-coach.js",
+  "results-goal.js"
 ];
 
 function url(path) {
