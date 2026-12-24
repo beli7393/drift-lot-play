@@ -1,0 +1,57 @@
+name: og-tags
+on:
+  push:
+    paths:
+      - .github/workflows/og-tags.yml
+permissions:
+  contents: write
+jobs:
+  patch-guide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add OG and Twitter tags to the guide page
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("guide/index.html")
+          s = p.read_text(encoding="utf-8")
+          if 'property="og:title"' in s:
+              print("already tagged")
+              raise SystemExit(0)
+          theme = '<meta name="theme-color" content="#060911">\n'
+          assert s.count(theme) == 1
+          desc = "DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips."
+          img = "https://beli7393.github.io/drift-lot-play/assets/og-card.jpg"
+          alt = "DRIFT LOT: a 3D drift car sliding past a checkered gantry at night, with the words DRIFT LOT and Hold the slide. Bank the combo."
+          block = (
+              '<meta property="og:title" content="DRIFT LOT \u2014 Player Guide">\n'
+              f'<meta property="og:description" content="{desc}">\n'
+              '<meta property="og:type" content="website">\n'
+              '<meta property="og:url" content="https://beli7393.github.io/drift-lot-play/guide/">\n'
+              '<meta property="og:site_name" content="DRIFT LOT">\n'
+              '<meta property="og:locale" content="en_US">\n'
+              f'<meta property="og:image" content="{img}">\n'
+              '<meta property="og:image:type" content="image/jpeg">\n'
+              '<meta property="og:image:width" content="1200">\n'
+              '<meta property="og:image:height" content="630">\n'
+              f'<meta property="og:image:alt" content="{alt}">\n'
+              '<meta name="twitter:card" content="summary_large_image">\n'
+              '<meta name="twitter:title" content="DRIFT LOT \u2014 Player Guide">\n'
+              f'<meta name="twitter:description" content="{desc}">\n'
+              f'<meta name="twitter:image" content="{img}">\n'
+              f'<meta name="twitter:image:alt" content="{alt}">\n'
+          )
+          p.write_text(s.replace(theme, theme + block, 1), encoding="utf-8")
+          print("guide patched")
+          PY
+      - name: Commit the guide tags
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide/index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Link previews: add OG/Twitter tags to the guide page"
+          git push
