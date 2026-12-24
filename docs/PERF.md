@@ -106,9 +106,9 @@ Method:
 | Audio files, total raw | 208,267 bytes (203 KB) |
 | Audio files, OGG only (the first choice) | 112,819 bytes (110 KB) |
 | Audio files, MP3 fallback only | 95,448 bytes (93 KB) |
-| First load raw (index.html + style.css + game-v112.js) | 777,121 bytes (+11,152 vs v109) |
-| First load gzip | 186,713 bytes (+3,208 vs v109) |
-| Core script gzip | 116,322 bytes |
+| First load raw (index.html + style.css + game-v113.js) | 787,873 bytes (+10,752 vs v112) |
+| First load gzip | 189,766 bytes (+3,053 vs v112) |
+| Core script gzip | 118,661 bytes |
 | Audio update cost, sound-check race | 0.0412 ms/frame average, 1.3 ms max |
 | Audio update cost, custom race read after sample load | 0.095 ms/frame average, 3.5 ms max over 60 frames |
 | AudioContext builds | 1 / 1 |
@@ -190,3 +190,25 @@ to 13 at 0.39 while drifting; Low quality capped them at 3 streaks
 slide and 30 at the ×2 chain step. The ×2 `multiplier` event produced the
 expected kick values (0.09 s, power 0.082), and the frame guard suppressed it
 on the slow VM (`applied: false`, `shake: false`), as designed.
+
+## Phone FPS readout and report, 390x844 (2026-12-24)
+
+Checked with the built v113 files in headless Chromium at 390x844, device
+pixel ratio 1.5, mobile touch user agent. The FPS readout is off by default.
+When turned on from Settings > Phone or the pause menu it shows in the
+top-left corner, fixed above the HUD, with `pointer-events: none` so it never
+takes taps. Measured box at 390x844: x 6, y 6, width 95.7 px, height 19.2 px
+(plus the phone safe-area insets on a real device). On the race screen it sits
+over the top-left edge of the score HUD.
+
+The report is local only. In the headless run, Send phone report opened a panel
+with the device, screen, quality, FPS last 10s, track and mode text. Copy put
+the same text on the clipboard. Share passed the same text to the share sheet
+when present. The Email report link was `mailto:mizeandmagic@outlook.com` with
+the subject and body filled in. Escape closed the report and kept the pause menu
+open. Page errors: 0. Failed requests: 0. External requests: 0.
+
+The headless VM uses software WebGL at about 1 to 4 fps, so its report FPS
+numbers are not phone numbers. The real phone frame rate is what Dave's report
+measures. Evidence: `docs/phone-report-2026-12-24/browser-check.json` and the
+three PNGs in the same folder.

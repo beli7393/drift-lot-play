@@ -1,5 +1,5 @@
-/* DRIFT LOT v112: first-load frame probe and small fps counter.
-   Runs as a module after game-v112.js. Measures 90 frames once on the first
+/* DRIFT LOT v113: first-load frame probe and small fps counter.
+   Runs as a module after game-v113.js. Measures 90 frames once on the first
    load, picks Low, Medium or High from the result, clicks the matching
    Settings button so the game saves the pick and applies it, then stores a
    small marker so later loads skip the measure. A long-press in the top-left
@@ -83,6 +83,17 @@ export function readQuality(storage) {
     return data && typeof data.quality === "string" ? data.quality : "auto";
   } catch (err) {
     return "auto";
+  }
+}
+
+export function readFpsReadout(storage) {
+  try {
+    const raw = storage && storage.getItem(SAVE_KEY);
+    if (!raw) return false;
+    const data = JSON.parse(raw);
+    return !!(data && data.fpsReadout === true);
+  } catch (err) {
+    return false;
   }
 }
 
@@ -177,23 +188,46 @@ function startProbe() {
     rafId = win.requestAnimationFrame(frameTick);
   }
 
-  function showCounter() {
+  function notifyReadout(on) {
+    try {
+      win.dispatchEvent(new win.CustomEvent("driftlot:fpsreadoutchange", { detail: { on: !!on } }));
+    } catch (err) { /* old browser: the settings toggle still drives the readout */ }
+  }
+
+  let openedByLongPress = false;
+
+  function showCounter(fromUser) {
     counter.hidden = false;
     counter.style.display = "block";
+    openedByLongPress = fromUser !== false;
     winStart = 0;
     winFrames = 0;
     lastFps = 0;
     paintCounter();
     win.cancelAnimationFrame(rafId);
     rafId = win.requestAnimationFrame(frameTick);
+    if (fromUser !== false) notifyReadout(true);
   }
 
-  function hideCounter() {
+  function hideCounter(fromUser) {
     counter.hidden = true;
     counter.style.display = "none";
+    openedByLongPress = false;
     win.cancelAnimationFrame(rafId);
     rafId = 0;
+    if (fromUser !== false) notifyReadout(false);
   }
+
+  win.addEventListener("driftlot:fpsreadout", function (e) {
+    const on = !!(e && e.detail && e.detail.on === true);
+    if (on) showCounter(false);
+    else hideCounter(false);
+  });
+  win.__driftFpsReadout = {
+    set: function (on) { if (on) showCounter(false); else hideCounter(false); },
+    isOn: function () { return !counter.hidden; }
+  };
+  if (readFpsReadout(storage)) showCounter(false);
 
   /* ---------- long-press in the top-left corner ---------- */
   let pressTimer = 0;
@@ -207,8 +241,20 @@ function startProbe() {
   }
   doc.addEventListener("pointerdown", function (e) {
     if (!counter.hidden) {
-      hideCounter();
+      if (openedByLongPress) {
+        hideCounter();
+        cancelPress();
+        return;
+      }
+      if (!inCorner(e.clientX, e.clientY)) return;
       cancelPress();
+      pressId = e.pointerId;
+      pressTimer = win.setTimeout(function () {
+        pressTimer = 0;
+        pressId = null;
+        if (!counter.hidden) hideCounter();
+        else showCounter();
+      }, LONG_PRESS_MS);
       return;
     }
     if (!inCorner(e.clientX, e.clientY)) return;
@@ -229,7 +275,7 @@ function startProbe() {
     }, true);
   });
   doc.addEventListener("contextmenu", function (e) {
-    if (pressTimer || !counter.hidden || inCorner(e.clientX, e.clientY)) e.preventDefault();
+    if (pressTimer || inCorner(e.clientX, e.clientY)) e.preventDefault();
   }, true);
 
   /* ---------- first-load 90-frame measure, once ---------- */

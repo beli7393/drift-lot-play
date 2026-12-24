@@ -12141,3 +12141,36 @@ body.photo-mode #rainGlass.rain-glass { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   #rainGlass.rain-glass { transition: none; }
 }
+
+/* ---------- v113 phone FPS readout and report panel ---------- */
+#pause .pause-panel { max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; }
+#pauseFpsToggle, #pauseReport { min-height: 48px; padding: 8px 6px; font-size: 11px; line-height: 1.15; }
+#pauseFpsToggle[aria-pressed="true"] { background: var(--u-yellow); color: var(--u-ink-text); border-color: var(--u-ink-deep); }
+.report-panel { z-index: 41; }
+.report-card { max-width: 500px; border-color: rgba(56, 214, 255, 0.4); }
+.report-text {
+  margin: 0;
+  padding: 12px;
+  max-height: min(46vh, 360px);
+  max-height: min(46dvh, 360px);
+  overflow: auto;
+  border: 2px solid rgba(255, 247, 230, 0.18);
+  border-radius: 8px;
+  background: #0b0e10;
+  color: var(--u-cream, #fff7e6);
+  font: 700 13px/1.55 var(--mono, ui-monospace, monospace);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.report-text:focus-visible { outline: 3px solid var(--paper, #fff7e6); outline-offset: 2px; }
+.report-actions .report-mail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--u-cream, #fff7e6);
+  min-height: 48px;
+}
+.report-actions .report-mail:hover { color: var(--u-ink-text, #07041a); }

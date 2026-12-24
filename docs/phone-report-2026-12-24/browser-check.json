@@ -1,0 +1,149 @@
+{
+  "defaultReadout": {
+    "hidden": true,
+    "display": "none",
+    "settingsToggle": "Off",
+    "saveFpsReadout": false
+  },
+  "settingsSection": {
+    "visible": true,
+    "text": "PHONE FPS readout OFF Shows a small frame rate readout in the top-left corner of the screen. Off by default. SEND PHONE REPORT Builds a short report on this phone. Nothing is sent by itself. No upload and no tracking."
+  },
+  "afterSettingsOn": {
+    "hidden": false,
+    "text": "60 fps · High",
+    "rect": {
+      "x": 6,
+      "y": 6,
+      "width": 95.7,
+      "height": 19.2,
+      "right": 101.7,
+      "bottom": 25.2
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "settingsToggle": "On",
+    "aria": "true",
+    "saved": true,
+    "pointerEvents": "none",
+    "fontSize": "11px"
+  },
+  "race": {
+    "readoutText": "4 fps · High",
+    "rainOn": true,
+    "sr": "Speed 22 km/h",
+    "throttle": 1,
+    "speed": "29"
+  },
+  "pauseMenu": {
+    "fpsText": "FPS readout: On",
+    "reportText": "Send phone report",
+    "pausePanel": {
+      "x": 16,
+      "y": 147,
+      "width": 358,
+      "height": 549,
+      "bottom": 697,
+      "viewportH": 844
+    }
+  },
+  "pauseOff": {
+    "hidden": true,
+    "text": "FPS readout: Off",
+    "saved": false
+  },
+  "pauseOn": {
+    "hidden": false,
+    "text": "FPS readout: On",
+    "saved": true
+  },
+  "report": {
+    "text": "DRIFT LOT phone report\nDevice: Pixel 8 (Android 14)\nScreen: 390x844 @ 1.5x\nQuality: High\nFPS last 10s: avg 2, worst 0\nTrack: NEON DISTRICT\nMode: Free run",
+    "card": {
+      "x": 12,
+      "y": 213,
+      "width": 366,
+      "height": 419,
+      "bottom": 631,
+      "viewportH": 844
+    },
+    "buttons": [
+      {
+        "id": "reportClose",
+        "text": "Close",
+        "href": null,
+        "rect": {
+          "x": 294,
+          "y": 233,
+          "width": 69,
+          "height": 48,
+          "bottom": 281
+        }
+      },
+      {
+        "id": "reportCopyBtn",
+        "text": "Copy",
+        "href": null,
+        "rect": {
+          "x": 27,
+          "y": 469,
+          "width": 164,
+          "height": 49,
+          "bottom": 518
+        }
+      },
+      {
+        "id": "reportShareBtn",
+        "text": "Share",
+        "href": null,
+        "rect": {
+          "x": 199,
+          "y": 469,
+          "width": 164,
+          "height": 49,
+          "bottom": 518
+        }
+      },
+      {
+        "id": "reportMailLink",
+        "text": "Email report",
+        "href": "mailto:mizeandmagic@outlook.com?subject=DRIFT%20LOT%20phone%20report&body=DRIFT%20LOT%20phone%20report%0ADevice%3A%20Pixel%208%20(Android%2014)%0AScreen%3A%20390x844%20%40%201.5x%0AQuality%3A%20High%0AFPS%20last%2010s%3A%20avg%202%2C%20worst%200%0ATrack%3A%20NEON%20DISTRICT%0AMode%3A%20Free%20run",
+        "rect": {
+          "x": 27,
+          "y": 526,
+          "width": 336,
+          "height": 48,
+          "bottom": 574
+        }
+      }
+    ],
+    "focus": "reportClose",
+    "note": "Ready on this phone only. Nothing is sent until you copy, share or email it.",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "copy": {
+    "note": "Report copied. Paste it into a message or email.",
+    "clipboard": "DRIFT LOT phone report\nDevice: Pixel 8 (Android 14)\nScreen: 390x844 @ 1.5x\nQuality: High\nFPS last 10s: avg 2, worst 0\nTrack: NEON DISTRICT\nMode: Free run"
+  },
+  "share": {
+    "shared": {
+      "title": "DRIFT LOT phone report",
+      "text": "DRIFT LOT phone report\nDevice: Pixel 8 (Android 14)\nScreen: 390x844 @ 1.5x\nQuality: High\nFPS last 10s: avg 2, worst 0\nTrack: NEON DISTRICT\nMode: Free run"
+    },
+    "note": "Report shared."
+  },
+  "escapeBefore": true,
+  "escapeAfter": {
+    "reportHidden": true,
+    "pauseStillOpen": true,
+    "focus": "pauseReport"
+  },
+  "errors": [],
+  "failed": [],
+  "externalRequests": []
+}
