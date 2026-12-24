@@ -78,9 +78,9 @@ Method:
 | Audio files, total raw | 208,267 bytes (203 KB) |
 | Audio files, OGG only (the first choice) | 112,819 bytes (110 KB) |
 | Audio files, MP3 fallback only | 95,448 bytes (93 KB) |
-| First load raw (index.html + style.css + game-v106.js) | 757,502 bytes (+4,265) |
-| First load gzip | 181,449 bytes (+1,343 from 180,104) |
-| Core script gzip | 113,122 bytes |
+| First load raw (index.html + style.css + game-v107.js) | 758,284 bytes (+4,265) |
+| First load gzip | 181,749 bytes (+1,343 from 180,104) |
+| Core script gzip | 113,422 bytes |
 | Audio update cost, sound-check race | 0.0412 ms/frame average, 1.3 ms max |
 | Audio update cost, custom race read after sample load | 0.095 ms/frame average, 3.5 ms max over 60 frames |
 | AudioContext builds | 1 / 1 |
@@ -96,3 +96,69 @@ measured on this VM.
 
 Raw run: `/tmp/driftlot-sound-perf2/soak-sound-on.json` (failed only on the
 VM low-end fps floor, 0 page errors, 1 AudioContext, drift active).
+
+## Speed and slide feel, 390x844 (2026-12-24)
+
+Target: skid marks under sliding tyres that fade out and stay small, speed
+lines that grow with speed, and a small camera kick on each drift chain step.
+Keep drift score, sound and the frame budget. Low quality cuts effects first.
+No new downloads.
+
+Changes:
+
+- Skid marks live 5.2 s and fade over the last 1.6 s (`SKID_LIFE_SECONDS`,
+  `SKID_FADE_SECONDS`). Drop interval is 0.06 s sliding and 0.075 s braking.
+  The pool is fixed at 180 marks (`EFFECT_CAPS.skidMarks`), so memory does
+  not grow with run length.
+- Speed lines count grows with speed (existing `streakCount` in `src/looks.js`).
+  High full speed draws 28 streaks, nitro draws 35, Low quality draws 8 and
+  frame-guard step 3 draws 19.
+- Drift chain step kick: `driftKick(multiplier)` adds a 0.09 s camera pulse of
+  0.06 + 0.022 * (step - 1) power; step 1 has no kick, ×5 tops out at 0.148.
+  It calls `world.shake` once per `multiplier` event, only when camera shake
+  is allowed (not Low, not reduced motion, and not frame-guard level 0).
+- Low quality: effects level 2, speed line count x 0.35, smoke and camera
+  shake off, no chain kick.
+
+Method:
+
+- Node 24 benchmark: Three `Scene`, `createCarView` + `createEffects` with a
+  stubbed 2D canvas, 60 fps steps. Baseline with no skids ran 3,000 frames;
+  High sliding ran 6,000 frames; Low effects level 2 ran 3,000 frames.
+- Headless Chromium (SwiftShader) at 390x844: `createSpeedLines().draw` on a
+  390x844 canvas for 1,200 frames per case after 60 warm-up frames.
+- Real game in headless Chromium at 390x844 with a signed High-quality save,
+  drifting with W + D + Shift, reading `window.__driftFxQa()`.
+- This VM uses software WebGL at about 4.5 fps at 390x844, so the frame guard
+  dropped camera shake (`quality.level = 0`) and the kick stayed suppressed in
+  the headless run. A real-phone 50 fps figure was not measured here.
+
+### Results
+
+| Check | Result |
+|---|---:|
+| Skid marks + car update, High sliding (pool 152/180 active) | 0.0238 ms/frame |
+| Same baseline with no skids | 0.0043 ms/frame |
+| Skid added cost, High sliding | 0.0194 ms/frame |
+| Skid marks + car update, Low level sliding (pool 76/180 active) | 0.0119 ms/frame |
+| Skid added cost, Low level | 0.0076 ms/frame |
+| Speed lines, High full speed (28 streaks) | 0.0534 ms/frame |
+| Speed lines, High mid speed (16 streaks) | 0.0297 ms/frame |
+| Speed lines, High nitro (35 streaks) | 0.0661 ms/frame |
+| Speed lines, Low quality (8 streaks) | 0.0059 ms/frame |
+| Speed lines, frame-guard level 3 (19 streaks) | 0.0339 ms/frame |
+| Combined skids + speed lines, High | 0.077 ms/frame (about 0.46% of 16.7 ms) |
+| Combined skids + speed lines, Low | 0.018 ms/frame (about 0.11% of 16.7 ms) |
+| Camera kick cost | one `world.shake` call per chain step, no frame loop |
+| Skid pool memory | fixed 180 marks; 2,396 drops over 6,000 frames kept 152/180 active |
+| First load raw (index.html + style.css + game-v107.js) | 758,284 bytes (+782 vs v106) |
+| First load gzip | 181,749 bytes (+300 vs v106) |
+| Core script gzip | 113,422 bytes (+300 vs v106) |
+| Page errors in headless drift run | 0 |
+
+Headless run details: High speed lines grew from 11 streaks at 0.27 intensity
+to 13 at 0.39 while drifting; Low quality capped them at 3 streaks
+(`low: true`, effects level 2). Skid marks were active 14 at 1.5 s into a
+slide and 30 at the ×2 chain step. The ×2 `multiplier` event produced the
+expected kick values (0.09 s, power 0.082), and the frame guard suppressed it
+on the slow VM (`applied: false`, `shake: false`), as designed.
