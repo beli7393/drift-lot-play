@@ -37,7 +37,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v103";
+const CACHE = "driftlot-v104";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -84,15 +84,15 @@ const FILES = [
   "assets/cars/thumbs/rig_18.webp",
   "assets/cars/thumbs/prism_zero.webp",
   "CREDITS.md",
-  "game-v103.js",
-  "game-v103-engine.js",
-  "game-v103-career.js",
-  "game-v103-modes.js",
-  "game-v103-tracks.js",
-  "game-v103-share.js",
-  "game-v103-ghost.js",
-  "game-v103-records.js",
-  "game-v103-weekly.js",
+  "game-v104.js",
+  "game-v104-engine.js",
+  "game-v104-career.js",
+  "game-v104-modes.js",
+  "game-v104-tracks.js",
+  "game-v104-share.js",
+  "game-v104-ghost.js",
+  "game-v104-records.js",
+  "game-v104-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
