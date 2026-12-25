@@ -51,9 +51,11 @@
    price line.
    v119 (M4): daily challenge shows its local date seed on the title card and
    on the mode screen, with best today, best yesterday and the local-midnight
-   countdown. No server, no account, no network call. */
+   countdown. No server, no account, no network call.
+   v120: minified style.css with no visual change, and a first-load size guard
+   at 770,000 bytes raw and 186,000 bytes gzip in tests/v120-size-guard.test.js. */
 
-const CACHE = "driftlot-v119";
+const CACHE = "driftlot-v120";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -98,15 +100,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v119.js",
-  "game-v119-engine.js",
-  "game-v119-career.js",
-  "game-v119-modes.js",
-  "game-v119-tracks.js",
-  "game-v119-share.js",
-  "game-v119-ghost.js",
-  "game-v119-records.js",
-  "game-v119-weekly.js",
+  "game-v120.js",
+  "game-v120-engine.js",
+  "game-v120-career.js",
+  "game-v120-modes.js",
+  "game-v120-tracks.js",
+  "game-v120-share.js",
+  "game-v120-ghost.js",
+  "game-v120-records.js",
+  "game-v120-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

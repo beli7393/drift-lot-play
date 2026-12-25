@@ -346,3 +346,32 @@ the rules source for every daily mode, and a stationary car still scores zero
   (`docs/a11y-2026-12-25-m4/`); title and mode screenshots
   (`docs/daily-m4-390x844/`); live repo `beli7393/drift-lot-play` v119,
   cache `driftlot-v119`. Source repo `beli7393/drift-lot` stayed private.
+
+## v120 first-load room and size guard, 390x844 (2026-12-25)
+
+v120 makes room under the load caps with no visible change. `style.css` is now
+minified with esbuild 0.28.2 (`npx --yes esbuild@0.28.2 style.css --minify`).
+No selectors, rules, cars, tracks or modes were removed. The same rules are
+only written in shorter form. All other first-load files are unchanged. Tests
+that checked CSS source spelling were updated to the minified spelling of the
+same rules.
+
+| First load part | v119 | v120 |
+| --- | ---: | ---: |
+| index.html | 49,447 B | 49,447 B |
+| style.css | 374,196 B | 316,268 B |
+| core game-vNN.js | 371,268 B | 371,268 B |
+| raw total | 794,911 B | 736,983 B |
+| gzip total (zlib level 9) | 190,026 B | 183,680 B |
+| core gzip (zlib level 9) | 119,637 B | 119,636 B |
+
+- Cut: 57,928 B raw and 6,346 B gzip. Raw cap 795,000 B and gzip cap 192,000 B
+  still pass, with much more room.
+- New guard thresholds: first load must stay at or under 770,000 B raw and
+  186,000 B gzip. The guard is `tests/v120-size-guard.test.js`; it runs as part
+  of `npm test` (`node --test tests/*.test.js`). It fails the test run when
+  index.html + style.css + core bundle goes over either limit.
+- Checks: `npm test` 455/455 pass, including the new guard; accessibility PASS
+  0 failures (`docs/a11y-2026-12-25-v120/`); headless 390x844 phone check PASS
+  (`docs/phone-check-2026-12-25-v120/`); live repo `beli7393/drift-lot-play`
+  v120, cache `driftlot-v120`. Source repo `beli7393/drift-lot` stayed private.
