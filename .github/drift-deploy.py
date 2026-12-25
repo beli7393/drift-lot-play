@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-import hashlib, http.cookiejar, pathlib, re, shutil, subprocess, sys, tarfile, tempfile, traceback, urllib.request
+import hashlib, pathlib, shutil, subprocess, sys, tarfile, tempfile, traceback, urllib.request
 
-PAGE = 'https://tmpfiles.org/w7A6Pu4I9sgK/drift-lot-v116-live.tar.gz'
+URL = 'https://pomf2.lain.la/f/da33f5vt.tar.gz'
 SHA = '20511a6f901592c46581bc0342be368c0c5f2d07b0d923a75ac48f43a4fbc26f'
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIAG = []
@@ -10,20 +10,11 @@ def run(cmd):
     subprocess.run(cmd, cwd=ROOT, check=True)
 
 try:
-    cj = http.cookiejar.CookieJar()
-    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
-    opener.addheaders = [('User-Agent', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'), ('Accept', 'text/html,application/xhtml+xml,*/*')]
     with tempfile.TemporaryDirectory() as td:
         td = pathlib.Path(td)
         arc = td / 'live.tar.gz'
-        page = opener.open(PAGE, timeout=60).read().decode('utf8', 'replace')
-        DIAG.append('page ' + str(len(page)))
-        m = re.search(r'https://tmpfiles\.org/dl/[0-9.]+/[A-Za-z0-9]+/w7A6Pu4I9sgK/drift-lot-v116-live\.tar\.gz', page)
-        DIAG.append('link ' + str(bool(m)))
-        if not m:
-            DIAG.append(page[:1000])
-            raise SystemExit('no direct download link')
-        resp = opener.open(m.group(0), timeout=180)
+        req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) drift-lot-deploy'})
+        resp = urllib.request.urlopen(req, timeout=180)
         DIAG.append('download ' + str(resp.status) + ' ' + str(resp.headers.get('Content-Type')) + ' ' + str(resp.headers.get('Content-Length')))
         with open(arc, 'wb') as f:
             shutil.copyfileobj(resp, f)
@@ -52,7 +43,7 @@ try:
                 p.unlink()
         for d in ('assets/plates', 'assets/cars/orig'):
             shutil.rmtree(ROOT / d, ignore_errors=True)
-        for f in ('.github/drift-deploy.py', '.github/workflows/drift-deploy.yml'):
+        for f in ('.github/drift-deploy.py', '.github/workflows/drift-deploy.yml', '.deploy-error.txt'):
             (ROOT / f).unlink(missing_ok=True)
     run(['git', 'config', 'user.name', 'drift-deploy'])
     run(['git', 'config', 'user.email', 'actions@users.noreply.github.com'])
