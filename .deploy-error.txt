@@ -1,0 +1,31 @@
+page 3210
+link False
+<!DOCTYPE html>
+<html>
+<head>
+    <title>/tmp/files - drift-lot-v116-live.tar.gz</title>
+
+    <meta http-equiv="content-Type" content="text/html; charset=UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap' rel='stylesheet'/>
+    <link href="/css/style.css?v=431d559" media="all" rel="stylesheet" type="text/css"/>
+
+            <script data-cfasync="false" src="//dgaf2ncy4dtan.cloudfront.net/?nfagd=1213451"></script>
+                <script async src="https://www.googletagmanager.com/gtag/js?id=UA-66112161-2"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'UA-66112161-2');
+</script>
+    </head>
+<body>
+<div id="container">
+            <div class="topbar-promo">
+        Use <a href="https://onlyfiles.com" target="_
+ERROR SystemExit('no direct download link')
+Traceback (most recent call last):
+  File "/home/runner/work/drift-lot-play/drift-lot-play/.github/drift-deploy.py", line 25, in <module>
+    raise SystemExit('no direct download link')
+SystemExit: no direct download link
