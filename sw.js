@@ -1,4 +1,4 @@
-/* DRIFT LOT offline cache. Bump CACHE when you change a listed file.
+/* SLIDE CITY offline cache. Bump CACHE when you change a listed file.
    Keep the game-vNN.js bundle name in step with CACHE, so a phone with an old
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
@@ -55,9 +55,11 @@
    v120: minified style.css with no visual change, and a first-load size guard
    at 770,000 bytes raw and 186,000 bytes gzip in tests/v120-size-guard.test.js.
    v121: short skippable first-launch intro, three first-race teaching hints
-   with device flags, and one next-step button on both results screens. */
+   with device flags, and one next-step button on both results screens.
+   v122: game renamed to SLIDE CITY. Same gameplay; only player
+   visible names, page tags, manifest, share text and worker cache version. */
 
-const CACHE = "driftlot-v121";
+const CACHE = "driftlot-v122";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -102,15 +104,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v121.js",
-  "game-v121-engine.js",
-  "game-v121-career.js",
-  "game-v121-modes.js",
-  "game-v121-tracks.js",
-  "game-v121-share.js",
-  "game-v121-ghost.js",
-  "game-v121-records.js",
-  "game-v121-weekly.js",
+  "game-v122.js",
+  "game-v122-engine.js",
+  "game-v122-career.js",
+  "game-v122-modes.js",
+  "game-v122-tracks.js",
+  "game-v122-share.js",
+  "game-v122-ghost.js",
+  "game-v122-records.js",
+  "game-v122-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
@@ -184,7 +186,7 @@ async function networkFirst(event, request) {
     if (cached) return cached;
     const offline = await cache.match(url("offline.html"));
     if (offline) return offline;
-    return new Response("DRIFT LOT is offline and its cache is empty. Open it once with the network on.", {
+    return new Response("SLIDE CITY is offline and its cache is empty. Open it once with the network on.", {
       status: 503,
       headers: { "content-type": "text/plain; charset=utf-8" }
     });

@@ -1,4 +1,4 @@
-# DRIFT LOT accessibility report
+# SLIDE CITY accessibility report
 
 - Axe: title-normal 0, garage-normal 0, race-normal 0, result-normal 0, settings-normal 0, title-high 0, garage-high 0, race-high 0, result-high 0
 - Contrast: normal min 4.78:1 (0 failures), high min 4.78:1 (0 failures)

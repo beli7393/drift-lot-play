@@ -1,4 +1,4 @@
-# DRIFT LOT — Player Guide
+# SLIDE CITY — Player Guide
 
 A single self-contained page for players: `guide/index.html`.
 All CSS is inline and the icons are local relative files. The page makes no external network requests, so it opens directly from disk.

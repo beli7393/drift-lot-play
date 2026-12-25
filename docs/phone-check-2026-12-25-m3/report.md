@@ -1,4 +1,4 @@
-# DRIFT LOT phone check
+# SLIDE CITY phone check
 
 Result: **PASS**
 
