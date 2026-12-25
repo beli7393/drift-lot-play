@@ -27,8 +27,9 @@ try:
         out.mkdir()
         with tarfile.open(arc, 'r:gz') as t:
             for mbr in t.getmembers():
-                name = mbr.name.lstrip('./')
-                if not name or name.startswith('/') or '..' in pathlib.PurePosixPath(name).parts:
+                pp = pathlib.PurePosixPath(mbr.name)
+                parts = [x for x in pp.parts if x not in ('', '.')]
+                if pp.is_absolute() or '..' in parts:
                     raise SystemExit('unsafe tar path: ' + mbr.name)
             t.extractall(out)
         src = out
