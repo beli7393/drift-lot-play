@@ -1,0 +1,634 @@
+{
+  "touch": [
+    {
+      "label": "390x844 title",
+      "count": 15,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "390x844 settings",
+      "count": 33,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "390x844 garage",
+      "count": 50,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "390x844 race",
+      "count": 7,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "390x844 result",
+      "count": 8,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "360x800 title",
+      "count": 15,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "360x800 settings",
+      "count": 33,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "360x800 garage",
+      "count": 50,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "360x800 race",
+      "count": 7,
+      "small": [],
+      "gaps": []
+    },
+    {
+      "label": "360x800 result",
+      "count": 8,
+      "small": [],
+      "gaps": []
+    }
+  ],
+  "axe": {
+    "title-normal": {
+      "violations": 0,
+      "details": []
+    },
+    "garage-normal": {
+      "violations": 0,
+      "details": []
+    },
+    "race-normal": {
+      "violations": 0,
+      "details": []
+    },
+    "result-normal": {
+      "violations": 0,
+      "details": []
+    },
+    "settings-normal": {
+      "violations": 0,
+      "details": []
+    },
+    "title-high": {
+      "violations": 0,
+      "details": []
+    },
+    "garage-high": {
+      "violations": 0,
+      "details": []
+    },
+    "race-high": {
+      "violations": 0,
+      "details": []
+    },
+    "result-high": {
+      "violations": 0,
+      "details": []
+    }
+  },
+  "contrast": {
+    "normal": {
+      "pairs": 51,
+      "minimum": {
+        "group": "resultsCountdown",
+        "ref": "span.label",
+        "text": "Results",
+        "fg": "rgb(255, 183, 3)",
+        "bg": [
+          76,
+          78,
+          84
+        ],
+        "ratio": 4.78
+      },
+      "failures": [],
+      "keyPairs": [
+        {
+          "group": "hud",
+          "ref": "b#speed.metric",
+          "text": "0",
+          "fg": "rgb(255, 244, 214)",
+          "bg": [
+            50,
+            52,
+            57
+          ],
+          "ratio": 11.42
+        },
+        {
+          "group": "hud",
+          "ref": "span#timeLabel.label",
+          "text": "Time",
+          "fg": "rgb(166, 171, 180)",
+          "bg": [
+            50,
+            52,
+            57
+          ],
+          "ratio": 5.42
+        },
+        {
+          "group": "hud",
+          "ref": "b#hudLap",
+          "text": "3.60s",
+          "fg": "rgb(243, 245, 247)",
+          "bg": [
+            50,
+            52,
+            57
+          ],
+          "ratio": 11.45
+        },
+        {
+          "group": "hud",
+          "ref": "p#hudFirstHint.hud-first-hint.show",
+          "text": "Hold BRAKE and steer to drift",
+          "fg": "rgb(243, 245, 247)",
+          "bg": [
+            49,
+            53,
+            58
+          ],
+          "ratio": 11.29
+        },
+        {
+          "group": "hud",
+          "ref": "span#hudPlateMeta",
+          "text": "Kei Truck · RWD",
+          "fg": "rgb(238, 242, 247)",
+          "bg": [
+            9,
+            11,
+            16
+          ],
+          "ratio": 17.54
+        },
+        {
+          "group": "hud",
+          "ref": "b#chain.metric",
+          "text": "0",
+          "fg": "rgb(255, 212, 0)",
+          "bg": [
+            50,
+            52,
+            57
+          ],
+          "ratio": 8.74
+        },
+        {
+          "group": "toast",
+          "ref": "b#toastMain",
+          "text": "Drift banked",
+          "fg": "rgb(255, 244, 214)",
+          "bg": [
+            30,
+            32,
+            37
+          ],
+          "ratio": 14.89
+        }
+      ]
+    },
+    "highContrastPersisted": true,
+    "high": {
+      "pairs": 51,
+      "minimum": {
+        "group": "resultsCountdown",
+        "ref": "span.label",
+        "text": "Results",
+        "fg": "rgb(255, 183, 3)",
+        "bg": [
+          76,
+          78,
+          84
+        ],
+        "ratio": 4.78
+      },
+      "failures": [],
+      "keyPairs": [
+        {
+          "group": "hud",
+          "ref": "b#speed.metric",
+          "text": "0",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        },
+        {
+          "group": "hud",
+          "ref": "span#timeLabel.label",
+          "text": "Time",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        },
+        {
+          "group": "hud",
+          "ref": "b#hudLap",
+          "text": "0.05s",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        },
+        {
+          "group": "hud",
+          "ref": "p#hudFirstHint.hud-first-hint.show",
+          "text": "Hold BRAKE and steer to drift",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        },
+        {
+          "group": "hud",
+          "ref": "span#hudPlateMeta",
+          "text": "Kei Truck · RWD",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        },
+        {
+          "group": "hud",
+          "ref": "b#chain.metric",
+          "text": "0",
+          "fg": "rgb(255, 230, 0)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 16.57
+        },
+        {
+          "group": "toast",
+          "ref": "b#toastMain",
+          "text": "Drift banked",
+          "fg": "rgb(255, 255, 255)",
+          "bg": [
+            0,
+            0,
+            0
+          ],
+          "ratio": 21
+        }
+      ]
+    }
+  },
+  "motion": {
+    "phoneDefault": {
+      "body": true,
+      "pressed": "true",
+      "text": "On"
+    },
+    "savedOffPersisted": true,
+    "savedOnPersisted": true,
+    "titleArtStill": true,
+    "sawSweep": false,
+    "liveFollow": true,
+    "defaultOff": true,
+    "titleArtNormalMoves": true,
+    "toggleStopsTitleArt": true
+  },
+  "keyboard": {
+    "enterStarts": true,
+    "input": {
+      "right": {
+        "throttle": 0,
+        "brake": 0,
+        "steer": 1,
+        "handbrake": false,
+        "nitro": false
+      },
+      "left": {
+        "throttle": 0,
+        "brake": 0,
+        "steer": -1,
+        "handbrake": false,
+        "nitro": false
+      },
+      "brakeSpace": {
+        "throttle": 0,
+        "brake": 1,
+        "steer": 0,
+        "handbrake": false,
+        "nitro": false
+      },
+      "driftShift": {
+        "throttle": 0,
+        "brake": 0,
+        "steer": 1,
+        "handbrake": true,
+        "nitro": false
+      }
+    },
+    "brakeSpeed": {
+      "before": 4,
+      "after": 0
+    }
+  },
+  "focus": {
+    "title": {
+      "count": 15,
+      "tabbed": 15,
+      "orderOk": true,
+      "expected": [
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "titleDaily",
+        "startBtn",
+        "garageBtn",
+        "careerBtn",
+        "statsBtn",
+        "helpBtn",
+        "whatsNewBtn",
+        "settingsBtn",
+        "a"
+      ],
+      "got": [
+        "careerBtn",
+        "statsBtn",
+        "helpBtn",
+        "whatsNewBtn",
+        "settingsBtn",
+        "a",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "button.title-mode-card",
+        "titleDaily",
+        "startBtn",
+        "garageBtn"
+      ],
+      "badRings": []
+    },
+    "race": {
+      "count": 2,
+      "tabbed": 2,
+      "orderOk": true,
+      "expected": [
+        "pauseBtn",
+        "muteBtn"
+      ],
+      "got": [
+        "pauseBtn",
+        "muteBtn"
+      ],
+      "badRings": []
+    },
+    "result": {
+      "count": 6,
+      "tabbed": 6,
+      "orderOk": true,
+      "expected": [
+        "overBack",
+        "againBtn",
+        "raceAgainBtn",
+        "nextRaceBtn",
+        "shareBtn",
+        "overMoreBtn"
+      ],
+      "got": [
+        "raceAgainBtn",
+        "nextRaceBtn",
+        "shareBtn",
+        "overMoreBtn",
+        "overBack",
+        "againBtn"
+      ],
+      "badRings": []
+    },
+    "settings": {
+      "count": 33,
+      "tabbed": 33,
+      "orderOk": true,
+      "expected": [
+        "settingsClose",
+        "soundToggle",
+        "masterVol",
+        "engineVol",
+        "sfxVol",
+        "musicVol",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "gamepadToggle",
+        "vibrationToggle",
+        "keymapBtn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "assistSteerToggle",
+        "drivingLineToggle",
+        "assistBrakeToggle",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "fpsReadoutToggle",
+        "phoneReportBtn",
+        "reduceMotionToggle",
+        "highContrastToggle",
+        "ghostToggle",
+        "reminderToggle",
+        "ghostExportBtn",
+        "ghostCode",
+        "ghostCopyBtn",
+        "ghostImportCode",
+        "ghostImportBtn",
+        "resetBtn"
+      ],
+      "got": [
+        "soundToggle",
+        "masterVol",
+        "engineVol",
+        "sfxVol",
+        "musicVol",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "gamepadToggle",
+        "vibrationToggle",
+        "keymapBtn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "assistSteerToggle",
+        "drivingLineToggle",
+        "assistBrakeToggle",
+        "button.seg-btn",
+        "button.seg-btn",
+        "button.seg-btn",
+        "fpsReadoutToggle",
+        "phoneReportBtn",
+        "reduceMotionToggle",
+        "highContrastToggle",
+        "ghostToggle",
+        "reminderToggle",
+        "ghostExportBtn",
+        "ghostCode",
+        "ghostCopyBtn",
+        "ghostImportCode",
+        "ghostImportBtn",
+        "resetBtn",
+        "settingsClose"
+      ],
+      "badRings": []
+    },
+    "garage": {
+      "count": 54,
+      "tabbed": 54,
+      "orderOk": true,
+      "expected": [
+        "garageClose",
+        "quickRaceBtn",
+        "garageTracksBtn",
+        "garagePrev",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "garageNext",
+        "garageUpgradesBtn",
+        "garagePaintBtn",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "garageAction",
+        "button.up-buy",
+        "button.up-buy",
+        "button.up-buy",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt"
+      ],
+      "got": [
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "button.car-chip",
+        "garageNext",
+        "garageUpgradesBtn",
+        "garagePaintBtn",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "button.quick-paint",
+        "garageAction",
+        "button.up-buy",
+        "button.up-buy",
+        "button.up-buy",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "button.paint-opt",
+        "garageClose",
+        "quickRaceBtn",
+        "garageTracksBtn",
+        "garagePrev",
+        "button.car-chip"
+      ],
+      "badRings": []
+    }
+  },
+  "failures": []
+}

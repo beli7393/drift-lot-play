@@ -292,3 +292,35 @@ Raw numbers for the same first load:
 - Caps: raw 795,000, gzip 192,000, core gzip 120,000.
 - Headless phone check 390x844: PASS, `docs/phone-check-2026-12-25-m1m2-final/`.
 - Accessibility check: PASS (0 failures), `docs/a11y-2026-12-25-m1m2/`.
+
+## M3 race rules and garage row fix, 390x844 (2026-12-25)
+
+v118 adds one race rules source for all six modes and fixes the live garage
+layout from Dave's phone screenshot. `src/raceRules.js` holds the shared core
+constants and helpers (`STAR_RULE`, `TRACK_UNLOCK_RULE`, `modeStarsRule`,
+`trackUnlockedByEntry`). `src/raceRulesTable.js` holds the `RACE_RULES` table
+for free run, time attack, rush, checkpoint rush, knockout and traffic rush.
+`src/modesMeta.js` re-exports the small core file so the first-load bundle does
+not carry the full table. `recordRun` now saves stars for every mode, including
+checkpoint rush; `applyUnlocks` uses the table unlock rule; `modeWon` rejects
+eliminated or non-first knockout runs. A stationary car scores zero and cannot
+win in any mode (`tests/race-rules.test.js`, 8 tests).
+
+Garage fix at 390x844: `.garage-picker` is a three-column grid with both 48x96
+arrows visible and `#carRail` as a real horizontal row. All 10 `.car-chip`
+cards render at 104 px on phones (132 px above 480 px), so the selected card,
+the next card and a scroll peek show. Pager uses separate flex items with a
+258 to 263 px gap at `7 of 10` and `10 of 10`. The price chip sits in
+`.garage-price-row` on its own line, 6 px below the name on phone. Landscape
+844x390 shows 6 chips, both 48x84 arrows, 308 px pager gap and a 4 px price
+gap. Screenshots and measured values: `docs/garage-2026-12-25/`.
+
+- First load raw (index.html + style.css + game-v118.js): 793,901 bytes
+  (index.html 49,178, style.css 373,741, game-v118.js 370,982).
+- First load gzip: 189,730 bytes with zlib level 9, the test pin.
+- Core script gzip: 119,521 bytes with zlib level 9, the test pin.
+- Caps: raw 795,000, gzip 192,000, core gzip 120,000.
+- Checks: `npm test` 448/448 pass; headless phone check 390x844 PASS
+  (`docs/phone-check-2026-12-25-m3/`); accessibility PASS 0 failures
+  (`docs/a11y-2026-12-25-m3/`); live repo `beli7393/drift-lot-play` v118,
+  cache `driftlot-v118`. Source repo `beli7393/drift-lot` stayed private.
