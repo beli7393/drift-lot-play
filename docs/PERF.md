@@ -324,3 +324,25 @@ gap. Screenshots and measured values: `docs/garage-2026-12-25/`.
   (`docs/phone-check-2026-12-25-m3/`); accessibility PASS 0 failures
   (`docs/a11y-2026-12-25-m3/`); live repo `beli7393/drift-lot-play` v118,
   cache `driftlot-v118`. Source repo `beli7393/drift-lot` stayed private.
+
+## M4 daily challenge, 390x844 (2026-12-25)
+
+v119 adds the daily challenge summary for Hive T-011. The main-menu daily
+button shows `Daily seed YYYY-MM-DD` in small text. The mode screen shows the
+same local date seed, best today, best yesterday and the countdown to local
+midnight (`Next in HH:MM:SS`); the countdown updates every second and the card
+refreshes at local midnight. All values come from the local calendar date and
+local saves: no server, no account and no network call. `src/raceRules.js` stays
+the rules source for every daily mode, and a stationary car still scores zero
+(`tests/v119-daily.test.js`, `tests/race-rules.test.js`).
+
+- First load raw (index.html + style.css + game-v119.js): 794,911 bytes
+  (index.html 49,447, style.css 374,196, game-v119.js 371,268).
+- First load gzip: 190,026 bytes with zlib level 9, the test pin.
+- Core script gzip: 119,637 bytes with zlib level 9, the test pin.
+- Caps: raw 795,000, gzip 192,000, core gzip 120,000.
+- Checks: `npm test` 454/454 pass; headless phone check 390x844 PASS
+  (`docs/phone-check-2026-12-25-m4/`); accessibility PASS 0 failures
+  (`docs/a11y-2026-12-25-m4/`); title and mode screenshots
+  (`docs/daily-m4-390x844/`); live repo `beli7393/drift-lot-play` v119,
+  cache `driftlot-v119`. Source repo `beli7393/drift-lot` stayed private.

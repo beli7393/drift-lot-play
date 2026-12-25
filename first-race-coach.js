@@ -1,4 +1,4 @@
-/* DRIFT LOT v117: first-race goal line and one control hint.
+/* DRIFT LOT v119: first-race goal line and one control hint.
    Runs as a module after the game, imported by quality-probe.js.
    Shows once on the first race only: one short goal line plus one control
    hint. The hint fades after the first turn or 4 seconds of play. No hint

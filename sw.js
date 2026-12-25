@@ -48,9 +48,12 @@
    upgrade maths stay locked.
    v118 (M3): one race rules table in src/raceRules.js for all six modes;
    garage picker is a real scrollable car row with both arrows and its own
-   price line. */
+   price line.
+   v119 (M4): daily challenge shows its local date seed on the title card and
+   on the mode screen, with best today, best yesterday and the local-midnight
+   countdown. No server, no account, no network call. */
 
-const CACHE = "driftlot-v118";
+const CACHE = "driftlot-v119";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -95,15 +98,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v118.js",
-  "game-v118-engine.js",
-  "game-v118-career.js",
-  "game-v118-modes.js",
-  "game-v118-tracks.js",
-  "game-v118-share.js",
-  "game-v118-ghost.js",
-  "game-v118-records.js",
-  "game-v118-weekly.js",
+  "game-v119.js",
+  "game-v119-engine.js",
+  "game-v119-career.js",
+  "game-v119-modes.js",
+  "game-v119-tracks.js",
+  "game-v119-share.js",
+  "game-v119-ghost.js",
+  "game-v119-records.js",
+  "game-v119-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
