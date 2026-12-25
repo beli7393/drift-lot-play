@@ -1,30 +1,30 @@
 <!doctype html>
-<!-- DRIFT LOT player guide. Self-contained: inline CSS, no external requests.
+<!-- SLIDE CITY player guide. Self-contained: inline CSS, no external requests.
      Numbers match game code at commit e3d4ba808f99023bad625209ee04ae6747e3e583
      (game v104), build v104, written 2026-12-22. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DRIFT LOT — Player Guide</title>
-<meta name="description" content="DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
+<title>SLIDE CITY — Player Guide</title>
+<meta name="description" content="SLIDE CITY player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
 <meta name="theme-color" content="#060911">
-<meta property="og:title" content="DRIFT LOT — Player Guide">
-<meta property="og:description" content="DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
+<meta property="og:title" content="SLIDE CITY — Player Guide">
+<meta property="og:description" content="SLIDE CITY player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://beli7393.github.io/drift-lot-play/guide/">
-<meta property="og:site_name" content="DRIFT LOT">
+<meta property="og:site_name" content="SLIDE CITY">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DRIFT LOT: a 3D drift car sliding past a checkered gantry at night, with the words DRIFT LOT and Hold the slide. Bank the combo.">
+<meta property="og:image:alt" content="SLIDE CITY: a 3D drift car sliding past a checkered gantry at night, with the words SLIDE CITY and Hold the slide. Bank the combo.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DRIFT LOT — Player Guide">
-<meta name="twitter:description" content="DRIFT LOT player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
+<meta name="twitter:title" content="SLIDE CITY — Player Guide">
+<meta name="twitter:description" content="SLIDE CITY player guide: phone play, controls, six modes, credits and upgrades, 10 cars, 15 tracks, six-chapter career, achievements and tips.">
 <meta name="twitter:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
-<meta name="twitter:image:alt" content="DRIFT LOT: a 3D drift car sliding past a checkered gantry at night, with the words DRIFT LOT and Hold the slide. Bank the combo.">
+<meta name="twitter:image:alt" content="SLIDE CITY: a 3D drift car sliding past a checkered gantry at night, with the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
 <meta name="commit" content="e3d4ba808f99023bad625209ee04ae6747e3e583">
@@ -500,7 +500,7 @@
         <li>Best run ghost: each quick race, Career result and daily result saves your best lap for that track on the device (track id, time, score and a compact 5 Hz trace of the fastest completed lap's position and heading, capped at 451 samples and 12 KB, no audio). A faster completed lap replaces the saved trace even with a lower score; a slower lap or a run with no completed lap leaves it alone. On a track with a saved best, one translucent low-poly ghost car replays that line with no collision and no effect on the result. When a newer lap saves, the result screen shows one short line, "New best run. Ghost saved.", a Clear ghost button removes that track's ghost and a Share ghost button makes a friend ghost link. Old or corrupt ghost data counts as no ghost and never throws. The ghost code (game-v102-ghost.js) loads only when a race starts.</li>
         <li>First load (HTML, CSS and core script) is 175,305 bytes gzip, up 3,453 bytes from 171,852 at v101; raw first load is 728,925 bytes and the core script is 106,415 bytes gzip. The records list chunk is 1,502 bytes gzip and loads on demand, the ghost chunk is 1,911 bytes gzip and loads when a race starts, and the share chunk is 6,582 bytes gzip and loads on tap.</li>
         <li>Share button: after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The share module loads only when you tap Share.</li>
-        <li>Share line: "I scored 4,750 on the Coast track in DRIFT LOT. Can you beat it?" plus beli7393.github.io/drift-lot-play/?track=coast&amp;score=4750. The link opens the game on the same track. No prize, money or result claim.</li>
+        <li>Share line: "I scored 4,750 on the Coast track in SLIDE CITY. Can you beat it?" plus beli7393.github.io/drift-lot-play/?track=coast&amp;score=4750. The link opens the game on the same track. No prize, money or result claim.</li>
         <li>Friend score on the title: open that link and the title shows "Your friend scored 4,750 on Coast. Try to beat it." once, with a Play button and a Close button. Play starts Free run on the same track. A normal visit or a bad link shows no card.</li>
         <li>First move hint: on a first visit the title shows "Hold GAS. Steer with ◀ ▶. Don't hit the walls." under Play. On a phone the install hint shows "Use the browser menu: Add to home screen."</li>
         <li>The night-race pit board look stays on title, garage and result. Garage cards still show SPD, ACC, DRIFT numbers. Result screens keep Retry and Race replay below the score.</li>
@@ -1133,7 +1133,7 @@
     <ul>
       <li><strong>Photo mode:</strong> press <strong>P</strong> during a run, or use the Photo mode button during a run or from results. Drag or use the arrow keys to swing the camera; <strong>P</strong> or <strong>Esc</strong> leaves. Game pad Back opens photo mode.</li>
       <li><strong>Results buttons:</strong> Retry, Next race, Share and More. A NEXT RUN card near the top of both result screens shows the closest next target and a short coaching tip. More opens Back to play, Change track, Replay, Race replay, Photo mode, Garage and Stats. Results open at once; use Replay or Race replay to watch the finish again. Place shows only in Knockout and Elimination. Career results show stars; career, daily and weekly results show the event outcome and reward.</li>
-      <li><strong>Share button:</strong> after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The line reads like "I scored 4,750 on the Coast track in DRIFT LOT. Can you beat it?" and the link opens the same track. A friend who opens that link sees "Your friend scored 4,750 on Coast. Try to beat it." once on the title with a Play button and a Close button. Play starts Free run on the same track. No prize, money or result claim. The share module loads only when Share is tapped. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
+      <li><strong>Share button:</strong> after a run ends, tap Share. With a phone share sheet it sends a short line and a link; other browsers copy the line and link. The line reads like "I scored 4,750 on the Coast track in SLIDE CITY. Can you beat it?" and the link opens the same track. A friend who opens that link sees "Your friend scored 4,750 on Coast. Try to beat it." once on the title with a Play button and a Close button. Play starts Free run on the same track. No prize, money or result claim. The share module loads only when Share is tapped. On small portrait phones the result buttons sit above the extra stats so Retry, Next race, Share and More stay clear.</li>
     </ul>
   </section>
 
@@ -1156,7 +1156,7 @@
 
   <footer class="guide-foot">
     <a class="play-link" href="../index.html">Back to game</a>
-    <p>DRIFT LOT · Play free in your browser</p>
+    <p>SLIDE CITY · Play free in your browser</p>
     <p class="promo-line">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p>
   </footer>
 

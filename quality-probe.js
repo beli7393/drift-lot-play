@@ -1,4 +1,4 @@
-/* DRIFT LOT v113: first-load frame probe and small fps counter.
+/* SLIDE CITY v113: first-load frame probe and small fps counter.
    Runs as a module after game-v120.js. Measures 90 frames once on the first
    load, picks Low, Medium or High from the result, clicks the matching
    Settings button so the game saves the pick and applies it, then stores a

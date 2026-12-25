@@ -1,4 +1,4 @@
-# DRIFT LOT phone frame rate notes
+# SLIDE CITY phone frame rate notes
 
 ## Quiet-window check, 390x844, Low (2026-12-23)
 

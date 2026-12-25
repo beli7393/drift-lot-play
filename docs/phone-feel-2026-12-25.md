@@ -1,4 +1,4 @@
-# DRIFT LOT phone feel pass, M1 handling and M2 drift, 2026-12-25
+# SLIDE CITY phone feel pass, M1 handling and M2 drift, 2026-12-25
 
 Build: v117, cache `driftlot-v117`.
 

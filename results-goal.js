@@ -1,4 +1,4 @@
-/* DRIFT LOT v120: one results panel with the race result and next target.
+/* SLIDE CITY v120: one results panel with the race result and next target.
    Runs as a module after the game, imported by quality-probe.js.
    After a race, one panel on the results screen shows place, race time, best
    lap, "New best lap" or the gap to your best lap, and one next target line
