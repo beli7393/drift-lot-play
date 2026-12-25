@@ -166,7 +166,7 @@ function driveEnabled(doc) {
   return !!(countdown && countdown.classList.contains("hidden"));
 }
 
-export function startFirstRaceCoach() {
+function startLegacyFirstRaceCoach() {
   if (typeof window === "undefined" || typeof document === "undefined") return;
   const doc = document;
   const win = window;
@@ -291,4 +291,389 @@ export function startFirstRaceCoach() {
     observer.observe(doc.body, { attributes: true, attributeFilter: ["class"] });
   }
   checkRace();
+}
+
+
+/* ---------- v121: new-player intro and first-race teaching hints ---------- */
+
+export const INTRO_KEY = "driftlot.firstLaunchIntro";
+export const FIRST_RACE_DONE_KEY = "driftlot.firstRaceDone";
+export const HINT_KEYS = Object.freeze({
+  brake: "driftlot.firstHint.brake",
+  drift: "driftlot.firstHint.drift",
+  score: "driftlot.firstHint.score"
+});
+export const HINT_TEXT = Object.freeze({
+  brake: "Brake to slow for the corner",
+  drift: "Brake + steer to drift",
+  score: "Drift scores points. Let go to bank it"
+});
+export const HINT_ORDER = Object.freeze(["brake", "drift", "score"]);
+
+/* One line for the intro controls screen. Names steer, throttle and drift. */
+export function introControlsText(controls, keyMap) {
+  return controlHintFor(controls, keyMap);
+}
+
+export function introSteps(controls, keyMap) {
+  const touch = controls !== "keyboard" && controls !== "tilt";
+  return {
+    title: "Tap to start",
+    button: "Tap to start",
+    controlsTitle: "How to drive",
+    controls: introControlsText(controls, keyMap),
+    start: "Start race",
+    skip: "Skip intro",
+    rows: [
+      ["Steer", controls === "keyboard" ? "A / D or ← / →" : controls === "tilt" ? "Tilt left / right" : "◀ / ▶"],
+      ["Throttle", controls === "keyboard" ? "W or ↑" : "GAS"],
+      ["Drift", controls === "keyboard" ? "Hold SHIFT + steer" : touch || controls === "tilt" ? "Hold BRAKE + steer" : "Hold SHIFT + steer"]
+    ]
+  };
+}
+
+/* Can the first-launch intro show? Fresh save only, and only before Skip or Start. */
+export function canShowIntro(storage) {
+  try {
+    if (!storage) return false;
+    if (storage.getItem(INTRO_KEY)) return false;
+    return isFirstRaceSave(readSave(storage));
+  } catch (err) {
+    return false;
+  }
+}
+
+export function markIntroDone(storage) {
+  try {
+    if (!storage) return false;
+    storage.setItem(INTRO_KEY, "1");
+    return true;
+  } catch (err) {
+    return false;
+  }
+}
+
+export function readHintSeen(storage) {
+  const seen = { brake: false, drift: false, score: false };
+  try {
+    if (!storage) return seen;
+    for (const id of HINT_ORDER) seen[id] = !!storage.getItem(HINT_KEYS[id]);
+  } catch (err) { /* blocked storage: show this visit */ }
+  return seen;
+}
+
+export function markHintSeen(storage, id) {
+  try {
+    if (!storage || !HINT_KEYS[id]) return false;
+    storage.setItem(HINT_KEYS[id], "1");
+    return true;
+  } catch (err) {
+    return false;
+  }
+}
+
+export function firstRaceHintEligible(storage) {
+  try {
+    if (!storage) return false;
+    if (storage.getItem(FIRST_RACE_DONE_KEY)) return false;
+    return isFirstRaceSave(readSave(storage));
+  } catch (err) {
+    return false;
+  }
+}
+
+export function markFirstRaceDone(storage) {
+  try {
+    if (!storage) return false;
+    storage.setItem(FIRST_RACE_DONE_KEY, "1");
+    return true;
+  } catch (err) {
+    return false;
+  }
+}
+
+/* Which small hint is due at this moment. Each id is shown once only.
+   brake: the car is moving. drift: the player steers or brakes. score: the
+   first time the drift score goes up. */
+export function hintDue(state, seen) {
+  const s = state && typeof state === "object" ? state : {};
+  const got = seen && typeof seen === "object" ? seen : {};
+  const speed = Number(s.speedKmh) || 0;
+  const steer = Math.abs(Number(s.steer) || 0);
+  const brake = Number(s.brake) || 0;
+  const handbrake = !!s.handbrake;
+  const score = Number(s.score) || 0;
+  const prevScore = Number(s.prevScore) || 0;
+  const chain = Number(s.chain) || 0;
+  if (!got.brake && (Number(s.drivingMs) || 0) >= 600 && speed >= 12) return "brake";
+  if (!got.drift && speed >= 8 && (steer > 0.15 || brake > 0 || handbrake)) return "drift";
+  if (!got.score && score > 0 && (chain > 0 || score > prevScore)) return "score";
+  return "";
+}
+
+const NEW_STYLE = [
+  "#firstLaunchIntro{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;overflow:auto;background:radial-gradient(circle at 50% 20%,#1b1448 0,#07051a 70%);color:#fff7e6;font-family:system-ui,sans-serif}",
+  "#firstLaunchIntro .fli-card{width:min(420px,100%);box-sizing:border-box;padding:22px 18px;background:#150e3c;border:3px solid #07041a;border-radius:18px;box-shadow:6px 6px 0 #ffd400;text-align:left}",
+  "#firstLaunchIntro .fli-kicker{margin:0 0 4px;font:800 14px/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffd400}",
+  "#firstLaunchIntro h2{margin:0 0 10px;font:800 32px/1.05 system-ui,sans-serif;color:#fff7e6}",
+  "#firstLaunchIntro p{margin:0 0 12px;font:600 17px/1.35 system-ui,sans-serif;color:#f3f5f7}",
+  "#firstLaunchIntro .fli-rows{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-direction:column;gap:8px}",
+  "#firstLaunchIntro .fli-rows li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 12px;background:#07051a;border:2px solid #27323f;border-radius:10px;font:700 17px/1.25 system-ui,sans-serif}",
+  "#firstLaunchIntro .fli-rows b{color:#ffd400}",
+  "#firstLaunchIntro .fli-actions{display:grid;grid-template-columns:1fr;gap:10px}",
+  "#firstLaunchIntro button{min-height:52px;width:100%;margin:0;box-sizing:border-box}",
+  "#firstLaunchIntro .fli-skip{background:transparent;color:#f3f5f7;border:2px solid #c9d3e0;border-radius:12px;font:700 16px/1.2 system-ui,sans-serif}",
+  "#firstHintBar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(6px,env(safe-area-inset-bottom,0px)) + 88px);z-index:7;display:none;width:min(330px,calc(100vw - 24px));margin:0;padding:10px 12px;box-sizing:border-box;background:rgba(5,7,13,.94);border:2px solid #27323f;border-left:5px solid #f2b705;border-radius:6px;color:#f3f5f7;font:700 16px/1.3 system-ui,sans-serif;text-align:center;pointer-events:none}",
+  "#firstHintBar.show{display:block}",
+  "body.first-race-hints #tutorialCard,body.first-race-hints #hudFirstHint{display:none!important}",
+  "body.high-contrast #firstHintBar{background:#000;border-color:#fff;border-left-color:#ffe600}",
+  "@media (max-height:460px){#firstLaunchIntro{align-items:flex-start;padding-top:8px}#firstLaunchIntro .fli-card{padding:10px 12px}#firstLaunchIntro h2{font-size:24px}#firstLaunchIntro p{margin-bottom:8px}#firstLaunchIntro .fli-rows{gap:4px;margin-bottom:8px}#firstLaunchIntro .fli-rows li{padding:6px 8px}#firstLaunchIntro button{min-height:44px}}"
+].join("\n");
+
+function hasBooted(win) {
+  return win && win.__driftBooted === true;
+}
+
+function ensureNewStyle(doc) {
+  if (doc.getElementById("newPlayerStyle")) return;
+  const style = doc.createElement("style");
+  style.id = "newPlayerStyle";
+  style.textContent = NEW_STYLE;
+  (doc.head || doc.body).appendChild(style);
+}
+
+function showIntro(win, doc, storage) {
+  if (doc.getElementById("firstLaunchIntro")) return;
+  ensureNewStyle(doc);
+  const save = readSave(storage);
+  const controls = save && typeof save.controls === "string" ? save.controls : currentControls(doc);
+  const keyMap = save && save.keyMap && typeof save.keyMap === "object" ? save.keyMap : null;
+  const text = introSteps(controls, keyMap);
+  let step = 1;
+  const overlay = doc.createElement("div");
+  overlay.id = "firstLaunchIntro";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-modal", "true");
+  overlay.setAttribute("aria-labelledby", "firstLaunchTitle");
+  const card = doc.createElement("div");
+  card.className = "fli-card";
+  const kicker = doc.createElement("p");
+  kicker.className = "fli-kicker";
+  kicker.textContent = "New driver";
+  const title = doc.createElement("h2");
+  title.id = "firstLaunchTitle";
+  const note = doc.createElement("p");
+  note.id = "firstLaunchNote";
+  const rows = doc.createElement("ul");
+  rows.className = "fli-rows";
+  rows.id = "firstLaunchRows";
+  for (const row of text.rows) {
+    const li = doc.createElement("li");
+    const label = doc.createElement("span");
+    label.textContent = row[0];
+    const val = doc.createElement("b");
+    val.textContent = row[1];
+    li.appendChild(label);
+    li.appendChild(val);
+    rows.appendChild(li);
+  }
+  const actions = doc.createElement("div");
+  actions.className = "fli-actions";
+  const next = doc.createElement("button");
+  next.id = "firstLaunchNext";
+  next.type = "button";
+  next.className = "big solid";
+  const skip = doc.createElement("button");
+  skip.id = "firstLaunchSkip";
+  skip.type = "button";
+  skip.className = "fli-skip";
+  skip.textContent = text.skip;
+  actions.appendChild(next);
+  actions.appendChild(skip);
+  card.appendChild(kicker);
+  card.appendChild(title);
+  card.appendChild(note);
+  card.appendChild(rows);
+  card.appendChild(actions);
+  overlay.appendChild(card);
+  doc.body.appendChild(overlay);
+
+  function paint() {
+    if (step === 1) {
+      title.textContent = text.title;
+      note.textContent = "A quick run on the starter car and first track. No account. No network.";
+      rows.hidden = true;
+      next.textContent = text.button;
+      next.setAttribute("aria-label", "Tap to start the new player intro");
+    } else {
+      title.textContent = text.controlsTitle;
+      note.textContent = "One short reminder. You can change controls later in Settings.";
+      rows.hidden = false;
+      next.textContent = text.start;
+      next.setAttribute("aria-label", "Start the first race on the starter car and first track");
+    }
+    try { next.focus({ preventScroll: true }); } catch (err) { /* old browser */ }
+  }
+
+  function close(startRace) {
+    markIntroDone(storage);
+    if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+    if (startRace) {
+      const btn = doc.getElementById("startBtn");
+      if (btn && typeof btn.click === "function") btn.click();
+    } else if (doc.getElementById("startBtn")) {
+      try { doc.getElementById("startBtn").focus({ preventScroll: true }); } catch (err) { /* old browser */ }
+    }
+  }
+
+  next.addEventListener("click", function () {
+    if (step === 1) {
+      step = 2;
+      paint();
+      return;
+    }
+    close(true);
+  });
+  skip.addEventListener("click", function () { close(false); });
+  paint();
+}
+
+function startFirstHintRuntime(win, doc) {
+  const storage = browserStorage(win);
+  if (!firstRaceHintEligible(storage)) return;
+  ensureNewStyle(doc);
+  const seen = readHintSeen(storage);
+  if (seen.brake && seen.drift && seen.score) {
+    markFirstRaceDone(storage);
+    return;
+  }
+  const bar = doc.createElement("p");
+  bar.id = "firstHintBar";
+  bar.setAttribute("role", "status");
+  bar.setAttribute("aria-live", "polite");
+  bar.setAttribute("aria-atomic", "true");
+  bar.setAttribute("aria-label", "Driving hint");
+  doc.body.appendChild(bar);
+  let active = false;
+  let rafId = 0;
+  let lastTs = 0;
+  let drivingMs = 0;
+  let lastScore = 0;
+  let shownAt = 0;
+  let activeId = "";
+  let hideTimer = 0;
+  let wasOver = false;
+
+  function hideHint() {
+    activeId = "";
+    bar.classList.remove("show");
+    bar.textContent = "";
+    if (hideTimer) win.clearTimeout(hideTimer);
+    hideTimer = 0;
+  }
+
+  function showHint(id, ts) {
+    if (!id || seen[id]) return;
+    seen[id] = true;
+    markHintSeen(storage, id);
+    activeId = id;
+    shownAt = ts || 0;
+    bar.textContent = HINT_TEXT[id];
+    bar.setAttribute("aria-label", "Hint: " + HINT_TEXT[id]);
+    bar.classList.add("show");
+    if (hideTimer) win.clearTimeout(hideTimer);
+    hideTimer = win.setTimeout(function () { hideHint(); }, 4200);
+  }
+
+  function readNumber(doc, id) {
+    const el = doc.getElementById(id);
+    if (!el) return 0;
+    const n = Number(String(el.textContent || "").replace(/,/g, ""));
+    return Number.isFinite(n) ? n : 0;
+  }
+
+  function tick(ts) {
+    rafId = 0;
+    if (!doc.body.classList.contains("racing")) return;
+    const driving = driveEnabled(doc);
+    if (!driving) {
+      lastTs = ts;
+      rafId = win.requestAnimationFrame(tick);
+      return;
+    }
+    const dt = lastTs ? Math.max(0, Math.min(100, ts - lastTs)) : 0;
+    lastTs = ts;
+    drivingMs += dt;
+    const score = readNumber(doc, "score");
+    const chain = readNumber(doc, "chain");
+    let input = null;
+    try { input = typeof win.__driftInputQa === "function" ? win.__driftInputQa() : null; } catch (err) { input = null; }
+    const state = {
+      drivingMs,
+      speedKmh: readNumber(doc, "speed"),
+      steer: input ? input.steer : 0,
+      brake: input ? input.brake : 0,
+      handbrake: !!(input && input.handbrake),
+      score,
+      prevScore: lastScore,
+      chain
+    };
+    if (!activeId || ts - shownAt >= 2200) {
+      const due = hintDue(state, seen);
+      if (due) showHint(due, ts);
+    }
+    lastScore = score;
+    rafId = win.requestAnimationFrame(tick);
+  }
+
+  function checkBody() {
+    const racing = doc.body.classList.contains("racing");
+    if (racing) {
+      wasOver = false;
+      if (!doc.body.classList.contains("first-race-hints")) doc.body.classList.add("first-race-hints");
+      if (!active) {
+        active = true;
+        lastTs = 0;
+        drivingMs = 0;
+        rafId = win.requestAnimationFrame(tick);
+      }
+      return;
+    }
+    if (active) {
+      active = false;
+      if (rafId) win.cancelAnimationFrame(rafId);
+      rafId = 0;
+      hideHint();
+      if (doc.body.classList.contains("first-race-hints")) doc.body.classList.remove("first-race-hints");
+      if (!wasOver && seen.brake && seen.drift && seen.score) markFirstRaceDone(storage);
+      wasOver = true;
+    }
+  }
+
+  if (typeof win.MutationObserver === "function") {
+    const obs = new win.MutationObserver(checkBody);
+    obs.observe(doc.body, { attributes: true, attributeFilter: ["class"] });
+  }
+  checkBody();
+}
+
+export function startNewPlayerFlow() {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  const win = window;
+  const doc = document;
+  if (!doc.body) return;
+  const storage = browserStorage(win);
+  function ready() {
+    if (!hasBooted(win)) {
+      win.setTimeout(ready, 80);
+      return;
+    }
+    if (canShowIntro(storage)) showIntro(win, doc, storage);
+    startFirstHintRuntime(win, doc);
+  }
+  ready();
+}
+
+export function startFirstRaceCoach() {
+  startNewPlayerFlow();
 }

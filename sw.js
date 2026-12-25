@@ -53,9 +53,11 @@
    on the mode screen, with best today, best yesterday and the local-midnight
    countdown. No server, no account, no network call.
    v120: minified style.css with no visual change, and a first-load size guard
-   at 770,000 bytes raw and 186,000 bytes gzip in tests/v120-size-guard.test.js. */
+   at 770,000 bytes raw and 186,000 bytes gzip in tests/v120-size-guard.test.js.
+   v121: short skippable first-launch intro, three first-race teaching hints
+   with device flags, and one next-step button on both results screens. */
 
-const CACHE = "driftlot-v120";
+const CACHE = "driftlot-v121";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -100,15 +102,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v120.js",
-  "game-v120-engine.js",
-  "game-v120-career.js",
-  "game-v120-modes.js",
-  "game-v120-tracks.js",
-  "game-v120-share.js",
-  "game-v120-ghost.js",
-  "game-v120-records.js",
-  "game-v120-weekly.js",
+  "game-v121.js",
+  "game-v121-engine.js",
+  "game-v121-career.js",
+  "game-v121-modes.js",
+  "game-v121-tracks.js",
+  "game-v121-share.js",
+  "game-v121-ghost.js",
+  "game-v121-records.js",
+  "game-v121-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

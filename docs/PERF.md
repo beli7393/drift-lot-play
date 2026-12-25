@@ -375,3 +375,43 @@ same rules.
   0 failures (`docs/a11y-2026-12-25-v120/`); headless 390x844 phone check PASS
   (`docs/phone-check-2026-12-25-v120/`); live repo `beli7393/drift-lot-play`
   v120, cache `driftlot-v120`. Source repo `beli7393/drift-lot` stayed private.
+
+## v121 new-player first minute, 390x844 (2026-12-25)
+
+v121 makes the first minute clear to a brand-new player without changing any
+of the 6 modes. `src/raceRules.js` stays the only source for scoring and wins.
+
+- First launch: a skippable two-step intro. Step 1 says `Tap to start`. Step 2
+  `How to drive` shows Steer, Throttle and Drift. `Start race` goes straight
+  into the starter car and first track; `Skip intro` dismisses to the title.
+  No account and no network. Device flag: `driftlot.firstLaunchIntro`.
+- First race only: one small hint at a time. `Brake to slow for the corner`
+  when moving, `Brake + steer to drift` when moving and steering, and one
+  prompt the first time a drift scores. Each shows once and stores a device
+  flag (`driftlot.firstHint.brake`, `.drift`, `.score`). Old tutorial card
+  and old first hint are hidden during this flow.
+- Race end: the results panel shows `Credits earned` and `Stars` then one
+  button for the best next step. It picks the cheapest affordable upgrade on
+  the selected car, else the next track, else the garage. The button opens
+  the garage at the upgrade row (highlighted) or the track screen at the next
+  track (highlighted).
+- New runtime lives in precached `first-race-coach.js` and `results-goal.js`,
+  outside the first-load size sum, so index/style/core do not grow.
+
+| First load part | v120 | v121 |
+| --- | ---: | ---: |
+| index.html | 49,447 B | 49,447 B |
+| style.css | 316,268 B | 316,268 B |
+| core game-vNN.js | 371,268 B | 371,395 B |
+| raw total | 736,983 B | 737,110 B |
+| gzip total (zlib level 9) | 183,680 B | 183,717 B |
+| core gzip (zlib level 9) | 119,636 B | 119,673 B |
+
+- Guard: 770,000 B raw and 186,000 B gzip. v121 leaves 32,890 B raw and
+  2,283 B gzip of room. Guard test `tests/v120-size-guard.test.js` checks the
+  v121 first load.
+- Checks: `npm test` 459/459 pass, including `tests/v121-new-player.test.js`
+  and the size guard; accessibility PASS 0 failures
+  (`docs/a11y-2026-12-25-v121/`); headless 390x844 phone check PASS
+  (`docs/phone-check-2026-12-25-v121/`); live repo `beli7393/drift-lot-play`
+  v121, cache `driftlot-v121`. Source repo `beli7393/drift-lot` stayed private.
