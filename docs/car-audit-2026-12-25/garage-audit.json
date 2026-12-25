@@ -1,0 +1,355 @@
+{
+  "generated": "2026-12-25",
+  "cars": [
+    {
+      "order": 1,
+      "id": "kei_flatbed",
+      "name": "KEI FLATBED",
+      "thumb": "assets/cars/thumbs/kei_flatbed.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "kei_flatbed",
+        "quality": "high",
+        "tris": 18638
+      },
+      "selectedChip": "KEI FLATBED",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/kei_flatbed.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/kei_flatbed.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 2,
+      "id": "wedge_86",
+      "name": "WEDGE 86",
+      "thumb": "assets/cars/thumbs/wedge_86.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "wedge_86",
+        "quality": "high",
+        "tris": 25318
+      },
+      "selectedChip": "WEDGE 86",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 3,
+      "id": "tire_wagon",
+      "name": "TIRE WAGON",
+      "thumb": "assets/cars/thumbs/tire_wagon.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "tire_wagon",
+        "quality": "high",
+        "tris": 40508
+      },
+      "selectedChip": "TIRE WAGON",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/tire_wagon.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/tire_wagon.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 4,
+      "id": "tube_kart",
+      "name": "TUBE KART",
+      "thumb": "assets/cars/thumbs/tube_kart.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "tube_kart",
+        "quality": "high",
+        "tris": 38775
+      },
+      "selectedChip": "TUBE KART",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/tube_kart.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/tube_kart.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 5,
+      "id": "boso_sedan",
+      "name": "BOSO SEDAN",
+      "thumb": "assets/cars/thumbs/boso_sedan.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "boso_sedan",
+        "quality": "low",
+        "tris": 82945
+      },
+      "selectedChip": "BOSO SEDAN",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/boso_sedan.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/boso_sedan.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 6,
+      "id": "whale_tail",
+      "name": "WHALE TAIL",
+      "thumb": "assets/cars/thumbs/whale_tail.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "whale_tail",
+        "quality": "low",
+        "tris": 24749
+      },
+      "selectedChip": "WHALE TAIL",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/whale_tail.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/whale_tail.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 7,
+      "id": "blower_rod",
+      "name": "BLOWER ROD",
+      "thumb": "assets/cars/thumbs/blower_rod.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "blower_rod",
+        "quality": "low",
+        "tris": 25165
+      },
+      "selectedChip": "BLOWER ROD",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/blower_rod.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/blower_rod.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 8,
+      "id": "group_b",
+      "name": "GROUP B",
+      "thumb": "assets/cars/thumbs/group_b.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "group_b",
+        "quality": "low",
+        "tris": 122881
+      },
+      "selectedChip": "GROUP B",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/group_b.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/group_b.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 9,
+      "id": "rig_18",
+      "name": "GT3 APEX",
+      "thumb": "assets/cars/thumbs/rig_18.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "rig_18",
+        "quality": "low",
+        "tris": 115555
+      },
+      "selectedChip": "GT3 APEX",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/rig_18.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/rig_18.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    },
+    {
+      "order": 10,
+      "id": "prism_zero",
+      "name": "PRISM ZERO",
+      "thumb": "assets/cars/thumbs/prism_zero.webp",
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "prism_zero",
+        "quality": "low",
+        "tris": 62937
+      },
+      "selectedChip": "PRISM ZERO",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/prism_zero.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/prism_zero.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0
+    }
+  ],
+  "quality": {
+    "low-garage": {
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "wedge_86",
+        "quality": "low",
+        "tris": 25318
+      },
+      "selectedChip": "WEDGE 86",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0,
+      "errors": []
+    },
+    "low-after-quick": {
+      "garage": false,
+      "tracks": false,
+      "modes": false,
+      "start": false,
+      "hudHidden": false
+    },
+    "low-race": {
+      "liveActive": [
+        {
+          "car": "wedge_86",
+          "quality": "low",
+          "status": "ready",
+          "tris": 25318
+        },
+        {
+          "car": "wedge_86",
+          "quality": "low",
+          "status": "ready",
+          "tris": 25318
+        }
+      ],
+      "model": {
+        "carId": "wedge_86",
+        "quality": "low",
+        "active": true,
+        "status": "ready"
+      },
+      "hudHidden": false,
+      "pauseHidden": false
+    },
+    "auto-garage": {
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "wedge_86",
+        "quality": "high",
+        "tris": 25318
+      },
+      "selectedChip": "WEDGE 86",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0,
+      "errors": []
+    },
+    "high-garage": {
+      "model": {
+        "active": true,
+        "status": "ready",
+        "carId": "wedge_86",
+        "quality": "high",
+        "tris": 25318
+      },
+      "selectedChip": "WEDGE 86",
+      "chipPhoto": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "fallbackBg": "none",
+      "fallbackImg": {
+        "src": "assets/cars/thumbs/wedge_86.webp",
+        "nw": 480
+      },
+      "loadedThumbs": [],
+      "pageOver": 0,
+      "errors": []
+    }
+  },
+  "errors": []
+}

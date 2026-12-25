@@ -3,6 +3,12 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
+   v116 (G1/G2): one workshop look across every screen; all ten cars use their
+   real GLB body on Low, Medium and High, and the garage shows real-model car
+   photos. The old procedural plates are no longer cached or served.
+   v114: daily challenge picks one track, one mode and one car from the local
+   date; best daily score and best chain save on the device and the title panel
+   shows yesterday's result. No server, accounts or upload.
    v119: first-run on-track guide, soft start and Rush next-gate arrow.
    v118 (sound, build v112): four small CC BY 4.0 vinish.dev samples under
    assets/sfx/ for engine, tyre squeal, crash and menu click; generated sound
@@ -13,12 +19,11 @@
    on the first race only; the hint fades after the first turn or 4 s.
    v112: quality-probe.js measures 90 frames once on first load, picks Low,
    Medium or High and saves it; long-press top-left shows fps and quality.
-   v112: real CC-BY GLB bodies for all ten cars on High/Auto, with spinning
-   and steering wheels. Low keeps the flat procedural body and loads no model
-   files. The GLB files are runtime-cached when a High/Auto player first loads
-   them, never precached. Small picker thumbnails rendered from the real cars
-   are precached so the picker shows them on every quality without a GLB load.
-   v112: full offline app. Precache the ten car plates, every bundle (all 15
+   v112: real CC-BY GLB bodies for all ten cars, with spinning and steering
+   wheels. The GLB files are runtime-cached when a player first loads them,
+   never precached. Car thumbnails rendered from the real cars are precached
+   so the garage and picker show them on every quality without a GLB load.
+   v112: full offline app. Precache the car photos, every bundle (all 15
    tracks, 10 cars and the generated audio), icons and guide in one versioned
    cache. Install is all or nothing, navigation pages are cached only when
    their bundle matches CACHE, and a newly activated worker deletes old caches.
@@ -41,7 +46,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v113";
+const CACHE = "driftlot-v116";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -63,16 +68,6 @@ const FILES = [
   "assets/ui3/snow-rally.webp",
   "assets/ui3/muscle-440.webp",
   "assets/hdri/qwantani_puresky_1k.hdr",
-  "assets/plates/kei_flatbed.png",
-  "assets/plates/wedge_86.png",
-  "assets/plates/tire_wagon.png",
-  "assets/plates/tube_kart.png",
-  "assets/plates/boso_sedan.png",
-  "assets/plates/whale_tail.png",
-  "assets/plates/blower_rod.png",
-  "assets/plates/group_b.png",
-  "assets/plates/rig_18.png",
-  "assets/plates/prism_zero.png",
   "assets/icon-180.png",
   "assets/icon-192.png",
   "assets/icon-512.png",
@@ -96,15 +91,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v113.js",
-  "game-v113-engine.js",
-  "game-v113-career.js",
-  "game-v113-modes.js",
-  "game-v113-tracks.js",
-  "game-v113-share.js",
-  "game-v113-ghost.js",
-  "game-v113-records.js",
-  "game-v113-weekly.js",
+  "game-v116.js",
+  "game-v116-engine.js",
+  "game-v116-career.js",
+  "game-v116-modes.js",
+  "game-v116-tracks.js",
+  "game-v116-share.js",
+  "game-v116-ghost.js",
+  "game-v116-records.js",
+  "game-v116-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

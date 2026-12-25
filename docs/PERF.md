@@ -212,3 +212,63 @@ The headless VM uses software WebGL at about 1 to 4 fps, so its report FPS
 numbers are not phone numbers. The real phone frame rate is what Dave's report
 measures. Evidence: `docs/phone-report-2026-12-24/browser-check.json` and the
 three PNGs in the same folder.
+
+## Daily Challenge, 390x844 (2026-12-24)
+
+The Daily Challenge now picks one track, one mode and one car from the local
+date. The seed is FNV-1a 32-bit over the local `YYYY-MM-DD` date key, then a
+Murmur3 finalizer (xor shift 16, multiply 2246822507, xor shift 13). Mulberry32
+seeds from that value and draws track, car, then mode from `MODES` so the old
+track and car order stays stable. Daily modes are Free run, Time attack and
+Rush; the daily event starts in the chosen mode and steps its rules.
+
+Best daily score and best chain are saved per local date in the career save
+(`dailyBests`, last 60 dates, today's copy in `daily`), on the device only. The
+title panel shows the chosen mode, today's best score and chain, yesterday's
+result and the countdown to local midnight. No server, accounts, upload or new
+network request is used.
+
+- First load raw (index.html + style.css + game-v116.js): 790,844 bytes
+  (index.html 49,035, style.css 371,874, game-v116.js 369,935).
+- First load gzip: 190,465 bytes.
+- Core script gzip: 119,105 bytes with zlib level 9, the test pin; the
+  build.sh `gzip -9 -n` CLI reports 118,464 bytes for the same file.
+- Caps: raw 795,000, gzip 192,000, core gzip 120,000.
+- Daily mode, best score, best chain, yesterday line and countdown checked in
+  headless Chromium at 390x844; evidence: `docs/daily-challenge-2026-12-24/`.
+
+## Graphics pass G1/G2, 390x844 (2026-12-25)
+
+G1 design pass and G2 car lineup are in v116. One workshop look now runs across
+the title, mode pick, track pick, garage, HUD, pause, results and settings:
+carbon panels, a yellow and black hazard strip, yellow signals, red accents,
+cream ink and steel secondary text. The shared old screen tokens (`--u-*`,
+`--ink`, `--paper`, `--dim`, `--secondary`) are remapped to that palette once so
+every flow screen, toggle, karaoke bar, card and button matches. Phone 390x844
+first: title daily card wraps to two lines, garage arrows are 48 px wide, the
+settings Keyboard/Game pad/Vibration selected states are yellow, and the
+results header kicker no longer overlaps the result title. Evidence:
+`docs/ui-design-2026-12-25/` (title, modes, tracks, garage, settings, HUD,
+pause, result) and `docs/car-audit-2026-12-25/`.
+
+G2 covers all ten cars until Dave says to cut. All ten GLBs and all ten garage
+photos are the real-model renders from Hive main, so the garage photo is the
+same model that loads in the garage showroom and the race. The old procedural
+plates (`assets/plates/`) are deleted out of the garage path, `sw.js` FILES,
+`serve-game.py` and `pack.sh`; the worker cache is `driftlot-v116`. `wantsGlb()`
+returns `!!glbDef` and catalog cars hide the procedural body
+(`procGroup.visible = !glbDef && !use`), so Low and Medium/Auto show the real
+model body too. Low still drops extras (shadows, env map, clearcoat, smoke),
+not the body. Audit: `docs/car-audit-2026-12-25.md` and
+`docs/car-audit-2026-12-25/garage-audit.json` (all ten cars active GLB with
+matching photo on 390x844; Low, Auto/Medium and High garage; Low race).
+
+- First load raw (index.html + style.css + game-v116.js): 794,992 bytes
+  (index.html 49,035, style.css 376,022, game-v116.js 369,935).
+- First load gzip: 191,329 bytes with zlib level 9, the test pin.
+- Core script gzip: 119,105 bytes with zlib level 9, the test pin; build.sh
+  `gzip -9 -n` reports 118,465 bytes. The v113 budget is 118,661 bytes gzip;
+  this stays near it and under the 120,000 byte cap.
+- Caps: raw 795,000, gzip 192,000, core gzip 120,000.
+- 390x844 checks: no sideways scroll (`over: 0` on title, modes, tracks,
+  garage, settings, pause, result), no under-44 px button, no page errors.
