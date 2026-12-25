@@ -3,7 +3,7 @@
    cached page fetches a new bundle on the next reload instead of a stale one.
    A page load tries the network first, so an online visit gets a new version.
    Old caches are deleted when the new worker activates.
-   v116 (G1/G2): one workshop look across every screen; all ten cars use their
+   v117 (G1/G2): one workshop look across every screen; all ten cars use their
    real GLB body on Low, Medium and High, and the garage shows real-model car
    photos. The old procedural plates are no longer cached or served.
    v114: daily challenge picks one track, one mode and one car from the local
@@ -15,7 +15,7 @@
    stays as fallback. Cache v112 holds the sample files so offline sound works.
    v117: results-goal.js adds one results panel with place, race time, best
    lap, new best lap or the gap to your best lap, and one next target line.
-   v116: first-race-coach.js shows one short goal line and one control hint
+   v117: first-race-coach.js shows one short goal line and one control hint
    on the first race only; the hint fades after the first turn or 4 s.
    v112: quality-probe.js measures 90 frames once on first load, picks Low,
    Medium or High and saves it; long-press top-left shows fps and quality.
@@ -46,7 +46,7 @@
    v82: daily challenge goals and countdown, a faint driving line on every
    track, and a softer small-tilt steering curve. Rules, payouts, tracks and
    upgrade maths stay locked. */
-const CACHE = "driftlot-v116";
+const CACHE = "driftlot-v117";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -91,15 +91,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v116.js",
-  "game-v116-engine.js",
-  "game-v116-career.js",
-  "game-v116-modes.js",
-  "game-v116-tracks.js",
-  "game-v116-share.js",
-  "game-v116-ghost.js",
-  "game-v116-records.js",
-  "game-v116-weekly.js",
+  "game-v117.js",
+  "game-v117-engine.js",
+  "game-v117-career.js",
+  "game-v117-modes.js",
+  "game-v117-tracks.js",
+  "game-v117-share.js",
+  "game-v117-ghost.js",
+  "game-v117-records.js",
+  "game-v117-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

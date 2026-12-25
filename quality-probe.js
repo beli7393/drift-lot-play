@@ -1,10 +1,10 @@
 /* DRIFT LOT v113: first-load frame probe and small fps counter.
-   Runs as a module after game-v116.js. Measures 90 frames once on the first
+   Runs as a module after game-v117.js. Measures 90 frames once on the first
    load, picks Low, Medium or High from the result, clicks the matching
    Settings button so the game saves the pick and applies it, then stores a
    small marker so later loads skip the measure. A long-press in the top-left
    corner toggles a small readout; the next press hides it. The readout shows
-   only fps and the quality level. v116 also starts the first-race goal and
+   only fps and the quality level. v117 also starts the first-race goal and
    control hint. v117 starts the results panel with the race result and next
    target. No art, no network, no new dependencies. */
 import { startFirstRaceCoach } from "./first-race-coach.js";

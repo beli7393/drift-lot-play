@@ -1275,7 +1275,7 @@ linear-gradient(180deg, #1b242f 0%, #0d1319 58%, #070a0e 100%);
   color: var(--dim);
   white-space: pre-line;
 }
-/* v75: progress pips, cue line and completion pulse for the first-run cards. */
+
 .tutorial-meta { display: inline-flex; align-items: center; gap: 7px; }
 .tutorial-pips { display: inline-flex; align-items: center; gap: 3px; }
 .tutorial-pips:empty { display: none; }
@@ -1309,7 +1309,7 @@ linear-gradient(180deg, #1b242f 0%, #0d1319 58%, #070a0e 100%);
 @media (prefers-reduced-motion: reduce) {
   #tutorialCard.tutorial-beat { animation: none; }
 }
-/* Help from the pause cover. Hidden while the cover is hidden. */
+
 #pauseHelp {
   position: fixed;
   z-index: 21;
@@ -3638,7 +3638,7 @@ radial-gradient(ellipse at 50% 95%, rgba(255, 183, 3, 0.06), transparent 60%),
 .mode-summary b { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; }
 .mode-summary .mode-change { margin-left: auto; font-size: 9px; color: var(--secondary); letter-spacing: 0.04em; }
 .mode-summary:focus-visible { outline: 3px solid var(--paper); outline-offset: 2px; }
-/* ---------- v39: one font family, calmer screens, results hero, hit flash ---------- */
+
 :root {
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --display: var(--font);
@@ -3786,7 +3786,7 @@ rgba(5, 7, 13, 0.94);
 @media (prefers-reduced-motion: reduce) {
   #hitFlash.hit { animation: none; opacity: 0; }
 }
-/* ---------- v41: first-run guide, ghost share code, weekly card ---------- */
+
 .guide-modal {
   position: fixed;
   inset: 0;
@@ -3842,7 +3842,7 @@ rgba(5, 7, 13, 0.94);
 .leaderboard-mode h4 { margin: 0 0 4px; font-size: 13px; color: #ffb703; letter-spacing: 0.06em; text-transform: uppercase; }
 .leaderboard-row { display: grid; grid-template-columns: 22px 1fr auto; gap: 8px; align-items: baseline; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,0.06); font-size: 13px; }
 .leaderboard-row span:last-child { color: #9fb0c6; font-size: 11px; }
-/* ---------- v42: difficulty, assists and braking hint ---------- */
+
 .brake-hint {
   position: fixed;
   left: 50%;
@@ -3883,7 +3883,7 @@ rgba(5, 7, 13, 0.94);
 .difficulty-choice b { font-size: 17px; color: #ffb703; letter-spacing: 0.02em; }
 .difficulty-choice span { font-size: 12px; line-height: 1.35; color: #c4cedc; }
 .difficulty-choice:focus-visible, .difficulty-choice:hover { outline: 2px solid #ffb703; outline-offset: 2px; border-color: #ffb703; }
-/* ---------- v43: post-race replay, results countdown, first place banner ---------- */
+
 .first-place-banner {
   display: flex;
   flex-direction: column;
@@ -3971,9 +3971,7 @@ body.photo-mode #replayHud,
 body.photo-mode #resultsCountdown,
 body.photo-mode #raceBanner,
 body.photo-mode .ach-toast { display: none !important; }
-/* ---------- v48: clear phone HUD and overlay slots ----------
-One slot layout keeps the minimap, tutorial, pause, coach and toast from
-stacking on a phone. */
+
 :root {
   --hud-safe-top: max(10px, env(safe-area-inset-top));
   --hud-row-top: calc(var(--hud-safe-top) + 128px);
@@ -4015,8 +4013,7 @@ body:not(.gatezone):has(#tutorialCard:not(.hidden)) .brake-hint { display: none 
   text-align: left;
 }
 body:has(.screen:not(.hidden)) #hud { display: none !important; }
-/* ---------- v49: speed readability and clean HUD slots ----------
-Speed lines stay on at low effects; the mode line stays on one line. */
+
 body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !important; }
 .mode-line { white-space: nowrap; }
 .mode-line .label { flex: 0 0 auto; }
@@ -4028,8 +4025,7 @@ body:has(.screen:not(.hidden):not(#screen-over)) #raceBanner { display: none !im
 }
 body:has(.screen:not(.hidden):not(#screen-start)) .ach-toast { display: none !important; }
 body:has(#screen-start:not(.hidden)) .ach-toast { display: none !important; }
-/* ---------- v51: sound mute toggle in the race HUD belt ----------
-Sits one 48 px row under pause and hides with pause in sweep and photo. */
+
 .mute-open { top: calc(var(--pause-top) + 56px); }
 .mute-open svg { display: block; margin: 0 auto; pointer-events: none; }
 .mute-open .mute-slash { display: none; }
@@ -4038,12 +4034,7 @@ Sits one 48 px row under pause and hides with pause in sweep and photo. */
 .mute-open.muted .mute-slash { display: block; }
 body.sweeping #muteBtn, body.photo-mode #muteBtn { display: none !important; }
 body.sweeping #pauseBtn, body.photo-mode #pauseBtn { display: none !important; }
-/* =====================================================================
-UI3 — NIGHT LOT ARCADE POSTER
-Race-night poster: midnight indigo, signal yellow, hot pink, cyan;
-Bungee over Barlow Condensed; 4K car shots, sticker buttons and mode
-panels with motion on hover, press and screen entry.
-===================================================================== */
+
 @font-face {
   font-family: "Bungee";
   font-style: normal;
@@ -5176,10 +5167,7 @@ linear-gradient(165deg, #1c1254 0%, #100a2e 55%, #07041a 100%);
   line-height: 1.05;
   color: var(--u-ink-text);
 }
-/* v55: phone garage header — a 7-digit wallet balance must never cover the
-"Choose a car" heading. The heading keeps its text width and the wallet
-stays compact; only a 9-digit balance wraps the wallet to its own row.
-These rules sit after the UI3 garage rules so they win on phones. */
+
 @media (max-width: 480px) {
   #screen-garage .garage-head { flex-wrap: wrap; row-gap: 8px; }
   #screen-garage .garage-head > .flow-title { flex: 1 1 auto; min-width: max-content; }
@@ -6192,7 +6180,7 @@ rgba(9, 5, 30, 0.93);
   box-shadow: 3px 3px 0 var(--u-ink-deep);
 }
 .replay-hud .big.ghost { border-radius: 10px; }
-/* ---------- v59: pit pass mode cards ---------- */
+
 .mode-list .mode-card {
   grid-template-columns: 58px minmax(0, 1fr) auto;
   grid-template-areas: "art label best" "art blurb blurb";
@@ -6283,7 +6271,7 @@ padding: 2px 7px 1px;
   }
   .mode-card .mode-card-blurb { grid-area: blurb; }
 }
-/* ---------- v62: garage jump links and readable combo tag ---------- */
+
 #screen-garage { gap: 10px; }
 .car-rail { padding-bottom: 6px; }
 .garage-nav {
@@ -6348,7 +6336,7 @@ padding: 2px 7px 1px;
   letter-spacing: 0.06em;
   min-height: 14px;
 }
-/* ---------- v61: fresh-eyes clarity ---------- */
+
 @media (hover: none), (pointer: coarse) {
   #tutorialCard {
 top: auto;
@@ -6389,7 +6377,7 @@ padding: 4px 6px;
 #screen-over .rating-note[hidden] { display: none; }
 #screen-over .rating-note b { color: var(--u-yellow); font-weight: 800; }
 #screen-over .rating-note span { color: var(--u-cream); font-weight: 700; }
-/* ---------- v60: finish line results ---------- */
+
 #screen-over, #screen-result {
   justify-content: safe center;
   background:
@@ -6588,7 +6576,7 @@ linear-gradient(165deg, #25146b 0%, #120a36 54%, #07041a 100%);
   font-weight: 400 !important;
   line-height: 1;
 }
-/* ---------- Motion ---------- */
+
 @keyframes ui3-spin {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
@@ -6646,7 +6634,7 @@ transform: none !important;
 transform: none !important;
   }
 }
-/* ---------- v65: showroom main menu and garage race telemetry ---------- */
+
 #screen-start {
   padding: 84px clamp(28px, 4.4vw, 68px) 24px;
   overflow: hidden auto;
@@ -7756,7 +7744,7 @@ transform: none !important;
   }
   #screen-start .title-actions #startBtn::before { display: none; }
 }
-/* ---------- v66: race feel layer: bright drift popups, clean crash ring, stronger speed read ---------- */
+
 #driftPop {
   position: fixed;
   left: 50%;
@@ -7836,7 +7824,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   #impactRing.hit { animation: none !important; opacity: 0; }
   #chain.bump, #mult.bump { transform: none !important; }
 }
-/* ---------- v67: portrait camera, guide controls and star progress ---------- */
+
 .guide-controls {
   display: flex;
   align-items: baseline;
@@ -7883,7 +7871,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
 @media (prefers-reduced-motion: reduce) {
   #screen-over .rating-track i { transition: none; }
 }
-/* ---------- v74: next run goal and coaching card ---------- */
+
 .next-goal {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -7944,7 +7932,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
 .next-goal-tip:empty, .next-goal-detail:empty { display: none; }
 .next-goal[data-tone="win"], .next-goal[data-tone="top"] { border-left-color: var(--u-yellow); }
 .next-goal[data-tone="win"] .next-goal-kicker, .next-goal[data-tone="top"] .next-goal-kicker { color: var(--u-yellow); }
-/* ---------- v76: daily challenge card on the title screen ---------- */
+
 #screen-start > .title-daily {
   position: absolute;
   z-index: 4;
@@ -8086,7 +8074,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   .title-daily-yesterday { white-space: normal; overflow: visible; text-overflow: clip; }
   .title-daily-go { min-width: 48px; min-height: 34px; font-size: 11px; }
 }
-/* ---------- v77: track picker progress (best stars and best time) ---------- */
+
 .track-progress {
   display: flex;
   align-items: center;
@@ -8116,7 +8104,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-/* ---------- v79: daily run goal on the track card ---------- */
+
 .track-daily {
   display: inline-flex;
   align-self: flex-start;
@@ -8136,12 +8124,12 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   overflow: hidden;
   text-overflow: ellipsis;
 }
-/* v77: fit the returning player best line under the install hint on portrait phones. */
+
 @media (max-width: 819px) and (orientation: portrait) {
   #screen-start { gap: 4px; padding-top: clamp(128px, 15.6vh, 160px); }
   #screen-start > .best { padding: 2px 10px 1px; }
 }
-/* ---------- v80: daily run streak on the title card ---------- */
+
 .title-daily-streak {
   display: block;
   overflow: hidden;
@@ -8154,10 +8142,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   white-space: nowrap;
   opacity: 0.86;
 }
-/* ---------- v72: landscape phone layout ----------
-   Short landscape phones use a compact title, keep every race touch control
-   clear of the HUD, pause, mute and first-run card, and keep Results actions
-   visible without scrolling. Portrait, tablet and desktop keep their old rules. */
+
 @media (orientation: landscape) and (max-height: 480px) and (max-width: 960px) {
   #screen-start {
     display: flex;
@@ -8510,9 +8495,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   .next-goal-detail { font-size: 11px; line-height: 1.1; }
   .next-goal-title { font-size: 13px; line-height: 1.12; }
   .next-goal-tip { font-size: 11px; line-height: 1.12; }
-  /* v75: when the first-place banner and new best ribbon show together on a
-     win result, tighten the gap, banner and star row so the next-run goal
-     card stays above the fold with Retry and Next race still in view. */
+  
   #screen-over:has(#overFirstPlace:not(.hidden)) {
     row-gap: 4px;
     padding-top: 6px;
@@ -8526,7 +8509,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
     padding: 3px 14px 2px;
     font-size: 22px;
   }
-  /* v77: keep the track card progress row compact in the landscape list. */
+  
   .track-progress { gap: 1px 6px; }
   .track-stars { font-size: 12px; }
   .track-time { font-size: 9px; }
@@ -8557,7 +8540,7 @@ inset 0 0 20px rgba(255, 214, 120, calc(0.55 * var(--ring)));
   .title-daily-go { min-width: 44px; min-height: 32px; font-size: 10px; }
   .title-daily-goal-line { margin-top: 0; font-size: 8.5px; line-height: 1.15; }
 }
-/* ---------- v78: share card panel and phone results share button ---------- */
+
 .share-panel { padding: 12px; overflow-y: auto; overscroll-behavior: contain; }
 .share-card {
   max-height: calc(100vh - 24px);
@@ -8642,7 +8625,7 @@ font-size: 13px;
   #screen-result .result-actions #retryBtn,
   #screen-result .result-actions #resultNextBtn { grid-column: auto; }
 }
-/* ---------- v82: daily goals and countdown on the title card ---------- */
+
 #screen-result .daily-goals-result {
   color: var(--amber);
 }
@@ -8686,8 +8669,7 @@ font-size: 13px;
   .title-daily-meta { font-size: 8.5px; gap: 2px 4px; }
   .title-daily-goal { padding: 0 3px; }
 }
-/* v90: bold, clean phone layout for the mode picker and result card (390 px).
-One accent (yellow), large numbers, clear buttons, no per-mode colour blocks. */
+
 @media (max-width: 480px) {
   .mode-card,
   .mode-card[data-mode] {
@@ -8785,7 +8767,7 @@ font-size: 16px;
 @media (max-width: 480px) {
   #screen-start > .promo-line { margin-top: 2px; margin-bottom: 2px; }
 }
-/* v93: one small daily goal on the title daily card, and the comeback line on the daily result card. */
+
 .title-daily-goal-line {
   display: block;
   margin-top: 1px;
@@ -8810,8 +8792,7 @@ font-size: 16px;
   #screen-start .title-actions { margin-bottom: 6px; }
   #screen-start > #settingsBtn { margin-bottom: 6px; }
 }
-/* v94: one-line first move under Play for a new player, only when the device
-has no save yet. Plus the one-line lesson after the first crash ever. */
+
 .title-first-hint {
   grid-column: 1 / -1;
   margin: -2px 0 0;
@@ -8863,8 +8844,7 @@ has no save yet. Plus the one-line lesson after the first crash ever. */
 @media (min-width: 1024px) and (max-height: 780px) {
   #screen-over > #finalCrashTip { order: 5; }
 }
-/* v95: the Resonance promo link is a 44 px thumb target with clear space
-around it on the title and the result card. */
+
 .promo-line a {
   display: inline-flex;
   align-items: center;
@@ -8893,7 +8873,7 @@ around it on the title and the result card. */
   #screen-start > .promo-line { margin: 2px auto 2px; }
   .promo-line a { margin: 4px 0 0; }
 }
-/* ---------- v97: night pit board look ---------- */
+
 #screen-start,
 #screen-garage,
 #screen-over,
@@ -11314,7 +11294,7 @@ padding: 14px 12px calc(14px + env(safe-area-inset-bottom));
   #screen-start .title-start-strip,
   #screen-start .title-actions #startBtn::after { animation: none !important; }
 }
-/* ---------- v98: friend score card ---------- */
+
 #screen-start > .friend-card {
   display: flex;
   flex-wrap: wrap;
@@ -11396,7 +11376,7 @@ padding: 6px 7px 6px 9px;
   }
   #screen-start .friend-line { font-size: 13px; }
 }
-/* ---------- v99: best run ghost ---------- */
+
 #screen-start>.title-ghost-row{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;width:100%;margin:0 0 8px;padding:0 2px}
 .title-ghost-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--v97-steel)}
 #bestGhostToggle,#bestGhostClearBtn{min-height:44px;padding:0 12px;font-weight:800;color:var(--v97-chalk);background:#15181e;border:2px solid #3b404b;border-radius:3px;text-transform:uppercase}
@@ -11406,7 +11386,7 @@ padding: 6px 7px 6px 9px;
 #bestGhostRow[hidden]{display:none!important}
 #bestGhostLine{flex:1 1 160px;min-width:0;margin:0;font-size:13px;font-weight:800}
 #bestGhostClearBtn{min-width:44px;font-size:12px;margin-left:auto}
-/* ---------- v100: title best-run records list and Race again ---------- */
+
 #titleRecords{position:relative;z-index:3;width:100%;max-width:512px;margin:0 0 8px;font-family:var(--font);color:var(--v97-chalk)}
 #titleRecords .title-records-head{margin:0 0 4px;font-family:var(--font);font-size:11px;font-weight:800;line-height:1.1;letter-spacing:.14em;text-transform:uppercase;color:var(--v97-signal)}
 .record-list{display:flex;flex-direction:column;gap:4px;max-height:102px;padding:1px 2px 1px 0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
@@ -11421,11 +11401,7 @@ padding: 6px 7px 6px 9px;
 .records-empty[hidden]{display:none!important}
 #screen-over > .result-actions #raceAgainBtn{grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
 #screen-result > .result-actions #raceAgainResultBtn{order:1;grid-column:1/-1;min-height:44px;font-size:14px;color:var(--v97-chalk);background:#1b1e25;border-color:#3b404b;box-shadow:3px 3px 0 #000}
-/* ---------- v101: landscape phone fit at 844x390 and 640x360 ----------
-Keeps the title, race HUD and result screens inside a short landscape
-viewport after the v97 livery. Buttons stay 44px or larger and never cut
-off; secondary result stats fold away while the score, best, next goal and
-every action stay in view. */
+
 @media (max-width: 960px) and (max-height: 480px) and (orientation: landscape) {
   #screen-start {
 padding: 8px 14px 4px 24px;
@@ -11820,7 +11796,7 @@ font-size: 9px;
 line-height: 1.1;
   }
 }
-/* ---------- v102: friend ghost link, sender tag and Share ghost ---------- */
+
 .friend-ghost-line{margin-top:3px;padding:1px 6px;border-left:2px solid var(--accent);background:rgba(5,7,13,.55);color:var(--paper);font-family:var(--font);font-size:clamp(10px,2.6vw,13px);font-weight:800;line-height:1.1;overflow-wrap:anywhere}
 .friend-ghost-line.hidden{display:none!important}
 #screen-start>.ghost-link-note{position:relative;z-index:3;width:100%;max-width:512px;margin:6px auto 8px;padding:5px 10px;font-family:var(--font);font-size:13px;font-weight:800;line-height:1.25;text-align:left;color:var(--v97-chalk);background:#15181e;border:2px solid var(--v97-line);border-left:4px solid var(--v97-signal);border-radius:3px;overflow-wrap:anywhere}
@@ -11834,15 +11810,15 @@ line-height: 1.1;
   .friend-ghost-line{font-size:10px;line-height:1.05;margin-top:2px;padding:0 4px}
   #hud #hudFirstHint.show{top:auto;bottom:10px;left:50%;transform:translate(-50%);width:auto;max-width:calc(100vw - 260px)}
 }
-/* ---------- v112 garage hero ---------- */
-#screen-garage{gap:8px}.garage-hero{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:6px}.garage-arrow{width:44px;height:72px;padding:0;border:2px solid rgba(242,183,5,.6);border-radius:8px;background:rgba(18,23,27,.92);color:var(--amber);font-family:var(--display);font-size:30px;line-height:1;cursor:pointer;touch-action:manipulation}.garage-arrow:active{background:rgba(242,183,5,.2)}.garage-arrow:focus-visible{outline:3px solid var(--paper);outline-offset:2px}.garage-hero .garage-preview{min-height:250px;height:250px;border:1px solid rgba(242,183,5,.28);border-radius:8px;box-shadow:inset 0 -28px 50px rgba(0,0,0,.55),0 0 34px rgba(242,183,5,.08);background:radial-gradient(ellipse at 50% 68%,rgba(242,183,5,.22),transparent 52%),radial-gradient(ellipse at 50% 55%,rgba(84,112,142,.62),transparent 66%),linear-gradient(180deg,#1b242f 0%,#0d1319 60%,#070a0e 100%);touch-action:pan-y}.garage-hero .showroom-canvas{height:250px}.garage-pager{display:flex;justify-content:space-between;margin:4px 2px 0;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}.garage-race-line{margin:2px 0 0;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--amber);text-transform:uppercase}.garage-quick-paints{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:8px 0 2px}.quick-paint{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;min-width:0;padding:4px 2px;border:2px solid rgba(238,242,245,.16);border-radius:6px;background:rgba(18,23,27,.9);color:var(--paper);cursor:pointer;touch-action:manipulation}.quick-paint .paint-swatch{width:24px;height:24px}.quick-paint.selected{border-color:var(--amber);background:#151b1f;box-shadow:0 0 0 2px rgba(242,183,5,.22)}.quick-paint.locked .paint-swatch{opacity:.62}.quick-paint:focus-visible{outline:3px solid var(--paper);outline-offset:2px}.quick-paint-name{max-width:100%;font-family:var(--mono);font-size:10px;line-height:1.05;text-align:center;overflow-wrap:anywhere}.car-rail{overflow:visible;padding:0}#screen-garage .car-chip.car-hero{display:flex;flex:1 1 100%;width:100%;min-height:44px;padding:4px 10px;flex-direction:row;justify-content:center;align-items:center;gap:8px;background:#14181d;border:1px solid rgba(242,183,5,.38);border-radius:6px;box-shadow:none;transform:none}#screen-garage .car-chip.car-hero:hover,#screen-garage .car-chip.car-hero.selected{background:#14181d;border-color:rgba(242,183,5,.65);box-shadow:none;transform:none}#screen-garage .car-chip.car-hero .car-photo,#screen-garage .car-chip.car-hero .chip-class,#screen-garage .car-chip.car-hero .chip-status{display:none}#screen-garage .car-chip.car-hero .chip-name{color:var(--amber);font-size:10px;letter-spacing:.1em}#garageStats .stat-track{height:12px}#garageStats .stat-row{grid-template-columns:82px 1fr 64px}.garage-hero-card #garageAction{min-height:54px;border:2px solid #ffd24a;border-radius:8px;background:linear-gradient(180deg,#ffd24a,#e0a100);color:#11161c;font-family:var(--display);font-size:19px;letter-spacing:.06em;box-shadow:0 5px 0 #7a5600}.garage-hero-card #garageAction:active:not(:disabled){transform:translateY(2px);box-shadow:0 3px 0 #7a5600}.garage-hero-card #garageAction:disabled{border-color:rgba(238,242,245,.16);background:rgba(255,255,255,.05);color:var(--dim);box-shadow:none}@media(max-width:420px){.garage-hero{grid-template-columns:38px minmax(0,1fr) 38px;gap:4px}.garage-arrow{width:38px}.garage-quick-paints{gap:3px}}@media(orientation:landscape) and (max-height:480px) and (max-width:960px){#screen-garage .car-rail,#screen-garage .garage-nav{display:none}#screen-garage .garage-flow{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:4px}#screen-garage .garage-flow .big{min-height:44px;font-size:17px}#screen-garage .garage-flow-note{display:none}#screen-garage .garage-main{grid-template-columns:1fr;margin-top:4px}#screen-garage .garage-hero-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px;align-items:start;padding:8px 10px}#screen-garage .garage-hero{grid-column:1;grid-row:1/span 8}#screen-garage .garage-pager{display:none}#screen-garage .garage-hero .garage-preview,#screen-garage .garage-hero .showroom-canvas{height:170px;min-height:170px}#screen-garage .garage-name-row,#screen-garage #garageRaceLine,#screen-garage #garageQuickPaints,#screen-garage #garageStats,#screen-garage #garageAction,#screen-garage #garageNote{grid-column:2}#screen-garage .garage-hero-card .car-blurb,#screen-garage #garageNote{display:none}#screen-garage .garage-name-row h3{font-size:28px}#screen-garage #garageQuickPaints{margin:4px 0 2px}#screen-garage .quick-paint{min-height:46px;padding:2px}#screen-garage #garageStats{margin-bottom:4px}#screen-garage #garageStats .stat-row{padding:1px 4px}#screen-garage .garage-hero-card #garageAction{min-height:44px;font-size:18px}}
-/* ---------- v112 share card actions ---------- */
+
+#screen-garage{gap:8px}.garage-hero{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:6px}.garage-arrow{width:44px;height:72px;padding:0;border:2px solid rgba(242,183,5,.6);border-radius:8px;background:rgba(18,23,27,.92);color:var(--amber);font-family:var(--display);font-size:30px;line-height:1;cursor:pointer;touch-action:manipulation}.garage-arrow:active{background:rgba(242,183,5,.2)}.garage-arrow:focus-visible{outline:3px solid var(--paper);outline-offset:2px}.garage-hero .garage-preview{min-height:250px;height:250px;border:1px solid rgba(242,183,5,.28);border-radius:8px;box-shadow:inset 0 -28px 50px rgba(0,0,0,.55),0 0 34px rgba(242,183,5,.08);background:radial-gradient(ellipse at 50% 68%,rgba(242,183,5,.22),transparent 52%),radial-gradient(ellipse at 50% 55%,rgba(84,112,142,.62),transparent 66%),linear-gradient(180deg,#1b242f 0%,#0d1319 60%,#070a0e 100%);touch-action:pan-y}.garage-hero .showroom-canvas{height:250px}.garage-pager{display:flex;justify-content:space-between;margin:4px 2px 0;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}.garage-race-line{margin:2px 0 0;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--amber);text-transform:uppercase}.garage-quick-paints{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:8px 0 2px}.quick-paint{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;min-width:0;padding:4px 2px;border:2px solid rgba(238,242,245,.16);border-radius:6px;background:rgba(18,23,27,.9);color:var(--paper);cursor:pointer;touch-action:manipulation}.quick-paint .paint-swatch{width:24px;height:24px}.quick-paint.selected{border-color:var(--amber);background:#151b1f;box-shadow:0 0 0 2px rgba(242,183,5,.22)}.quick-paint.locked .paint-swatch{opacity:.62}.quick-paint:focus-visible{outline:3px solid var(--paper);outline-offset:2px}.quick-paint-name{max-width:100%;font-family:var(--mono);font-size:10px;line-height:1.05;text-align:center;overflow-wrap:anywhere}.car-rail{overflow:visible;padding:0}#screen-garage .car-chip.car-hero{display:flex;flex:1 1 100%;width:100%;min-height:44px;padding:4px 10px;flex-direction:row;justify-content:center;align-items:center;gap:8px;background:#14181d;border:1px solid rgba(242,183,5,.38);border-radius:6px;box-shadow:none;transform:none}#screen-garage .car-chip.car-hero:hover,#screen-garage .car-chip.car-hero.selected{background:#14181d;border-color:rgba(242,183,5,.65);box-shadow:none;transform:none}#screen-garage .car-chip.car-hero .car-photo,#screen-garage .car-chip.car-hero .chip-class,#screen-garage .car-chip.car-hero .chip-status{display:none}#screen-garage .car-chip.car-hero .chip-name{color:var(--amber);font-size:10px;letter-spacing:.1em}#garageStats .stat-track{height:12px}#garageStats .stat-row{grid-template-columns:82px 1fr 64px}.garage-hero-card #garageAction{min-height:54px;border:2px solid #ffd24a;border-radius:8px;background:linear-gradient(180deg,#ffd24a,#e0a100);color:#11161c;font-family:var(--display);font-size:19px;letter-spacing:.06em;box-shadow:0 5px 0 #7a5600}.garage-hero-card #garageAction:active:not(:disabled){transform:translateY(2px);box-shadow:0 3px 0 #7a5600}.garage-hero-card #garageAction:disabled{border-color:rgba(238,242,245,.16);background:rgba(255,255,255,.05);color:var(--dim);box-shadow:none}@media(max-width:420px){.garage-hero{grid-template-columns:38px minmax(0,1fr) 38px;gap:4px}.garage-arrow{width:38px}.garage-quick-paints{gap:8px}}@media(orientation:landscape) and (max-height:480px) and (max-width:960px){#screen-garage .car-rail,#screen-garage .garage-nav{display:none}#screen-garage .garage-flow{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:4px}#screen-garage .garage-flow .big{min-height:44px;font-size:17px}#screen-garage .garage-flow-note{display:none}#screen-garage .garage-main{grid-template-columns:1fr;margin-top:4px}#screen-garage .garage-hero-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px;align-items:start;padding:8px 10px}#screen-garage .garage-hero{grid-column:1;grid-row:1/span 8}#screen-garage .garage-pager{display:none}#screen-garage .garage-hero .garage-preview,#screen-garage .garage-hero .showroom-canvas{height:170px;min-height:170px}#screen-garage .garage-name-row,#screen-garage #garageRaceLine,#screen-garage #garageQuickPaints,#screen-garage #garageStats,#screen-garage #garageAction,#screen-garage #garageNote{grid-column:2}#screen-garage .garage-hero-card .car-blurb,#screen-garage #garageNote{display:none}#screen-garage .garage-name-row h3{font-size:28px}#screen-garage #garageQuickPaints{margin:4px 0 2px}#screen-garage .quick-paint{min-height:46px;padding:2px}#screen-garage #garageStats{margin-bottom:4px}#screen-garage #garageStats .stat-row{padding:1px 4px}#screen-garage .garage-hero-card #garageAction{min-height:44px;font-size:18px}}
+
 .share-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:100%}
 .share-actions .big{flex:1 1 160px;min-width:0;min-height:48px;margin-top:0;padding:12px 16px;font-size:clamp(14px,4vw,18px)}
 .share-actions .big.ghost{background:rgba(11,14,16,.68);color:var(--paper);border:2px solid rgba(242,183,5,.7);box-shadow:none}
 #shareImage{max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px)}
 @media(max-width:480px) and (orientation:portrait){#shareImage{max-height:calc(100vh - 240px);max-height:calc(100dvh - 240px)}}
-/* ---------- v119: Rush next-gate hint arrow ---------- */
+
 #rushGateHint {
   position: fixed;
   z-index: 11;
@@ -12104,12 +12080,12 @@ box-shadow:2px 2px 0 #000!important;
 @media (max-width: 420px) {
   #screen-garage .car-chip .car-photo { height: 70px; }
 }
-/* v104 */
+
 #screen-garage .car-chip{grid-template-areas:"art art" "name class" "nums nums" "perk perk";row-gap:3px;padding:6px 6px 7px;background:#131a23;border-color:#27323f;border-top:4px solid #93a3b5;border-radius:0}#screen-garage .car-chip .car-photo{height:84px;border-radius:0}#screen-garage .car-chip .chip-status{position:absolute;top:13px;right:11px;max-width:calc(100% - 22px);padding:1px 4px;white-space:nowrap;font:800 10px/1.3 var(--font);color:#f3f5f7;background:#10141adb;border:1px solid #27323f}#screen-garage .car-chip.selected .chip-status{color:#f2b705;background:#10141a;border-color:#000}#screen-garage .car-chip .chip-name{font-size:15px}#screen-garage .car-chip .chip-class{font-size:10px;color:#f2b705;background:#10141a;border:1px solid #f2b705;border-radius:0}#screen-garage .car-chip .chip-numbers{grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;padding:3px 1px 2px;background:#10141a;border:1px solid #27323f;border-radius:0}#screen-garage .car-chip .chip-numbers i{font-size:10px;letter-spacing:0}#screen-garage .car-chip .chip-numbers b{font-size:11.5px}#screen-garage .car-chip .chip-perk{grid-area:perk;padding-left:5px;border-left:2px solid #f2b705;font:italic 800 10px/1.15 var(--font);color:#f2b705}#screen-garage .car-chip.locked .chip-perk{color:#93a3b5;border-left-color:#5a2118}#screen-garage .car-chip.selected .chip-perk{color:#10141a;border-left-color:#10141a}@media (max-width:420px){#screen-garage .car-chip .car-photo{height:76px}}#hud .hud-plate{display:flex;flex-direction:column;align-items:center;max-width:100%;margin:0 0 1px;padding:2px 8px;line-height:1.05;background:#0d1118c7;border:1px solid #f2b70580;border-top:2px solid #f2b705}#hud .hud-plate b{font:italic 800 12px var(--font);color:#f3f5f7;white-space:nowrap}#hud .hud-plate span{font:800 10px var(--font);color:#93a3b5;white-space:nowrap}#hud #hudLap{font-family:var(--mono);font-size:12px;font-weight:700;line-height:1;color:#f3f5f7;font-variant-numeric:tabular-nums}.time-row{flex-wrap:wrap;row-gap:1px}.lp{display:inline-flex;align-items:baseline;gap:6px}#hud #hudFirstHint{display:none;position:fixed;top:var(--hud-row-top);left:14px;z-index:6;width:calc(100vw - 124px);max-width:420px;margin:0;padding:4px 8px 4px 7px;font:700 11px/1.25 var(--font);color:#f3f5f7;background:#10141adb;border:1px solid #27323f;border-left:3px solid #f2b705}#hud #hudFirstHint.show{display:block}.title-records-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 0 4px}.whats-new-btn{min-height:44px;padding:0 6px;font:800 10px/1.1 var(--font);text-transform:uppercase;color:#f2b705;background:#131a23;border:1px solid #27323f;border-left:3px solid #f2b705;border-radius:0}.whats-new-btn:focus-visible{outline:2px solid #f3f5f7;outline-offset:2px}#screen-whatsnew{z-index:26;align-items:stretch;justify-content:flex-start;gap:8px;padding:max(12px,env(safe-area-inset-top)) 14px max(18px,env(safe-area-inset-bottom));overflow-y:auto;text-align:left;font-family:var(--font);background:linear-gradient(170deg,#17202b,#0b0e13)}#screen-whatsnew.hidden{display:none}.wn-lede,.wn-list{width:100%;max-width:560px;margin:0 auto}.wn-lede{font:600 12px/1.35 var(--font);color:#93a3b5}.wn-list{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px}.wn-row{display:flex;flex-direction:column;padding:5px 7px 5px 9px;background:#131a23;border:1px solid #27323f;border-left:3px solid #f2b705}.wn-row b{font:italic 800 13px/1.15 var(--font);color:#f3f5f7}.wn-row span{font:700 10px/1.25 var(--font);color:#93a3b5}.wn-row i{font:italic 800 10px/1.2 var(--font);color:#f2b705}
 @media (min-width:820px) and (min-height:481px){#screen-start{padding-top:42px}#screen-start>.kicker{display:none}#screen-start h1{font-size:clamp(54px,5vw,80px);margin-bottom:4px}#screen-start .title-start-strip{margin:4px 0}#screen-start .lede{max-width:60ch;margin-bottom:6px}#screen-start .title-modes-wrap{margin-bottom:4px}#screen-start .title-mode-card{min-height:50px;padding:4px 10px}#screen-start>.title-daily{right:auto;bottom:auto;width:min(100%,448px);min-height:0;margin:0 0 6px;padding:4px 10px 4px 13px}#titleDailySub,#titleGoal{display:none}#screen-start .title-actions{margin-bottom:6px}#screen-start .title-actions #startBtn{min-height:60px}#screen-start .title-actions .big{min-height:48px}#screen-start #titleRecords{margin-bottom:2px}#screen-start>#settingsBtn{margin-bottom:0}}
-/* v106: small offline badge shown when the cached game runs with no network. */
+
 #offlineBadge{position:fixed;top:calc(8px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));z-index:60;padding:3px 7px;border:1px solid rgba(244,247,251,.35);border-radius:4px;background:rgba(6,9,17,.86);color:#f4f7fb;font:700 10px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.12em;pointer-events:none}
-/* v107: accessibility: motion switch, high contrast HUD, focus rings and phone targets. */
+
 body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 body :is(button,a[href],input,select,textarea,[tabindex]):focus-visible{outline:3px solid #fff!important;outline-offset:3px!important}
 body.high-contrast :is(button,a[href],input,select,textarea,[tabindex]):focus-visible{outline-color:#ffe600!important}
@@ -12153,15 +12129,14 @@ button,[role="button"],.title-mode-card,.car-chip,.paint-opt,.up-buy,.mode-card,
 #screen-over .result-more{gap:8px!important}
 }
 
-/* v115: screen reader only HUD labels and 8px gaps on narrow phone menus. */
+
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
 @media (max-width: 480px) and (orientation: portrait) {
   #screen-start .title-actions { gap: 10px; }
 }
 #screen-over > .result-actions, #screen-result > .result-actions { gap: 10px !important; }
 
-/* v112 NEON DISTRICT: High quality screen rain. Static 2D overlay, below the
-   HUD and touch controls, never blocks input. Low quality keeps it hidden. */
+
 #rainGlass.rain-glass {
   position: fixed;
   inset: 0;
@@ -12179,7 +12154,7 @@ body.photo-mode #rainGlass.rain-glass { opacity: 0; }
   #rainGlass.rain-glass { transition: none; }
 }
 
-/* ---------- v113 phone FPS readout and report panel ---------- */
+
 #pause .pause-panel { max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; }
 #pauseFpsToggle, #pauseReport { min-height: 48px; padding: 8px 6px; font-size: 11px; line-height: 1.15; }
 #pauseFpsToggle[aria-pressed="true"] { background: var(--u-yellow); color: var(--u-ink-text); border-color: var(--u-ink-deep); }

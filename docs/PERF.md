@@ -272,3 +272,23 @@ matching photo on 390x844; Low, Auto/Medium and High garage; Low race).
 - Caps: raw 795,000, gzip 192,000, core gzip 120,000.
 - 390x844 checks: no sideways scroll (`over: 0` on title, modes, tracks,
   garage, settings, pause, result), no under-44 px button, no page errors.
+
+## Mechanics M1/M2, 390x844 (2026-12-25)
+
+M1 handling and M2 drift feel are in v117. `src/physics.js` adds front/rear load
+transfer (`car.loadLong`, `car.loadLat`), a soft anti-spin guard that starts
+above the held drift angle, and a faster wall turn-around. With driver steering
+help on (the default for touch and keyboard), weight transfer also trims rear
+grip; a fair sim run without driver help keeps the old balance numbers. The
+touch and keyboard controls share one steering-assist switch. Touch brake alone
+is now a brake, not a handbrake; brake with steering still starts a drift.
+Raw numbers for the same first load:
+
+- First load raw (index.html + style.css + game-v117.js): 790,656 bytes
+  (index.html 49,035, style.css 370,949, game-v117.js 370,672).
+- First load gzip: 189,125 bytes with zlib level 9, the test pin.
+- Core script gzip: 119,381 bytes with zlib level 9, the test pin; build.sh
+  `gzip -9 -n` reports 118,771 bytes.
+- Caps: raw 795,000, gzip 192,000, core gzip 120,000.
+- Headless phone check 390x844: PASS, `docs/phone-check-2026-12-25-m1m2-final/`.
+- Accessibility check: PASS (0 failures), `docs/a11y-2026-12-25-m1m2/`.
