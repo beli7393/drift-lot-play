@@ -1,0 +1,233 @@
+/* SLIDE CITY offline cache. Bump CACHE when you change a listed file.
+   Keep the game-vNN.js bundle name in step with CACHE, so a phone with an old
+   cached page fetches a new bundle on the next reload instead of a stale one.
+   A page load tries the network first, so an online visit gets a new version.
+   Old caches are deleted when the new worker activates.
+   v118 (G1/G2): one workshop look across every screen; all ten cars use their
+   real GLB body on Low, Medium and High, and the garage shows real-model car
+   photos. The old procedural plates are no longer cached or served.
+   v114: daily challenge picks one track, one mode and one car from the local
+   date; best daily score and best chain save on the device and the title panel
+   shows yesterday's result. No server, accounts or upload.
+   v119: first-run on-track guide, soft start and Rush next-gate arrow.
+   v118 (sound, build v112): four small CC BY 4.0 vinish.dev samples under
+   assets/sfx/ for engine, tyre squeal, crash and menu click; generated sound
+   stays as fallback. Cache v112 holds the sample files so offline sound works.
+   v118: results-goal.js adds one results panel with place, race time, best
+   lap, new best lap or the gap to your best lap, and one next target line.
+   v118: first-race-coach.js shows one short goal line and one control hint
+   on the first race only; the hint fades after the first turn or 4 s.
+   v112: quality-probe.js measures 90 frames once on first load, picks Low,
+   Medium or High and saves it; long-press top-left shows fps and quality.
+   v112: real CC-BY GLB bodies for all ten cars, with spinning and steering
+   wheels. The GLB files are runtime-cached when a player first loads them,
+   never precached. Car thumbnails rendered from the real cars are precached
+   so the garage and picker show them on every quality without a GLB load.
+   v112: full offline app. Precache the car photos, every bundle (all 15
+   tracks, 10 cars and the generated audio), icons and guide in one versioned
+   cache. Install is all or nothing, navigation pages are cached only when
+   their bundle matches CACHE, and a newly activated worker deletes old caches.
+   v103: weekly cup: one fixed 3-lap challenge per local week from a seed
+   (track, car), best time kept per week on the device, and a 1080x1080
+   challenge card drawn on the phone with no network calls.
+   v102: Share ghost link with a compact 5 Hz trace in the hash; a friend ghost
+   loads cold, replays on its track and stays out of the player's own ghost.
+   v101: one ghost path and one Settings ghost toggle; all ghosts merge into
+   the best run per track; landscape fit at 844x390 and 640x360.
+   v100: title best-run records list (one row per saved track, fastest first)
+   and a Race again button on the result screen. The list code loads on demand.
+   v99: best run ghost per track saved in local storage, replayed as a
+   see-through car; the ghost module loads on demand when a race starts.
+   v98: short friend share line with track link; share module loads on tap.
+   v87: daily challenge pace ghost now builds from the loaded track, so the
+   gap line shows "Ahead/Behind" for daily runs. Throttle no longer sticks a
+   car at 0 km/h against a wall.
+   v83: new players skip the first-run difficulty picker (Normal by default).
+   v82: daily challenge goals and countdown, a faint driving line on every
+   track, and a softer small-tilt steering curve. Rules, payouts, tracks and
+   upgrade maths stay locked.
+   v118 (M3): one race rules table in src/raceRules.js for all six modes;
+   garage picker is a real scrollable car row with both arrows and its own
+   price line.
+   v119 (M4): daily challenge shows its local date seed on the title card and
+   on the mode screen, with best today, best yesterday and the local-midnight
+   countdown. No server, no account, no network call.
+   v120: minified style.css with no visual change, and a first-load size guard
+   at 770,000 bytes raw and 186,000 bytes gzip in tests/v120-size-guard.test.js.
+   v121: short skippable first-launch intro, three first-race teaching hints
+   with device flags, and one next-step button on both results screens.
+   v122: game renamed to SLIDE CITY. Same gameplay; only player
+   visible names, page tags, manifest, share text and worker cache version.
+   v123: Challenge a friend link on daily results and the daily card; a friend
+   opens the same daily seed with the sender's score to beat. No server.
+   v124: Play today's daily button above the start screen mode list, so a new
+   player reaches the daily in one tap.
+   v125: 640x360 and 1024x600 desktop frames fit the start screen, race HUD and
+   results, plus a small tap for fullscreen hint that hides after one tap.
+   v126: adaptive auto quality lowers shadow resolution and render scale, then
+   draw distance, under 45 fps for 3 s and steps back above 55 fps for 10 s.
+   v127: first-race coach shows three short tips once (steer, brake plus steer
+   to drift, nitro), highlights the control, waits for that input or 6 s, and
+   skips on a tap.
+   v128: link previews use a race screenshot card and a description that names
+   the daily challenge and the challenge a friend link.
+   v129: restore the referenced assets under assets/ on the live site so the
+   game, fonts, cars, sounds and pages load with no failed requests.
+   v130: deploy asset check guards every referenced asset in the build and
+   deploy output; no game rule changes. */
+
+const CACHE = "driftlot-v130";
+const VERSION = CACHE.replace("driftlot-", "");
+const SCOPE = self.registration.scope;
+const FILES = [
+  "./",
+  "index.html",
+  "offline.html",
+  "style.css",
+  "manifest.webmanifest",
+  "guide/index.html",
+  "assets/bungee-400.woff2",
+  "assets/barlow-condensed-500.woff2",
+  "assets/barlow-condensed-600.woff2",
+  "assets/barlow-condensed-700.woff2",
+  "assets/barlow-condensed-800.woff2",
+  "assets/barlow-condensed-800-italic.woff2",
+  "assets/ui3/hero-apex.webp",
+  "assets/ui3/hero-apex-tall.webp",
+  "assets/ui3/city-pack.webp",
+  "assets/ui3/snow-rally.webp",
+  "assets/ui3/muscle-440.webp",
+  "assets/hdri/qwantani_puresky_1k.hdr",
+  "assets/icon-180.png",
+  "assets/icon-192.png",
+  "assets/icon-512.png",
+  "assets/icon-maskable-512.png",
+  "assets/cars/thumbs/kei_flatbed.webp",
+  "assets/cars/thumbs/wedge_86.webp",
+  "assets/cars/thumbs/tire_wagon.webp",
+  "assets/cars/thumbs/tube_kart.webp",
+  "assets/cars/thumbs/boso_sedan.webp",
+  "assets/cars/thumbs/whale_tail.webp",
+  "assets/cars/thumbs/blower_rod.webp",
+  "assets/cars/thumbs/group_b.webp",
+  "assets/cars/thumbs/rig_18.webp",
+  "assets/cars/thumbs/prism_zero.webp",
+  "CREDITS.md",
+  "assets/sfx/engine-loop.ogg",
+  "assets/sfx/engine-loop.mp3",
+  "assets/sfx/tire-squeal.ogg",
+  "assets/sfx/tire-squeal.mp3",
+  "assets/sfx/crash.ogg",
+  "assets/sfx/crash.mp3",
+  "assets/sfx/menu-click.ogg",
+  "assets/sfx/menu-click.mp3",
+  "game-v130.js",
+  "game-v130-engine.js",
+  "game-v130-career.js",
+  "game-v130-modes.js",
+  "game-v130-tracks.js",
+  "game-v130-share.js",
+  "game-v130-ghost.js",
+  "game-v130-records.js",
+  "game-v130-weekly.js",
+  "quality-probe.js",
+  "first-race-coach.js",
+  "results-goal.js"
+];
+
+function url(path) {
+  return new URL(path, SCOPE).href;
+}
+
+const PRECACHED = new Set(FILES.map(function (path) {
+  return url(path).split("?")[0];
+}));
+
+function fitsVersion(html) {
+  const refs = String(html).match(/game-v\d+\.js/g) || [];
+  return refs.length > 0 && refs.every(function (ref) {
+    return ref === "game-" + VERSION + ".js";
+  });
+}
+
+function cacheable(request) {
+  const clean = request.url.split("?")[0];
+  const carModel = /\/assets\/cars\/[A-Za-z0-9_-]+\.glb$/.test(clean);
+  if (!PRECACHED.has(clean) && !carModel) return false;
+  const match = /game-v(\d+)(?:-[a-z]+)?\.js$/.exec(clean);
+  return !match || match[1] === VERSION;
+}
+
+self.addEventListener("install", function (event) {
+  event.waitUntil((async function () {
+    const existed = (await caches.keys()).indexOf(CACHE) !== -1;
+    const cache = await caches.open(CACHE);
+    try {
+      await cache.addAll(FILES.map(function (path) {
+        return new Request(url(path), { cache: "reload" });
+      }));
+    } catch (err) {
+      /* All or nothing: a failed first install leaves no partial cache. */
+      if (!existed) await caches.delete(CACHE);
+      throw err;
+    }
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener("activate", function (event) {
+  event.waitUntil((async function () {
+    const keys = await caches.keys();
+    await Promise.all(keys.map(function (key) {
+      return key === CACHE ? Promise.resolve(false) : caches.delete(key);
+    }));
+    await self.clients.claim();
+  })());
+});
+
+async function networkFirst(event, request) {
+  const cache = await caches.open(CACHE);
+  try {
+    const res = await fetch(request);
+    if (res && res.ok) {
+      const copy = res.clone();
+      let same = true;
+      if (typeof copy.text === "function") same = fitsVersion(await copy.text());
+      /* A newer page is returned online but never saved into the old cache. */
+      if (same) await cache.put(url("./"), res.clone());
+    }
+    return res;
+  } catch (err) {
+    const cached = (await cache.match(request, { ignoreSearch: true })) ||
+      (await cache.match(url("./")));
+    if (cached) return cached;
+    const offline = await cache.match(url("offline.html"));
+    if (offline) return offline;
+    return new Response("SLIDE CITY is offline and its cache is empty. Open it once with the network on.", {
+      status: 503,
+      headers: { "content-type": "text/plain; charset=utf-8" }
+    });
+  }
+}
+
+async function cacheFirst(event, request) {
+  const cache = await caches.open(CACHE);
+  const hit = await cache.match(request, { ignoreSearch: true });
+  if (hit) return hit;
+  try {
+    const res = await fetch(request);
+    if (res && res.ok && cacheable(request)) await cache.put(request, res.clone());
+    return res;
+  } catch (err) {
+    return new Response("", { status: 504 });
+  }
+}
+
+self.addEventListener("fetch", function (event) {
+  const request = event.request;
+  if (request.method !== "GET") return;
+  if (new URL(request.url).origin !== self.location.origin) return;
+  event.respondWith(request.mode === "navigate"
+    ? networkFirst(event, request)
+    : cacheFirst(event, request));
+});

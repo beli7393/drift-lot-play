@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SLIDE CITY — 90 seconds of slide</title>
+<meta name="description" content="SLIDE CITY is a free 3D drift game in your browser. Play today's daily challenge, then send a challenge a friend link and beat their score.">
+<meta name="theme-color" content="#060911">
+<meta name="color-scheme" content="dark">
+<style>html,body{background:#07041a;color:#fff7e6}</style>
+<link rel="canonical" href="https://beli7393.github.io/drift-lot-play/">
+<meta property="og:title" content="SLIDE CITY — 90 seconds of slide">
+<meta property="og:description" content="SLIDE CITY is a free 3D drift game in your browser. Play today's daily challenge, then send a challenge a friend link and beat their score.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://beli7393.github.io/drift-lot-play/">
+<meta property="og:site_name" content="SLIDE CITY">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SLIDE CITY — 90 seconds of slide">
+<meta name="twitter:description" content="SLIDE CITY is a free 3D drift game in your browser. Play today's daily challenge, then send a challenge a friend link and beat their score.">
+<meta name="twitter:image" content="https://beli7393.github.io/drift-lot-play/assets/og-card.jpg">
+<meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
+<link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
+<link rel="modulepreload" href="game-v130.js">
+<link rel="stylesheet" href="style.css">
+<style>
+  #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
+  #boot.done { opacity: 0; pointer-events: none; }
+  #boot.hidden { display: none; }
+  #boot .boot-box { padding: 24px; }
+  #boot .boot-kicker { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; color: #ffd400; font-weight: 700; }
+  #boot .boot-title { margin: 0 0 16px; font-size: 24px; font-weight: 800; letter-spacing: 0.04em; }
+  #boot .boot-bar { width: 180px; height: 6px; margin: 0 auto 12px; background: rgba(255,255,255,0.14); overflow: hidden; border-radius: 3px; }
+  #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffd400; animation: bootslide 1s ease-in-out infinite; }
+  #boot.failed .boot-bar { display: none; }
+  #boot .boot-msg { margin: 0; font-size: 12px; color: #c9c1ea; }
+  #boot:not(.hidden) ~ #screen-start .title-hero img { display: none; }
+  #screen-start { animation: none; }
+  @keyframes bootslide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SLIDE CITY">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<div id="boot" role="status" aria-live="polite">
+<div class="boot-box">
+<p class="boot-kicker">SLIDE CITY</p>
+<p class="boot-title">Loading the city</p>
+<div class="boot-bar" aria-hidden="true"><i></i></div>
+<p id="bootMsg" class="boot-msg">Getting the track ready...</p>
+</div>
+</div>
+<main id="app">
+<div id="offlineBadge" class="offline-badge" hidden>OFFLINE</div>
+<div id="screenFade" class="screen-fade" aria-hidden="true"></div>
+<canvas id="scene" aria-label="3D slide city"></canvas>
+<canvas id="speedLines" aria-hidden="true"></canvas>
+<div id="edgeBlur" aria-hidden="true"></div>
+<canvas id="rainGlass" class="rain-glass" aria-hidden="true"></canvas>
+<div id="hitFlash" aria-hidden="true"></div>
+<div id="impactRing" aria-hidden="true"></div>
+<div id="chainBar" aria-hidden="true"><i></i></div>
+<div id="nitroGlow" aria-hidden="true"></div>
+<div id="countdown" class="countdown hidden" aria-live="assertive" aria-atomic="true"></div>
+
+<div id="hud">
+<div class="hud-block score-block">
+<span class="label">Score</span>
+<b id="score" class="metric">0</b>
+<span class="sub">Best <b id="hudBest">0</b></span>
+<span class="sub">Credits <b id="hudCredits">0</b></span>    <div class="line hidden" id="rivalLine"><span class="label" id="rivalName">Rival</span><b id="rivalScore">0</b></div>
+<div class="line hidden" id="targetLine"><span class="label" id="targetLabel">Target</span><b id="targetScore">0</b></div>
+</div>
+
+<div class="hud-block chain-block">
+<div id="hudPlate" class="hud-plate"><b id="hudPlateName">KEI FLATBED</b><span id="hudPlateMeta">KEI TRUCK · RWD</span></div>
+<span class="label">Combo</span>
+<div class="number-row"><b id="chain" class="metric">0</b><span id="mult">×1</span></div>
+<span id="comboTag" class="combo-tag" aria-live="polite"></span>
+<div id="nitroMeter" class="nitro" role="meter" aria-label="NOS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
+<span class="nitro-label">NOS</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
+</div>
+</div>
+
+<div class="hud-block speed-block">
+<span class="label">Speed</span>
+<div class="number-row"><b id="speed" class="metric" aria-label="Speed 0 km/h">0</b><i>km/h</i></div>
+<div class="speed-bar" aria-hidden="true"><i id="speedFill"></i></div>
+<div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap" aria-label="Lap time 0.00s">0.00s</b></span></div>
+<div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
+<div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
+<div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
+</div>
+<p id="hudFirstHint" class="hud-first-hint"></p>
+</div>
+
+<div id="srSpeed" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="srLap" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="srPlace" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<canvas id="minimap" class="hidden" width="120" height="120" aria-label="Track minimap"></canvas>
+
+<p id="coach"><b>Hold <span id="coachKey" class="key">BRAKE</span> and steer</b><span class="sub">The slide builds your combo</span></p>
+<div id="brakeHint" class="brake-hint hidden" role="status" aria-live="polite"><b>BRAKE</b><span>Slow for the corner</span></div>
+
+<div id="toast" role="status" aria-live="polite"><b id="toastMain"></b><span id="toastSub"></span></div>
+<div id="driftPop" aria-hidden="true"><b id="driftPopVal"></b><span id="driftPopSub"></span></div>
+
+<div id="modeIntro" class="mode-intro hidden" aria-hidden="true">
+<b id="modeIntroTitle"></b>
+<span id="modeIntroText"></span>
+</div>
+
+<div id="rushGateHint" class="rush-gate-hint hidden" role="status" aria-live="polite" aria-atomic="true" aria-label="Next gate ahead">
+<svg id="rushGateArrow" class="rush-gate-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 L21 20 L12 15.5 L3 20 Z" fill="currentColor"/></svg>
+<span id="rushGateText" class="rush-gate-text">Next gate</span>
+</div>
+
+<div id="tutorialCard" class="tutorial-card hidden" role="status" aria-live="polite">
+<div class="tutorial-top">
+<span class="tutorial-meta">
+<span id="tutorialStep">1 / 3</span>
+<span id="tutorialPips" class="tutorial-pips" aria-hidden="true"></span>
+</span>
+<button id="tutorialSkip" type="button">Skip tutorial</button>
+</div>
+<b id="tutorialTitle">Steer</b>
+<p id="tutorialBody"></p>
+<span id="tutorialKeys" class="tutorial-keys"></span>
+<p id="tutorialCue" class="tutorial-cue">Do the move to continue</p>
+</div>
+
+<div id="raceBanner" class="race-banner hidden" role="status" aria-live="polite">
+<span id="bannerName" class="banner-name"></span>
+<b id="bannerPlace" class="banner-place"></b>
+</div>
+
+<div id="touch">
+<div class="touch-side">
+<button class="tbtn" data-input="left" aria-label="Steer left">◀</button>
+<button class="tbtn" data-input="right" aria-label="Steer right">▶</button>
+</div>
+<div class="touch-side">
+<button class="tbtn small" data-input="brake" aria-label="Brake">BRAKE</button>
+<button class="tbtn gas" data-input="gas" aria-label="Gas">GAS</button>
+<button class="tbtn small nitro" data-input="nitro" aria-label="NOS">NOS</button>
+</div>
+</div>
+
+<button id="pauseBtn" class="pause-open hidden" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
+<button id="muteBtn" class="pause-open mute-open hidden" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="mute-wave" d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute-slash" d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+<div id="pause" class="pause-menu hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" tabindex="-1">
+<div class="pause-panel">
+<p class="kicker">Race paused</p>
+<h2 id="pauseTitle">Paused</h2>
+<p id="pauseHint" class="pause-hint"></p>
+<div class="pause-actions">
+<button id="pauseResume" class="big" type="button">Resume</button>
+<button id="pauseRestart" class="big ghost" type="button">Restart run</button>
+<button id="pauseQuit" class="big ghost" type="button">Quit to title</button>
+<div class="btn-row pause-tools">
+<button id="pauseSettings" class="ghost" type="button">Settings</button>
+<button id="pauseHelp" class="ghost" type="button">Help</button>
+<button id="pauseFpsToggle" class="ghost" type="button" aria-pressed="false" aria-label="FPS readout: Off">FPS readout: Off</button>
+<button id="pauseReport" class="ghost" type="button">Send phone report</button>
+<button id="photoPause" class="pause-photo ghost hidden" type="button" aria-label="Photo mode">Photo mode</button>
+</div>
+</div>
+</div>
+</div>
+<div id="pauseConfirm" class="pause-confirm hidden" role="alertdialog" aria-modal="true" aria-labelledby="pauseConfirmTitle">
+<div class="pause-panel">
+<h3 id="pauseConfirmTitle">Restart run?</h3>
+<p id="pauseConfirmBody" class="pause-hint">This run will end and start again from the countdown.</p>
+<div class="btn-row">
+<button id="pauseConfirmYes" class="big danger solid" type="button">Restart</button>
+<button id="pauseConfirmNo" class="big ghost" type="button">Cancel</button>
+</div>
+</div>
+</div>
+
+<div id="crash" class="crash hidden" role="alert">
+<b>Run stopped</b>
+<span id="crashMsg">Something went wrong. Restart to play again.</span>  <button id="crashBtn" class="big" type="button">Restart run</button>
+</div>
+
+<button id="replayStop" class="replay-stop hidden" type="button">Stop replay</button>
+<div id="replayHud" class="replay-hud hidden" role="status" aria-live="polite">
+<span class="replay-tag">REPLAY · LAST 6s</span>
+<button id="replaySkip" class="big ghost" type="button">Skip replay</button>
+</div>
+<div id="resultsCountdown" class="results-countdown hidden" role="status" aria-live="assertive">
+<span class="label">Results</span>
+<b id="resultsCountdownNum">3</b>
+</div>
+
+<div id="screen-start" class="screen">
+<canvas id="titleArt" aria-hidden="true"></canvas>
+<div class="title-hero" aria-hidden="true">
+<picture>
+<source media="(max-width: 819px)" srcset="assets/ui3/hero-apex-tall.webp">
+<img src="assets/ui3/hero-apex.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+</picture>
+</div>
+<p class="kicker">16 tracks · 10 cars</p>
+<p id="rankBadge" class="rank-badge" aria-label="Player rank">Level 1 · ROOKIE</p>
+<button id="fullscreenHint" class="fullscreen-hint" type="button">Tap for fullscreen</button>
+<h1>SLIDE<br><span class="accent-word">CITY</span></h1>
+<div class="title-start-strip" aria-hidden="true"></div>
+<p class="lede">Pick a mode, a car and a track. Hold the slide. Bank the combo.</p>
+<div id="friendCard" class="friend-card hidden" role="region" aria-label="Friend score">
+<p id="friendLine" class="friend-line"></p>
+<div class="friend-actions">
+<button id="friendPlayBtn" class="friend-play" type="button">Play</button>
+<button id="friendCloseBtn" class="friend-close" type="button" aria-label="Hide friend score">Close</button>
+</div>
+</div>
+<p id="ghostLinkNote" class="ghost-link-note hidden" role="status" aria-live="polite"></p>
+<button id="dailyPlay" class="title-play-daily" type="button">Play today's daily</button>
+<div class="title-modes-wrap">
+<div class="title-modes-head"><span class="title-modes-label">Choose your race</span><span class="title-modes-count">6 modes</span></div>
+<div id="titleModes" class="title-mode-rack" role="group" aria-label="Race modes"></div>
+</div>
+<button id="titleDaily" class="title-daily" type="button" data-state="open">
+<span class="title-daily-copy">
+<span class="title-daily-head">
+<span class="title-daily-kicker">Daily challenge</span>
+<span id="titleDailyDate" class="title-daily-date">Daily seed --</span>
+<span id="titleDailyState" class="title-daily-state">60s run</span>
+</span>
+<b id="titleDailyMain" class="title-daily-main">Today's daily challenge</b>
+<span id="titleDailySub" class="title-daily-sub">Loading today's run...</span>
+<span id="titleDailyMode" class="title-daily-mode">Mode · Free run</span>
+<span id="titleDailyBests" class="title-daily-bests">Best today · 0 pts · Chain 0</span>
+<span id="titleDailyYesterday" class="title-daily-yesterday">Yesterday · no run</span>
+<span id="titleDailyStreak" class="title-daily-streak">No streak yet</span>
+<span id="titleLadder" class="title-daily-ladder"></span>
+<span id="titleGoal" class="title-daily-goal-line"></span>
+<span class="title-daily-meta">
+<span id="titleDailyGoals" class="title-daily-goals" aria-label="Daily goals today">0 / 3 goals</span>
+<span id="titleDailyNext" class="title-daily-next">Next in --:--:--</span>
+</span>
+</span>
+<span id="titleDailyGo" class="title-daily-go">Play</span>
+</button>
+<button id="titleDailyChallenge" class="title-daily-challenge" type="button">Challenge a friend</button>
+<div class="btn-row title-actions">
+<button id="startBtn" class="big" type="button">Play</button>
+<p id="titleFirstHint" class="title-first-hint hidden">Hold GAS. Steer with ◀ ▶. Don't hit the walls.</p>
+  <button id="garageBtn" class="big ghost" type="button">Garage</button>
+    <button id="careerBtn" class="big ghost" type="button">Career</button>
+    <button id="statsBtn" class="big ghost" type="button">Stats</button>
+    <button id="helpBtn" class="big ghost" type="button">Help</button>
+  </div>
+  <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
+    <div class="title-records-top">
+      <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v104</button>
+    </div>
+    <div id="recordList" class="record-list" hidden></div>
+    <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
+  </section>
+  <button id="settingsBtn" class="ghost" type="button">Settings</button>
+  <div id="installHint" class="install-hint hidden" role="region" aria-label="Add to home screen">
+    <div class="install-copy">
+      <b>Add to home screen</b>
+      <span id="installText">Use the browser menu: Add to Home screen.</span>
+      <span class="install-offline">Plays offline after one visit.</span>
+    </div>
+    <div class="install-actions">
+      <button id="installBtn" class="install-btn" type="button" hidden>Install</button>
+      <button id="installDismiss" class="install-dismiss" type="button" aria-label="Hide add to home screen hint">Later</button>
+    </div>
+  </div>
+  <p class="keys" id="controlsHint">Touch: steer with ◀ ▶ · GAS drives · Hold BRAKE and steer to drift · NOS boosts</p>  <p class="best" id="startBest"></p>
+  <p class="promo-line" id="promoLine">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p>
+</div>
+
+<div id="screen-modes" class="screen hidden">
+  <div class="flow-head">
+    <button id="modesBack" class="flow-back" type="button">Back</button>
+    <div class="flow-title">
+      <p class="kicker">Play · step 1 of 2</p>
+      <h2>Choose a mode</h2>
+    </div>
+  </div>
+  <button id="weeklyCupEntry" class="weekly-cup-entry" type="button">
+    <span class="weekly-cup-top"><span class="weekly-cup-kicker">Weekly cup</span><span id="weeklyCupWeek" class="weekly-cup-week">Week</span></span>
+    <b id="weeklyCupTrack" class="weekly-cup-track">Track</b>
+    <span class="weekly-cup-meta"><span id="weeklyCupLaps">3 laps</span><span aria-hidden="true"> · </span><span id="weeklyCupCar">Car</span></span>
+    <span id="weeklyCupBest" class="weekly-cup-best">No time yet this week</span>
+    <span class="weekly-cup-go">Race this week</span>
+  </button>
+  <div id="modeList" class="mode-list" role="group" aria-label="Game mode"></div>
+  <div id="modesDaily" class="modes-daily" role="status" aria-live="polite"><span id="modesDailyToday">Daily seed -- · Best today · 0 pts · Yesterday · no run</span> <span id="modesDailyNext">Next in --:--:--</span></div>
+  <p id="weeklyCupLine" class="car-best"></p>
+  <p class="keys" id="modesHint">Choose a mode, then pick a track.</p>
+</div>
+
+<div id="screen-tracks" class="screen hidden">
+  <div class="flow-head">
+    <button id="tracksBack" class="flow-back" type="button">Back</button>
+    <div class="flow-title">
+      <p class="kicker">Tracks · step 2 of 2</p>
+      <h2>Choose a track</h2>
+    </div>
+  </div>
+  <button id="changeModeBtn" class="mode-summary" type="button">
+    <span class="label">Mode</span>
+    <b id="modeSummary">Free run</b>
+    <span class="mode-change">Change</span>
+  </button>
+  <div id="atmospherePicker" class="atmosphere-picker" role="group" aria-label="Time of day"></div>
+  <p id="atmosphereBlurb" class="atmosphere-blurb"></p>
+  <div id="trackList" class="track-list"></div>
+  <p class="keys" id="tracksHint">Tap a track to race.</p></div>
+
+<div id="screen-over" class="screen hidden">
+  <div class="flow-head">
+    <button id="overBack" class="flow-back" type="button">Back</button>
+    <div class="flow-title">
+      <p class="kicker" id="endKicker">Time up</p>
+      <h2 id="overTitle">Run over</h2>
+    </div>
+  </div>
+  <div id="overFirstPlace" class="first-place-banner hidden" role="status"><b>1st PLACE</b><span>Race winner</span></div>
+  <p id="finalTitle" class="track-title"></p>
+  <p id="modeResult" class="mode-result"></p>
+  <p id="finalCrashTip" class="result-tip hidden" role="status"></p>
+  <div id="bestGhostRow" class="result-ghost-row" hidden>
+    <p id="bestGhostLine" class="result-ghost-line" role="status"></p>
+    <button id="bestGhostShareBtn" class="ghost result-ghost-share" type="button" hidden>Share ghost</button>
+    <button id="bestGhostClearBtn" class="ghost result-ghost-clear" type="button" hidden>Clear ghost</button>
+  </div>
+  <p id="newBest" hidden>New best</p>
+  <div id="stars" class="stars" aria-label="0 of 3 stars"><span>★</span><span>★</span><span>★</span></div>
+  <p id="ratingNote" class="rating-note" hidden><b id="ratingLabel">Rating 0 of 3</b><span id="ratingNext">Next star at 5,000</span><span id="ratingTrack" class="rating-track" aria-hidden="true"><i id="ratingFill"></i></span></p>
+  <div id="overNextGoal" class="next-goal" role="status" hidden>
+    <span class="next-goal-kicker">Next run</span>
+    <b class="next-goal-title"></b>
+    <span class="next-goal-detail"></span>
+    <span class="next-goal-tip"></span>
+  </div>
+  <div class="results-hero" id="resultsHero">
+    <div class="result-hero-card" id="placeCard">
+      <span class="label">Place</span>
+      <b id="finalPlace">1st</b>
+    </div>
+    <div class="final">
+      <span class="label" id="finalScoreLabel">Score</span>
+      <b id="finalScore">0</b>
+    </div>
+    <div class="result-hero-card">
+      <span class="label">Credits</span>
+      <b id="finalCreditsEarned">+0</b>
+    </div>
+  </div>
+  <p id="finalBest" class="result-best">Best 0</p>
+  <p id="finalCredits">Run +0 · Balance 0</p>
+  <div class="results-grid results-secondary">
+    <div><span class="label">Your time</span><b id="finalTime">--</b></div>
+    <div><span class="label" id="finalLapLabel">Best lap</span><b id="finalLap">--</b></div>
+    <div><span class="label">Drift score</span><b id="finalDriftScore">0</b></div>
+    <div><span class="label">Distance</span><b id="finalDistance">0 m</b></div>
+    <div><span class="label">Top speed</span><b id="finalTopSpeed">0 km/h</b></div>
+    <div><span class="label">Longest drift</span><b id="finalDrift">0.0 s</b></div>
+  </div>
+  <p id="finalCarBest" class="car-best"></p>
+  <p id="finalBanks">0 banks</p>
+  <p id="unlockNote" class="unlock-note"></p>
+  <div class="btn-row result-actions">
+    <button id="againBtn" class="big" type="button">Retry</button>
+    <button id="raceAgainBtn" class="big ghost" type="button">Race again</button>
+    <button id="nextRaceBtn" class="big solid" type="button">Next race</button>
+    <button id="shareBtn" class="big ghost" type="button">Share card</button>
+    <button id="overMoreBtn" class="big ghost" type="button" aria-expanded="false" aria-controls="overMore">More</button>
+  </div>
+  <div id="overMore" class="result-more" hidden>
+    <button id="overPlayBtn" class="big ghost" type="button">Back to play</button>
+    <button id="tracksBtn" class="big ghost" type="button">Change track</button>
+    <button id="replayBtn" class="big ghost" type="button">Replay</button>
+    <button id="raceReplayBtn" class="big ghost" type="button">Race replay</button>
+    <button id="overPhotoBtn" class="big ghost" type="button">Photo mode</button>
+    <button id="overGarageBtn" class="big ghost" type="button">Garage</button>
+    <button id="overStatsBtn" class="big ghost" type="button">Stats</button>
+  </div>
+  <p class="keys" id="overHint">Tap a button to go again.</p>
+</div>
+
+<div id="screen-career" class="screen career-screen hidden">
+  <div class="career-top">
+    <div class="flow-head">
+      <button id="careerBack" class="flow-back" type="button">Back</button>
+      <div class="flow-title">
+        <p class="kicker">Career</p>
+        <div class="career-title-row">
+          <h2>The lot circuit</h2>
+          <span class="career-wallet">
+            <span class="credits">Stars <b id="careerStars">0 / 57</b></span>
+            <span class="credits">Credits <b id="careerCredits">0</b></span>
+          </span>
+        </div>
+      </div>
+    </div>
+    <p id="careerNext" class="career-next"></p>
+    <p id="careerGoal" class="career-goal"></p>
+  </div>
+  <div class="career-scroll">
+    <p class="career-section-label">Daily challenge</p>
+    <div id="dailyCard"></div>
+    <p class="career-section-label">Weekly event</p>
+    <div id="weeklyCard"></div>
+    <p class="career-section-label">Events</p>
+    <div id="careerList" class="career-list"></div>
+  </div>
+</div>
+
+<div id="screen-result" class="screen hidden">
+  <div class="flow-head">
+    <button id="resultBack" class="flow-back" type="button">Back</button>
+    <div class="flow-title">
+      <p class="kicker" id="resultKicker">Event won</p>
+      <h2 id="resultTitle">Event</h2>
+    </div>
+  </div>
+  <div id="resultFirstPlace" class="first-place-banner hidden" role="status"><b>1st PLACE</b><span>Event winner</span></div>
+  <p class="result-line result-score-line"><span class="result-score-label">Score</span><b id="resultScore">0</b></p>
+  <p class="result-line result-target-line">Target <b id="resultTarget">0</b> · <span id="resultRivalName">Rival</span> <b id="resultRivalScore">0</b></p>
+  <p class="result-line result-time-line"><span class="result-time-label">Best time</span><b id="resultBestTime">--</b><span class="result-stars-label">Stars <b id="resultStarsText">0 / 3</b></span></p>
+  <p id="dailyGoalsResult" class="result-line daily-goals-result hidden"></p>
+  <p id="resultStreak" class="result-line hidden">Daily streak <b id="resultStreakDays">0</b></p>
+  <p id="resultLadder" class="ladder-line hidden"></p>
+  <p id="resultCrashTip" class="result-tip hidden" role="status"></p>
+  <div id="resultNextGoal" class="next-goal" role="status" hidden>
+    <span class="next-goal-kicker">Next run</span>
+    <b class="next-goal-title"></b>
+    <span class="next-goal-detail"></span>
+    <span class="next-goal-tip"></span>
+  </div>
+  <p id="resultCarBest" class="car-best"></p>
+  <div id="weeklyResult" class="weekly-result hidden" role="status">
+    <p id="weeklyResultWeek" class="weekly-result-week"></p>
+    <p id="weeklyResultYourTime" class="weekly-result-your"></p>
+    <p id="weeklyBestLine" class="weekly-best-line"></p>
+    <button id="weeklyCardBtn" class="big weekly-card-btn hidden" type="button">Challenge card</button>
+  </div>
+  <div class="results-grid">
+    <div><span class="label">Place</span><b id="resultPlace">1st</b></div>
+    <div><span class="label">Your time</span><b id="resultTime">--</b></div>
+    <div><span class="label">Best lap</span><b id="resultLap">--</b></div>
+    <div><span class="label">Drift score</span><b id="resultDriftScore">0</b></div>
+  </div>
+  <p id="resultCredits"></p>
+  <p id="resultUnlockNote" class="unlock-note"></p>
+  <div class="btn-row result-actions">
+    <button id="retryBtn" class="big" type="button">Retry</button>
+    <button id="raceAgainResultBtn" class="ghost" type="button">Race again</button>
+    <button id="resultNextBtn" class="big solid" type="button">Next race</button>
+    <button id="resultShareCardBtn" class="ghost" type="button">Share card</button>
+    <button id="resultShareBtn" class="ghost" type="button">Share</button>
+    <button id="resultChallengeBtn" class="ghost hidden" type="button">Challenge a friend</button>
+    <button id="resultCopyBtn" class="ghost" type="button">Copy score line</button>
+    <button id="resultReminderBtn" class="ghost hidden" type="button">Remind me tomorrow</button>
+    <button id="resultPhotoBtn" class="ghost" type="button">Photo mode</button>
+    <button id="raceReplayResultBtn" class="ghost" type="button">Race replay</button>
+    <button id="resultCareerBtn" class="ghost" type="button">Career</button>
+  </div>
+  <p class="keys" id="resultHint">Tap Retry to race again.</p>
+  <p class="promo-line" id="resultPromo">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p></div>
+
+<div id="screen-help" class="screen help hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <div class="help-head flow-head">
+    <button id="helpClose" class="flow-back" type="button" aria-label="Back">Back</button>
+    <div class="flow-title">
+      <p class="kicker">How to play</p>
+      <h2 id="helpTitle">Help</h2>
+    </div>
+  </div>
+  <div class="help-body">
+    <section class="help-card">
+      <h3>Controls</h3>
+      <div id="helpControls">
+        <h4 class="help-group">Touch</h4>
+        <ul class="help-rows">
+          <li class="help-row"><span>Steer</span><b>◀ / ▶</b></li>
+          <li class="help-row"><span>Gas</span><b>GAS</b></li>
+          <li class="help-row"><span>Brake</span><b>BRAKE</b></li>
+          <li class="help-row"><span>Drift</span><b>Hold BRAKE and steer (auto gas)</b></li>
+          <li class="help-row"><span>NOS</span><b>NOS</b></li>
+        </ul>
+      </div>
+    </section>
+    <section class="help-card">
+      <h3>Drift and NOS</h3>
+      <p>Hold the drift button and steer to slide. The slide builds your combo and raises the multiplier up to ×5. Straighten up after 0.6 s for a clean exit: 18% more score, a short speed pulse and a clean-exit streak. A clean bank fills NOS. Use NOS for a short boost. Then it cools down. Each race starts with a 3-2-1 countdown and gantry lights; controls unlock at green.</p>
+    </section>
+    <section class="help-card">
+      <h3>Credits</h3>
+      <p>Every run pays credits from score and distance. Spend credits in the garage on new cars and on three upgrade lines: engine, tyres and weight. Each car keeps its own levels.</p>
+    </section>
+    <section class="help-card">
+      <h3>Tips</h3>
+      <ul class="help-tips">
+        <li>Bank the combo before the wall takes it.</li>
+        <li>Hold the slide to raise the multiplier. Exit clean for a bonus and speed pulse.</li>
+        <li>Use NOS on a straight.</li>
+        <li>Finish a track to unlock the next one.</li>
+      </ul>
+    </section>
+  </div>
+  <div class="btn-row help-actions">
+    <a id="guideLink" class="big ghost" href="guide/index.html">Player guide</a>
+    <button id="helpReplay" class="big" type="button">Replay tutorial</button>
+    <button id="helpCloseBottom" class="big ghost" type="button">Close</button>
+  </div>
+</div>
+
+<div id="screen-whatsnew" class="screen whats-new hidden" role="dialog" aria-modal="true" aria-labelledby="whatsNewTitle">
+  <div class="wn-head flow-head">
+    <button id="whatsNewBack" class="flow-back" type="button">Back</button>
+    <div class="flow-title">
+      <p class="kicker">v104 lineup</p>
+      <h2 id="whatsNewTitle">What's new in v104</h2>
+    </div>
+  </div>
+  <p class="wn-lede">Ten new cars, plus build-board garage cards, a race name plate, lap timer and lighter track light.</p>
+  <ol id="whatsNewList" class="wn-list"></ol>
+</div>
+
+<div id="screen-garage" class="screen garage hidden" role="dialog" aria-modal="true" aria-labelledby="garageTitle">
+  <div class="garage-head flow-head">
+    <button id="garageClose" class="flow-back" type="button" aria-label="Back">Back</button>
+    <div class="flow-title">
+      <p class="kicker">Step 1 of 2</p>
+      <h2 id="garageTitle">Choose a car</h2>
+    </div>
+    <div class="garage-wallet" aria-label="Credit balance">
+      <span>Credits</span>
+      <b id="garageCredits">0</b>
+    </div>
+  </div>
+
+  <div class="garage-flow">
+    <button id="quickRaceBtn" class="big" type="button">Quick race</button>
+    <button id="garageTracksBtn" class="big ghost" type="button">Choose track</button>
+    <p id="quickRaceNote" class="garage-flow-note">Uses your last car and track</p>
+  </div>
+
+  <div class="garage-picker">
+    <button id="garagePrev" class="garage-arrow garage-picker-arrow" type="button" aria-label="Previous car">‹</button>
+    <div id="carRail" class="car-rail" role="group" aria-label="Cars"></div>
+    <button id="garageNext" class="garage-arrow garage-picker-arrow" type="button" aria-label="Next car">›</button>
+  </div>
+  <div class="garage-nav">
+    <p class="garage-hint" id="garageHint">Swipe or use ← → to change car. Scroll for upgrades and paint.</p>
+    <div class="garage-jump" role="group" aria-label="Garage sections">
+      <button id="garageUpgradesBtn" class="garage-jump-btn" type="button" aria-controls="upgradeCard">Upgrades</button>
+      <button id="garagePaintBtn" class="garage-jump-btn" type="button" aria-controls="paintCard">Paint shop</button>
+    </div>
+  </div>
+
+  <div class="garage-main">
+    <section class="garage-card garage-hero-card" aria-label="Car details">
+      <div class="garage-hero">
+        <div id="garagePreview" class="garage-preview" aria-hidden="true"><canvas id="showroom" class="showroom-canvas" aria-hidden="true"></canvas><div id="garagePreviewFallback" class="garage-preview-fallback"></div></div>
+      </div>
+      <p class="garage-pager"><span id="garageCounter" aria-live="polite"></span><span class="garage-pager-label">Turntable</span></p>
+      <div class="garage-name-row">
+        <h3 id="garageCarName" aria-live="polite">Lot Hatch</h3>
+        <span class="garage-badges"><span id="garageCarClass" class="garage-class">Drift</span><span id="garageCarTag" class="garage-tag">Starter · FWD</span></span>
+      </div>
+      <div class="garage-price-row"><span id="garageCarPrice" class="garage-price">Free</span></div>
+      <p id="garageRaceLine" class="garage-race-line" aria-live="polite"></p>
+      <div id="garageQuickPaints" class="garage-quick-paints" role="group" aria-label="Quick paint colours"></div>
+      <p id="garageBlurb" class="car-blurb"></p>
+      <div id="garageStats" class="stat-list" aria-label="Quick stats"></div>
+      <button id="garageAction" class="big" type="button">Start race</button>
+      <p id="garageNote" class="garage-note" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="garage-card" id="upgradeCard" aria-label="Upgrades">
+      <h3 class="panel-title" id="upgradesTitle" tabindex="-1">Upgrades <span id="garageUpLevels" class="panel-car"></span></h3>
+      <div id="upgradeList" class="upgrade-list"></div>
+    </section>
+
+    <section class="garage-card" id="paintCard" aria-label="Paint shop">
+      <h3 class="panel-title" id="paintTitle" tabindex="-1">Paint shop <span id="paintShopCar" class="panel-car"></span></h3>
+      <div id="paintShop" class="paint-shop"></div>
+      <p id="paintNote" class="garage-note" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+</div>
+
+<div id="photoUI" class="photo-ui hidden" role="group" aria-label="Photo mode">
+  <p class="photo-hint" id="photoHint">Drag to swing the camera. Tap Exit to leave.</p>  <div class="photo-actions">
+    <button id="photoSave" class="big" type="button">Save PNG</button>
+    <button id="photoExit" class="big ghost" type="button">Exit</button>
+  </div>
+</div>
+
+<div id="screen-settings" class="screen hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="settings-panel">
+    <div class="settings-head flow-head">
+      <button id="settingsClose" class="flow-back" type="button">Back</button>
+      <div class="flow-title">
+        <h2 id="settingsTitle">Settings</h2>
+      </div>
+    </div>
+
+    <section class="set-group" aria-labelledby="soundTitle">
+      <h3 id="soundTitle">Sound</h3>
+      <div class="set-row">
+        <span>Mute all</span>
+        <button id="soundToggle" class="toggle" type="button" aria-pressed="false" aria-label="Mute all">Off</button>
+      </div>
+      <label class="set-row">
+        <span>Master</span>
+        <input id="masterVol" class="vol" type="range" min="0" max="100" step="1" value="80">
+        <output id="masterVal" for="masterVol">80%</output>
+      </label>
+      <label class="set-row">
+        <span>Engine</span>
+        <input id="engineVol" class="vol" type="range" min="0" max="100" step="1" value="75">
+        <output id="engineVal" for="engineVol">75%</output>
+      </label>
+      <label class="set-row">
+        <span>Effects</span>
+        <input id="sfxVol" class="vol" type="range" min="0" max="100" step="1" value="80">
+        <output id="sfxVal" for="sfxVol">80%</output>
+      </label>
+      <label class="set-row">
+        <span>Music</span>
+        <input id="musicVol" class="vol" type="range" min="0" max="100" step="1" value="60">
+        <output id="musicVal" for="musicVol">60%</output>
+      </label>
+    </section>
+
+    <section class="set-group" aria-labelledby="controlsTitle">
+      <h3 id="controlsTitle">Controls</h3>
+      <div class="seg" role="group" aria-label="Control scheme">
+        <button class="seg-btn" data-control="touch" type="button" aria-pressed="false">Touch</button>
+        <button class="seg-btn" data-control="tilt" type="button" aria-pressed="false">Tilt</button>
+        <button class="seg-btn" data-control="keyboard" type="button" aria-pressed="false">Keyboard</button>
+      </div>
+      <p id="controlNote" class="set-note"></p>
+      <div class="set-row">
+        <span>Game pad</span>
+        <button id="gamepadToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Game pad: On">On</button>
+      </div>
+      <p id="gamepadNote" class="set-note">No game pad connected.</p>
+      <div class="set-row">
+        <span>Vibration</span>
+        <button id="vibrationToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Vibration: On">On</button>
+      </div>
+      <p id="vibrationNote" class="set-note"></p>
+      <button id="keymapBtn" class="ghost" type="button">Key mapping</button>
+    </section>
+
+    <section class="set-group" aria-labelledby="difficultyTitle">
+      <h3 id="difficultyTitle">Difficulty</h3>
+      <div class="seg" role="group" aria-label="Difficulty">
+        <button class="seg-btn" data-difficulty="easy" type="button" aria-pressed="false">Easy</button>
+        <button class="seg-btn" data-difficulty="normal" type="button" aria-pressed="true">Normal</button>
+        <button class="seg-btn" data-difficulty="hard" type="button" aria-pressed="false">Hard</button>
+      </div>
+      <p id="difficultyNote" class="set-note"></p>
+      <p class="set-note">Difficulty changes rivals in Career, Elimination, Knockout and Traffic rush. Free run, Time attack and Rush have no opponents. Event cash stays the same.</p>
+    </section>
+
+    <section class="set-group" aria-labelledby="assistsTitle">
+      <h3 id="assistsTitle">Assists</h3>
+      <div class="set-row">
+        <span>Steering help</span>
+        <button id="assistSteerToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Steering help: On">On</button>
+      </div>
+      <p id="assistSteerNote" class="set-note">Gentle steering correction on touch and tilt. Keyboard and game pad stay unchanged.</p>
+      <div class="set-row">
+        <span>Driving line</span>
+        <button id="drivingLineToggle" class="toggle" type="button" aria-pressed="false" aria-label="Driving line: Off">Off</button>
+      </div>
+      <p id="drivingLineNote" class="set-note">Driving line is off. Turn on for a faint racing line on every track.</p>
+      <div class="set-row">
+        <span>Braking hint</span>
+        <button id="assistBrakeToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Braking hint: On">On</button>
+      </div>
+      <p id="assistBrakeNote" class="set-note">Shows BRAKE before a corner when your speed is too high. Works in every mode.</p>
+    </section>
+
+    <section class="set-group" aria-labelledby="qualityTitle">
+      <h3 id="qualityTitle">Quality</h3>
+      <div class="seg" role="group" aria-label="Quality">
+        <button class="seg-btn" data-quality="high" type="button" aria-pressed="false">High</button>
+        <button class="seg-btn" data-quality="low" type="button" aria-pressed="false">Low</button>
+        <button class="seg-btn" data-quality="auto" type="button" aria-pressed="true">Medium</button>
+      </div>
+      <p id="qualityNote" class="set-note"></p>
+      <p id="qualityLevel" class="set-note"></p>
+      <button id="qualityLockBtn" class="big ghost" type="button" aria-pressed="false" aria-label="Lock current quality level">Lock level</button>
+    </section>
+
+    <section class="set-group" aria-labelledby="phoneTitle">
+      <h3 id="phoneTitle">Phone</h3>
+      <div class="set-row">
+        <span>FPS readout</span>
+        <button id="fpsReadoutToggle" class="toggle" type="button" aria-pressed="false" aria-label="FPS readout: Off">Off</button>
+      </div>
+      <p class="set-note">Shows a small frame rate readout in the top-left corner of the screen. Off by default.</p>
+      <button id="phoneReportBtn" class="big ghost" type="button">Send phone report</button>
+      <p class="set-note">Builds a short report on this phone. Nothing is sent by itself. No upload and no tracking.</p>
+    </section>
+
+    <section class="set-group" aria-labelledby="accessTitle">
+      <h3 id="accessTitle">Accessibility</h3>
+      <div class="set-row">
+        <span>Reduce motion</span>
+        <button id="reduceMotionToggle" class="toggle" type="button" aria-pressed="false" aria-label="Reduce motion: Off">Off</button>
+      </div>
+      <p id="reduceMotionNote" class="set-note">Stops camera shake, the menu fan and transition sweeps.</p>
+      <div class="set-row">
+        <span>High contrast</span>
+        <button id="highContrastToggle" class="toggle" type="button" aria-pressed="false" aria-label="High contrast: Off">Off</button>
+      </div>
+      <p id="highContrastNote" class="set-note">Solid backs and bright text keep the HUD readable over the road.</p>
+    </section>
+
+    <section class="set-group" aria-labelledby="ghostTitle">
+      <h3 id="ghostTitle">Ghost</h3>
+      <div class="set-row">
+        <span>Ghost</span>
+        <button id="ghostToggle" class="toggle on" type="button" aria-pressed="true" aria-label="Ghost: On">On</button>
+      </div>
+      <p class="set-note">Shows your best run on each track as a see-through car. Turn off to hide every ghost.</p>
+      <div class="set-row hidden" id="reminderRow">
+        <span>Daily reminder</span>
+        <button id="reminderToggle" class="toggle" type="button" aria-pressed="false" aria-label="Daily reminder: Off">Off</button>
+      </div>
+      <p class="set-note hidden" id="reminderNote">A notification at about 6 pm on the next day, to race the new daily. It shows the next time you open the game after 6 pm.</p>
+      <div class="ghost-share">
+        <p class="set-note" id="ghostShareInfo">Share a best lap as a short code. Paste a friend's code to race their line.</p>
+        <button id="ghostExportBtn" class="ghost" type="button">Get ghost code</button>
+        <textarea id="ghostCode" class="share-code" rows="3" readonly aria-label="Your ghost share code" placeholder="Your ghost code appears here."></textarea>
+        <button id="ghostCopyBtn" class="ghost" type="button">Copy code</button>
+        <p class="set-note">Paste a friend's code here.</p>
+        <textarea id="ghostImportCode" class="share-code" rows="3" aria-label="Friend ghost share code" placeholder="DLG1-..."></textarea>
+        <button id="ghostImportBtn" class="big solid" type="button">Import ghost</button>
+        <p id="ghostImportMsg" class="set-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="set-group" aria-labelledby="saveTitle">
+      <h3 id="saveTitle">Save</h3>
+      <p class="set-note">Best score: <b id="setBest">0</b>. Reset clears progress, bests and settings.</p>
+      <button id="resetBtn" class="danger" type="button">Reset save</button>
+      <div id="resetConfirm" class="confirm hidden">
+        <p>Clear progress, bests and settings? This cannot be undone.</p>        <button id="resetYes" class="danger solid" type="button">Yes, reset</button>
+        <button id="resetNo" class="ghost" type="button">Cancel</button>
+      </div>
+      <p id="resetNote" class="set-note"></p>
+    </section>
+  </div>
+</div>
+
+
+<div id="reportPanel" class="share-panel report-panel hidden" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="share-card report-card">
+    <div class="share-head">
+      <h3 id="reportTitle">Phone report</h3>
+      <button id="reportClose" class="big ghost" type="button">Close</button>
+    </div>
+    <pre id="reportText" class="report-text" tabindex="0" aria-label="Phone report text"></pre>
+    <div class="share-actions report-actions">
+      <button id="reportCopyBtn" class="big" type="button">Copy</button>
+      <button id="reportShareBtn" class="big ghost" type="button">Share</button>
+      <a id="reportMailLink" class="big ghost report-mail" href="mailto:mizeandmagic@outlook.com">Email report</a>
+    </div>
+    <p id="reportNote" class="share-note" role="status" aria-live="polite">Ready on this phone only. Nothing is sent until you copy, share or email it.</p>
+  </div>
+</div>
+
+<div id="sharePanel" class="share-panel hidden" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="share-card">
+    <div class="share-head">
+      <h3 id="shareTitle">Share card</h3>
+      <button id="shareClose" class="big ghost" type="button">Close</button>
+    </div>
+    <img id="shareImage" alt="SLIDE CITY run card with best score, track, mode, car, game link and Made by SLIDE CITY" width="720" height="900">
+    <div class="share-actions">
+      <button id="shareDownloadBtn" class="big" type="button">Download image</button>
+      <button id="shareNativeBtn" class="big ghost hidden" type="button">Share</button>
+    </div>
+    <p id="shareNote" class="share-note" role="status" aria-live="polite">Made by SLIDE CITY. Save the image to your device. Nothing is uploaded.</p>
+  </div>
+</div>
+
+<div id="screen-keymap" class="screen hidden" role="dialog" aria-modal="true" aria-labelledby="keymapTitle">
+  <div class="settings-panel">
+    <div class="settings-head flow-head">
+      <button id="keymapBack" class="flow-back" type="button">Back</button>
+      <div class="flow-title">
+        <h2 id="keymapTitle">Key mapping</h2>
+      </div>
+    </div>
+    <section class="set-group" aria-labelledby="keymapActionsTitle">
+      <h3 id="keymapActionsTitle">Keyboard actions</h3>
+      <div class="keymap-list">
+        <div class="key-row"><span>Steer left</span><button class="key-btn" type="button" data-action="left">A</button></div>
+        <div class="key-row"><span>Steer right</span><button class="key-btn" type="button" data-action="right">D</button></div>
+        <div class="key-row"><span>Gas</span><button class="key-btn" type="button" data-action="accelerate">W</button></div>
+        <div class="key-row"><span>Brake</span><button class="key-btn" type="button" data-action="brake">SPACE</button></div>
+        <div class="key-row"><span>Drift</span><button class="key-btn" type="button" data-action="drift">SHIFT</button></div>
+        <div class="key-row"><span>NOS</span><button class="key-btn" type="button" data-action="nitro">N</button></div>
+      </div>
+      <p id="keymapNote" class="set-note" role="status" aria-live="polite"></p>
+      <button id="keymapReset" class="danger" type="button">Reset to defaults</button>
+    </section>
+  </div>
+</div>
+
+<div id="guideModal" class="guide-modal hidden" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+  <div class="guide-card">
+    <p class="guide-step" id="guideStep">1 of 3</p>
+    <h2 id="guideTitle">Drift</h2>
+    <p id="guideBody" class="guide-body"></p>
+    <p class="guide-controls"><span>Controls</span><b id="guideControls"></b></p>
+    <div id="guideDots" class="guide-dots" aria-hidden="true"></div>
+    <div class="btn-row guide-actions">
+      <button id="guideSkip" class="big ghost" type="button">Skip</button>
+      <button id="guideNext" class="big solid" type="button">Next</button>
+    </div>
+  </div>
+</div>
+
+<div id="difficultyModal" class="guide-modal difficulty-modal hidden" role="dialog" aria-modal="true" aria-labelledby="difficultyPickTitle">
+  <div class="guide-card">
+    <p class="guide-step">First run</p>
+    <h2 id="difficultyPickTitle">Choose difficulty</h2>
+    <p class="guide-body">Rivals change with difficulty in Career, Elimination, Knockout and Traffic rush. Free run, Time attack and Rush have no opponents. Cash rewards stay the same.</p>
+    <div class="difficulty-choices">
+      <button id="difficultyEasy" class="difficulty-choice" data-pick="easy" type="button"><b>Easy</b><span>Rivals score 16% less, run slower and drive with less skill.</span></button>
+      <button id="difficultyNormal" class="difficulty-choice" data-pick="normal" type="button"><b>Normal</b><span>Standard rivals.</span></button>
+      <button id="difficultyHard" class="difficulty-choice" data-pick="hard" type="button"><b>Hard</b><span>Rivals score 20% more, run faster and drive sharper. More points needed; same cash.</span></button>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
+
+<script type="module" src="game-v130.js"></script>
+<script type="module" src="quality-probe.js"></script>
+<script>
+  (function () {
+    var hint = document.getElementById('fullscreenHint');
+    if (!hint) return;
+    function hide() { hint.hidden = true; }
+    hint.addEventListener('click', function () {
+      hide();
+      try {
+        var p = document.documentElement.requestFullscreen && document.documentElement.requestFullscreen();
+        if (p && p.catch) p.catch(function () {});
+      } catch (err) {}
+    });
+    document.addEventListener('pointerdown', hide, { once: true });
+  })();
+  setTimeout(function () {
+    if (!window.__driftBooted) {
+      var boot = document.getElementById('boot');
+      var msg = document.getElementById('bootMsg');
+      var title = boot ? boot.querySelector('.boot-title') : null;
+      if (boot) boot.classList.add('failed');
+      if (title) title.textContent = 'Could not load';
+      if (msg) msg.textContent = 'The game did not load. Reload the page. If it still fails, try a browser with WebGL.';
+    }
+  }, 8000);
+</script>
+<!--eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee--></body>
+</html>
