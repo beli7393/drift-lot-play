@@ -80,9 +80,9 @@
    Same features, same load path, same first-race start.
    v132: run share card draws in the background after every result screen, with a download button and ready-made Bluesky text; the stale What's new label now names the current build.
    v133: ?result=1 opens a preview result screen for the current track with fake numbers so the run share card, download and copy buttons can be checked fast. Normal play never uses it.
- */
+   v134: run share card track map fills a panel that hugs the true track shape, and the garage car thumbnail is drawn beside the car name; 720x900 layout stays. */
 
-const CACHE = "driftlot-v133";
+const CACHE = "driftlot-v134";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -127,16 +127,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v133.js",
-  "game-v133-engine.js",
-  "game-v133-career.js",
-  "game-v133-hub.js",
-  "game-v133-modes.js",
-  "game-v133-tracks.js",
-  "game-v133-share.js",
-  "game-v133-ghost.js",
-  "game-v133-records.js",
-  "game-v133-weekly.js",
+  "game-v134.js",
+  "game-v134-engine.js",
+  "game-v134-career.js",
+  "game-v134-hub.js",
+  "game-v134-modes.js",
+  "game-v134-tracks.js",
+  "game-v134-share.js",
+  "game-v134-ghost.js",
+  "game-v134-records.js",
+  "game-v134-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
