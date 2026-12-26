@@ -65,9 +65,12 @@
    v125: 640x360 and 1024x600 desktop frames fit the start screen, race HUD and
    results, plus a small tap for fullscreen hint that hides after one tap.
    v126: adaptive auto quality lowers shadow resolution and render scale, then
-   draw distance, under 45 fps for 3 s and steps back above 55 fps for 10 s. */
+   draw distance, under 45 fps for 3 s and steps back above 55 fps for 10 s.
+   v127: first-race coach shows three short tips once (steer, brake plus steer
+   to drift, nitro), highlights the control, waits for that input or 6 s, and
+   skips on a tap. */
 
-const CACHE = "driftlot-v126";
+const CACHE = "driftlot-v127";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -112,15 +115,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v126.js",
-  "game-v126-engine.js",
-  "game-v126-career.js",
-  "game-v126-modes.js",
-  "game-v126-tracks.js",
-  "game-v126-share.js",
-  "game-v126-ghost.js",
-  "game-v126-records.js",
-  "game-v126-weekly.js",
+  "game-v127.js",
+  "game-v127-engine.js",
+  "game-v127-career.js",
+  "game-v127-modes.js",
+  "game-v127-tracks.js",
+  "game-v127-share.js",
+  "game-v127-ghost.js",
+  "game-v127-records.js",
+  "game-v127-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
