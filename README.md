@@ -22,8 +22,8 @@ Reskin it, ship it, sell your game.
 - First-run on-track guide with three short action cards: steer, hold to drift and let go to score. Each card waits for the player to do the move, shows three progress pips and a 'do the move to continue' cue. Skip stops the guide; after the last step or Skip it never shows again. After the last step the mode goal card takes over.
 - Weekly cup (v103): the mode picker has a Weekly cup entry showing the week number, the track name and 3 laps. Each local week gets one fixed challenge from its week number: a fixed seed picks one track, 3 laps and one car, so every player in the same week gets the same challenge. The entry changes by itself on Monday 00:00 local time. Career, Free run and the daily challenge are unchanged.
 - Weekly cup best time (v103): the best finished 3-lap weekly run is saved on the device per week with its score, time and date in the `weeklyCup` save field. The cup entry and the weekly result screen show your best time for this week, or "No time yet this week" when there is no finished run yet. Another week's time never counts, even when the clock jumps forward or back. The weekly cup uses a fixed weekly seed layout and does not save a best-run ghost.
-- Challenge card (v103): the weekly result screen has a Challenge card button. It draws a 1080x1080 PNG on a 2D canvas with the track name, your time, the week and the game link, using the local Bungee and Barlow Condensed fonts and shapes only. It opens the phone share sheet with the PNG file when the browser can share files, or saves the PNG file. No network calls. The card code in `game-v123-weekly.js` loads only on tap.
-- Challenge a friend (v123): the daily result screen and the daily card have a Challenge a friend button. It builds a link with the sender's daily seed date, track, car, mode and score. The link opens the phone share sheet when the device can share, or copies the line and link. A friend who opens it gets the same daily challenge and sees the score to beat on the title card, then Play starts that seed. With no daily score yet, the button asks you to play the daily first. No backend, no account, no new service.
+- Challenge card (v103): the weekly result screen has a Challenge card button. It draws a 1080x1080 PNG on a 2D canvas with the track name, your time, the week and the game link, using the local Bungee and Barlow Condensed fonts and shapes only. It opens the phone share sheet with the PNG file when the browser can share files, or saves the PNG file. No network calls. The card code in `game-v124-weekly.js` loads only on tap.
+- Play today's daily (v124): the start screen has a Play today's daily button above the race mode list. One tap starts today's local daily challenge, the same run as the daily card. The button uses the existing daily event path, needs no account or server, and keeps the same look and touch size rules.\n- Challenge a friend (v123): the daily result screen and the daily card have a Challenge a friend button. It builds a link with the sender's daily seed date, track, car, mode and score. The link opens the phone share sheet when the device can share, or copies the line and link. A friend who opens it gets the same daily challenge and sees the score to beat on the title card, then Play starts that seed. With no daily score yet, the button asks you to play the daily first. No backend, no account, no new service.
 - First-run mode goal cards: the first run of each of the six modes shows a short MODE GOAL card with the goal and one tactic. It waits for the tutorial and launch gantry, hides after 7 seconds of play or on Got it, shows once per mode per device and stays out of career, daily and weekly events.
 - Next-run goal: both results screens show a NEXT RUN card with the closest real target, such as points to the next star, the next track unlock, a personal best, a time attack target, gates to clear the rush, the podium, a career rival or the next medal. The card also shows a short coaching tip, and after a rough run the tip points to the fix. A lost career, daily or weekly run shows the open win reward on the card too.
 - Share button: after a run ends, tap Share. On a phone with a share sheet it sends a short line and a link to the game; other browsers copy the line and link. The line reads like "I scored 4,750 on the Coast track in SLIDE CITY. Can you beat it?" and the link opens the same track with ?track=coast&score=4750. A friend who opens that link sees "Your friend scored 4,750 on Coast. Try to beat it." once on the title with a Play button. No prize, money or result claim. The share module loads only when Share is tapped. On small portrait phones the result actions sit above the extra stats so Retry, Next race, Share and More stay visible and clear.
@@ -48,9 +48,9 @@ Reskin it, ship it, sell your game.
 - Ghost: one ghost path and one Ghost switch in Settings (on by default) cover every mode. On a track with a saved best run, the best-run ghost replays that line as one see-through low-poly car with no collision and no effect on the result. With no best run yet, today's daily run uses today's saved daily ghost or, on the first daily run of a local day, the steady pace ghost set at 8% over the track's time attack target; older saves may still hold one compact 10 Hz best-lap trace per track (about 7 KB for a 60-second lap, capped at 30 KB per track) as a fallback. The HUD shows the gap ahead or behind in metres, and the gap resets on a track change. Missing or corrupt ghost data is ignored and never breaks a run; when storage is blocked the game saves nothing.
 - Daily challenge seed and summary (v119): the main menu button shows the seed date in small text. The mode screen shows the same local date seed, best today, best yesterday and the countdown to local midnight. All values come from the device: no server, no account and no network call. Stars and unlocks still follow src/raceRules.js, and a stationary car scores zero.
 - Daily streak: each finished daily run (win or loss) on a new local day adds one to a local streak; finishing on consecutive local days grows it and a missed day resets it to 1. The title daily card shows the streak, and daily share cards swap the stars row for a DAILY STREAK pill and add Streak N days to the caption.
-- Best run ghost: every quick race, Career event result and daily event result saves your best lap for that track on the device: the track id, the run time, the score and a compact 5 Hz trace of car position and heading for the fastest completed lap (about 6 KB for a 90-second lap, capped at 451 samples and 12 KB, no audio) under `driftlot.bestrun.v1.<trackId>`. A faster completed lap replaces the saved trace even when the score is lower, and a slower lap or a run with no completed lap leaves it alone. Events where the seed changes the track layout are skipped: the Weekly cup still uses no best-run save. When a newer lap saves, the result screen shows "New best run. Ghost saved." with a Clear ghost button that removes that track's ghost and a Share ghost button that makes a friend ghost link. The ghost code in game-v123-ghost.js loads only when a race starts. Old or corrupt data counts as no ghost and never throws.
+- Best run ghost: every quick race, Career event result and daily event result saves your best lap for that track on the device: the track id, the run time, the score and a compact 5 Hz trace of car position and heading for the fastest completed lap (about 6 KB for a 90-second lap, capped at 451 samples and 12 KB, no audio) under `driftlot.bestrun.v1.<trackId>`. A faster completed lap replaces the saved trace even when the score is lower, and a slower lap or a run with no completed lap leaves it alone. Events where the seed changes the track layout are skipped: the Weekly cup still uses no best-run save. When a newer lap saves, the result screen shows "New best run. Ghost saved." with a Clear ghost button that removes that track's ghost and a Share ghost button that makes a friend ghost link. The ghost code in game-v124-ghost.js loads only when a race starts. Old or corrupt data counts as no ghost and never throws.
 - Share ghost: on the result screen's best-run ghost row, tap Share ghost. It builds a link with the track, score and a compact 5 Hz ghost trace in the hash (a normal 12 s best run is about 390 to 410 characters of hash with a sender, under the 900 budget) and opens the phone share sheet, or copies the line and link when no share sheet is available. A friend who opens the link cold gets that track in Free run with the friend ghost replaying on the line, even on a locked track or a fresh save, and the HUD names the sender and score, such as "Alex's ghost · 2,400" or "A friend's ghost · 2,400" when the link has no sender. A corrupt, too long or wrong-track link shows one short line and never breaks the game. The friend ghost lives in memory only and never overwrites the player's own saved ghost; the one Ghost switch controls both. The link keeps working offline once opened and makes no network call on load.
-- Best runs list and Race again: the title screen shows a small Best runs list below the title buttons with one row per track that has a saved best run (track name, run time and score), fastest first. The list shows about two rows at once and scrolls inside, so Play stays on screen on a small phone. Tap a row to race that track with its best-run ghost on when the ghost toggle is on. Empty, missing, old or corrupt data shows an empty list with a short line and never errors. A Race again button on both result screens repeats the same track and seed, and the Share button and existing result buttons stay. The list code in game-v123-records.js loads on demand.
+- Best runs list and Race again: the title screen shows a small Best runs list below the title buttons with one row per track that has a saved best run (track name, run time and score), fastest first. The list shows about two rows at once and scrolls inside, so Play stays on screen on a small phone. Tap a row to race that track with its best-run ghost on when the ghost toggle is on. Empty, missing, old or corrupt data shows an empty list with a short line and never errors. A Race again button on both result screens repeats the same track and seed, and the Share button and existing result buttons stay. The list code in game-v124-records.js loads on demand.
 - Driving line: a Settings toggle (Off by default) draws a faint racing line on every track from the existing track samples. The line sits toward the inside of each bend and stays inside the road, in one draw call; it stays visible on LOW quality.
 - Tilt curve: small phone tilts steer less and full tilt stays at full lock, so the car twitches less. Mid tilts blend back to the old curve, and tilts of about 17 degrees or more follow the old straight line exactly. TILT_CURVE in src/input.js is the one number to tune it (1.6 by default; 1 is the old straight line).
 - Low-end phones: Low quality scales the canvas to 1x, removes shadows and tire smoke, and trims the speed-line overlay to 35 percent of its streak pool with no dark outline pass, so 375x667 and 390x844 stay above 30 fps on the throttled check.
@@ -104,7 +104,7 @@ Open http://localhost:3100
 `serve-lan.py` gzips the text files, so the game loads small. `python3 -m http.server 3100`
 also works, but sends them uncompressed.
 
-The repo includes the built `game-v123.js`. If you change a file in `src/`, rebuild it:
+The repo includes the built `game-v124.js`. If you change a file in `src/`, rebuild it:
 
 ```bash
 bash build.sh
@@ -192,7 +192,7 @@ browser does not offer an install. The service worker does not run there either.
 
 The service worker caches the page, the CSS, every game bundle (core and lazy chunks), the fonts, the icons, the ten car photos in `assets/cars/thumbs/` and the ten real car models in `assets/cars/`, the offline page and the player guide. All sixteen tracks, all ten cars and the sound run from those cached bundles and the four cached sound samples in `assets/sfx/` (OGG first, MP3 fallback) with no network. After the first online visit the game plays with no network, and a small **OFFLINE** badge shows at the top left while it runs from the cache.
 
-The cache name matches the build version: `CACHE = "driftlot-v103"` matches the `game-v123*.js` bundle names. `build.sh` stops if a built bundle is missing from the worker list. Install fills the new cache in one step and deletes old caches on activate; a page from a different bundle version is never saved into the old cache, so a phone never runs a half-updated build. If you change a listed file, bump `CACHE` in `sw.js` and rebuild so phones pick up the new version cleanly.
+The cache name matches the build version: `CACHE = "driftlot-v103"` matches the `game-v124*.js` bundle names. `build.sh` stops if a built bundle is missing from the worker list. Install fills the new cache in one step and deletes old caches on activate; a page from a different bundle version is never saved into the old cache, so a phone never runs a half-updated build. If you change a listed file, bump `CACHE` in `sw.js` and rebuild so phones pick up the new version cleanly.
 On the first visit, the start screen shows a short **Add to home screen** hint. It hides after install,
 when the game runs from the home screen, or when you tap Later.
 
@@ -248,15 +248,15 @@ The page works on the box too: `http://127.0.0.1:3100/play`.
 | File | Purpose |
 |---|---|
 | `index.html` | Canvas, HUD, screens, touch buttons |
-| `game-v123.js` | Core build: title screen, quick race control, save, HUD and replay |
-| `game-v123-engine.js` | On-demand 3D engine: three.js, world, cars and showroom |
-| `game-v123-career.js` | On-demand career events, weekly and daily cards |
-| `game-v123-modes.js` | On-demand extra mode rules |
-| `game-v123-tracks.js` | On-demand extra track layouts |
-| `game-v123-share.js` | On-demand share line, track link and copy helper |
-| `game-v123-ghost.js` | On-demand best run ghost: saves, replays and clears one best run per track |
-| `game-v123-records.js` | On-demand title best runs list: rows from saved best runs, fastest first |
-| `game-v123-weekly.js` | On-demand weekly cup challenge card: 1080x1080 PNG drawn on the phone |
+| `game-v124.js` | Core build: title screen, quick race control, save, HUD and replay |
+| `game-v124-engine.js` | On-demand 3D engine: three.js, world, cars and showroom |
+| `game-v124-career.js` | On-demand career events, weekly and daily cards |
+| `game-v124-modes.js` | On-demand extra mode rules |
+| `game-v124-tracks.js` | On-demand extra track layouts |
+| `game-v124-share.js` | On-demand share line, track link and copy helper |
+| `game-v124-ghost.js` | On-demand best run ghost: saves, replays and clears one best run per track |
+| `game-v124-records.js` | On-demand title best runs list: rows from saved best runs, fastest first |
+| `game-v124-weekly.js` | On-demand weekly cup challenge card: 1080x1080 PNG drawn on the phone |
 | `build.sh` | Builds the core file and on-demand chunks from `src/` |
 | `style.css` | Dark racing look |
 | `src/config.js` | All tuning values and colours |
@@ -287,7 +287,7 @@ The page works on the box too: `http://127.0.0.1:3100/play`.
 | `tests/balance.test.js` | Balance guards: stars, time attack targets, checkpoint rush, career targets, unlock scores, payouts and the Traffic rush pass cooldown |
 | `tests/ui3.test.js` | Menu redesign guards: local fonts, hero art, colored mode panels, hover and focus feedback, phone layout |
 
-Edit `src/`, then run `bash build.sh` to update `game-v123.js`.
+Edit `src/`, then run `bash build.sh` to update `game-v124.js`.
 
 ## Targets and payouts
 
@@ -350,7 +350,7 @@ That is two functions to edit, and the rest of the game does not change.
 
 ## Publish as an HTML5 build
 
-Zip `index.html`, `style.css`, the `game-v123*.js` files and the `assets/` folder. Upload it to itch.io as an
+Zip `index.html`, `style.css`, the `game-v124*.js` files and the `assets/` folder. Upload it to itch.io as an
 HTML project. Keep the same folder structure. The game needs no CDN.
 
 ## Art
