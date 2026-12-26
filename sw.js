@@ -75,11 +75,13 @@
    game, fonts, cars, sounds and pages load with no failed requests.
    v130: deploy asset check guards every referenced asset in the build and
    deploy output; no game rule changes.
-   v131: core bundle trimmed below 102,000 bytes gzip; cold UI modules moved
+   v132: core bundle trimmed below 102,000 bytes gzip; cold UI modules moved
    to one on-demand hub chunk and achievement rules to the lazy career chunk.
-   Same features, same load path, same first-race start. */
+   Same features, same load path, same first-race start.
+   v132: run share card draws in the background after every result screen, with a download button and ready-made Bluesky text; the stale What's new label now names the current build.
+ */
 
-const CACHE = "driftlot-v131";
+const CACHE = "driftlot-v132";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -124,16 +126,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v131.js",
-  "game-v131-engine.js",
-  "game-v131-career.js",
-  "game-v131-hub.js",
-  "game-v131-modes.js",
-  "game-v131-tracks.js",
-  "game-v131-share.js",
-  "game-v131-ghost.js",
-  "game-v131-records.js",
-  "game-v131-weekly.js",
+  "game-v132.js",
+  "game-v132-engine.js",
+  "game-v132-career.js",
+  "game-v132-hub.js",
+  "game-v132-modes.js",
+  "game-v132-tracks.js",
+  "game-v132-share.js",
+  "game-v132-ghost.js",
+  "game-v132-records.js",
+  "game-v132-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

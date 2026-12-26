@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v131.js">
+<link rel="modulepreload" href="game-v132.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -266,7 +266,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v104</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v132</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -530,8 +530,8 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v104 lineup</p>
-      <h2 id="whatsNewTitle">What's new in v104</h2>
+      <p class="kicker">v132</p>
+      <h2 id="whatsNewTitle">What's new in v132</h2>
     </div>
   </div>
   <p class="wn-lede">Ten new cars, plus build-board garage cards, a race name plate, lap timer and lighter track light.</p>
@@ -795,8 +795,13 @@
       <button id="shareClose" class="big ghost" type="button">Close</button>
     </div>
     <img id="shareImage" alt="SLIDE CITY run card with best score, track, mode, car, game link and Made by SLIDE CITY" width="720" height="900">
+    <div class="share-bluesky">
+      <label class="share-bluesky-label" for="shareBlueskyText">Ready for Bluesky</label>
+      <textarea id="shareBlueskyText" class="share-bluesky-text" rows="3" readonly aria-label="Ready-made Bluesky post"></textarea>
+    </div>
     <div class="share-actions">
       <button id="shareDownloadBtn" class="big" type="button">Download image</button>
+      <button id="shareBlueskyCopyBtn" class="big ghost" type="button">Copy Bluesky text</button>
       <button id="shareNativeBtn" class="big ghost hidden" type="button">Share</button>
     </div>
     <p id="shareNote" class="share-note" role="status" aria-live="polite">Made by SLIDE CITY. Save the image to your device. Nothing is uploaded.</p>
@@ -859,7 +864,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v131.js"></script>
+<script type="module" src="game-v132.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {
