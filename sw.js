@@ -61,9 +61,11 @@
    v123: Challenge a friend link on daily results and the daily card; a friend
    opens the same daily seed with the sender's score to beat. No server.
    v124: Play today's daily button above the start screen mode list, so a new
-   player reaches the daily in one tap. */
+   player reaches the daily in one tap.
+   v125: 640x360 and 1024x600 desktop frames fit the start screen, race HUD and
+   results, plus a small tap for fullscreen hint that hides after one tap. */
 
-const CACHE = "driftlot-v124";
+const CACHE = "driftlot-v125";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -108,15 +110,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v124.js",
-  "game-v124-engine.js",
-  "game-v124-career.js",
-  "game-v124-modes.js",
-  "game-v124-tracks.js",
-  "game-v124-share.js",
-  "game-v124-ghost.js",
-  "game-v124-records.js",
-  "game-v124-weekly.js",
+  "game-v125.js",
+  "game-v125-engine.js",
+  "game-v125-career.js",
+  "game-v125-modes.js",
+  "game-v125-tracks.js",
+  "game-v125-share.js",
+  "game-v125-ghost.js",
+  "game-v125-records.js",
+  "game-v125-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
