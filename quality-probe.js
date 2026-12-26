@@ -53,7 +53,13 @@ export function fpsText(fps, quality) {
 }
 
 export function adaptiveLevelText(level, locked) {
-  const labels = ["Full", "Reduced shadows and resolution", "Reduced draw distance"];
+  const labels = [
+    "Full",
+    "Reduced shadow map and render scale",
+    "Lower render scale and draw distance",
+    "Low render scale and shadow map",
+    "Lowest fallback, no shadows or bloom"
+  ];
   const n = Math.max(0, Math.min(labels.length - 1, Math.round(Number.isFinite(level) ? level : 0)));
   return "Current level: " + labels[n] + " (" + n + " of " + (labels.length - 1) + ")" + (locked ? " · locked" : "");
 }
@@ -136,7 +142,7 @@ function startProbe() {
   const storage = browserStorage();
   if (!doc.body) return;
 
-  const MEDIUM_NOTE = "Medium keeps full effects when the frame rate is good. Lowers shadows and render scale, then draw distance, to stay smooth.";
+  const MEDIUM_NOTE = "Medium keeps the full look when the frame rate is good. Lowers render scale, shadow map and draw distance to hold 60 fps, then drops shadows and bloom only on a device that still cannot keep up.";
   const AUTO_NOTE_START = "Keeps full effects when the frame rate is good";
 
   function syncMediumNote() {
@@ -157,7 +163,7 @@ function startProbe() {
     if (!levelEl || !lockBtn || !api || typeof api.info !== "function") return;
     const info = api.info();
     levelEl.textContent = info.auto
-      ? adaptiveLevelText(info.level, info.locked != null) + ". Lowers shadows and render scale first, then draw distance."
+      ? adaptiveLevelText(info.level, info.locked != null) + ". Holds 60 fps with render scale, shadow map and draw distance steps."
       : "Current level: " + (info.level === 0 && readQuality(storage) === "low" ? "Low (fast settings)" : "High (full effects)") + ".";
     const locked = info.locked != null;
     lockBtn.textContent = locked ? "Unlock level" : "Lock level";
@@ -356,7 +362,12 @@ function startProbe() {
         return;
       }
       const fps = frames * 1000 / (last - first);
-      const pick = pickQuality(fps);
+      /* The first measure runs on the title screen, where there is no 3D race.
+         It can find a very slow device for Low, but it must not lock a phone
+         to High from a title screen result: Medium (auto) starts with the
+         full look and steps down in the race only if frames need it. */
+      const measured = pickQuality(fps);
+      const pick = measured === "high" ? "medium" : measured;
       applyPick(pick, fps);
     }
     win.requestAnimationFrame(tick);
