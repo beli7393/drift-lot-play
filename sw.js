@@ -82,9 +82,10 @@
    v133: ?result=1 opens a preview result screen for the current track with fake numbers so the run share card, download and copy buttons can be checked fast. Normal play never uses it.
    v134: run share card track map fills a panel that hugs the true track shape, and the garage car thumbnail is drawn beside the car name; 720x900 layout stays.
    v135: 60 fps target. Medium (auto) is the default after the first probe instead of locking High; auto quality has five steps that hold 60 fps (render scale and shadow map first, draw distance next, shadows and bloom only on the last fallback); desktop render pixel budget; 1024 shadow map refreshed every second frame; HUD 30 Hz and minimap 20 Hz; resize redraws coalesced.
-   v136: on-screen stats readout for real-device checks. Turn it on with ?stats=1 in the URL, the F key, a long press in the top-left corner or the Settings switch. It shows current average fps and the Medium/auto quality step, and runs no frame loop while hidden. */
+   v136: on-screen stats readout for real-device checks. Turn it on with ?stats=1 in the URL, the F key, a long press in the top-left corner or the Settings switch. It shows current average fps and the Medium/auto quality step, and runs no frame loop while hidden.
+   v137: lower frame cost. Two scenery sectors per instanced group instead of four, one draw per building colour set, containers and warehouses, merged kerbs, merged bloom bright and blur pass, 768 shadow map that refreshes every second frame on High too, fewer tiny shadow casters, and faster auto steps (0.8 s drop, double count under 45 fps, bloom off at step 3). */
 
-const CACHE = "driftlot-v136";
+const CACHE = "driftlot-v137";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -129,16 +130,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v136.js",
-  "game-v136-engine.js",
-  "game-v136-career.js",
-  "game-v136-hub.js",
-  "game-v136-modes.js",
-  "game-v136-tracks.js",
-  "game-v136-share.js",
-  "game-v136-ghost.js",
-  "game-v136-records.js",
-  "game-v136-weekly.js",
+  "game-v137.js",
+  "game-v137-engine.js",
+  "game-v137-career.js",
+  "game-v137-hub.js",
+  "game-v137-modes.js",
+  "game-v137-tracks.js",
+  "game-v137-share.js",
+  "game-v137-ghost.js",
+  "game-v137-records.js",
+  "game-v137-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

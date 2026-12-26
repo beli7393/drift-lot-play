@@ -73,7 +73,7 @@ export function adaptiveLevelText(level, locked) {
     "Full",
     "Reduced shadow map and render scale",
     "Lower render scale and draw distance",
-    "Low render scale and shadow map",
+    "Low render scale, shadow map and no bloom",
     "Lowest fallback, no shadows or bloom"
   ];
   const n = Math.max(0, Math.min(labels.length - 1, Math.round(Number.isFinite(level) ? level : 0)));
