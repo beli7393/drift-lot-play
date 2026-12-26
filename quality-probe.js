@@ -52,6 +52,12 @@ export function fpsText(fps, quality) {
   return n + " fps · " + qualityLabel(quality);
 }
 
+export function adaptiveLevelText(level, locked) {
+  const labels = ["Full", "Reduced shadows and resolution", "Reduced draw distance"];
+  const n = Math.max(0, Math.min(labels.length - 1, Math.round(Number.isFinite(level) ? level : 0)));
+  return "Current level: " + labels[n] + " (" + n + " of " + (labels.length - 1) + ")" + (locked ? " · locked" : "");
+}
+
 export function inCorner(x, y, size = CORNER_PX) {
   const limit = Number.isFinite(size) && size > 0 ? size : CORNER_PX;
   return Number.isFinite(x) && Number.isFinite(y) && x >= 0 && y >= 0 && x <= limit && y <= limit;
@@ -130,7 +136,7 @@ function startProbe() {
   const storage = browserStorage();
   if (!doc.body) return;
 
-  const MEDIUM_NOTE = "Medium keeps full effects when the frame rate is good. Drops effects to stay smooth.";
+  const MEDIUM_NOTE = "Medium keeps full effects when the frame rate is good. Lowers shadows and render scale, then draw distance, to stay smooth.";
   const AUTO_NOTE_START = "Keeps full effects when the frame rate is good";
 
   function syncMediumNote() {
@@ -142,6 +148,43 @@ function startProbe() {
     const btn = doc.querySelector('[data-quality="auto"]');
     if (btn && (btn.textContent || "").trim() !== "Medium") btn.textContent = "Medium";
     syncMediumNote();
+  }
+
+  function paintQualityLevel() {
+    const levelEl = doc.getElementById("qualityLevel");
+    const lockBtn = doc.getElementById("qualityLockBtn");
+    const api = win.__driftAdaptive;
+    if (!levelEl || !lockBtn || !api || typeof api.info !== "function") return;
+    const info = api.info();
+    levelEl.textContent = info.auto
+      ? adaptiveLevelText(info.level, info.locked != null) + ". Lowers shadows and render scale first, then draw distance."
+      : "Current level: " + (info.level === 0 && readQuality(storage) === "low" ? "Low (fast settings)" : "High (full effects)") + ".";
+    const locked = info.locked != null;
+    lockBtn.textContent = locked ? "Unlock level" : "Lock level";
+    lockBtn.setAttribute("aria-pressed", locked ? "true" : "false");
+    lockBtn.setAttribute("aria-label", locked ? "Unlock quality level" : "Lock current quality level");
+    lockBtn.classList.toggle("on", locked);
+    lockBtn.disabled = !info.auto;
+  }
+
+  function watchQualityLevel() {
+    const lockBtn = doc.getElementById("qualityLockBtn");
+    if (lockBtn) lockBtn.addEventListener("click", function () {
+      const api = win.__driftAdaptive;
+      if (!api || typeof api.toggle !== "function") return;
+      const locked = api.toggle();
+      try {
+        if (locked == null) storage.removeItem("driftlot.qualityLock");
+        else storage.setItem("driftlot.qualityLock", String(locked));
+      } catch (err) { /* private mode: lock works for this session */ }
+      paintQualityLevel();
+    });
+    doc.addEventListener("click", function (e) {
+      const target = e.target && e.target.closest ? e.target.closest("[data-quality]") : null;
+      if (target) win.setTimeout(paintQualityLevel, 0);
+    }, false);
+    win.setInterval(paintQualityLevel, 400);
+    paintQualityLevel();
   }
 
   function watchSettings() {
@@ -321,6 +364,7 @@ function startProbe() {
 
   syncMediumButton();
   watchSettings();
+  watchQualityLevel();
   measureOnce();
 }
 

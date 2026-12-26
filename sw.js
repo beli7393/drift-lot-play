@@ -63,9 +63,11 @@
    v124: Play today's daily button above the start screen mode list, so a new
    player reaches the daily in one tap.
    v125: 640x360 and 1024x600 desktop frames fit the start screen, race HUD and
-   results, plus a small tap for fullscreen hint that hides after one tap. */
+   results, plus a small tap for fullscreen hint that hides after one tap.
+   v126: adaptive auto quality lowers shadow resolution and render scale, then
+   draw distance, under 45 fps for 3 s and steps back above 55 fps for 10 s. */
 
-const CACHE = "driftlot-v125";
+const CACHE = "driftlot-v126";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -110,15 +112,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v125.js",
-  "game-v125-engine.js",
-  "game-v125-career.js",
-  "game-v125-modes.js",
-  "game-v125-tracks.js",
-  "game-v125-share.js",
-  "game-v125-ghost.js",
-  "game-v125-records.js",
-  "game-v125-weekly.js",
+  "game-v126.js",
+  "game-v126-engine.js",
+  "game-v126-career.js",
+  "game-v126-modes.js",
+  "game-v126-tracks.js",
+  "game-v126-share.js",
+  "game-v126-ghost.js",
+  "game-v126-records.js",
+  "game-v126-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

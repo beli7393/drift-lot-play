@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v125.js">
+<link rel="modulepreload" href="game-v126.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -111,7 +111,7 @@
 
 <canvas id="minimap" class="hidden" width="120" height="120" aria-label="Track minimap"></canvas>
 
-<p id="coach"><b>Hold <span id="coachKey" class="key">BRAKE</span> and steer</b><span class="sub">The slide builds your combo</span></p><p id="fxNote" role="status" aria-live="polite"></p>
+<p id="coach"><b>Hold <span id="coachKey" class="key">BRAKE</span> and steer</b><span class="sub">The slide builds your combo</span></p>
 <div id="brakeHint" class="brake-hint hidden" role="status" aria-live="polite"><b>BRAKE</b><span>Slow for the corner</span></div>
 
 <div id="toast" role="status" aria-live="polite"><b id="toastMain"></b><span id="toastSub"></span></div>
@@ -705,6 +705,8 @@
         <button class="seg-btn" data-quality="auto" type="button" aria-pressed="true">Medium</button>
       </div>
       <p id="qualityNote" class="set-note"></p>
+      <p id="qualityLevel" class="set-note"></p>
+      <button id="qualityLockBtn" class="big ghost" type="button" aria-pressed="false" aria-label="Lock current quality level">Lock level</button>
     </section>
 
     <section class="set-group" aria-labelledby="phoneTitle">
@@ -856,7 +858,7 @@
 
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v125.js"></script>
+<script type="module" src="game-v126.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {
