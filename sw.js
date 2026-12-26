@@ -57,9 +57,11 @@
    v121: short skippable first-launch intro, three first-race teaching hints
    with device flags, and one next-step button on both results screens.
    v122: game renamed to SLIDE CITY. Same gameplay; only player
-   visible names, page tags, manifest, share text and worker cache version. */
+   visible names, page tags, manifest, share text and worker cache version.
+   v123: Challenge a friend link on daily results and the daily card; a friend
+   opens the same daily seed with the sender's score to beat. No server. */
 
-const CACHE = "driftlot-v122";
+const CACHE = "driftlot-v123";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -104,15 +106,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v122.js",
-  "game-v122-engine.js",
-  "game-v122-career.js",
-  "game-v122-modes.js",
-  "game-v122-tracks.js",
-  "game-v122-share.js",
-  "game-v122-ghost.js",
-  "game-v122-records.js",
-  "game-v122-weekly.js",
+  "game-v123.js",
+  "game-v123-engine.js",
+  "game-v123-career.js",
+  "game-v123-modes.js",
+  "game-v123-tracks.js",
+  "game-v123-share.js",
+  "game-v123-ghost.js",
+  "game-v123-records.js",
+  "game-v123-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

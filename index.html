@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a yellow drift car on a dark track, with the line Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v122.js">
+<link rel="modulepreload" href="game-v123.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -252,6 +252,7 @@
 </span>
 <span id="titleDailyGo" class="title-daily-go">Play</span>
 </button>
+<button id="titleDailyChallenge" class="title-daily-challenge" type="button">Challenge a friend</button>
 <div class="btn-row title-actions">
 <button id="startBtn" class="big" type="button">Play</button>
 <p id="titleFirstHint" class="title-first-hint hidden">Hold GAS. Steer with ◀ ▶. Don't hit the walls.</p>
@@ -466,6 +467,7 @@
     <button id="resultNextBtn" class="big solid" type="button">Next race</button>
     <button id="resultShareCardBtn" class="ghost" type="button">Share card</button>
     <button id="resultShareBtn" class="ghost" type="button">Share</button>
+    <button id="resultChallengeBtn" class="ghost hidden" type="button">Challenge a friend</button>
     <button id="resultCopyBtn" class="ghost" type="button">Copy score line</button>
     <button id="resultReminderBtn" class="ghost hidden" type="button">Remind me tomorrow</button>
     <button id="resultPhotoBtn" class="ghost" type="button">Photo mode</button>
@@ -852,7 +854,7 @@
 
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v122.js"></script>
+<script type="module" src="game-v123.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   setTimeout(function () {
