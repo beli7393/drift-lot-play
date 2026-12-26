@@ -68,9 +68,11 @@
    draw distance, under 45 fps for 3 s and steps back above 55 fps for 10 s.
    v127: first-race coach shows three short tips once (steer, brake plus steer
    to drift, nitro), highlights the control, waits for that input or 6 s, and
-   skips on a tap. */
+   skips on a tap.
+   v128: link previews use a race screenshot card and a description that names
+   the daily challenge and the challenge a friend link. */
 
-const CACHE = "driftlot-v127";
+const CACHE = "driftlot-v128";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -115,15 +117,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v127.js",
-  "game-v127-engine.js",
-  "game-v127-career.js",
-  "game-v127-modes.js",
-  "game-v127-tracks.js",
-  "game-v127-share.js",
-  "game-v127-ghost.js",
-  "game-v127-records.js",
-  "game-v127-weekly.js",
+  "game-v128.js",
+  "game-v128-engine.js",
+  "game-v128-career.js",
+  "game-v128-modes.js",
+  "game-v128-tracks.js",
+  "game-v128-share.js",
+  "game-v128-ghost.js",
+  "game-v128-records.js",
+  "game-v128-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
