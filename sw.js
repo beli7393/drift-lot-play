@@ -74,9 +74,12 @@
    v129: restore the referenced assets under assets/ on the live site so the
    game, fonts, cars, sounds and pages load with no failed requests.
    v130: deploy asset check guards every referenced asset in the build and
-   deploy output; no game rule changes. */
+   deploy output; no game rule changes.
+   v131: core bundle trimmed below 102,000 bytes gzip; cold UI modules moved
+   to one on-demand hub chunk and achievement rules to the lazy career chunk.
+   Same features, same load path, same first-race start. */
 
-const CACHE = "driftlot-v130";
+const CACHE = "driftlot-v131";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -121,15 +124,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v130.js",
-  "game-v130-engine.js",
-  "game-v130-career.js",
-  "game-v130-modes.js",
-  "game-v130-tracks.js",
-  "game-v130-share.js",
-  "game-v130-ghost.js",
-  "game-v130-records.js",
-  "game-v130-weekly.js",
+  "game-v131.js",
+  "game-v131-engine.js",
+  "game-v131-career.js",
+  "game-v131-hub.js",
+  "game-v131-modes.js",
+  "game-v131-tracks.js",
+  "game-v131-share.js",
+  "game-v131-ghost.js",
+  "game-v131-records.js",
+  "game-v131-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
