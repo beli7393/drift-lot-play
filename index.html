@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v135.js">
+<link rel="modulepreload" href="game-v136.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -266,7 +266,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v135</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v136</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -530,11 +530,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v135</p>
-      <h2 id="whatsNewTitle">What's new in v135</h2>
+      <p class="kicker">v136</p>
+      <h2 id="whatsNewTitle">What's new in v136</h2>
     </div>
   </div>
-  <p class="wn-lede">A 60 fps target by default: Medium keeps the full look and steps down only if a device cannot hold 60, shadows and bloom drop only as a last fallback, and HUD and resize work is lighter.</p>
+  <p class="wn-lede">Check the 60 fps target on a real device: add ?stats=1 to the address, press F or long-press the top-left corner to see current average fps and the quality step.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -715,7 +715,7 @@
         <span>FPS readout</span>
         <button id="fpsReadoutToggle" class="toggle" type="button" aria-pressed="false" aria-label="FPS readout: Off">Off</button>
       </div>
-      <p class="set-note">Shows a small frame rate readout in the top-left corner of the screen. Off by default.</p>
+      <p class="set-note">Shows the current average fps and quality step in the top-left corner. Off by default. Press F, long-press the top-left corner, or add ?stats=1 to the URL to turn it on or off.</p>
       <button id="phoneReportBtn" class="big ghost" type="button">Send phone report</button>
       <p class="set-note">Builds a short report on this phone. Nothing is sent by itself. No upload and no tracking.</p>
     </section>
@@ -864,7 +864,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v135.js"></script>
+<script type="module" src="game-v136.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {

@@ -3,10 +3,11 @@
    load, picks Low, Medium or High from the result, clicks the matching
    Settings button so the game saves the pick and applies it, then stores a
    small marker so later loads skip the measure. A long-press in the top-left
-   corner toggles a small readout; the next press hides it. The readout shows
-   only fps and the quality level. v120 also starts the first-race goal and
-   control hint. v120 starts the results panel with the race result and next
-   target. No art, no network, no new dependencies. */
+   corner, the F key, the Settings switch or ?stats=1 in the URL toggles a
+   small readout. The readout shows the current average fps and the quality
+   step. It runs no animation loop while hidden. v120 also starts the
+   first-race goal and control hint and the results panel. No art, no network,
+   no new dependencies. */
 import { startFirstRaceCoach } from "./first-race-coach.js";
 import { startResultsGoal } from "./results-goal.js";
 export const FPS_FRAMES = 90;
@@ -50,6 +51,21 @@ export function qualityLabel(quality) {
 export function fpsText(fps, quality) {
   const n = Math.max(0, Math.round(Number(fps) || 0));
   return n + " fps · " + qualityLabel(quality);
+}
+
+/* ?stats=1 turns the on-screen readout on from the URL. */
+export function statsFlagFromSearch(search) {
+  return /[?&]stats=1(?:&|$)/i.test(String(search || ""));
+}
+
+/* Readout text: average fps, quality mode and, in Medium/auto, the current
+   adaptive quality step (level 0..max). Low and High have no step. */
+export function statsText(fps, quality, info) {
+  const base = fpsText(fps, quality);
+  if (!info || info.auto !== true) return base;
+  const max = Number.isFinite(Number(info.max)) && Number(info.max) >= 0 ? Math.round(Number(info.max)) : 4;
+  const level = Math.max(0, Math.min(max, Math.round(Number(info.level) || 0)));
+  return base + " · step " + level + "/" + max;
 }
 
 export function adaptiveLevelText(level, locked) {
@@ -216,7 +232,9 @@ function startProbe() {
   let lastFps = 0;
 
   function paintCounter() {
-    counter.textContent = fpsText(lastFps, readQuality(storage));
+    const id = win.__driftAdaptive;
+    const info = id && typeof id.info === "function" ? id.info() : null;
+    counter.textContent = statsText(lastFps, readQuality(storage), info);
   }
 
   function frameTick(ts) {
@@ -267,6 +285,11 @@ function startProbe() {
     if (fromUser !== false) notifyReadout(false);
   }
 
+  function toggleCounter() {
+    if (counter.hidden) showCounter();
+    else hideCounter();
+  }
+
   win.addEventListener("driftlot:fpsreadout", function (e) {
     const on = !!(e && e.detail && e.detail.on === true);
     if (on) showCounter(false);
@@ -274,9 +297,25 @@ function startProbe() {
   });
   win.__driftFpsReadout = {
     set: function (on) { if (on) showCounter(false); else hideCounter(false); },
+    toggle: toggleCounter,
     isOn: function () { return !counter.hidden; }
   };
-  if (readFpsReadout(storage)) showCounter(false);
+  if (statsFlagFromSearch(win.location.search)) {
+    notifyReadout(true);
+    showCounter(false);
+  } else if (readFpsReadout(storage)) showCounter(false);
+
+  /* F toggles the readout on a desktop keyboard. Typing in a field or a
+     key-binding capture does not toggle it. */
+  doc.addEventListener("keydown", function (e) {
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key !== "f" && e.key !== "F") return;
+    const t = e.target;
+    const tag = t && t.tagName ? t.tagName.toUpperCase() : "";
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
+    e.preventDefault();
+    toggleCounter();
+  }, false);
 
   /* ---------- long-press in the top-left corner ---------- */
   let pressTimer = 0;
