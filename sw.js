@@ -70,9 +70,11 @@
    to drift, nitro), highlights the control, waits for that input or 6 s, and
    skips on a tap.
    v128: link previews use a race screenshot card and a description that names
-   the daily challenge and the challenge a friend link. */
+   the daily challenge and the challenge a friend link.
+   v129: restore the referenced assets under assets/ on the live site so the
+   game, fonts, cars, sounds and pages load with no failed requests. */
 
-const CACHE = "driftlot-v128";
+const CACHE = "driftlot-v129";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -117,15 +119,15 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v128.js",
-  "game-v128-engine.js",
-  "game-v128-career.js",
-  "game-v128-modes.js",
-  "game-v128-tracks.js",
-  "game-v128-share.js",
-  "game-v128-ghost.js",
-  "game-v128-records.js",
-  "game-v128-weekly.js",
+  "game-v129.js",
+  "game-v129-engine.js",
+  "game-v129-career.js",
+  "game-v129-modes.js",
+  "game-v129-tracks.js",
+  "game-v129-share.js",
+  "game-v129-ghost.js",
+  "game-v129-records.js",
+  "game-v129-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
