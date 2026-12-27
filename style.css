@@ -266,3 +266,8 @@ body.high-contrast #boostFx{display:none}
 /* v172: Stats achievement list marks the closest achievement with a Next goal tag. */
 .ach-row.next-goal{background:linear-gradient(90deg,rgba(255,183,3,.12),rgba(255,183,3,0));box-shadow:inset 3px 0 0 var(--amber)}
 .ach-next{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.06em;color:#07041a;background:var(--amber);padding:1px 7px;border-radius:999px}
+
+/* v173: Next goal jump button and row flash in Stats. */
+.ach-jump{margin-left:8px;padding:2px 9px;border:0;border-radius:999px;background:var(--amber);color:#07041a;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.04em;vertical-align:middle;cursor:pointer;touch-action:manipulation}
+@keyframes achFlash{0%{background:rgba(56,214,255,.4)}100%{background:rgba(56,214,255,0)}}
+.ach-row.flash{animation:achFlash 1.1s ease-out}

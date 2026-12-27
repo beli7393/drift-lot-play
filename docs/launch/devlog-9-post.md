@@ -1,4 +1,4 @@
-# Post devlog 9 on itch (about 2 minutes)
+# Devlog 9 on itch: POSTED (public)
 
 Text: `docs/launch/devlog-9-2026-12-27.md`
 
@@ -7,7 +7,9 @@ Text: `docs/launch/devlog-9-2026-12-27.md`
 3. Lead image: https://beli7393.github.io/drift-lot-play/docs/launch-shots/v172/stats-share-card-390x844.png
    (Also handy: the Next goal tag in the list, docs/launch-shots/v172/stats-next-goal-390x844.png.)
 4. Body: copy everything under "Body:" in the devlog file.
-5. Publish. Then add the post link to `HOSTING.md` next to the devlog 8 link.
+5. Published. Post link: https://mizeandmagic.itch.io/slide-city/devlog/1921162/slide-city-devlog-9-share-your-driver-card-and-see-your-next-goal-in-stats
+   Added to `HOSTING.md` next to the devlog 8 link.
+   Zip v172 uploaded and v170 deleted (Dave, same day).
 6. Upload the zip `docs/launch/slide-city-itch-v172-html5.zip` (9,339,274 bytes, sha256 b6feef25042914f009037dd0bf00c671cdfd38164c3d239102d9655091112022), set it as the HTML5 browser-play file, then delete the v170 zip.
 
 All facts in the post come from the shipped builds v171 and v172:
