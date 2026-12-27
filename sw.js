@@ -169,9 +169,11 @@
    v168: photo frame chips (Full, 16:9, 1:1, 4:5) crop the saved and shared
    photo to a centred shape, with a dark mask over the cut area. No rule change.
    v169: Stats rank card names the achievement closest to unlock, with its
-   count and credit reward. No rule change. */
+   count and credit reward. No rule change.
+   v170: garage preview gains a Reset view button. It shows only while a
+   drag has turned the car, and returns to the default view. No rule change. */
 
-const CACHE = "driftlot-v169";
+const CACHE = "driftlot-v170";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -216,16 +218,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v169.js",
-  "game-v169-engine.js",
-  "game-v169-career.js",
-  "game-v169-hub.js",
-  "game-v169-modes.js",
-  "game-v169-tracks.js",
-  "game-v169-share.js",
-  "game-v169-ghost.js",
-  "game-v169-records.js",
-  "game-v169-weekly.js",
+  "game-v170.js",
+  "game-v170-engine.js",
+  "game-v170-career.js",
+  "game-v170-hub.js",
+  "game-v170-modes.js",
+  "game-v170-tracks.js",
+  "game-v170-share.js",
+  "game-v170-ghost.js",
+  "game-v170-records.js",
+  "game-v170-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
