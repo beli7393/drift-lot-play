@@ -1,30 +1,48 @@
-# Itch page update for v137
+# Itch page check and game upload for v137
 
 Checked the live page on 2026-12-27: https://mizeandmagic.itch.io/slide-city
 
-The page is live. It still shows the old v122 look and old numbers:
+## Page assets: OK
 
-- The 6 files under Download (01-race.png to 06-upgrades.png, 887 kB to 174 kB) are the old v122 shots. Their byte sizes match `docs/launch-shots/01-race.png` to `06-upgrades.png`.
-- The gallery shows the same old uploads. The new v137 cover and shots are not on the page.
-- The description says "about 184 KB compressed". The live v137 first load is 169 KB compressed (685 KB raw).
-- Only devlog 1 is posted. Devlog 2 is not posted yet.
+- Cover: the page image matches the v137 `00-cover.png` byte for byte (sha256 `b6edc406...`).
+- Screenshots: all 6 page images match v137 `01-race.png` to `06-upgrades.png` byte for byte and show in order 01 to 06.
+- Description: says "about 169 KB compressed". The live v137 first load is 169 KB gzip. Matches.
+- Devlog 2: posted.
+- The 6 old v122 PNG downloads are gone. The 7 files under Download are the v137 cover and shots.
 
-## What to do (about 10 minutes, itch edit page)
+## Stale: the game on itch is v122
+
+The Run game button loads `https://html-classic.itch.zone/html/21916209/index.html`. That page loads `game-v122.js`, and the file date is 25 Dec 2026 14:44 UTC. So itch players play the old v122 build, not v137.
+
+The itch page copy names v137 features that v122 does not have:
+
+- Auto quality: "the game drops shadows and draw distance by itself" (v126).
+- "You can lock the quality in Settings" (`Lock level` button).
+- "Tap Play today's daily on the start screen" (button text "Play today's daily").
+- "send the challenge a friend link" (the Challenge a friend button).
+- Load size 169 KB. v122 was larger.
+
+None of these strings are in the v122 upload.
+
+## Fix: upload the v137 HTML5 zip (about 3 minutes)
+
+Use this file: https://beli7393.github.io/drift-lot-play/docs/launch/slide-city-itch-v137-html5.zip
+
+- Built from the live v137 deploy output: 68 files, 9.3 MB, `index.html` at the zip root.
+- Same content as the live GitHub Pages build. `node tools/deploy-assets-check.js` passes on it.
+- sha256 `00d18c1c533f702cf6a239660d9566ebef4bc67dd24a96ff62d2f55520a8acc5`.
+
+Steps in the itch edit page:
 
 1. Open https://mizeandmagic.itch.io/slide-city and click Edit page.
-2. Get the files in one download: https://beli7393.github.io/drift-lot-play/docs/launch/slide-city-itch-v137.zip
-   The folder also sits at `docs/launch-shots/v137/` in the repo.
-3. Delete the 6 old PNG files from the page uploads, so players cannot download the old shots.
-4. Upload the 6 phone shots (01-race.png to 06-upgrades.png, 780x1688) as screenshots. Put 01-race.png first.
-5. Upload 00-cover.png (1260x1000) as the cover image. Do not add it as a screenshot.
-6. In the description, change "about 184 KB compressed" to "about 169 KB compressed". A ready copy is in the zip as `page-copy.txt`.
-7. Post devlog 2. The text is in the zip as `devlog-2.txt` and in `docs/launch/devlog-2-2026-12-26.md`.
-   Lead image: https://beli7393.github.io/drift-lot-play/docs/share-card-2026-12-26/card-720x900.png
+2. Go to the game uploads section, where the current HTML file sits.
+3. Upload `slide-city-itch-v137-html5.zip`.
+4. Set the new upload to play in the browser (the box that makes it the Run game file).
+5. Delete the old v122 upload. Keep the 7 image files under Download.
+6. Save.
 
-## Facts in the copy
+Do not edit the zip. itch adds its own `htmlgame.js` script on upload.
 
-Checked on the live v137 build, 2026-12-27:
+## Check after upload
 
-- 10 cars, 16 tracks, 6 modes.
-- First load: 701,344 B raw, 172,829 B gzip on the wire (index.html, style.css, game-v137.js).
-- The game runs at https://beli7393.github.io/drift-lot-play/
+Open the page, click Run game, and open Settings. The Auto quality line and the Lock level button must show. If they show, the game is v137. The title screen daily card must also show the "Play today's daily" button.
