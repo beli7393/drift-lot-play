@@ -249,3 +249,7 @@ body.high-contrast #boostFx{display:none}
 .photo-frames{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;pointer-events:auto}
 .photo-frame-mask{position:fixed;z-index:35;pointer-events:none;border:2px solid rgba(255,247,230,.9);border-radius:4px;box-shadow:0 0 0 9999px rgba(6,9,17,.6)}
 .photo-frame-mask.hidden{display:none}
+
+/* v169: closest achievement line in the Stats rank card. */
+.rank-ach{margin:6px 0 0;font-family:var(--mono);font-size:11px;line-height:1.35;color:#c7d1d8;text-align:center}
+.rank-ach b{color:var(--accent-hot)}

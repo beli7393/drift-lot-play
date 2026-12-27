@@ -1,4 +1,4 @@
-# Post devlog 7 on itch (about 2 minutes)
+# Devlog 7 on itch: POSTED (public)
 
 Text: `docs/launch/devlog-7-2026-12-27.md`
 
@@ -7,7 +7,8 @@ Text: `docs/launch/devlog-7-2026-12-27.md`
 3. Lead image: https://beli7393.github.io/drift-lot-play/docs/launch-shots/v168/photo-frame-square-390x844.png
    (Also handy: the cropped square itself, docs/launch-shots/v168/photo-frame-square.png, and the wide frame, docs/launch-shots/v168/photo-frame-wide-390x844.png.)
 4. Body: copy everything under "Body:" in the devlog file.
-5. Publish. Then add the post link to `HOSTING.md` next to the devlog 6 link.
+5. Published. Post link: https://mizeandmagic.itch.io/slide-city/devlog/1920784/slide-city-devlog-7-photo-mode-frames-simpler-shots
+   Added to `HOSTING.md` next to the devlog 6 link.
 
 All facts in the post come from the shipped builds v167 and v168:
 

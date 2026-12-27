@@ -8,3 +8,4 @@ Itch devlog 3: https://mizeandmagic.itch.io/slide-city/devlog/1919023/slide-city
 Itch devlog 4: https://mizeandmagic.itch.io/slide-city/devlog/1919425/slide-city-devlog-4-a-clearer-first-minute-a-fresh-guide-and-rainline
 Itch devlog 5: https://mizeandmagic.itch.io/slide-city/devlog/1920345/slide-city-devlog-5-photo-mode-grows-a-sharper-garage-and-a-rival-ladder
 Itch devlog 6: https://mizeandmagic.itch.io/slide-city/devlog/1920635/slide-city-devlog-6-driver-card-turn-the-car-and-undo
+Itch devlog 7: https://mizeandmagic.itch.io/slide-city/devlog/1920784/slide-city-devlog-7-photo-mode-frames-simpler-shots

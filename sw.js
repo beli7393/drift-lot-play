@@ -167,9 +167,11 @@
    v167: photo mode gains view chips (Chase, Side, Front, High) that snap
    the camera to a set angle around the car; Reset view returns to Chase.
    v168: photo frame chips (Full, 16:9, 1:1, 4:5) crop the saved and shared
-   photo to a centred shape, with a dark mask over the cut area. No rule change. */
+   photo to a centred shape, with a dark mask over the cut area. No rule change.
+   v169: Stats rank card names the achievement closest to unlock, with its
+   count and credit reward. No rule change. */
 
-const CACHE = "driftlot-v168";
+const CACHE = "driftlot-v169";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -214,16 +216,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v168.js",
-  "game-v168-engine.js",
-  "game-v168-career.js",
-  "game-v168-hub.js",
-  "game-v168-modes.js",
-  "game-v168-tracks.js",
-  "game-v168-share.js",
-  "game-v168-ghost.js",
-  "game-v168-records.js",
-  "game-v168-weekly.js",
+  "game-v169.js",
+  "game-v169-engine.js",
+  "game-v169-career.js",
+  "game-v169-hub.js",
+  "game-v169-modes.js",
+  "game-v169-tracks.js",
+  "game-v169-share.js",
+  "game-v169-ghost.js",
+  "game-v169-records.js",
+  "game-v169-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
