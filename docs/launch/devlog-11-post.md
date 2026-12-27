@@ -1,3 +1,6 @@
+POSTED 27 Dec 2026 by Dave: https://mizeandmagic.itch.io/slide-city/devlog/1921638/slide-city-devlog-11-your-first-race-now-teaches-the-drift
+Cover image id 35079137 attached as the lead image. v176 zip uploaded as the browser-play file (upload id 22043559); v175 zip deleted.
+
 # Post devlog 11 on itch (about 2 minutes)
 
 Text: `docs/launch/devlog-11-2026-12-27.md`
