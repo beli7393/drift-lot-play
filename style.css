@@ -244,3 +244,8 @@ body.high-contrast #boostFx{display:none}
 
 /* v167: photo view chips snap the camera to a set angle; they reuse the filter chip look. */
 .photo-views{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;pointer-events:auto}
+
+/* v168: photo frame chips and the live crop mask over the canvas. */
+.photo-frames{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;pointer-events:auto}
+.photo-frame-mask{position:fixed;z-index:35;pointer-events:none;border:2px solid rgba(255,247,230,.9);border-radius:4px;box-shadow:0 0 0 9999px rgba(6,9,17,.6)}
+.photo-frame-mask.hidden{display:none}

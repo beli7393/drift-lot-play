@@ -166,9 +166,10 @@
    XP bar and six lifetime totals. No rule change.
    v167: photo mode gains view chips (Chase, Side, Front, High) that snap
    the camera to a set angle around the car; Reset view returns to Chase.
-   No rule change. */
+   v168: photo frame chips (Full, 16:9, 1:1, 4:5) crop the saved and shared
+   photo to a centred shape, with a dark mask over the cut area. No rule change. */
 
-const CACHE = "driftlot-v167";
+const CACHE = "driftlot-v168";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -213,16 +214,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v167.js",
-  "game-v167-engine.js",
-  "game-v167-career.js",
-  "game-v167-hub.js",
-  "game-v167-modes.js",
-  "game-v167-tracks.js",
-  "game-v167-share.js",
-  "game-v167-ghost.js",
-  "game-v167-records.js",
-  "game-v167-weekly.js",
+  "game-v168.js",
+  "game-v168-engine.js",
+  "game-v168-career.js",
+  "game-v168-hub.js",
+  "game-v168-modes.js",
+  "game-v168-tracks.js",
+  "game-v168-share.js",
+  "game-v168-ghost.js",
+  "game-v168-records.js",
+  "game-v168-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
