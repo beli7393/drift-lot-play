@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v142.js">
+<link rel="modulepreload" href="game-v143.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -266,7 +266,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v142</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v143</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -503,7 +503,7 @@
     </section>
     <section class="help-card">
       <h3>Drift and NOS</h3>
-      <p>Hold the drift button and steer to slide. The slide builds your combo and raises the multiplier up to ×5. Straighten up after 0.6 s for a clean exit: 18% more score, a short speed pulse and a clean-exit streak. A clean bank fills NOS. Use NOS for a short boost. Then it cools down. Each race starts with a 3-2-1 countdown and gantry lights; controls unlock at green.</p>
+      <p>Start a slide with the handbrake: hold BRAKE and steer on touch, Shift on a keyboard, or LT / B on a game pad. The slide builds your chain and raises the multiplier up to ×5. Stop drifting for 0.32 s to bank the chain; a bank before the clock ends adds the car's bank boost. Straighten up after 0.6 s for a clean exit: 18% more score and a short speed pulse. Drifting and near misses fill the NOS gauge; a full gauge gives a short boost, then it cools down. Each race starts with a 3-2-1 countdown and gantry lights; controls unlock at green.</p>
     </section>
     <section class="help-card">
       <h3>Credits</h3>
@@ -515,7 +515,7 @@
         <li>Bank the combo before the wall takes it.</li>
         <li>Hold the slide to raise the multiplier. Exit clean for a bonus and speed pulse.</li>
         <li>Use NOS on a straight.</li>
-        <li>Finish a track to unlock the next one.</li>
+        <li>Open the next track: finish the track before it, or score its unlock score.</li>
       </ul>
     </section>
   </div>
@@ -530,11 +530,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v142</p>
-      <h2 id="whatsNewTitle">What's new in v142</h2>
+      <p class="kicker">v143</p>
+      <h2 id="whatsNewTitle">What's new in v143</h2>
     </div>
   </div>
-  <p class="wn-lede">v142 shows the real daily target on the start screen. A Free run or Rush daily now reads its points target (Target 1,900 pts); Time attack keeps the lap time. The list below is the garage lineup: the 10 cars with class, drive type and perk. No game rule changes.</p>
+  <p class="wn-lede">v143 brings the quick Help panel into line with the rules: the handbrake starts the slide, a bank before the clock ends adds the bank boost, and drifting and near misses fill the NOS gauge. The tip now says how to open the next track. No game rule changes. The list below is the garage lineup: the 10 cars with class, drive type and perk.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -864,7 +864,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v142.js"></script>
+<script type="module" src="game-v143.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {

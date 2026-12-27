@@ -99,9 +99,14 @@
    v142: the title daily card shows the real win target: points for a Free
    run or Rush daily (Target 1,900 pts), lap time for Time attack. The
    What's new screen text now names the car list as the garage lineup.
+   No game rule change.
+   v143: the quick Help panel now matches the rules: handbrake starts the
+   slide (BRAKE and steer on touch, Shift on keyboard, LT/B on game pad),
+   a bank before the clock ends fires the bank boost, drifting and near
+   misses fill the NOS gauge, and the tip says how to open the next track.
    No game rule change. */
 
-const CACHE = "driftlot-v142";
+const CACHE = "driftlot-v143";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -146,16 +151,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v142.js",
-  "game-v142-engine.js",
-  "game-v142-career.js",
-  "game-v142-hub.js",
-  "game-v142-modes.js",
-  "game-v142-tracks.js",
-  "game-v142-share.js",
-  "game-v142-ghost.js",
-  "game-v142-records.js",
-  "game-v142-weekly.js",
+  "game-v143.js",
+  "game-v143-engine.js",
+  "game-v143-career.js",
+  "game-v143-hub.js",
+  "game-v143-modes.js",
+  "game-v143-tracks.js",
+  "game-v143-share.js",
+  "game-v143-ghost.js",
+  "game-v143-records.js",
+  "game-v143-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
