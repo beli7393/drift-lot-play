@@ -11,3 +11,4 @@ Itch devlog 6: https://mizeandmagic.itch.io/slide-city/devlog/1920635/slide-city
 Itch devlog 7: https://mizeandmagic.itch.io/slide-city/devlog/1920784/slide-city-devlog-7-photo-mode-frames-simpler-shots
 Itch devlog 8: https://mizeandmagic.itch.io/slide-city/devlog/1920963/slide-city-devlog-8-a-next-goal-in-stats-and-reset-view-in-the-garage
 Itch devlog 9: https://mizeandmagic.itch.io/slide-city/devlog/1921162/slide-city-devlog-9-share-your-driver-card-and-see-your-next-goal-in-stats
+Itch devlog 10: https://mizeandmagic.itch.io/slide-city/devlog/1921488/slide-city-devlog-10-a-sharper-kei-truck-a-help-card-for-the-new-tools-and-a-next-goal-shortcut

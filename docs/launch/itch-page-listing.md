@@ -33,7 +33,7 @@ try from the first line.
 | Twitter short line | `A free 3D drift racer for your phone browser. Slide the corners and chain the combo. Play in your browser` |
 | Genre | `Racing` |
 | Tags (8 of 10 max) | `3D`, `Arcade`, `Cars`, `Casual`, `Driving`, `Leaderboard`, `Singleplayer`, `Speedrun` |
-| Platform | `HTML5` (Run game button loads the v172 build) |
+| Platform | `HTML5` (Run game button loads the v175 build, upload id 22042001) |
 | AI disclosure | `AI Assisted` (not part of this change) |
 
 ## Planned values (as proposed)

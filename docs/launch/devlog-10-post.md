@@ -1,3 +1,6 @@
+POSTED 27 Dec 2026 by Dave: https://mizeandmagic.itch.io/slide-city/devlog/1921488/slide-city-devlog-10-a-sharper-kei-truck-a-help-card-for-the-new-tools-and-a-next-goal-shortcut
+Cover image id 35075558 attached as the lead image. v175 zip uploaded as the browser-play file; v172 zip deleted.
+
 # Post devlog 10 on itch (about 2 minutes)
 
 Text: `docs/launch/devlog-10-2026-12-27.md`

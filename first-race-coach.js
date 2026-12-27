@@ -611,7 +611,7 @@ function startFirstHintRuntime(win, doc) {
     try { input = typeof win.__driftInputQa === "function" ? win.__driftInputQa() : null; } catch (err) { input = null; }
     const state = {
       drivingMs,
-      speedKmh: readNumber(doc, "speed"),
+      speedKmh: cueReadNumber(doc, "speed"),
       steer: input ? input.steer : 0,
       brake: input ? input.brake : 0,
       handbrake: !!(input && input.handbrake),
@@ -1043,6 +1043,388 @@ export function startCoachTipsRuntime(win, doc) {
   boot();
 }
 
+/* ---------- v176: first-race drift cue ----------
+   First race only. For the first 20 s of driving, one short prompt follows the
+   player: build speed, brake, steer in, hold BRAKE + steer. It fades out
+   after the first good drift (BRAKE + steer held 0.7 s at speed) or at 20 s.
+   Tap anywhere except a drive button, or press Escape, to skip. */
+
+export const DRIFT_CUE_MS = 20000;
+export const DRIFT_CUE_GOOD_MS = 700;
+export const DRIFT_CUE_SPEED = 18;
+export const DRIFT_CUE_LABELS = Object.freeze({
+  gas: "STEP 1 OF 3",
+  brake: "STEP 2 OF 3",
+  steer: "STEP 3 OF 3",
+  hold: "STEP 3 OF 3",
+  done: "DRIFT DONE"
+});
+
+function driftInputs(state) {
+  const s = state && typeof state === "object" ? state : {};
+  return {
+    speed: Number(s.speedKmh) || 0,
+    steer: Math.abs(Number(s.steer) || 0),
+    braking: (Number(s.brake) || 0) > 0.2 || !!s.handbrake
+  };
+}
+
+/* Driving time to add to the drift hold while BRAKE (or handbrake) and steer
+   are both held at speed. Any break resets the hold. */
+export function driftCueHoldMs(prevMs, state, dt) {
+  const x = driftInputs(state);
+  const step = Math.max(0, Number(dt) || 0);
+  if (x.braking && x.steer > 0.15 && x.speed >= 8) return (Number(prevMs) || 0) + step;
+  return 0;
+}
+
+/* Which cue line fits this moment: gas, brake, steer, hold, done or expired. */
+export function driftCueStage(state) {
+  const s = state && typeof state === "object" ? state : {};
+  if ((Number(s.driftHoldMs) || 0) >= DRIFT_CUE_GOOD_MS) return "done";
+  if ((Number(s.activeMs) || 0) >= DRIFT_CUE_MS) return "expired";
+  const x = driftInputs(s);
+  if (x.speed < DRIFT_CUE_SPEED) return "gas";
+  if (!x.braking) return "brake";
+  if (x.steer <= 0.15) return "steer";
+  return "hold";
+}
+
+export function driftCueText(stage, controls, keyMap) {
+  const km = keyMap && typeof keyMap === "object" ? keyMap : {};
+  const left = keyLabel(km.left || "a");
+  const right = keyLabel(km.right || "d");
+  if (stage === "gas") {
+    if (controls === "keyboard") return "Hold " + keyLabel(km.accelerate || "w") + " to build speed";
+    return "Hold GAS to build speed";
+  }
+  if (stage === "brake") {
+    if (controls === "keyboard") return "Brake with " + keyLabel(km.brake || "space") + ", then steer in";
+    if (controls === "tilt") return "Brake, then tilt to steer in";
+    return "Brake now, then steer in";
+  }
+  if (stage === "steer") {
+    if (controls === "keyboard") return "Now steer with " + left + " / " + right;
+    if (controls === "tilt") return "Now tilt in";
+    return "Now steer in";
+  }
+  if (stage === "hold") {
+    if (controls === "keyboard") return "Hold " + keyLabel(km.drift || "shift") + " + " + left + " / " + right;
+    if (controls === "tilt") return "Hold BRAKE + tilt";
+    return "Hold BRAKE + steer";
+  }
+  if (stage === "done") return "Nice drift!";
+  return "";
+}
+
+export function driftCueKeycaps(stage, controls, keyMap) {
+  if (controls === "tilt") return stage === "hold" ? ["TILT"] : [];
+  if (controls !== "keyboard") return [];
+  const km = keyMap && typeof keyMap === "object" ? keyMap : {};
+  if (stage === "gas") return [keyLabel(km.accelerate || "w")];
+  if (stage === "brake") return [keyLabel(km.brake || "space")];
+  if (stage === "steer") return [keyLabel(km.left || "a"), keyLabel(km.right || "d")];
+  if (stage === "hold") return [keyLabel(km.drift || "shift"), keyLabel(km.left || "a"), keyLabel(km.right || "d")];
+  return [];
+}
+
+export function driftCueTargets(stage, controls) {
+  if (controls === "keyboard") return [];
+  if (stage === "gas") return ["gas"];
+  if (stage === "brake") return ["brake"];
+  if (stage === "steer") return ["brake", "left", "right"];
+  if (stage === "hold") return controls === "tilt" ? ["brake"] : ["brake", "left", "right"];
+  return [];
+}
+
+const DRIFT_CUE_STYLE = [
+  "#firstDriftCue{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(6px,env(safe-area-inset-bottom,0px)) + 126px);z-index:7;display:none;flex-direction:column;align-items:center;gap:5px;width:min(320px,calc(100vw - 24px));margin:0;padding:9px 12px 11px;box-sizing:border-box;background:rgba(5,7,13,.94);border:2px solid #27323f;border-left:5px solid #f2b705;border-radius:6px;color:#f3f5f7;font:700 16px/1.3 system-ui,sans-serif;text-align:center;pointer-events:none;overflow:hidden;opacity:1;transition:opacity .35s ease-out}",
+  "#firstDriftCue.show{display:flex}",
+  "#firstDriftCue.fade{opacity:0}",
+  "#firstDriftCue .fdc-step{font:700 9px/1 system-ui,sans-serif;letter-spacing:.16em;color:#ffd400;text-transform:uppercase;white-space:nowrap}",
+  "#firstDriftCue .fdc-text{font:700 16px/1.3 system-ui,sans-serif;color:#f3f5f7}",
+  "#firstDriftCue .fdc-text.good{color:#ffd400}",
+  "#firstDriftCue .fdc-keys{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap}",
+  "#firstDriftCue .fdc-keys[hidden]{display:none}",
+  "#firstDriftCue .fdc-key{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:26px;padding:0 7px;box-sizing:border-box;background:#07051a;border:2px solid #ffd400;border-radius:5px;color:#fff7e6;font:800 13px/1 system-ui,sans-serif;box-shadow:0 0 0 2px #ffd40033;animation:frcKeyPulse 1s ease-in-out infinite}",
+  "#firstDriftCue .fdc-bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:#ffd400;transform-origin:0 50%;transform:scaleX(0);opacity:.9}",
+  "#touch .tbtn.frc-hit{outline:3px solid #ffd400;outline-offset:4px;box-shadow:0 0 0 7px rgba(255,212,0,.22),0 0 24px rgba(255,212,0,.95);animation:frcHit 1s ease-in-out infinite}",
+  "@keyframes frcHit{0%,100%{outline-offset:4px}50%{outline-offset:8px}}",
+  "@keyframes frcKeyPulse{0%,100%{box-shadow:0 0 0 2px #ffd40033}50%{box-shadow:0 0 0 5px #ffd40066,0 0 16px #ffd40099}}",
+  "body.first-race-coach #tutorialCard,body.first-race-coach #firstHintBar,body.first-race-coach #firstRaceCoach,body.first-race-coach #firstRaceTip,body.first-race-coach #hudFirstHint,body.first-race-coach #coach{display:none!important}",
+  "body.sweeping #firstDriftCue,body.paused #firstDriftCue,body:not(.racing) #firstDriftCue,body:has(.countdown:not(.hidden)) #firstDriftCue,body:has(.screen:not(.hidden)) #firstDriftCue{display:none!important}",
+  "body.high-contrast #firstDriftCue{background:#000;border-color:#fff;border-left-color:#ffe600}",
+  "body.reduce-motion #touch .tbtn.frc-hit,body.reduce-motion #firstDriftCue .fdc-key{animation:none}",
+  "body.reduce-motion #firstDriftCue{transition:none}",
+  "@media (max-height:460px){#firstDriftCue{bottom:calc(max(6px,env(safe-area-inset-bottom,0px)) + 64px);width:min(300px,60vw);padding:6px 10px 8px}}"
+].join("\n");
+
+function ensureDriftCueStyle(doc) {
+  if (doc.getElementById("firstDriftCueStyle")) return;
+  const style = doc.createElement("style");
+  style.id = "firstDriftCueStyle";
+  style.textContent = DRIFT_CUE_STYLE;
+  (doc.head || doc.body).appendChild(style);
+}
+
+function cueReadNumber(doc, id) {
+  const el = doc.getElementById(id);
+  if (!el) return 0;
+  const n = Number(String(el.textContent || "").replace(/,/g, ""));
+  return Number.isFinite(n) ? n : 0;
+}
+
+export function startDriftCueRuntime(win, doc) {
+  const storage = browserStorage(win);
+  const dailyLink = isDailyChallengeLink(win.location && win.location.search);
+  const eligibleAtBoot = coachTipsEligible(storage, { dailyLink: dailyLink });
+  ensureDriftCueStyle(doc);
+  let panel = null;
+  let stepEl = null;
+  let textEl = null;
+  let keysEl = null;
+  let barEl = null;
+  let stage = "";
+  let holdMs = 0;
+  let activeMs = 0;
+  let lastTs = null;
+  let rafId = 0;
+  let observer = null;
+  let scopeTimer = 0;
+  let started = false;
+  let running = false;
+  let finished = false;
+  const highlighted = [];
+
+  function clearHighlights() {
+    for (let i = 0; i < highlighted.length; i += 1) {
+      const el = highlighted[i];
+      if (el && el.classList) el.classList.remove("frc-hit");
+    }
+    highlighted.length = 0;
+  }
+
+  function highlight(el) {
+    if (!el || !el.classList) return;
+    el.classList.add("frc-hit");
+    highlighted.push(el);
+  }
+
+  function buildPanel() {
+    if (panel) return;
+    panel = doc.createElement("section");
+    panel.id = "firstDriftCue";
+    panel.setAttribute("role", "status");
+    panel.setAttribute("aria-live", "polite");
+    panel.setAttribute("aria-atomic", "true");
+    stepEl = doc.createElement("span");
+    stepEl.className = "fdc-step";
+    textEl = doc.createElement("b");
+    textEl.className = "fdc-text";
+    keysEl = doc.createElement("div");
+    keysEl.className = "fdc-keys";
+    keysEl.hidden = true;
+    barEl = doc.createElement("i");
+    barEl.className = "fdc-bar";
+    panel.appendChild(stepEl);
+    panel.appendChild(textEl);
+    panel.appendChild(keysEl);
+    panel.appendChild(barEl);
+    doc.body.appendChild(panel);
+  }
+
+  function saveKeyMap() {
+    const save = readSave(storage);
+    return save && save.keyMap && typeof save.keyMap === "object" ? save.keyMap : null;
+  }
+
+  function paint(nextStage) {
+    if (!panel) return;
+    const controls = currentControls(doc);
+    const keyMap = saveKeyMap();
+    stage = nextStage;
+    clearHighlights();
+    stepEl.textContent = "DRIFT LESSON \u00b7 " + (DRIFT_CUE_LABELS[nextStage] || "");
+    textEl.textContent = driftCueText(nextStage, controls, keyMap);
+    textEl.classList.toggle("good", nextStage === "done");
+    keysEl.textContent = "";
+    const caps = driftCueKeycaps(nextStage, controls, keyMap);
+    keysEl.hidden = caps.length === 0;
+    for (let i = 0; i < caps.length; i += 1) {
+      const cap = doc.createElement("span");
+      cap.className = "fdc-key";
+      cap.textContent = caps[i];
+      keysEl.appendChild(cap);
+      highlight(cap);
+    }
+    const targets = driftCueTargets(nextStage, controls);
+    for (let i = 0; i < targets.length; i += 1) {
+      const btn = doc.querySelector('#touch .tbtn[data-input="' + targets[i] + '"]');
+      highlight(btn);
+    }
+    if (barEl) {
+      barEl.style.display = nextStage === "hold" ? "block" : "none";
+      barEl.style.transform = "scaleX(0)";
+    }
+    panel.setAttribute("data-stage", nextStage);
+    panel.setAttribute("aria-label", "Drift lesson: " + textEl.textContent + ". Tap to skip.");
+  }
+
+  function finishCue(markDone) {
+    if (finished) return;
+    finished = true;
+    running = false;
+    if (rafId) win.cancelAnimationFrame(rafId);
+    rafId = 0;
+    clearHighlights();
+    if (markDone && storage) markCoachDone(storage);
+    if (panel) {
+      panel.classList.remove("show");
+      panel.classList.remove("fade");
+    }
+  }
+
+  function fadeOut() {
+    if (!running) return;
+    running = false;
+    if (rafId) win.cancelAnimationFrame(rafId);
+    rafId = 0;
+    clearHighlights();
+    if (panel) panel.classList.add("fade");
+    win.setTimeout(function () { finishCue(true); }, 380);
+  }
+
+  function celebrate() {
+    paint("done");
+    running = false;
+    if (rafId) win.cancelAnimationFrame(rafId);
+    rafId = 0;
+    win.setTimeout(function () { if (panel) panel.classList.add("fade"); }, 550);
+    win.setTimeout(function () { finishCue(true); }, 950);
+  }
+
+  function frame(ts) {
+    rafId = 0;
+    if (!running) return;
+    if (!doc.body.classList.contains("racing")) {
+      finishCue(false);
+      return;
+    }
+    if (!driveEnabled(doc)) {
+      lastTs = ts;
+      rafId = win.requestAnimationFrame(frame);
+      return;
+    }
+    const dt = lastTs === null ? 0 : Math.max(0, Math.min(100, ts - lastTs));
+    lastTs = ts;
+    activeMs += dt;
+    let input = null;
+    try { input = typeof win.__driftInputQa === "function" ? win.__driftInputQa() : null; } catch (err) { input = null; }
+    const state = {
+      activeMs: activeMs,
+      speedKmh: cueReadNumber(doc, "speed"),
+      steer: input ? input.steer : 0,
+      brake: input ? input.brake : 0,
+      handbrake: !!(input && input.handbrake)
+    };
+    holdMs = driftCueHoldMs(holdMs, state, dt);
+    state.driftHoldMs = holdMs;
+    const next = driftCueStage(state);
+    if (next === "expired") {
+      fadeOut();
+      return;
+    }
+    if (next === "done") {
+      celebrate();
+      return;
+    }
+    if (next !== stage) paint(next);
+    if (barEl && next === "hold") {
+      barEl.style.transform = "scaleX(" + Math.min(1, holdMs / DRIFT_CUE_GOOD_MS) + ")";
+    }
+    rafId = win.requestAnimationFrame(frame);
+  }
+
+  function showCue() {
+    if (started || finished) return;
+    if (!coachTipsEligible(storage, { dailyLink: dailyLink })) return;
+    if (!driveEnabled(doc)) return;
+    started = true;
+    running = true;
+    buildPanel();
+    activeMs = 0;
+    holdMs = 0;
+    stage = "";
+    paint(driftCueStage({ activeMs: 0, speedKmh: 0, driftHoldMs: 0 }));
+    panel.classList.add("show");
+    lastTs = null;
+    rafId = win.requestAnimationFrame(frame);
+  }
+
+  function syncScope() {
+    if (!doc.body || !storage) return;
+    let first = false;
+    try { first = isFirstRaceSave(readSave(storage)); } catch (err) { first = false; }
+    if (first) {
+      if (!doc.body.classList.contains("first-race-coach")) doc.body.classList.add("first-race-coach");
+    } else {
+      if (doc.body.classList.contains("first-race-coach")) doc.body.classList.remove("first-race-coach");
+      if (running || (panel && panel.classList.contains("show"))) finishCue(false);
+    }
+  }
+
+  function skipOnTap(e) {
+    if (!panel || !panel.classList.contains("show")) return;
+    const target = e && e.target;
+    if (target && typeof target.closest === "function" && target.closest("#touch .tbtn")) return;
+    finishCue(true);
+  }
+
+  function skipOnKey(e) {
+    if (!panel || !panel.classList.contains("show")) return;
+    if (e && e.key === "Escape") finishCue(true);
+  }
+
+  doc.addEventListener("pointerdown", skipOnTap, true);
+  doc.addEventListener("keydown", skipOnKey, true);
+
+  win.__driftCoachQa = function () {
+    return {
+      mode: "driftCue",
+      dailyLink: dailyLink,
+      eligible: eligibleAtBoot,
+      done: !!(storage && storage.getItem(COACH_KEY)),
+      show: !!(panel && panel.classList.contains("show")),
+      stage: stage,
+      activeMs: Math.round(activeMs),
+      holdMs: Math.round(holdMs),
+      running: running,
+      highlights: highlighted.map(function (el) { return el.getAttribute ? (el.getAttribute("data-input") || el.textContent) : ""; })
+    };
+  };
+  win.__driftCueQa = win.__driftCoachQa;
+
+  function boot() {
+    if (!hasBooted(win)) {
+      win.setTimeout(boot, 80);
+      return;
+    }
+    syncScope();
+    if (typeof win.MutationObserver === "function") {
+      observer = new win.MutationObserver(function () {
+        syncScope();
+        if (eligibleAtBoot && !started && driveEnabled(doc)) showCue();
+      });
+      observer.observe(doc.body, { attributes: true, attributeFilter: ["class"] });
+    }
+    scopeTimer = win.setInterval(function () {
+      syncScope();
+      if (eligibleAtBoot && !started && !finished && driveEnabled(doc)) showCue();
+    }, 150);
+  }
+  boot();
+}
+
 export function startNewPlayerFlow() {
   if (typeof window === "undefined" || typeof document === "undefined") return;
   const win = window;
@@ -1055,7 +1437,7 @@ export function startNewPlayerFlow() {
       return;
     }
     if (canShowIntro(storage)) showIntro(win, doc, storage);
-    startCoachTipsRuntime(win, doc);
+    startDriftCueRuntime(win, doc);
   }
   ready();
 }

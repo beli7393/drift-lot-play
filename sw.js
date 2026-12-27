@@ -182,9 +182,11 @@
    chips, the garage Reset view button and the driver card buttons. No rule change.
    v175: The kei truck GLB body (starter car and rival ROOK) gains lit work
    lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
-   No rule change. */
+   No rule change.   v176: First race shows one short drift lesson: hold GAS, brake, steer in, hold
+         BRAKE + steer. It fades out after the first good drift or 20 s.
+ */
 
-const CACHE = "driftlot-v175";
+const CACHE = "driftlot-v176";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -229,16 +231,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v175.js",
-  "game-v175-engine.js",
-  "game-v175-career.js",
-  "game-v175-hub.js",
-  "game-v175-modes.js",
-  "game-v175-tracks.js",
-  "game-v175-share.js",
-  "game-v175-ghost.js",
-  "game-v175-records.js",
-  "game-v175-weekly.js",
+  "game-v176.js",
+  "game-v176-engine.js",
+  "game-v176-career.js",
+  "game-v176-hub.js",
+  "game-v176-modes.js",
+  "game-v176-tracks.js",
+  "game-v176-share.js",
+  "game-v176-ghost.js",
+  "game-v176-records.js",
+  "game-v176-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
