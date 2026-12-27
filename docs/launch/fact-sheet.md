@@ -52,11 +52,25 @@ https://beli7393.github.io/drift-lot-play/
 
 ## Screenshots
 
+All shots are from the v137 build. The phone shots are 390x844 at 2x (780x1688). The cover is 1260x1000.
+
+Cover image:
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/00-cover.png
+
 Race screenshot:
-https://beli7393.github.io/drift-lot-play/docs/launch-shots/v130/01-race.png
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/01-race.png
 
 Drift screenshot with tire smoke:
-https://beli7393.github.io/drift-lot-play/docs/launch-shots/v130/02-drift.png
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/02-drift.png
 
 Garage screenshot with car thumbnails:
-https://beli7393.github.io/drift-lot-play/docs/launch-shots/v130/03-garage.png
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/03-garage.png
+
+Mode picker screenshot:
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/04-modes.png
+
+Title screen with the daily challenge card:
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/05-daily.png
+
+Upgrades and paint shop screenshot:
+https://beli7393.github.io/drift-lot-play/docs/launch-shots/v137/06-upgrades.png
