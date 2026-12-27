@@ -36,7 +36,7 @@ SLIDE CITY runs in a phone browser and needs no install. No account is needed. P
 
 ## Load size
 
-The first load is about 756 KB before compression and about 190 KB after compression. This covers the page, the style sheet and the main game script. The full game, with car models, car photos, fonts and sounds, is about 15 MB.
+The first load is about 685 KB before compression and about 169 KB after compression. This covers the page, the style sheet and the main game script. Measured on the live v137 build on December 27, 2026: 701,344 B raw and 172,829 B gzip on the wire. The full game, with car models, car photos, fonts and sounds, is about 15 MB.
 
 ## Controls
 
