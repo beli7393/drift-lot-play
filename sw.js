@@ -127,16 +127,19 @@
    v151: paid paints and decals take two taps: the first arms the look and
    shows Tap again to buy with the price, the second buys it. Owned looks,
    free looks, rims and spoilers still apply at once. No rule change.
-   v155: the Stats screen shows progress for each locked achievement: a bar
+   v156: the Stats screen shows progress for each locked achievement: a bar
    and a count such as 3 / 10. No game rule change.
-   v155: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
+   v156: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
    and Copper (warm and a little smaller). Cosmetics only, no rule change.
-   v155: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
+   v156: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
    - and + keys move the camera between close and far. No rule change.
-   v155: paint shop Random look button: one tap applies a free mix of an
-   owned paint and decal plus a rim and a spoiler. No rule change. */
+   v156: paint shop Random look button: one tap applies a free mix of an
+   owned paint and decal plus a rim and a spoiler. No rule change.
+   v156: paint shop Factory look button puts paint, decal, rims and spoiler
+   back to the car's factory look, free. Paint and Decals titles show the
+   owned count. No rule change. */
 
-const CACHE = "driftlot-v155";
+const CACHE = "driftlot-v156";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -181,16 +184,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v155.js",
-  "game-v155-engine.js",
-  "game-v155-career.js",
-  "game-v155-hub.js",
-  "game-v155-modes.js",
-  "game-v155-tracks.js",
-  "game-v155-share.js",
-  "game-v155-ghost.js",
-  "game-v155-records.js",
-  "game-v155-weekly.js",
+  "game-v156.js",
+  "game-v156-engine.js",
+  "game-v156-career.js",
+  "game-v156-hub.js",
+  "game-v156-modes.js",
+  "game-v156-tracks.js",
+  "game-v156-share.js",
+  "game-v156-ghost.js",
+  "game-v156-records.js",
+  "game-v156-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
