@@ -147,3 +147,10 @@ body.left-handed #touch{flex-direction:row-reverse}
 body.left-handed #touch>.touch-side:last-child{flex-direction:row-reverse}
 body.left-handed .tbtn.nitro{left:22px;right:auto}
 @media(orientation:landscape)and (max-height:480px)and (max-width:960px){body.left-handed .tbtn.nitro{left:142px;right:auto}}
+
+/* v148: boost effect. While the NOS or bank boost runs, orange speed streaks and a warm edge glow cover the road edges. Pure CSS on the existing data-state, under the HUD. */
+#boostFx{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;transition:opacity .16s linear;background:radial-gradient(ellipse at 50% 50%,rgba(255,150,40,0) 46%,rgba(255,132,26,.20) 82%,rgba(255,96,10,.36) 100%)}
+#boostFx:before{content:"";position:absolute;inset:-12%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,214,120,0) 0deg 7deg,rgba(255,210,120,.32) 7deg 8.2deg,rgba(255,214,120,0) 8.2deg 15deg);-webkit-mask-image:radial-gradient(ellipse at 50% 50%,transparent 42%,#000 80%);mask-image:radial-gradient(ellipse at 50% 50%,transparent 42%,#000 80%);animation:boostLines .42s linear infinite}
+@keyframes boostLines{from{transform:scale(1) rotate(0deg)}to{transform:scale(1.07) rotate(1.5deg)}}
+body.racing:has(#nitroMeter[data-state=active]) #boostFx,body.racing:has(.tbtn.nitro[data-state=active]) #boostFx{opacity:1}
+body.high-contrast #boostFx{display:none}

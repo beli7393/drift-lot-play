@@ -116,9 +116,12 @@
    No game rule change.
    v147: left-handed touch layout switch in Settings -> Controls. It swaps
    the pad: steering arrows move to the right, pedals brake/NOS/gas move to
-   the left. Saved with the save, off by default. No game rule change. */
+   the left. Saved with the save, off by default. No game rule change.
+   v148: boost effect. While the NOS or bank boost runs, orange speed streaks
+   and a warm edge glow cover the road edges (CSS only, off in high contrast
+   and reduced motion). No game rule change. */
 
-const CACHE = "driftlot-v147";
+const CACHE = "driftlot-v148";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -163,16 +166,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v147.js",
-  "game-v147-engine.js",
-  "game-v147-career.js",
-  "game-v147-hub.js",
-  "game-v147-modes.js",
-  "game-v147-tracks.js",
-  "game-v147-share.js",
-  "game-v147-ghost.js",
-  "game-v147-records.js",
-  "game-v147-weekly.js",
+  "game-v148.js",
+  "game-v148-engine.js",
+  "game-v148-career.js",
+  "game-v148-hub.js",
+  "game-v148-modes.js",
+  "game-v148-tracks.js",
+  "game-v148-share.js",
+  "game-v148-ghost.js",
+  "game-v148-records.js",
+  "game-v148-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
