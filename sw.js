@@ -123,9 +123,12 @@
    v149: when a run passes your saved best, the HUD Best line turns gold
    and shows a NEW tag until the next run. No game rule change.
    v150: paint shop grows: 4 new shared paints (Mint 2,200, Coral 2,500,
-   Indigo 3,000, Bronze 3,600 credits). Cosmetics only, no stat or rule change. */
+   Indigo 3,000, Bronze 3,600 credits). Cosmetics only, no stat or rule change.
+   v151: paid paints and decals take two taps: the first arms the look and
+   shows Tap again to buy with the price, the second buys it. Owned looks,
+   free looks, rims and spoilers still apply at once. No rule change. */
 
-const CACHE = "driftlot-v150";
+const CACHE = "driftlot-v151";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -170,16 +173,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v150.js",
-  "game-v150-engine.js",
-  "game-v150-career.js",
-  "game-v150-hub.js",
-  "game-v150-modes.js",
-  "game-v150-tracks.js",
-  "game-v150-share.js",
-  "game-v150-ghost.js",
-  "game-v150-records.js",
-  "game-v150-weekly.js",
+  "game-v151.js",
+  "game-v151-engine.js",
+  "game-v151-career.js",
+  "game-v151-hub.js",
+  "game-v151-modes.js",
+  "game-v151-tracks.js",
+  "game-v151-share.js",
+  "game-v151-ghost.js",
+  "game-v151-records.js",
+  "game-v151-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

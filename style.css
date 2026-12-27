@@ -158,3 +158,7 @@ body.high-contrast #boostFx{display:none}
 /* v149: New best tag. The HUD Best line turns gold and adds a NEW tag when the run passes the saved best. */
 #hudBestWrap.new-best{color:var(--accent-hot)}
 #hudBestWrap.new-best b::after{content:" NEW";font-size:.62em;letter-spacing:.07em;margin-left:3px;color:var(--accent);vertical-align:middle}
+
+/* v151: two-tap buy in the paint shop. The first tap on a paid paint or decal arms it: dashed hot border and a Tap again price. */
+.paint-opt.armed{border-color:var(--accent-hot);border-style:dashed;box-shadow:0 0 0 2px #ffd16640}
+.paint-opt.armed .paint-price{color:var(--accent-hot)}
