@@ -177,9 +177,11 @@
    v172: The Stats achievement list marks the closest achievement row with a
    Next goal tag. No rule change.
    v173: A Next goal button in the Achievements heading scrolls to the tagged
-   row and flashes it once. No rule change. */
+   row and flashes it once. No rule change.
+   v174: Help gains a Photo mode, garage and Stats card that lists the new
+   chips, the garage Reset view button and the driver card buttons. No rule change. */
 
-const CACHE = "driftlot-v173";
+const CACHE = "driftlot-v174";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -224,16 +226,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v173.js",
-  "game-v173-engine.js",
-  "game-v173-career.js",
-  "game-v173-hub.js",
-  "game-v173-modes.js",
-  "game-v173-tracks.js",
-  "game-v173-share.js",
-  "game-v173-ghost.js",
-  "game-v173-records.js",
-  "game-v173-weekly.js",
+  "game-v174.js",
+  "game-v174-engine.js",
+  "game-v174-career.js",
+  "game-v174-hub.js",
+  "game-v174-modes.js",
+  "game-v174-tracks.js",
+  "game-v174-share.js",
+  "game-v174-ghost.js",
+  "game-v174-records.js",
+  "game-v174-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

@@ -1,8 +1,24 @@
 # Itch page listing values (title, short line, tags, genre)
 
-Read from the live page https://mizeandmagic.itch.io/slide-city on 2026-12-27
-(page HTML, not logged in). Dave applies these on itch. This file does not
-change the page.
+Status: APPLIED on itch by Dave on 2026-12-27. Page URL and slug unchanged:
+https://mizeandmagic.itch.io/slide-city
+
+## On the live page now (applied)
+
+| Field | Value on itch |
+| --- | --- |
+| Title | `SLIDE CITY — Drift Racer` |
+| Short line | `Free 3D drift racing game in your phone browser. Tap and race in about one second. No install.` |
+| Genre | `Racing` |
+| Tags (10) | `3d`, `arcade`, `cars`, `casual`, `drift`, `driving`, `leaderboard`, `racing`, `singleplayer`, `speedrun` |
+
+Difference from the plan below: `Touch-Friendly` did not fit. itch caps tags at
+10, and the page already had 8 tags. The slots went to `Drift` and `Racing`,
+and `Speedrun` stayed. Result: every one of the 10 tag slots is used, and the
+phone-friendly point now rests on the short line ("in your phone browser") and
+the HTML5 platform.
+
+## Original plan (kept for the record)
 
 Goal: make the page easier to find in itch search and browse, and quicker to
 try from the first line.
@@ -20,7 +36,7 @@ try from the first line.
 | Platform | `HTML5` (Run game button loads the v172 build) |
 | AI disclosure | `AI Assisted` (not part of this change) |
 
-## Values to set
+## Planned values (as proposed)
 
 | Field | Exact value |
 | --- | --- |
@@ -29,8 +45,9 @@ try from the first line.
 | Genre | `Racing` (keep) |
 | Tags | `3D`, `Arcade`, `Cars`, `Casual`, `Drift`, `Driving`, `Leaderboard`, `Singleplayer`, `Speedrun`, `Touch-Friendly` |
 
-Tag change: add `Drift` and `Touch-Friendly`. Keep the other 8. That is 10 tags,
-the itch maximum.
+Tag change in the plan: add `Drift` and `Touch-Friendly`. Keep the other 8.
+On itch, `Touch-Friendly` did not fit, so `Drift` and `Racing` were added
+instead and `Speedrun` stayed.
 
 ## Why
 
@@ -77,14 +94,14 @@ the itch maximum.
   say it), `Endless` (the game has timed modes and tracks), `Daily` (the daily
   challenge is a feature, not the main draw).
 
-## Steps for Dave
+## Steps (done by Dave on 2026-12-27)
 
-1. Open https://mizeandmagic.itch.io/slide-city and click Edit page.
+1. Opened https://mizeandmagic.itch.io/slide-city and clicked Edit page.
 2. Title field: set `SLIDE CITY — Drift Racer`.
 3. Short description / tagline field: set the short line above, exactly.
-4. Genre: keep Racing.
-5. Tags: add `Drift` and `Touch-Friendly`, keep the other 8.
-6. Save. Then open the public page and check the tab title, the line under the
-   title and the tag list. Check a social share card shows the new description.
+4. Genre: kept Racing.
+5. Tags: added `Drift` and `Racing`, kept `Speedrun`. `Touch-Friendly` did not
+   fit the 10 tag limit.
+6. Saved. Page is live at the same URL, slug unchanged.
 
-No game file, zip or version changes with this. The game stays v173.
+This change touched no game file, zip or version. The game stays v173.

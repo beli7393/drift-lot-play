@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v173.js">
+<link rel="modulepreload" href="game-v174.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -268,7 +268,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v173</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v174</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -543,6 +543,17 @@
         <li><b>Photo mode</b> &mdash; press P, or tap Photo mode in the pause menu. Swing, zoom, pick a filter and save or share the photo.</li>
       </ul>
     </section>
+    <section class="help-card" aria-label="Photo mode, garage and Stats">
+      <h3>Photo mode, garage and Stats</h3>
+      <ul class="help-list">
+        <li><b>Photo views</b> &mdash; the Chase, Side, Front and High chips swing the camera to a set angle. Drag clears the chip and frees the camera.</li>
+        <li><b>Photo frames</b> &mdash; the Full, 16:9, 1:1 and 4:5 chips crop the shot. The dark area stays out of the saved PNG and the shared photo.</li>
+        <li><b>Garage turn</b> &mdash; drag the car preview left or right to turn the car. A Reset view button shows while the car is turned; one tap faces it forward again.</li>
+        <li><b>Quick paints</b> &mdash; the colour buttons under the car preview change paint in one tap. A locked paint asks for a second tap to buy it.</li>
+        <li><b>Stats helpers</b> &mdash; the Driver rank card names the closest achievement, and the Next goal button in the Achievements heading scrolls to that row.</li>
+        <li><b>Driver card</b> &mdash; Save driver card makes a 720 x 900 PNG. Share driver card sends it to the phone share sheet when the browser can share files.</li>
+      </ul>
+    </section>
   </div>
   <div class="btn-row help-actions">
     <a id="guideLink" class="big ghost" href="guide/index.html">Player guide</a>
@@ -555,11 +566,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v173</p>
-      <h2 id="whatsNewTitle">What's new in v173</h2>
+      <p class="kicker">v174</p>
+      <h2 id="whatsNewTitle">What's new in v174</h2>
     </div>
   </div>
-  <p class="wn-lede">v173 adds a Next goal button in the Achievements heading of Stats. One tap scrolls the list to the tagged achievement row and flashes it once. The button hides when every achievement is unlocked. No game rule change.</p>
+  <p class="wn-lede">v174 adds a Photo mode, garage and Stats card to Help. It lists the photo view and frame chips, the garage drag and Reset view button, quick paints, the Stats next goal button and the driver card buttons. No game rule change.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -898,7 +909,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v173.js"></script>
+<script type="module" src="game-v174.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {
