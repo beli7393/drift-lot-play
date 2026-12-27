@@ -221,3 +221,11 @@ body.high-contrast #boostFx{display:none}
 .help-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
 .help-list li{font-size:12px;line-height:1.4;color:#c7d1d8}
 .help-list b{color:var(--paper);font-weight:700}
+
+/* v163: driver rank card in Stats. */
+.rank-box{display:flex;flex-direction:column;gap:6px}
+.rank-name{font-family:var(--display);font-size:20px;letter-spacing:.03em;color:var(--paper)}
+.rank-line{font-family:var(--mono);font-size:11px;color:#c7d1d8}
+.rank-bar{display:block;height:8px;border-radius:4px;background:rgba(238,242,245,.14);overflow:hidden}
+.rank-bar i{display:block;height:100%;background:var(--amber)}
+.rank-next{font-family:var(--mono);font-size:10px;color:#c7d1d8}
