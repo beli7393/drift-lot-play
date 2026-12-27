@@ -199,3 +199,10 @@ body.high-contrast #boostFx{display:none}
 /* v158: garage quick paint row: a paid paint arms on the first tap, like the paint shop. */
 .quick-paint.armed{border-color:var(--amber);border-style:dashed;background:#151b1f}
 .quick-paint.armed .quick-paint-name{color:var(--amber)}
+
+/* v159: garage stat bars show the gap to your current car when you preview another car. */
+#garageStats .stat-compare{margin:0 0 4px;font-family:var(--mono);font-size:10px;line-height:1.2;color:var(--muted,#b9b3c9)}
+#garageStats .stat-val{display:flex;flex-direction:column;align-items:flex-end;line-height:1.12}
+.stat-delta{font-size:9px;font-weight:700;letter-spacing:.02em}
+.stat-delta.up{color:#7be08a}
+.stat-delta.down{color:#ff7b6b}
