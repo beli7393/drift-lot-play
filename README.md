@@ -180,10 +180,10 @@ This makes two files, with no internet needed:
 | File | Use |
 |---|---|
 | `dist/drift-lot-portal.zip` | itch.io, CrazyGames, Poki, GameDistribution. `index.html` sits at the root |
-| `dist/drift-lot-source.zip` | Gumroad, CodeCanyon, your own site. Adds the docs and the tests |
+| `dist/drift-lot-source.zip` | Gumroad, CodeCanyon, your own site. Adds the source, build scripts, tools, tests and docs |
 
-The portal build is about 240 KB zipped, 10 files. Portal limits are 50 MB for
-the first load and 1500 files, so there is a lot of room.
+The portal build holds the page, the bundles and every asset the game uses, so it plays the same as the site.
+The source build adds `src/`, `tools/`, the tests and the docs.
 
 On a phone, the game goes fullscreen when you press START.
 
