@@ -90,9 +90,14 @@
    v140: player guide refreshed to match the game: SLIDE CITY name, 16 tracks
    with RAINLINE, four first-race tips, daily and weekly rules, updated cars,
    upgrades, career, achievements, settings and credits. The Full garage
-   achievement text now says 10 cars, not 14. No game rule change. */
+   achievement text now says 10 cars, not 14. No game rule change.
+   v141: the new-player intro step 1 is headed SLIDE CITY instead of a
+   second Tap to start, and the How to drive step adds a Boost row (NOS
+   when the bar is full). The opening race card for a career event names
+   the run time and the rival, such as "60 s · Target 3,600 · Beat ROOK".
+   No game rule change. */
 
-const CACHE = "driftlot-v140";
+const CACHE = "driftlot-v141";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -137,16 +142,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v140.js",
-  "game-v140-engine.js",
-  "game-v140-career.js",
-  "game-v140-hub.js",
-  "game-v140-modes.js",
-  "game-v140-tracks.js",
-  "game-v140-share.js",
-  "game-v140-ghost.js",
-  "game-v140-records.js",
-  "game-v140-weekly.js",
+  "game-v141.js",
+  "game-v141-engine.js",
+  "game-v141-career.js",
+  "game-v141-hub.js",
+  "game-v141-modes.js",
+  "game-v141-tracks.js",
+  "game-v141-share.js",
+  "game-v141-ghost.js",
+  "game-v141-records.js",
+  "game-v141-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

@@ -318,7 +318,7 @@ export function introControlsText(controls, keyMap) {
 export function introSteps(controls, keyMap) {
   const touch = controls !== "keyboard" && controls !== "tilt";
   return {
-    title: "Tap to start",
+    title: "SLIDE CITY",
     button: "Tap to start",
     controlsTitle: "How to drive",
     controls: introControlsText(controls, keyMap),
@@ -327,7 +327,8 @@ export function introSteps(controls, keyMap) {
     rows: [
       ["Steer", controls === "keyboard" ? "A / D or ← / →" : controls === "tilt" ? "Tilt left / right" : "◀ / ▶"],
       ["Throttle", controls === "keyboard" ? "W or ↑" : "GAS"],
-      ["Drift", controls === "keyboard" ? "Hold SHIFT + steer" : touch || controls === "tilt" ? "Hold BRAKE + steer" : "Hold SHIFT + steer"]
+      ["Drift", controls === "keyboard" ? "Hold SHIFT + steer" : touch || controls === "tilt" ? "Hold BRAKE + steer" : "Hold SHIFT + steer"],
+      ["Boost", controls === "keyboard" ? "N (NOS when full)" : "NOS (when full)"]
     ]
   };
 }
