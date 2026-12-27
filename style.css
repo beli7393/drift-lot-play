@@ -237,3 +237,7 @@ body.high-contrast #boostFx{display:none}
 /* v165: Undo button in the paint shop tools row. */
 .paint-undo{border-style:dashed;border-color:rgba(242,183,5,.7);background:rgba(242,183,5,.08);color:var(--amber)}
 .paint-undo:active{background:var(--amber);color:#111}
+
+/* v166: driver card save button in the Stats rank card. */
+.stats-share{width:100%;margin-top:6px}
+.stats-share-note{margin:0;min-height:14px;font-family:var(--mono);font-size:10px;color:#c7d1d8}

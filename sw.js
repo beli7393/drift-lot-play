@@ -161,9 +161,11 @@
    v164: drag left or right on the garage preview to turn the car. New car
    resets the spin. Vertical swipe still scrolls. No rule change.
    v165: paint shop Undo button after Random look or Factory look: swaps
-   back to the look before, free. No rule change. */
+   back to the look before, free. No rule change.
+   v166: Stats rank card gains Save driver card: a 720x900 PNG with rank,
+   XP bar and six lifetime totals. No rule change. */
 
-const CACHE = "driftlot-v165";
+const CACHE = "driftlot-v166";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -208,16 +210,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v165.js",
-  "game-v165-engine.js",
-  "game-v165-career.js",
-  "game-v165-hub.js",
-  "game-v165-modes.js",
-  "game-v165-tracks.js",
-  "game-v165-share.js",
-  "game-v165-ghost.js",
-  "game-v165-records.js",
-  "game-v165-weekly.js",
+  "game-v166.js",
+  "game-v166-engine.js",
+  "game-v166-career.js",
+  "game-v166-hub.js",
+  "game-v166-modes.js",
+  "game-v166-tracks.js",
+  "game-v166-share.js",
+  "game-v166-ghost.js",
+  "game-v166-records.js",
+  "game-v166-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
