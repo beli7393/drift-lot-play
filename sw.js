@@ -179,9 +179,12 @@
    v173: A Next goal button in the Achievements heading scrolls to the tagged
    row and flashes it once. No rule change.
    v174: Help gains a Photo mode, garage and Stats card that lists the new
-   chips, the garage Reset view button and the driver card buttons. No rule change. */
+   chips, the garage Reset view button and the driver card buttons. No rule change.
+   v175: The kei truck GLB body (starter car and rival ROOK) gains lit work
+   lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
+   No rule change. */
 
-const CACHE = "driftlot-v174";
+const CACHE = "driftlot-v175";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -226,16 +229,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v174.js",
-  "game-v174-engine.js",
-  "game-v174-career.js",
-  "game-v174-hub.js",
-  "game-v174-modes.js",
-  "game-v174-tracks.js",
-  "game-v174-share.js",
-  "game-v174-ghost.js",
-  "game-v174-records.js",
-  "game-v174-weekly.js",
+  "game-v175.js",
+  "game-v175-engine.js",
+  "game-v175-career.js",
+  "game-v175-hub.js",
+  "game-v175-modes.js",
+  "game-v175-tracks.js",
+  "game-v175-share.js",
+  "game-v175-ghost.js",
+  "game-v175-records.js",
+  "game-v175-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
