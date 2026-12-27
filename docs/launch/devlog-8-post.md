@@ -1,4 +1,4 @@
-# Post devlog 8 on itch (about 2 minutes)
+# Devlog 8 on itch: POSTED (public)
 
 Text: `docs/launch/devlog-8-2026-12-27.md`
 
@@ -7,7 +7,9 @@ Text: `docs/launch/devlog-8-2026-12-27.md`
 3. Lead image: https://beli7393.github.io/drift-lot-play/docs/launch-shots/v170/garage-reset-button-390x844.png
    (Also handy: the Stats closest achievement line, docs/launch-shots/v170/stats-closest-390x844.png.)
 4. Body: copy everything under "Body:" in the devlog file.
-5. Publish. Then add the post link to `HOSTING.md` next to the devlog 7 link.
+5. Published. Post link: https://mizeandmagic.itch.io/slide-city/devlog/1920963/slide-city-devlog-8-a-next-goal-in-stats-and-reset-view-in-the-garage
+   Added to `HOSTING.md` next to the devlog 7 link.
+   Note: the lead image did not attach on itch, so the post has body text only.
 
 All facts in the post come from the shipped builds v169 and v170:
 
