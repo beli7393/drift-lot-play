@@ -127,12 +127,14 @@
    v151: paid paints and decals take two taps: the first arms the look and
    shows Tap again to buy with the price, the second buys it. Owned looks,
    free looks, rims and spoilers still apply at once. No rule change.
-   v153: the Stats screen shows progress for each locked achievement: a bar
+   v154: the Stats screen shows progress for each locked achievement: a bar
    and a count such as 3 / 10. No game rule change.
-   v153: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
-   and Copper (warm and a little smaller). Cosmetics only, no rule change. */
+   v154: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
+   and Copper (warm and a little smaller). Cosmetics only, no rule change.
+   v154: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
+   - and + keys move the camera between close and far. No rule change. */
 
-const CACHE = "driftlot-v153";
+const CACHE = "driftlot-v154";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -177,16 +179,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v153.js",
-  "game-v153-engine.js",
-  "game-v153-career.js",
-  "game-v153-hub.js",
-  "game-v153-modes.js",
-  "game-v153-tracks.js",
-  "game-v153-share.js",
-  "game-v153-ghost.js",
-  "game-v153-records.js",
-  "game-v153-weekly.js",
+  "game-v154.js",
+  "game-v154-engine.js",
+  "game-v154-career.js",
+  "game-v154-hub.js",
+  "game-v154-modes.js",
+  "game-v154-tracks.js",
+  "game-v154-share.js",
+  "game-v154-ghost.js",
+  "game-v154-records.js",
+  "game-v154-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
