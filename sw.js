@@ -119,9 +119,11 @@
    the left. Saved with the save, off by default. No game rule change.
    v148: boost effect. While the NOS or bank boost runs, orange speed streaks
    and a warm edge glow cover the road edges (CSS only, off in high contrast
-   and reduced motion). No game rule change. */
+   and reduced motion). No game rule change.
+   v149: when a run passes your saved best, the HUD Best line turns gold
+   and shows a NEW tag until the next run. No game rule change. */
 
-const CACHE = "driftlot-v148";
+const CACHE = "driftlot-v149";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -166,16 +168,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v148.js",
-  "game-v148-engine.js",
-  "game-v148-career.js",
-  "game-v148-hub.js",
-  "game-v148-modes.js",
-  "game-v148-tracks.js",
-  "game-v148-share.js",
-  "game-v148-ghost.js",
-  "game-v148-records.js",
-  "game-v148-weekly.js",
+  "game-v149.js",
+  "game-v149-engine.js",
+  "game-v149-career.js",
+  "game-v149-hub.js",
+  "game-v149-modes.js",
+  "game-v149-tracks.js",
+  "game-v149-share.js",
+  "game-v149-ghost.js",
+  "game-v149-records.js",
+  "game-v149-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

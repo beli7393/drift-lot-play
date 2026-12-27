@@ -154,3 +154,7 @@ body.left-handed .tbtn.nitro{left:22px;right:auto}
 @keyframes boostLines{from{transform:scale(1) rotate(0deg)}to{transform:scale(1.07) rotate(1.5deg)}}
 body.racing:has(#nitroMeter[data-state=active]) #boostFx,body.racing:has(.tbtn.nitro[data-state=active]) #boostFx{opacity:1}
 body.high-contrast #boostFx{display:none}
+
+/* v149: New best tag. The HUD Best line turns gold and adds a NEW tag when the run passes the saved best. */
+#hudBestWrap.new-best{color:var(--accent-hot)}
+#hudBestWrap.new-best b::after{content:" NEW";font-size:.62em;letter-spacing:.07em;margin-left:3px;color:var(--accent);vertical-align:middle}

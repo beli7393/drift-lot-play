@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v148.js">
+<link rel="modulepreload" href="game-v149.js">
 <link rel="stylesheet" href="style.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: "Barlow Condensed", system-ui, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -78,7 +78,7 @@
 <div class="hud-block score-block">
 <span class="label">Score</span>
 <b id="score" class="metric">0</b>
-<span class="sub">Best <b id="hudBest">0</b></span>
+<span class="sub" id="hudBestWrap">Best <b id="hudBest">0</b></span>
 <span class="sub">Credits <b id="hudCredits">0</b></span>    <div class="line hidden" id="rivalLine"><span class="label" id="rivalName">Rival</span><b id="rivalScore">0</b></div>
 <div class="line hidden" id="targetLine"><span class="label" id="targetLabel">Target</span><b id="targetScore">0</b></div>
 </div>
@@ -268,7 +268,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v148</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v149</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -532,11 +532,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v148</p>
-      <h2 id="whatsNewTitle">What's new in v148</h2>
+      <p class="kicker">v149</p>
+      <h2 id="whatsNewTitle">What's new in v149</h2>
     </div>
   </div>
-  <p class="wn-lede">v148 adds a boost look: when a NOS or bank boost fires, orange speed streaks and a warm glow flash around the road edges, so you can feel the burst. It is off in high contrast and reduced motion. No game rule changes. The list below is the garage lineup: the 10 cars with class, drive type and perk.</p>
+  <p class="wn-lede">v149 adds a live New best tag. When your run passes your saved best score, the Best line in the HUD turns gold and shows NEW until the next run starts. Tracks with no saved best yet show no tag. No game rule changes. The list below is the garage lineup: the 10 cars with class, drive type and perk.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -871,7 +871,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v148.js"></script>
+<script type="module" src="game-v149.js"></script>
 <script type="module" src="quality-probe.js"></script>
 <script>
   (function () {
