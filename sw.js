@@ -86,9 +86,13 @@
    v137: lower frame cost. Two scenery sectors per instanced group instead of four, one draw per building colour set, containers and warehouses, merged kerbs, merged bloom bright and blur pass, 768 shadow map that refreshes every second frame on High too, fewer tiny shadow casters, and faster auto steps (0.8 s drop, double count under 45 fps, bloom off at step 3).
    v138: first-race coach adds one calm tip between drift and nitro: let go to bank the drift. It waits for the first banked score or 6 s. No other game change.
    v139: the last track, RAINLINE, no longer shares the name NEON DISTRICT with
-   the starter track. Layout, look and rules are the same. */
+   the starter track. Layout, look and rules are the same.
+   v140: player guide refreshed to match the game: SLIDE CITY name, 16 tracks
+   with RAINLINE, four first-race tips, daily and weekly rules, updated cars,
+   upgrades, career, achievements, settings and credits. The Full garage
+   achievement text now says 10 cars, not 14. No game rule change. */
 
-const CACHE = "driftlot-v139";
+const CACHE = "driftlot-v140";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -133,16 +137,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v139.js",
-  "game-v139-engine.js",
-  "game-v139-career.js",
-  "game-v139-hub.js",
-  "game-v139-modes.js",
-  "game-v139-tracks.js",
-  "game-v139-share.js",
-  "game-v139-ghost.js",
-  "game-v139-records.js",
-  "game-v139-weekly.js",
+  "game-v140.js",
+  "game-v140-engine.js",
+  "game-v140-career.js",
+  "game-v140-hub.js",
+  "game-v140-modes.js",
+  "game-v140-tracks.js",
+  "game-v140-share.js",
+  "game-v140-ghost.js",
+  "game-v140-records.js",
+  "game-v140-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
