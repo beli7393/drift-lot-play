@@ -162,3 +162,8 @@ body.high-contrast #boostFx{display:none}
 /* v151: two-tap buy in the paint shop. The first tap on a paid paint or decal arms it: dashed hot border and a Tap again price. */
 .paint-opt.armed{border-color:var(--accent-hot);border-style:dashed;box-shadow:0 0 0 2px #ffd16640}
 .paint-opt.armed .paint-price{color:var(--accent-hot)}
+
+/* v152: locked achievements in Stats show a progress bar and a current / goal count. */
+.ach-bar{display:block;height:5px;margin-top:4px;border-radius:3px;background:#94aac826;overflow:hidden}
+.ach-bar i{display:block;height:100%;border-radius:3px;background:var(--secondary)}
+.ach-row .ach-state{font-variant-numeric:tabular-nums}
