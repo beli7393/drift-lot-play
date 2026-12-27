@@ -95,9 +95,13 @@
    second Tap to start, and the How to drive step adds a Boost row (NOS
    when the bar is full). The opening race card for a career event names
    the run time and the rival, such as "60 s · Target 3,600 · Beat ROOK".
+   No game rule change.
+   v142: the title daily card shows the real win target: points for a Free
+   run or Rush daily (Target 1,900 pts), lap time for Time attack. The
+   What's new screen text now names the car list as the garage lineup.
    No game rule change. */
 
-const CACHE = "driftlot-v141";
+const CACHE = "driftlot-v142";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -142,16 +146,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v141.js",
-  "game-v141-engine.js",
-  "game-v141-career.js",
-  "game-v141-hub.js",
-  "game-v141-modes.js",
-  "game-v141-tracks.js",
-  "game-v141-share.js",
-  "game-v141-ghost.js",
-  "game-v141-records.js",
-  "game-v141-weekly.js",
+  "game-v142.js",
+  "game-v142-engine.js",
+  "game-v142-career.js",
+  "game-v142-hub.js",
+  "game-v142-modes.js",
+  "game-v142-tracks.js",
+  "game-v142-share.js",
+  "game-v142-ghost.js",
+  "game-v142-records.js",
+  "game-v142-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
