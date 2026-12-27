@@ -213,3 +213,6 @@ body.high-contrast #boostFx{display:none}
 .photo-filter.on{border-color:var(--amber);color:var(--amber);background:#151b1f}
 .photo-filter:focus-visible{outline:3px solid var(--paper);outline-offset:2px}
 .photo-reset{font-size:18px}
+
+/* v161: photo mode Share button; actions wrap on narrow screens. */
+.photo-actions{flex-wrap:wrap;justify-content:center;row-gap:8px}
