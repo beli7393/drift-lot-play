@@ -141,3 +141,9 @@ body:has(#screen-result:not(.hidden)) #tutorialCard,body:has(#screen-over:not(.h
 .tbtn.nitro[data-state=ready]{background:#38d6ffe0;border-color:#38d6ff;color:var(--ink);box-shadow:0 0 0 3px #38d6ff59,0 0 28px #38d6ffc4}
 .tbtn.nitro[data-state=active]{background:#ff8a1fe6;border-color:#ff8a1f;color:var(--ink);box-shadow:0 0 26px #ff8a1fb3}
 body.high-contrast .tbtn.nitro[data-state=charging],body.high-contrast .tbtn.nitro[data-state=cooling]{background:#000!important;border-color:#fff!important;color:#fff!important;box-shadow:none!important}
+
+/* v147: left-handed touch layout. Steering arrows move to the right, pedals (gas outer) to the left, NOS to the left edge. */
+body.left-handed #touch{flex-direction:row-reverse}
+body.left-handed #touch>.touch-side:last-child{flex-direction:row-reverse}
+body.left-handed .tbtn.nitro{left:22px;right:auto}
+@media(orientation:landscape)and (max-height:480px)and (max-width:960px){body.left-handed .tbtn.nitro{left:142px;right:auto}}

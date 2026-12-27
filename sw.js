@@ -113,9 +113,12 @@
    every track at level 4 or higher showed four filled stars. No rule change.
    v146: the 16 track difficulty ranks each have their own name. Legend was
    on four tracks; level 8 is now Veteran, 13 Hero, 15 Champion, 16 Legend.
-   No game rule change. */
+   No game rule change.
+   v147: left-handed touch layout switch in Settings -> Controls. It swaps
+   the pad: steering arrows move to the right, pedals brake/NOS/gas move to
+   the left. Saved with the save, off by default. No game rule change. */
 
-const CACHE = "driftlot-v146";
+const CACHE = "driftlot-v147";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -160,16 +163,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v146.js",
-  "game-v146-engine.js",
-  "game-v146-career.js",
-  "game-v146-hub.js",
-  "game-v146-modes.js",
-  "game-v146-tracks.js",
-  "game-v146-share.js",
-  "game-v146-ghost.js",
-  "game-v146-records.js",
-  "game-v146-weekly.js",
+  "game-v147.js",
+  "game-v147-engine.js",
+  "game-v147-career.js",
+  "game-v147-hub.js",
+  "game-v147-modes.js",
+  "game-v147-tracks.js",
+  "game-v147-share.js",
+  "game-v147-ghost.js",
+  "game-v147-records.js",
+  "game-v147-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
