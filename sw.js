@@ -110,9 +110,12 @@
    the burst runs. No game rule change.
    v145: track cards show the right difficulty stars. The 16 levels map to
    1 to 4 filled stars (1-4 one, 5-8 two, 9-12 three, 13-16 four); before,
-   every track at level 4 or higher showed four filled stars. No rule change. */
+   every track at level 4 or higher showed four filled stars. No rule change.
+   v146: the 16 track difficulty ranks each have their own name. Legend was
+   on four tracks; level 8 is now Veteran, 13 Hero, 15 Champion, 16 Legend.
+   No game rule change. */
 
-const CACHE = "driftlot-v145";
+const CACHE = "driftlot-v146";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -157,16 +160,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v145.js",
-  "game-v145-engine.js",
-  "game-v145-career.js",
-  "game-v145-hub.js",
-  "game-v145-modes.js",
-  "game-v145-tracks.js",
-  "game-v145-share.js",
-  "game-v145-ghost.js",
-  "game-v145-records.js",
-  "game-v145-weekly.js",
+  "game-v146.js",
+  "game-v146-engine.js",
+  "game-v146-career.js",
+  "game-v146-hub.js",
+  "game-v146-modes.js",
+  "game-v146-tracks.js",
+  "game-v146-share.js",
+  "game-v146-ghost.js",
+  "game-v146-records.js",
+  "game-v146-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
