@@ -657,12 +657,13 @@ function startFirstHintRuntime(win, doc) {
   checkBody();
 }
 
-/* ---------- v127: first-race coach, three short control tips ---------- */
+/* ---------- v127: first-race coach, short control tips ---------- */
 
 export const COACH_TIP_SECONDS = 6;
 export const COACH_TIPS = Object.freeze([
   Object.freeze({ id: "steer" }),
   Object.freeze({ id: "drift" }),
+  Object.freeze({ id: "score" }),
   Object.freeze({ id: "nitro" })
 ]);
 export const COACH_TIP_COUNT = COACH_TIPS.length;
@@ -687,6 +688,11 @@ export function tipTimeDone(activeMs) {
   return (Number(activeMs) || 0) >= COACH_TIP_SECONDS * 1000;
 }
 
+/* v138: the score tip waits for the first banked score. */
+export function tipScoreDone(prevScore, score) {
+  return Number(score) > Number(prevScore);
+}
+
 export function tipText(id, controls, keyMap) {
   const km = keyMap && typeof keyMap === "object" ? keyMap : {};
   const left = keyLabel(km.left || "a");
@@ -700,6 +706,10 @@ export function tipText(id, controls, keyMap) {
     if (controls === "keyboard") return "Hold " + keyLabel(km.drift || "shift") + " + " + left + " / " + right + " to drift";
     if (controls === "tilt") return "Hold BRAKE + tilt to drift";
     return "Brake + steer to drift";
+  }
+  if (id === "score") {
+    if (controls === "keyboard") return "Release to bank the drift";
+    return "Let go to bank the drift";
   }
   if (id === "nitro") {
     if (controls === "keyboard") return "Press " + keyLabel(km.nitro || "n") + " for nitro";
@@ -777,6 +787,14 @@ const COACH_STYLE = [
   "@media (max-height:460px){#firstRaceTip{bottom:calc(max(6px,env(safe-area-inset-bottom,0px)) + 14px);width:min(320px,52vw);padding:6px 10px 8px}}"
 ].join("\n");
 
+/* Banked score shown on the HUD, as a number. 0 when the HUD is missing. */
+function readScore(doc) {
+  const el = doc.getElementById("score");
+  if (!el) return 0;
+  const n = Number(String(el.textContent || "").replace(/,/g, ""));
+  return Number.isFinite(n) ? n : 0;
+}
+
 function ensureCoachStyle(doc) {
   if (doc.getElementById("firstRaceCoachTipStyle")) return;
   const style = doc.createElement("style");
@@ -796,6 +814,7 @@ export function startCoachTipsRuntime(win, doc) {
   let barEl = null;
   let tipIndex = 0;
   let currentId = "";
+  let scoreBase = 0;
   let activeMs = 0;
   let lastTs = null;
   let rafId = 0;
@@ -881,6 +900,7 @@ export function startCoachTipsRuntime(win, doc) {
       highlight(btn);
     }
     if (barEl) barEl.style.transform = "scaleX(0)";
+    if (tip.id === "score") scoreBase = readScore(doc);
     panel.setAttribute("data-tip", tip.id);
     panel.setAttribute("aria-label", "Tip " + (tipIndex + 1) + " of " + COACH_TIP_COUNT + ": " + textEl.textContent + ". Tap to skip.");
   }
@@ -934,6 +954,10 @@ export function startCoachTipsRuntime(win, doc) {
     if (barEl) barEl.style.transform = "scaleX(" + Math.min(1, activeMs / (COACH_TIP_SECONDS * 1000)) + ")";
     let input = null;
     try { input = typeof win.__driftInputQa === "function" ? win.__driftInputQa() : null; } catch (err) { input = null; }
+    if (currentId === "score" && tipScoreDone(scoreBase, readScore(doc))) {
+      nextTip(ts);
+      return;
+    }
     if (tipInputDone(currentId, input) || tipTimeDone(activeMs)) {
       nextTip(ts);
       return;
