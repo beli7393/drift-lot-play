@@ -6,3 +6,4 @@ Itch devlog: https://mizeandmagic.itch.io/slide-city/devlog/1912099/slide-city-i
 Itch devlog 2: https://mizeandmagic.itch.io/slide-city/devlog/1912905/slide-city-devlog-2-run-cards-a-faster-start-and-the-daily-streak
 Itch devlog 3: https://mizeandmagic.itch.io/slide-city/devlog/1919023/slide-city-devlog-3-smoother-runs-on-slow-phones
 Itch devlog 4: https://mizeandmagic.itch.io/slide-city/devlog/1919425/slide-city-devlog-4-a-clearer-first-minute-a-fresh-guide-and-rainline
+Itch devlog 5: https://mizeandmagic.itch.io/slide-city/devlog/1920345/slide-city-devlog-5-photo-mode-grows-a-sharper-garage-and-a-rival-ladder

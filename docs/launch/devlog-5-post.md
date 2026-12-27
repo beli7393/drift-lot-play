@@ -1,4 +1,4 @@
-# Post devlog 5 on itch (about 2 minutes)
+# Devlog 5 on itch: POSTED (public)
 
 Text: `docs/launch/devlog-5-2026-12-27.md`
 
@@ -6,7 +6,9 @@ Text: `docs/launch/devlog-5-2026-12-27.md`
 2. Title: SLIDE CITY devlog 5: Photo mode grows, a sharper garage and a rival ladder
 3. Lead image: https://beli7393.github.io/drift-lot-play/docs/launch-shots/v161/photo-noir-390x844.png
 4. Body: copy everything under "Body:" in the devlog file.
-5. Publish. Then add the post link to `HOSTING.md` next to the devlog 4 link.
+5. Published. Post link: https://mizeandmagic.itch.io/slide-city/devlog/1920345/slide-city-devlog-5-photo-mode-grows-a-sharper-garage-and-a-rival-ladder
+   Added to `HOSTING.md` next to the devlog 4 link.
+   Note: the lead image did not attach on itch, so the post has body text only.
 
 All facts in the post come from the shipped builds v151 to v161:
 

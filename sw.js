@@ -127,34 +127,36 @@
    v151: paid paints and decals take two taps: the first arms the look and
    shows Tap again to buy with the price, the second buys it. Owned looks,
    free looks, rims and spoilers still apply at once. No rule change.
-   v161: the Stats screen shows progress for each locked achievement: a bar
+   v162: the Stats screen shows progress for each locked achievement: a bar
    and a count such as 3 / 10. No game rule change.
-   v161: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
+   v162: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
    and Copper (warm and a little smaller). Cosmetics only, no rule change.
-   v161: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
+   v162: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
    - and + keys move the camera between close and far. No rule change.
-   v161: paint shop Random look button: one tap applies a free mix of an
+   v162: paint shop Random look button: one tap applies a free mix of an
    owned paint and decal plus a rim and a spoiler. No rule change.
-   v161: paint shop Factory look button puts paint, decal, rims and spoiler
+   v162: paint shop Factory look button puts paint, decal, rims and spoiler
    back to the car's factory look, free. Paint and Decals titles show the
    owned count. No rule change.
-   v161: Stats screen gets a Rival ladder card (VEX, NOVA, SABLE; beaten
+   v162: Stats screen gets a Rival ladder card (VEX, NOVA, SABLE; beaten
    marks; gap to the next rival) and four more lifetime numbers: best chain,
    best multiplier, clean runs, career wins. No rule change.
-   v161: garage quick paint row: a paid quick paint takes two taps (first arms
+   v162: garage quick paint row: a paid quick paint takes two taps (first arms
    the chip and shows the price, second buys); owned paints apply at once.
    No rule change.
-   v161: garage stat bars show a green or red gap to your current car when
+   v162: garage stat bars show a green or red gap to your current car when
    you preview another car, with a line that names your current car.
    No rule change.
-   v161: photo mode look filters (Clean, Warm, Cool, Noir, Fade) with live
+   v162: photo mode look filters (Clean, Warm, Cool, Noir, Fade) with live
    preview, the chosen filter baked into the saved PNG, and a Reset view
    button. No rule change.
-   v161: photo mode Share button: sends the filtered PNG to the phone share
+   v162: photo mode Share button: sends the filtered PNG to the phone share
    sheet when the browser supports sharing files; hidden otherwise.
-   No rule change. */
+   No rule change.
+   v162: in-game Help gains two reference cards: Modes at a glance and
+   Daily, Career and rewards. Static text only. No rule change. */
 
-const CACHE = "driftlot-v161";
+const CACHE = "driftlot-v162";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -199,16 +201,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v161.js",
-  "game-v161-engine.js",
-  "game-v161-career.js",
-  "game-v161-hub.js",
-  "game-v161-modes.js",
-  "game-v161-tracks.js",
-  "game-v161-share.js",
-  "game-v161-ghost.js",
-  "game-v161-records.js",
-  "game-v161-weekly.js",
+  "game-v162.js",
+  "game-v162-engine.js",
+  "game-v162-career.js",
+  "game-v162-hub.js",
+  "game-v162-modes.js",
+  "game-v162-tracks.js",
+  "game-v162-share.js",
+  "game-v162-ghost.js",
+  "game-v162-records.js",
+  "game-v162-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

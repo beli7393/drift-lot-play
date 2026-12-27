@@ -216,3 +216,8 @@ body.high-contrast #boostFx{display:none}
 
 /* v161: photo mode Share button; actions wrap on narrow screens. */
 .photo-actions{flex-wrap:wrap;justify-content:center;row-gap:8px}
+
+/* v162: help screen reference cards for the six modes and the rewards. */
+.help-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.help-list li{font-size:12px;line-height:1.4;color:#c7d1d8}
+.help-list b{color:var(--paper);font-weight:700}
