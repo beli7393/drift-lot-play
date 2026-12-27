@@ -184,3 +184,14 @@ body.high-contrast #boostFx{display:none}
 .paint-reset{min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid rgba(238,242,245,.4);background:rgba(238,242,245,.08);color:var(--paper);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .paint-reset:active{background:var(--paper);color:#111}
 .paint-reset:disabled{opacity:.45}
+
+/* v157: Stats screen rival ladder card. */
+.stat-ladder{display:flex;flex-direction:column;gap:6px}
+.stat-ladder-row{display:grid;grid-template-columns:20px 1fr auto auto;gap:8px;align-items:center;padding:6px 4px;border-top:1px solid rgba(238,242,245,.1)}
+.stat-ladder-row:first-child{border-top:0}
+.stat-ladder-row b{font-family:var(--mono);letter-spacing:.06em}
+.stat-ladder-mark{display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;border:1px solid rgba(238,242,245,.35);font-size:11px}
+.stat-ladder-row.beat .stat-ladder-mark{border-color:var(--amber);background:#f2b7052e;color:var(--amber)}
+.stat-ladder-row.beat .stat-ladder-state{color:var(--amber)}
+.stat-ladder-score,.stat-ladder-state{font-family:var(--mono);font-size:12px}
+.stat-ladder-gap{margin:8px 0 0;font-family:var(--mono);font-size:12px}

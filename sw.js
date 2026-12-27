@@ -127,19 +127,22 @@
    v151: paid paints and decals take two taps: the first arms the look and
    shows Tap again to buy with the price, the second buys it. Owned looks,
    free looks, rims and spoilers still apply at once. No rule change.
-   v156: the Stats screen shows progress for each locked achievement: a bar
+   v157: the Stats screen shows progress for each locked achievement: a bar
    and a count such as 3 / 10. No game rule change.
-   v156: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
+   v157: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
    and Copper (warm and a little smaller). Cosmetics only, no rule change.
-   v156: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
+   v157: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
    - and + keys move the camera between close and far. No rule change.
-   v156: paint shop Random look button: one tap applies a free mix of an
+   v157: paint shop Random look button: one tap applies a free mix of an
    owned paint and decal plus a rim and a spoiler. No rule change.
-   v156: paint shop Factory look button puts paint, decal, rims and spoiler
+   v157: paint shop Factory look button puts paint, decal, rims and spoiler
    back to the car's factory look, free. Paint and Decals titles show the
-   owned count. No rule change. */
+   owned count. No rule change.
+   v157: Stats screen gets a Rival ladder card (VEX, NOVA, SABLE; beaten
+   marks; gap to the next rival) and four more lifetime numbers: best chain,
+   best multiplier, clean runs, career wins. No rule change. */
 
-const CACHE = "driftlot-v156";
+const CACHE = "driftlot-v157";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -184,16 +187,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v156.js",
-  "game-v156-engine.js",
-  "game-v156-career.js",
-  "game-v156-hub.js",
-  "game-v156-modes.js",
-  "game-v156-tracks.js",
-  "game-v156-share.js",
-  "game-v156-ghost.js",
-  "game-v156-records.js",
-  "game-v156-weekly.js",
+  "game-v157.js",
+  "game-v157-engine.js",
+  "game-v157-career.js",
+  "game-v157-hub.js",
+  "game-v157-modes.js",
+  "game-v157-tracks.js",
+  "game-v157-share.js",
+  "game-v157-ghost.js",
+  "game-v157-records.js",
+  "game-v157-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
