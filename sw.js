@@ -173,9 +173,11 @@
    v170: garage preview gains a Reset view button. It shows only while a
    drag has turned the car, and returns to the default view. No rule change.
    v171: Stats gains Share driver card when the browser can share a PNG file;
-   it sends the same card to the share sheet and falls back to Save. No rule change. */
+   it sends the same card to the share sheet and falls back to Save. No rule change.
+   v172: The Stats achievement list marks the closest achievement row with a
+   Next goal tag. No rule change. */
 
-const CACHE = "driftlot-v171";
+const CACHE = "driftlot-v172";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -220,16 +222,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v171.js",
-  "game-v171-engine.js",
-  "game-v171-career.js",
-  "game-v171-hub.js",
-  "game-v171-modes.js",
-  "game-v171-tracks.js",
-  "game-v171-share.js",
-  "game-v171-ghost.js",
-  "game-v171-records.js",
-  "game-v171-weekly.js",
+  "game-v172.js",
+  "game-v172-engine.js",
+  "game-v172-career.js",
+  "game-v172-hub.js",
+  "game-v172-modes.js",
+  "game-v172-tracks.js",
+  "game-v172-share.js",
+  "game-v172-ghost.js",
+  "game-v172-records.js",
+  "game-v172-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
