@@ -233,3 +233,7 @@ body.high-contrast #boostFx{display:none}
 /* v164: drag the garage preview car to turn it. Vertical swipe still scrolls. */
 #showroom{touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
 #showroom:active{cursor:grabbing}
+
+/* v165: Undo button in the paint shop tools row. */
+.paint-undo{border-style:dashed;border-color:rgba(242,183,5,.7);background:rgba(242,183,5,.08);color:var(--amber)}
+.paint-undo:active{background:var(--amber);color:#111}
