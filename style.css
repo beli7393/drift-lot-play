@@ -229,3 +229,7 @@ body.high-contrast #boostFx{display:none}
 .rank-bar{display:block;height:8px;border-radius:4px;background:rgba(238,242,245,.14);overflow:hidden}
 .rank-bar i{display:block;height:100%;background:var(--amber)}
 .rank-next{font-family:var(--mono);font-size:10px;color:#c7d1d8}
+
+/* v164: drag the garage preview car to turn it. Vertical swipe still scrolls. */
+#showroom{touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+#showroom:active{cursor:grabbing}

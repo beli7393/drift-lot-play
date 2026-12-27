@@ -127,39 +127,41 @@
    v151: paid paints and decals take two taps: the first arms the look and
    shows Tap again to buy with the price, the second buys it. Owned looks,
    free looks, rims and spoilers still apply at once. No rule change.
-   v163: the Stats screen shows progress for each locked achievement: a bar
+   v164: the Stats screen shows progress for each locked achievement: a bar
    and a count such as 3 / 10. No game rule change.
-   v163: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
+   v164: paint shop grows: 2 new free rim looks, Chrome (bigger and bright)
    and Copper (warm and a little smaller). Cosmetics only, no rule change.
-   v163: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
+   v164: photo mode zoom. Pinch, mouse wheel, the new - and + buttons or the
    - and + keys move the camera between close and far. No rule change.
-   v163: paint shop Random look button: one tap applies a free mix of an
+   v164: paint shop Random look button: one tap applies a free mix of an
    owned paint and decal plus a rim and a spoiler. No rule change.
-   v163: paint shop Factory look button puts paint, decal, rims and spoiler
+   v164: paint shop Factory look button puts paint, decal, rims and spoiler
    back to the car's factory look, free. Paint and Decals titles show the
    owned count. No rule change.
-   v163: Stats screen gets a Rival ladder card (VEX, NOVA, SABLE; beaten
+   v164: Stats screen gets a Rival ladder card (VEX, NOVA, SABLE; beaten
    marks; gap to the next rival) and four more lifetime numbers: best chain,
    best multiplier, clean runs, career wins. No rule change.
-   v163: garage quick paint row: a paid quick paint takes two taps (first arms
+   v164: garage quick paint row: a paid quick paint takes two taps (first arms
    the chip and shows the price, second buys); owned paints apply at once.
    No rule change.
-   v163: garage stat bars show a green or red gap to your current car when
+   v164: garage stat bars show a green or red gap to your current car when
    you preview another car, with a line that names your current car.
    No rule change.
-   v163: photo mode look filters (Clean, Warm, Cool, Noir, Fade) with live
+   v164: photo mode look filters (Clean, Warm, Cool, Noir, Fade) with live
    preview, the chosen filter baked into the saved PNG, and a Reset view
    button. No rule change.
-   v163: photo mode Share button: sends the filtered PNG to the phone share
+   v164: photo mode Share button: sends the filtered PNG to the phone share
    sheet when the browser supports sharing files; hidden otherwise.
    No rule change.
-   v163: in-game Help gains two reference cards: Modes at a glance and
+   v164: in-game Help gains two reference cards: Modes at a glance and
    Daily, Career and rewards. Static text only. No rule change.
-   v163: Stats screen gains a Driver rank card at the top: same Level and tier
+   v164: Stats screen gains a Driver rank card at the top: same Level and tier
    as the title rank badge, with stars, wins, XP and a bar to the next tier.
-   No rule change. */
+   No rule change.
+   v164: drag left or right on the garage preview to turn the car. New car
+   resets the spin. Vertical swipe still scrolls. No rule change. */
 
-const CACHE = "driftlot-v163";
+const CACHE = "driftlot-v164";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -204,16 +206,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v163.js",
-  "game-v163-engine.js",
-  "game-v163-career.js",
-  "game-v163-hub.js",
-  "game-v163-modes.js",
-  "game-v163-tracks.js",
-  "game-v163-share.js",
-  "game-v163-ghost.js",
-  "game-v163-records.js",
-  "game-v163-weekly.js",
+  "game-v164.js",
+  "game-v164-engine.js",
+  "game-v164-career.js",
+  "game-v164-hub.js",
+  "game-v164-modes.js",
+  "game-v164-tracks.js",
+  "game-v164-share.js",
+  "game-v164-ghost.js",
+  "game-v164-records.js",
+  "game-v164-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
