@@ -163,9 +163,12 @@
    v165: paint shop Undo button after Random look or Factory look: swaps
    back to the look before, free. No rule change.
    v166: Stats rank card gains Save driver card: a 720x900 PNG with rank,
-   XP bar and six lifetime totals. No rule change. */
+   XP bar and six lifetime totals. No rule change.
+   v167: photo mode gains view chips (Chase, Side, Front, High) that snap
+   the camera to a set angle around the car; Reset view returns to Chase.
+   No rule change. */
 
-const CACHE = "driftlot-v166";
+const CACHE = "driftlot-v167";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -210,16 +213,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v166.js",
-  "game-v166-engine.js",
-  "game-v166-career.js",
-  "game-v166-hub.js",
-  "game-v166-modes.js",
-  "game-v166-tracks.js",
-  "game-v166-share.js",
-  "game-v166-ghost.js",
-  "game-v166-records.js",
-  "game-v166-weekly.js",
+  "game-v167.js",
+  "game-v167-engine.js",
+  "game-v167-career.js",
+  "game-v167-hub.js",
+  "game-v167-modes.js",
+  "game-v167-tracks.js",
+  "game-v167-share.js",
+  "game-v167-ghost.js",
+  "game-v167-records.js",
+  "game-v167-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
