@@ -104,9 +104,12 @@
    slide (BRAKE and steer on touch, Shift on keyboard, LT/B on game pad),
    a bank before the clock ends fires the bank boost, drifting and near
    misses fill the NOS gauge, and the tip says how to open the next track.
-   No game rule change. */
+   No game rule change.
+   v144: the NOS touch button shows its state: dim while the gauge fills
+   or cools down, bright with a ring when a burst is ready, orange while
+   the burst runs. No game rule change. */
 
-const CACHE = "driftlot-v143";
+const CACHE = "driftlot-v144";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -151,16 +154,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v143.js",
-  "game-v143-engine.js",
-  "game-v143-career.js",
-  "game-v143-hub.js",
-  "game-v143-modes.js",
-  "game-v143-tracks.js",
-  "game-v143-share.js",
-  "game-v143-ghost.js",
-  "game-v143-records.js",
-  "game-v143-weekly.js",
+  "game-v144.js",
+  "game-v144-engine.js",
+  "game-v144-career.js",
+  "game-v144-hub.js",
+  "game-v144-modes.js",
+  "game-v144-tracks.js",
+  "game-v144-share.js",
+  "game-v144-ghost.js",
+  "game-v144-records.js",
+  "game-v144-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
