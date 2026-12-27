@@ -1,22 +1,22 @@
-# Itch live game check, 2026-12-27 (v138)
+# Itch live game check, 2026-12-27 (v140)
 
 Checked the live page https://mizeandmagic.itch.io/slide-city in headless Chromium at 390x844 (phone size, touch).
 
-Tool: `tools/itch-live-check.js`. Raw result: `docs/launch/itch-live-check-2026-12-27.json`. Title screen shot from the itch frame: `docs/launch-shots/v138/itch-title-2026-12-27.png`.
+Tool: `tools/itch-live-check.js`. Raw result: `docs/launch/itch-live-check-2026-12-27.json`. Title screen shot from the itch frame: `docs/launch-shots/v140/itch-title-2026-12-27.png`.
 
-## Result: 14 of 14 checks pass, build v138
+## Result: 14 of 14 checks pass, build v140
 
-The Run game frame loads `https://html-classic.itch.zone/html/22015602/index.html?v=1798361487` and the game files `game-v138.js`, `game-v138-career.js`, `game-v138-records.js`. The build matches `sw.js` `CACHE = "driftlot-v138"`. The title shows `WHAT'S NEW IN V138`.
+The Run game frame loads `https://html-classic.itch.zone/html/22017509/index.html?v=1798364717` and the game files `game-v140.js`, `game-v140-career.js`, `game-v140-records.js`. The build matches `sw.js` CACHE `driftlot-v140`.
 
 | Check | Result |
 | --- | --- |
 | Run game frame is on itch host | pass |
-| Frame loads `game-v138.js` | pass |
+| Frame loads `game-v140.js` | pass |
 | `Play today's daily` button shows on the title | pass |
 | `Challenge a friend` button shows on the title | pass |
-| Settings shows the Auto quality level line | pass: "Current level: Lowest fallback, no shadows or bloom (4 of 4)..." |
+| Settings shows the Auto quality level line | pass: "Current level: Reduced shadow map and render scale (1 of 4)..." |
 | Settings shows the `Lock level` button | pass |
-| `Lock level` saves and flips to `Unlock level` | pass: `driftlot.qualityLock` = "4", `aria-pressed` = true |
+| `Lock level` saves and flips to `Unlock level` | pass: `driftlot.qualityLock` = "1", `aria-pressed` = true |
 | Press again unlocks and clears the save | pass |
 | Challenge a friend before any daily score | pass: "Play the daily to set a score first" |
 | Challenge a friend after a daily score | pass: "Challenge link copied." |
@@ -32,17 +32,17 @@ I scored 8,450 in the Daily Challenge: Night Ring · Wedge 86 · Free run. Same 
 https://beli7393.github.io/drift-lot-play/?daily=2026-12-27&track=motorway&car=wedge_86&mode=free&score=8450
 ```
 
-## Check fix: Lock level can save any level
+## Check fix: wait for the new-player intro before Settings
 
-The check used to require `driftlot.qualityLock` = "1". Lock level saves the Auto quality level the game sits on at that moment, and in a software-rendered headless run that can be any of steps 1 to 4 (it was 2 and 4 on two runs this day). The game was right; the check was too narrow. The tool now reads the `(N of 4)` number from the level line and accepts a saved lock that equals it. The press-twice test still checks that the second press clears the save.
+On the first v140 run the check stopped at Settings: the new-player intro overlay (`#firstLaunchIntro`, v121) sat over the title and blocked the click. The intro script loads on demand, so it can show after the title screen is already visible, and the old helper looked for the overlays only once. The game was right; the check was too quick. The helper now waits until the title is up and no first-run overlay is left (it looks again after 0.7 s), then the remaining 10 checks run. The rerun passed 14 of 14.
 
 ## Note: clipboard in the itch frame
 
 itch blocks the async Clipboard API inside its frame. The browser logs two Permissions policy console errors. The game then uses its hidden textarea copy fallback, and the copy works: the text above is on the clipboard. No change needed.
 
-## Earlier the same day
+## Earlier today
 
-Before the v137 and v138 uploads, the itch page served the old v122 build. That history is in `docs/launch/itch-update-v137.md`. The v137 zip was replaced by the v138 upload.
+The v138 and v139 runs passed 14 of 14 before this. In v138 the Lock level save was "4" and the level line read "Lowest fallback, no shadows or bloom (4 of 4)"; in a software-rendered headless run the saved level can be any of steps 1 to 4.
 
 ## What the check does not cover
 
