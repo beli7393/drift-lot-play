@@ -1,7 +1,7 @@
 {
   "itchUrl": "https://mizeandmagic.itch.io/slide-city",
-  "expectedVersion": "v137",
-  "expectedFile": "game-v137.js",
+  "expectedVersion": "v138",
+  "expectedFile": "game-v138.js",
   "checks": {
     "frameHost": true,
     "currentBuild": true,
@@ -20,22 +20,24 @@
   },
   "details": {
     "itchTitle": "Slide City by mizeandmagic",
-    "frameUrl": "https://html-classic.itch.zone/html/22014076/index.html?v=1798358887",
+    "frameUrl": "https://html-classic.itch.zone/html/22015602/index.html?v=1798361487",
     "gameFiles": [
-      "game-v137-career.js",
-      "game-v137-records.js",
-      "game-v137.js"
+      "game-v138-career.js",
+      "game-v138-records.js",
+      "game-v138.js"
     ],
     "dailyPlayText": "Play today's daily",
     "challengeText": "Challenge a friend",
     "challengeDate": null,
     "challengeScore": "0",
-    "qualityLevelText": "Current level: Reduced shadow map and render scale (1 of 4). Holds 60 fps with render scale, shadow map and draw distance steps.",
+    "qualityLevelText": "Current level: Lowest fallback, no shadows or bloom (4 of 4). Holds 60 fps with render scale, shadow map and draw distance steps.",
     "lockBtnTextBefore": "Lock level",
     "lockBtnDisabled": false,
+    "lockLevelBefore": "4",
+    "lockLevelAfter": "4",
     "lockBtnTextAfter": "Unlock level",
     "lockPressedAfter": "true",
-    "lockSaved": "1",
+    "lockSaved": "4",
     "lockBtnTextUnlocked": "Lock level",
     "lockSavedUnlocked": null,
     "toastNoScore": "Play the daily to set a score first",
