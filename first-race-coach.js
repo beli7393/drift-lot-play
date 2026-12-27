@@ -1052,6 +1052,9 @@ export function startCoachTipsRuntime(win, doc) {
 export const DRIFT_CUE_MS = 20000;
 export const DRIFT_CUE_GOOD_MS = 700;
 export const DRIFT_CUE_SPEED = 18;
+/* v177: Help card "Replay drift lesson" sets this key; the cue runs once
+   more in the next race, then clears it. */
+export const DRIFT_REPLAY_KEY = "driftlot.driftLessonReplay";
 export const DRIFT_CUE_LABELS = Object.freeze({
   gas: "STEP 1 OF 3",
   brake: "STEP 2 OF 3",
@@ -1191,7 +1194,10 @@ export function startDriftCueRuntime(win, doc) {
   let rafId = 0;
   let observer = null;
   let scopeTimer = 0;
-  let started = false;
+  let firstShown = false;
+  let firstFinished = false;
+  let replaySession = false;
+  let armPending = false;
   let running = false;
   let finished = false;
   const highlighted = [];
@@ -1270,6 +1276,27 @@ export function startDriftCueRuntime(win, doc) {
     panel.setAttribute("aria-label", "Drift lesson: " + textEl.textContent + ". Tap to skip.");
   }
 
+  /* v177: replay request from the Help card button. Reads storage only when a
+     race is on and no cue is running, so it adds no work on the title screen. */
+  function replayPending() {
+    if (armPending) return true;
+    try { return !!(storage && storage.getItem(DRIFT_REPLAY_KEY)); } catch (err) { return false; }
+  }
+
+  function clearReplayFlag() {
+    armPending = false;
+    try {
+      if (!storage) return;
+      if (typeof storage.removeItem === "function") storage.removeItem(DRIFT_REPLAY_KEY);
+      else storage.setItem(DRIFT_REPLAY_KEY, "");
+    } catch (err) { /* blocked storage */ }
+  }
+
+  function armDriftLesson() {
+    armPending = true;
+    try { if (storage) storage.setItem(DRIFT_REPLAY_KEY, "1"); } catch (err) { /* blocked storage */ }
+  }
+
   function finishCue(markDone) {
     if (finished) return;
     finished = true;
@@ -1277,11 +1304,17 @@ export function startDriftCueRuntime(win, doc) {
     if (rafId) win.cancelAnimationFrame(rafId);
     rafId = 0;
     clearHighlights();
-    if (markDone && storage) markCoachDone(storage);
     if (panel) {
       panel.classList.remove("show");
       panel.classList.remove("fade");
     }
+    if (replaySession) {
+      replaySession = false;
+      clearReplayFlag();
+      return;
+    }
+    firstFinished = true;
+    if (markDone && storage) markCoachDone(storage);
   }
 
   function fadeOut() {
@@ -1345,20 +1378,38 @@ export function startDriftCueRuntime(win, doc) {
     rafId = win.requestAnimationFrame(frame);
   }
 
-  function showCue() {
-    if (started || finished) return;
-    if (!coachTipsEligible(storage, { dailyLink: dailyLink })) return;
+  function showCue(kind) {
+    if (running || (panel && panel.classList.contains("show"))) return;
     if (!driveEnabled(doc)) return;
-    started = true;
+    if (kind === "replay") {
+      if (!replayPending()) return;
+      replaySession = true;
+    } else {
+      if (firstShown || firstFinished) return;
+      if (!coachTipsEligible(storage, { dailyLink: dailyLink })) return;
+      firstShown = true;
+    }
     running = true;
+    finished = false;
     buildPanel();
     activeMs = 0;
     holdMs = 0;
     stage = "";
     paint(driftCueStage({ activeMs: 0, speedKmh: 0, driftHoldMs: 0 }));
+    panel.classList.remove("fade");
     panel.classList.add("show");
     lastTs = null;
     rafId = win.requestAnimationFrame(frame);
+  }
+
+  function maybeStart() {
+    if (running) return;
+    if (!driveEnabled(doc)) return;
+    if (replayPending()) {
+      showCue("replay");
+      return;
+    }
+    if (eligibleAtBoot && !firstShown && !firstFinished) showCue("first");
   }
 
   function syncScope() {
@@ -1369,7 +1420,7 @@ export function startDriftCueRuntime(win, doc) {
       if (!doc.body.classList.contains("first-race-coach")) doc.body.classList.add("first-race-coach");
     } else {
       if (doc.body.classList.contains("first-race-coach")) doc.body.classList.remove("first-race-coach");
-      if (running || (panel && panel.classList.contains("show"))) finishCue(false);
+      if (!replaySession && (running || (panel && panel.classList.contains("show")))) finishCue(false);
     }
   }
 
@@ -1385,8 +1436,19 @@ export function startDriftCueRuntime(win, doc) {
     if (e && e.key === "Escape") finishCue(true);
   }
 
+  /* v177: Help card "Replay drift lesson" button. One tap arms the cue for
+     the next race and closes Help. No new screen. */
+  function onHelpClick(e) {
+    const target = e && e.target;
+    if (!target || typeof target.closest !== "function" || !target.closest("#helpDriftLesson")) return;
+    armDriftLesson();
+    const close = doc.getElementById("helpClose");
+    if (close && typeof close.click === "function") close.click();
+  }
+
   doc.addEventListener("pointerdown", skipOnTap, true);
   doc.addEventListener("keydown", skipOnKey, true);
+  doc.addEventListener("click", onHelpClick, true);
 
   win.__driftCoachQa = function () {
     return {
@@ -1399,6 +1461,8 @@ export function startDriftCueRuntime(win, doc) {
       activeMs: Math.round(activeMs),
       holdMs: Math.round(holdMs),
       running: running,
+      replay: replaySession,
+      replayPending: replayPending(),
       highlights: highlighted.map(function (el) { return el.getAttribute ? (el.getAttribute("data-input") || el.textContent) : ""; })
     };
   };
@@ -1413,13 +1477,13 @@ export function startDriftCueRuntime(win, doc) {
     if (typeof win.MutationObserver === "function") {
       observer = new win.MutationObserver(function () {
         syncScope();
-        if (eligibleAtBoot && !started && driveEnabled(doc)) showCue();
+        maybeStart();
       });
       observer.observe(doc.body, { attributes: true, attributeFilter: ["class"] });
     }
     scopeTimer = win.setInterval(function () {
       syncScope();
-      if (eligibleAtBoot && !started && !finished && driveEnabled(doc)) showCue();
+      maybeStart();
     }, 150);
   }
   boot();

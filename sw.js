@@ -184,9 +184,11 @@
    lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
    No rule change.   v176: First race shows one short drift lesson: hold GAS, brake, steer in, hold
          BRAKE + steer. It fades out after the first good drift or 20 s.
+   v177: Help card adds a Replay drift lesson button. The first-race drift
+         cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v176";
+const CACHE = "driftlot-v177";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -231,16 +233,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v176.js",
-  "game-v176-engine.js",
-  "game-v176-career.js",
-  "game-v176-hub.js",
-  "game-v176-modes.js",
-  "game-v176-tracks.js",
-  "game-v176-share.js",
-  "game-v176-ghost.js",
-  "game-v176-records.js",
-  "game-v176-weekly.js",
+  "game-v177.js",
+  "game-v177-engine.js",
+  "game-v177-career.js",
+  "game-v177-hub.js",
+  "game-v177-modes.js",
+  "game-v177-tracks.js",
+  "game-v177-share.js",
+  "game-v177-ghost.js",
+  "game-v177-records.js",
+  "game-v177-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
