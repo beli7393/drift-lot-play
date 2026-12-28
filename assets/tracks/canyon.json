@@ -1,0 +1,129 @@
+{
+  "id": "canyon",
+  "name": "RED CANYON",
+  "subtitle": "Tight rock switchbacks",
+  "difficulty": {
+    "level": 11,
+    "label": "Apex"
+  },
+  "unlockScore": 1910,
+  "width": 10.4,
+  "layout": [
+    [
+      -120,
+      -34
+    ],
+    [
+      -84,
+      -52
+    ],
+    [
+      -40,
+      -50
+    ],
+    [
+      0,
+      -38
+    ],
+    [
+      42,
+      -48
+    ],
+    [
+      76,
+      -36
+    ],
+    [
+      96,
+      -12
+    ],
+    [
+      78,
+      2
+    ],
+    [
+      44,
+      -2
+    ],
+    [
+      28,
+      14
+    ],
+    [
+      56,
+      26
+    ],
+    [
+      84,
+      42
+    ],
+    [
+      72,
+      62
+    ],
+    [
+      38,
+      70
+    ],
+    [
+      0,
+      68
+    ],
+    [
+      -40,
+      72
+    ],
+    [
+      -82,
+      64
+    ],
+    [
+      -116,
+      42
+    ],
+    [
+      -134,
+      8
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15.2,
+    "grip": 8.4,
+    "gripHandbrake": 1.28,
+    "steerRate": 2.22,
+    "steerHighSpeedCut": 0.44,
+    "gripLossSpeed": 21
+  },
+  "theme": {
+    "sky": "#e8a15c",
+    "skyTop": "#3f5f9e",
+    "fog": "#e2b07e",
+    "fogNear": 90,
+    "fogFar": 260,
+    "ground": "#a65932",
+    "shoulder": "#c98a55",
+    "road": "#45403c",
+    "roadLine": "#f7ead2",
+    "centerLine": "#ffd166",
+    "hemiSky": "#ffe2c2",
+    "hemiGround": "#5a2d1c",
+    "hemiInt": 0.98,
+    "sunColor": "#ffd09a",
+    "sunInt": 2.35,
+    "sunPos": [
+      -80,
+      52,
+      34
+    ],
+    "accent": "#d9822b",
+    "props": "canyon",
+    "surface": "sand",
+    "mood": "canyon",
+    "buildingColors": [
+      "#9c5530",
+      "#b76a3e",
+      "#7f4328"
+    ],
+    "windowColor": "#ffe0a6"
+  }
+}

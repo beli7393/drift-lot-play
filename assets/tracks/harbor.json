@@ -1,0 +1,121 @@
+{
+  "id": "harbor",
+  "name": "RAIN HARBOR",
+  "subtitle": "Rain-soaked harbor",
+  "difficulty": {
+    "level": 6,
+    "label": "Elite"
+  },
+  "unlockScore": 6050,
+  "width": 14,
+  "layout": [
+    [
+      -84,
+      -30
+    ],
+    [
+      -52,
+      -44
+    ],
+    [
+      -18,
+      -36
+    ],
+    [
+      12,
+      -44
+    ],
+    [
+      46,
+      -40
+    ],
+    [
+      78,
+      -24
+    ],
+    [
+      90,
+      -2
+    ],
+    [
+      74,
+      20
+    ],
+    [
+      46,
+      16
+    ],
+    [
+      18,
+      28
+    ],
+    [
+      -12,
+      38
+    ],
+    [
+      -44,
+      30
+    ],
+    [
+      -66,
+      36
+    ],
+    [
+      -88,
+      12
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15.3,
+    "grip": 5.6,
+    "gripHandbrake": 0.95,
+    "steerRate": 2.11,
+    "steerHighSpeedCut": 0.41,
+    "gripLossSpeed": 10
+  },
+  "theme": {
+    "sky": "#16232e",
+    "skyTop": "#070d16",
+    "fog": "#1a2a36",
+    "fogNear": 70,
+    "fogFar": 200,
+    "ground": "#182229",
+    "shoulder": "#243039",
+    "road": "#1b2228",
+    "roadLine": "#dfe9ef",
+    "centerLine": "#f2c94c",
+    "hemiSky": "#9fc4dd",
+    "hemiGround": "#121a20",
+    "hemiInt": 0.78,
+    "sunColor": "#9fc6ff",
+    "sunInt": 1,
+    "sunPos": [
+      30,
+      70,
+      -20
+    ],
+    "accent": "#4ad7ff",
+    "props": "harbor",
+    "surface": "wet",
+    "mood": "rain",
+    "night": true,
+    "wet": true,
+    "roadRoughness": 0.16,
+    "roadMetalness": 0.62,
+    "lightColor": "#bfe8ff",
+    "windowColor": "#b9e6ff",
+    "containerColors": [
+      "#25455a",
+      "#1b5f73",
+      "#8a3a2f",
+      "#3a4a56",
+      "#b9862f"
+    ],
+    "buildingColors": [
+      "#182732",
+      "#1d303c",
+      "#12202b"
+    ]
+  }
+}

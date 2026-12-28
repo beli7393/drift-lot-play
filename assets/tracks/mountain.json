@@ -1,0 +1,99 @@
+{
+  "id": "mountain",
+  "name": "RIDGE PASS",
+  "subtitle": "Mountain pass",
+  "difficulty": {
+    "level": 3,
+    "label": "Hard"
+  },
+  "unlockScore": 10580,
+  "width": 10,
+  "layout": [
+    [
+      -64,
+      -24
+    ],
+    [
+      -38,
+      -40
+    ],
+    [
+      -8,
+      -32
+    ],
+    [
+      16,
+      -42
+    ],
+    [
+      42,
+      -32
+    ],
+    [
+      66,
+      -14
+    ],
+    [
+      62,
+      14
+    ],
+    [
+      36,
+      18
+    ],
+    [
+      14,
+      8
+    ],
+    [
+      -6,
+      20
+    ],
+    [
+      -26,
+      34
+    ],
+    [
+      -54,
+      30
+    ],
+    [
+      -74,
+      6
+    ]
+  ],
+  "tuning": {
+    "engineForce": 14.8,
+    "grip": 6.4,
+    "gripHandbrake": 1.05,
+    "steerRate": 2,
+    "steerHighSpeedCut": 0.38,
+    "gripLossSpeed": 15
+  },
+  "theme": {
+    "sky": "#9bbbd6",
+    "skyTop": "#3d6a96",
+    "fog": "#b9cfe0",
+    "fogNear": 110,
+    "fogFar": 270,
+    "ground": "#d7e2e8",
+    "shoulder": "#aab8c0",
+    "road": "#33383d",
+    "roadLine": "#f4f7f8",
+    "centerLine": "#f2b705",
+    "hemiSky": "#e8f2ff",
+    "hemiGround": "#586470",
+    "hemiInt": 1,
+    "sunColor": "#fff4e0",
+    "sunInt": 2.5,
+    "sunPos": [
+      50,
+      82,
+      -30
+    ],
+    "accent": "#5cc8ff",
+    "props": "mountain",
+    "surface": "asphalt",
+    "mood": "alpine"
+  }
+}

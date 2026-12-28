@@ -1,0 +1,106 @@
+{
+  "id": "dock",
+  "name": "DOCKYARD RUN",
+  "subtitle": "Industrial dock",
+  "difficulty": {
+    "level": 4,
+    "label": "Expert"
+  },
+  "unlockScore": 3190,
+  "width": 12,
+  "layout": [
+    [
+      -78,
+      -26
+    ],
+    [
+      -42,
+      -38
+    ],
+    [
+      -4,
+      -34
+    ],
+    [
+      34,
+      -38
+    ],
+    [
+      70,
+      -28
+    ],
+    [
+      84,
+      0
+    ],
+    [
+      66,
+      24
+    ],
+    [
+      38,
+      18
+    ],
+    [
+      16,
+      34
+    ],
+    [
+      -14,
+      40
+    ],
+    [
+      -42,
+      28
+    ],
+    [
+      -64,
+      34
+    ],
+    [
+      -84,
+      6
+    ]
+  ],
+  "tuning": {
+    "engineForce": 16,
+    "grip": 6,
+    "gripHandbrake": 1,
+    "steerRate": 2.05,
+    "steerHighSpeedCut": 0.4,
+    "gripLossSpeed": 12
+  },
+  "theme": {
+    "sky": "#4b3540",
+    "skyTop": "#1c1a2e",
+    "fog": "#4b3540",
+    "fogNear": 100,
+    "fogFar": 250,
+    "ground": "#3b3d3f",
+    "shoulder": "#4a4b4d",
+    "road": "#2e3033",
+    "roadLine": "#e6d9b8",
+    "centerLine": "#ffb000",
+    "hemiSky": "#ffc590",
+    "hemiGround": "#231f24",
+    "hemiInt": 0.85,
+    "sunColor": "#ff9c5a",
+    "sunInt": 1.9,
+    "sunPos": [
+      -60,
+      42,
+      30
+    ],
+    "accent": "#ff9f1c",
+    "props": "dock",
+    "surface": "concrete",
+    "mood": "dusk",
+    "containerColors": [
+      "#b83b2f",
+      "#1f6f8b",
+      "#d98c1f",
+      "#2d6a4f",
+      "#6b7280"
+    ]
+  }
+}

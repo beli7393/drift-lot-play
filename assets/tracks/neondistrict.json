@@ -1,0 +1,134 @@
+{
+  "id": "neondistrict",
+  "name": "RAINLINE",
+  "subtitle": "Rainy night city grid",
+  "difficulty": {
+    "level": 16,
+    "label": "Legend"
+  },
+  "unlockScore": 2600,
+  "width": 11.6,
+  "layout": [
+    [
+      -118,
+      -28
+    ],
+    [
+      -96,
+      -58
+    ],
+    [
+      -58,
+      -66
+    ],
+    [
+      -22,
+      -48
+    ],
+    [
+      12,
+      -60
+    ],
+    [
+      48,
+      -64
+    ],
+    [
+      86,
+      -48
+    ],
+    [
+      116,
+      -22
+    ],
+    [
+      122,
+      12
+    ],
+    [
+      102,
+      34
+    ],
+    [
+      68,
+      42
+    ],
+    [
+      42,
+      30
+    ],
+    [
+      18,
+      48
+    ],
+    [
+      -8,
+      66
+    ],
+    [
+      -46,
+      66
+    ],
+    [
+      -82,
+      48
+    ],
+    [
+      -110,
+      22
+    ],
+    [
+      -124,
+      -4
+    ]
+  ],
+  "tuning": {
+    "engineForce": 16.2,
+    "grip": 8.35,
+    "gripHandbrake": 1.24,
+    "steerRate": 2.02,
+    "steerHighSpeedCut": 0.35,
+    "gripLossSpeed": 17
+  },
+  "theme": {
+    "sky": "#080b20",
+    "skyTop": "#03040d",
+    "fog": "#0b1220",
+    "fogNear": 70,
+    "fogFar": 215,
+    "ground": "#0d1220",
+    "shoulder": "#151c2c",
+    "road": "#151b24",
+    "roadLine": "#e3eef7",
+    "centerLine": "#00f0c8",
+    "hemiSky": "#7fa4ff",
+    "hemiGround": "#0a0d18",
+    "hemiInt": 0.78,
+    "sunColor": "#b9c8ff",
+    "sunInt": 1.05,
+    "sunPos": [
+      45,
+      82,
+      -25
+    ],
+    "accent": "#00f0c8",
+    "props": "neondistrict",
+    "surface": "wet",
+    "mood": "night",
+    "night": true,
+    "wet": true,
+    "roadRoughness": 0.14,
+    "roadMetalness": 0.68,
+    "lightColor": "#d6ecff",
+    "buildingColors": [
+      "#10182c",
+      "#16203a",
+      "#0b1224"
+    ],
+    "windowColor": "#ffd58a",
+    "previewWarm": "#1fd7c8",
+    "rain": "light",
+    "screenRain": "high",
+    "lowCutsRain": true
+  }
+}

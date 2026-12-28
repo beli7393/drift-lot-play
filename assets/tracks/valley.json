@@ -1,0 +1,109 @@
+{
+  "id": "valley",
+  "name": "SUNRISE VALLEY",
+  "subtitle": "Fast sweepers at dawn",
+  "difficulty": {
+    "level": 10,
+    "label": "Mythic"
+  },
+  "unlockScore": 4060,
+  "width": 17,
+  "layout": [
+    [
+      -160,
+      -46
+    ],
+    [
+      -116,
+      -74
+    ],
+    [
+      -58,
+      -82
+    ],
+    [
+      10,
+      -84
+    ],
+    [
+      78,
+      -76
+    ],
+    [
+      132,
+      -50
+    ],
+    [
+      164,
+      -8
+    ],
+    [
+      158,
+      42
+    ],
+    [
+      112,
+      72
+    ],
+    [
+      52,
+      82
+    ],
+    [
+      -10,
+      80
+    ],
+    [
+      -76,
+      76
+    ],
+    [
+      -134,
+      58
+    ],
+    [
+      -166,
+      20
+    ]
+  ],
+  "tuning": {
+    "engineForce": 17.6,
+    "grip": 8,
+    "gripHandbrake": 1.2,
+    "steerRate": 1.5,
+    "steerHighSpeedCut": 0.24,
+    "gripLossSpeed": 30
+  },
+  "theme": {
+    "sky": "#f0a58a",
+    "skyTop": "#3a4f86",
+    "fog": "#e8c4b2",
+    "fogNear": 110,
+    "fogFar": 330,
+    "ground": "#5d8a4a",
+    "shoulder": "#95a36c",
+    "road": "#3c3d40",
+    "roadLine": "#f5f1e6",
+    "centerLine": "#f2c14e",
+    "hemiSky": "#ffe6d0",
+    "hemiGround": "#33482c",
+    "hemiInt": 1,
+    "sunColor": "#ffd7b0",
+    "sunInt": 2.2,
+    "sunPos": [
+      100,
+      50,
+      30
+    ],
+    "accent": "#2f9e8f",
+    "props": "valley",
+    "surface": "asphalt",
+    "mood": "dawn",
+    "buildingColors": [
+      "#8c5a45",
+      "#6e4936",
+      "#a36e52"
+    ],
+    "windowColor": "#ffe0a6"
+  }
+}

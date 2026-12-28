@@ -1,0 +1,103 @@
+{
+  "id": "coast",
+  "name": "SUNSET COAST",
+  "subtitle": "Coastal road at sunset",
+  "difficulty": {
+    "level": 2,
+    "label": "Medium"
+  },
+  "unlockScore": 12480,
+  "width": 13,
+  "layout": [
+    [
+      -84,
+      -22
+    ],
+    [
+      -58,
+      -40
+    ],
+    [
+      -22,
+      -44
+    ],
+    [
+      16,
+      -40
+    ],
+    [
+      50,
+      -30
+    ],
+    [
+      74,
+      -10
+    ],
+    [
+      76,
+      14
+    ],
+    [
+      52,
+      30
+    ],
+    [
+      22,
+      30
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      -22,
+      22
+    ],
+    [
+      -46,
+      36
+    ],
+    [
+      -72,
+      30
+    ],
+    [
+      -88,
+      6
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15.5,
+    "grip": 7,
+    "gripHandbrake": 1.15,
+    "steerRate": 1.89,
+    "steerHighSpeedCut": 0.36,
+    "gripLossSpeed": 20
+  },
+  "theme": {
+    "sky": "#e9a36c",
+    "skyTop": "#2c4f7c",
+    "fog": "#e9a36c",
+    "fogNear": 120,
+    "fogFar": 290,
+    "ground": "#12505e",
+    "shoulder": "#d8c08f",
+    "road": "#3a3b3d",
+    "roadLine": "#f5efe0",
+    "centerLine": "#f2b705",
+    "hemiSky": "#ffe0b8",
+    "hemiGround": "#1a3f4a",
+    "hemiInt": 0.95,
+    "sunColor": "#ffb060",
+    "sunInt": 2.6,
+    "sunPos": [
+      -90,
+      34,
+      -30
+    ],
+    "accent": "#ff8a3c",
+    "props": "coast",
+    "surface": "asphalt",
+    "mood": "sunset"
+  }
+}

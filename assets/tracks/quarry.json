@@ -1,0 +1,121 @@
+{
+  "id": "quarry",
+  "name": "STONE QUARRY",
+  "subtitle": "Wide pit with a blind hairpin",
+  "difficulty": {
+    "level": 12,
+    "label": "Icon"
+  },
+  "unlockScore": 1290,
+  "width": 12.5,
+  "layout": [
+    [
+      -140,
+      -40
+    ],
+    [
+      -96,
+      -68
+    ],
+    [
+      -40,
+      -72
+    ],
+    [
+      20,
+      -64
+    ],
+    [
+      78,
+      -56
+    ],
+    [
+      120,
+      -28
+    ],
+    [
+      136,
+      8
+    ],
+    [
+      118,
+      38
+    ],
+    [
+      80,
+      46
+    ],
+    [
+      48,
+      42
+    ],
+    [
+      30,
+      58
+    ],
+    [
+      52,
+      74
+    ],
+    [
+      18,
+      84
+    ],
+    [
+      -36,
+      80
+    ],
+    [
+      -92,
+      68
+    ],
+    [
+      -132,
+      38
+    ],
+    [
+      -150,
+      0
+    ]
+  ],
+  "tuning": {
+    "engineForce": 16.4,
+    "grip": 8.3,
+    "gripHandbrake": 1.22,
+    "steerRate": 1.98,
+    "steerHighSpeedCut": 0.36,
+    "gripLossSpeed": 16
+  },
+  "theme": {
+    "sky": "#9c9a8a",
+    "skyTop": "#4a5866",
+    "fog": "#a9a89c",
+    "fogNear": 95,
+    "fogFar": 260,
+    "ground": "#7d7a70",
+    "shoulder": "#a19d8f",
+    "road": "#4a4a4a",
+    "roadLine": "#f1efe6",
+    "centerLine": "#e8c547",
+    "hemiSky": "#e6e4d8",
+    "hemiGround": "#3a3833",
+    "hemiInt": 0.94,
+    "sunColor": "#f2ead8",
+    "sunInt": 2,
+    "sunPos": [
+      70,
+      62,
+      -20
+    ],
+    "accent": "#e0a83c",
+    "props": "quarry",
+    "surface": "gravel",
+    "mood": "quarry",
+    "buildingColors": [
+      "#77746a",
+      "#8c887b",
+      "#615f58"
+    ],
+    "windowColor": "#ffe6b0"
+  }
+}

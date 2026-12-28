@@ -1,0 +1,121 @@
+{
+  "id": "oldtown",
+  "name": "OLD TOWN",
+  "subtitle": "Tight market streets",
+  "difficulty": {
+    "level": 9,
+    "label": "Ace"
+  },
+  "unlockScore": 4000,
+  "width": 11,
+  "layout": [
+    [
+      -58,
+      -24
+    ],
+    [
+      -42,
+      -36
+    ],
+    [
+      -24,
+      -29
+    ],
+    [
+      -12,
+      -41
+    ],
+    [
+      8,
+      -37
+    ],
+    [
+      20,
+      -24
+    ],
+    [
+      38,
+      -34
+    ],
+    [
+      55,
+      -21
+    ],
+    [
+      47,
+      -3
+    ],
+    [
+      29,
+      1
+    ],
+    [
+      35,
+      17
+    ],
+    [
+      17,
+      28
+    ],
+    [
+      -3,
+      21
+    ],
+    [
+      -20,
+      33
+    ],
+    [
+      -41,
+      26
+    ],
+    [
+      -57,
+      10
+    ],
+    [
+      -64,
+      -8
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15.2,
+    "grip": 8.4,
+    "gripHandbrake": 1.28,
+    "steerRate": 2.22,
+    "steerHighSpeedCut": 0.44,
+    "gripLossSpeed": 14
+  },
+  "theme": {
+    "sky": "#d9a05f",
+    "skyTop": "#2d5781",
+    "fog": "#d8b389",
+    "fogNear": 55,
+    "fogFar": 190,
+    "ground": "#7c6a52",
+    "shoulder": "#b49c7a",
+    "road": "#3b3a3d",
+    "roadLine": "#f4ead4",
+    "centerLine": "#f2b705",
+    "hemiSky": "#ffe4c2",
+    "hemiGround": "#40352b",
+    "hemiInt": 0.95,
+    "sunColor": "#ffd2a0",
+    "sunInt": 2.3,
+    "sunPos": [
+      -70,
+      45,
+      40
+    ],
+    "accent": "#d9532f",
+    "props": "oldtown",
+    "surface": "cobble",
+    "mood": "morning",
+    "buildingColors": [
+      "#8c6f5a",
+      "#735747",
+      "#a3876f"
+    ],
+    "windowColor": "#ffe0a6"
+  }
+}

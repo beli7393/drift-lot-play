@@ -1,0 +1,128 @@
+{
+  "id": "midnightbay",
+  "name": "MIDNIGHT BAY",
+  "subtitle": "Wet night street circuit",
+  "difficulty": {
+    "level": 14,
+    "label": "Titan"
+  },
+  "unlockScore": 2020,
+  "width": 12.8,
+  "layout": [
+    [
+      94.5,
+      -41.5
+    ],
+    [
+      125,
+      -18.8
+    ],
+    [
+      119.1,
+      28.8
+    ],
+    [
+      104.1,
+      68.2
+    ],
+    [
+      88.3,
+      48.8
+    ],
+    [
+      85.4,
+      7.9
+    ],
+    [
+      37.7,
+      10.8
+    ],
+    [
+      -6.9,
+      25.2
+    ],
+    [
+      -45.4,
+      37.4
+    ],
+    [
+      -72.3,
+      24.7
+    ],
+    [
+      -102.7,
+      7.8
+    ],
+    [
+      -125,
+      -34.2
+    ],
+    [
+      -95.4,
+      -68.2
+    ],
+    [
+      -75.8,
+      -56.1
+    ],
+    [
+      -63.4,
+      -10
+    ],
+    [
+      -35.7,
+      -8.8
+    ],
+    [
+      8.3,
+      -22.3
+    ],
+    [
+      56.1,
+      -24.8
+    ]
+  ],
+  "tuning": {
+    "engineForce": 16.6,
+    "grip": 8.5,
+    "gripHandbrake": 1.27,
+    "steerRate": 2.12,
+    "steerHighSpeedCut": 0.4,
+    "gripLossSpeed": 28
+  },
+  "theme": {
+    "sky": "#0b1026",
+    "skyTop": "#040612",
+    "fog": "#101a30",
+    "fogNear": 75,
+    "fogFar": 225,
+    "ground": "#121827",
+    "shoulder": "#1a2030",
+    "road": "#181d26",
+    "roadLine": "#d8e6f2",
+    "centerLine": "#b56bff",
+    "hemiSky": "#8298e8",
+    "hemiGround": "#0c0f1c",
+    "hemiInt": 0.82,
+    "sunColor": "#c8b4ff",
+    "sunInt": 1.15,
+    "sunPos": [
+      50,
+      78,
+      28
+    ],
+    "accent": "#b56bff",
+    "props": "midnightbay",
+    "surface": "wet",
+    "mood": "night",
+    "night": true,
+    "lightColor": "#9fe8ff",
+    "buildingColors": [
+      "#0f1830",
+      "#141d36",
+      "#0b1226"
+    ],
+    "windowColor": "#ffb86b",
+    "previewWarm": "#ffb347"
+  }
+}

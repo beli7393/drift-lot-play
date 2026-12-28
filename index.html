@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v205.js">
+<link rel="modulepreload" href="game-v206.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -37,8 +37,10 @@
   #boot .boot-kicker { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.3em; color: #ffd400; font-weight: 700; }
   #boot .boot-title { margin: 0 0 16px; font-size: 24px; font-weight: 800; letter-spacing: 0.04em; }
   #boot .boot-bar { width: 180px; height: 6px; margin: 0 auto 12px; background: rgba(255,255,255,0.14); overflow: hidden; border-radius: 3px; }
-  #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffd400; animation: bootslide 1s ease-in-out infinite; }
+  #boot .boot-bar i { display: block; width: 0%; height: 100%; background: #ffd400; transition: width 120ms linear; }
   #boot.failed .boot-bar { display: none; }
+  #boot.skip { display: none; }
+  #boot.skip ~ #app #screen-start { display: none; }
   #boot .boot-msg { margin: 0; font-size: 12px; color: #c9c1ea; }
   #boot:not(.hidden) ~ #app #screen-start { display: none; }
   #raceLoading { position: fixed; inset: 0; z-index: 90; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; }
@@ -65,10 +67,22 @@
 <div class="boot-box">
 <p class="boot-kicker">SLIDE CITY</p>
 <p class="boot-title">Loading the city</p>
-<div class="boot-bar" aria-hidden="true"><i></i></div>
-<p id="bootMsg" class="boot-msg">Getting the track ready...</p>
+<div id="bootBar" class="boot-bar" role="progressbar" aria-label="Loading SLIDE CITY" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bootBarFill"></i></div>
+<p id="bootMsg" class="boot-msg">Loading the city 0%</p>
 </div>
 </div>
+<script>
+  (function () {
+    var boot = document.getElementById('boot');
+    if (!boot) return;
+    window.__driftBootShowBar = function () { boot.classList.remove('skip'); };
+    /* A controlled page is a later visit: hide the bar before first paint.
+       If the cache is somehow unfinished, the title chunk shows it again. */
+    if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+      boot.classList.add('skip');
+    }
+  })();
+</script>
 <div id="raceLoading" class="hidden" role="status" aria-live="polite">
 <div class="boot-box">
 <p class="boot-kicker">SLIDE CITY</p>
@@ -986,7 +1000,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v205.js"></script>
+<script type="module" src="game-v206.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
@@ -1001,8 +1015,14 @@
     });
     document.addEventListener('pointerdown', hide, { once: true });
   })();
-  setTimeout(function () {
-    if (!window.__driftBooted) {
+  (function () {
+    var started = Date.now();
+    function bootWatch() {
+      if (window.__driftBooted) return;
+      if (window.__driftLoadInProgress && Date.now() - started < 90000) {
+        setTimeout(bootWatch, 1000);
+        return;
+      }
       var boot = document.getElementById('boot');
       var msg = document.getElementById('bootMsg');
       var title = boot ? boot.querySelector('.boot-title') : null;
@@ -1010,10 +1030,12 @@
       if (title) title.textContent = 'Could not load';
       if (msg) msg.textContent = 'The game did not load. Reload the page. If it still fails, try a browser with WebGL.';
     }
-  }, 8000);
-  /* v183: full CSS, frame probe, first-race coach and service worker load
-     after the title screen is interactive, so they do not block or compete
-     with the boot files on a slow phone. */
+    setTimeout(bootWatch, 8000);
+  })();
+  /* v206: the service worker is registered and the offline cache runs from
+     the title boot chunk, behind its real progress bar on the first visit.
+     Full CSS, the frame probe and first-race coach still load after the
+     title screen is interactive. */
   (function () {
     /* FIRST SLIDE event for the one-tap first race; keep in sync with
        src/career.js EVENT_DEFS[0]. */
@@ -1063,37 +1085,6 @@
       loadExtras();
     }
     setTimeout(extrasTick, 50);
-    var swDone = false;
-    function register() {
-      if (swDone) return;
-      if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
-      swDone = true;
-      navigator.serviceWorker.register('sw.js').catch(function () { swDone = false; });
-    }
-    /* v205: after the first race starts, ask the worker to cache the lazy
-       files in the background for offline use. Nothing lazy blocks the race. */
-    window.__driftWarmOfflineCache = function () {
-      if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
-      navigator.serviceWorker.ready.then(function (reg) {
-        var worker = reg.active || navigator.serviceWorker.controller;
-        if (worker) worker.postMessage({ type: 'warm-lazy' });
-      }).catch(function () {});
-    };
-    function swTick() {
-      if (!window.__driftBooted) { setTimeout(swTick, 300); return; }
-      if (waitingForRaceFrame()) { setTimeout(swTick, 300); return; }
-      if (!window.__driftCoreReady) { setTimeout(swTick, 200); return; }
-      if (window.__driftFirstRaceFrameAt) { setTimeout(register, 12000); return; }
-      if (bootPhase() === 'title') {
-        setTimeout(function () {
-          if (bootPhase() === 'title' && !window.__driftFirstRaceFrameAt) register();
-          else swTick();
-        }, 1800);
-        return;
-      }
-      setTimeout(register, 500);
-    }
-    setTimeout(swTick, 1500);
     var samplesDone = false;
     (function sampleTick() {
       if (window.__driftFirstRaceFrameAt && !samplesDone) {

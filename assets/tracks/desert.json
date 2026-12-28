@@ -1,0 +1,103 @@
+{
+  "id": "desert",
+  "name": "DUST HIGHWAY",
+  "subtitle": "Desert highway",
+  "difficulty": {
+    "level": 5,
+    "label": "Pro"
+  },
+  "unlockScore": 8660,
+  "width": 16,
+  "layout": [
+    [
+      -118,
+      -34
+    ],
+    [
+      -76,
+      -50
+    ],
+    [
+      -26,
+      -48
+    ],
+    [
+      24,
+      -50
+    ],
+    [
+      74,
+      -46
+    ],
+    [
+      112,
+      -30
+    ],
+    [
+      128,
+      -4
+    ],
+    [
+      116,
+      26
+    ],
+    [
+      84,
+      38
+    ],
+    [
+      44,
+      40
+    ],
+    [
+      0,
+      36
+    ],
+    [
+      -46,
+      40
+    ],
+    [
+      -94,
+      36
+    ],
+    [
+      -124,
+      14
+    ]
+  ],
+  "tuning": {
+    "engineForce": 16.2,
+    "grip": 6.8,
+    "gripHandbrake": 1.1,
+    "steerRate": 1.73,
+    "steerHighSpeedCut": 0.3,
+    "gripLossSpeed": 22
+  },
+  "theme": {
+    "sky": "#e07a4a",
+    "skyTop": "#2a1d4a",
+    "fog": "#d98a5a",
+    "fogNear": 130,
+    "fogFar": 320,
+    "ground": "#b8703e",
+    "shoulder": "#d9a05f",
+    "road": "#3a3438",
+    "roadLine": "#f7e7c4",
+    "centerLine": "#f2b705",
+    "hemiSky": "#ffd0a0",
+    "hemiGround": "#6b3b2a",
+    "hemiInt": 0.9,
+    "sunColor": "#ff9a4a",
+    "sunInt": 2.2,
+    "sunPos": [
+      -120,
+      26,
+      -40
+    ],
+    "accent": "#ff7a3c",
+    "props": "desert",
+    "surface": "sand",
+    "mood": "sunset"
+  }
+}

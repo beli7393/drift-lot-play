@@ -1,0 +1,102 @@
+{
+  "id": "city",
+  "name": "NEON DISTRICT",
+  "subtitle": "Night streets",
+  "difficulty": {
+    "level": 1,
+    "label": "Easy"
+  },
+  "unlockScore": 0,
+  "width": 15,
+  "layout": [
+    [
+      -56,
+      -34
+    ],
+    [
+      -18,
+      -40
+    ],
+    [
+      22,
+      -34
+    ],
+    [
+      52,
+      -36
+    ],
+    [
+      64,
+      -12
+    ],
+    [
+      54,
+      16
+    ],
+    [
+      26,
+      22
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      -10,
+      26
+    ],
+    [
+      -38,
+      36
+    ],
+    [
+      -64,
+      22
+    ],
+    [
+      -72,
+      -8
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15,
+    "grip": 7.5,
+    "gripHandbrake": 1.2,
+    "steerRate": 1.78,
+    "steerHighSpeedCut": 0.35,
+    "gripLossSpeed": 26
+  },
+  "theme": {
+    "sky": "#060a12",
+    "skyTop": "#02040a",
+    "fog": "#0a0f1a",
+    "fogNear": 90,
+    "fogFar": 230,
+    "ground": "#12161d",
+    "shoulder": "#1b2028",
+    "road": "#24272e",
+    "roadLine": "#e8e2c8",
+    "centerLine": "#f2b705",
+    "hemiSky": "#8fa6d6",
+    "hemiGround": "#12141a",
+    "hemiInt": 0.8,
+    "sunColor": "#bcd2ff",
+    "sunInt": 1.2,
+    "sunPos": [
+      40,
+      72,
+      24
+    ],
+    "accent": "#f2b705",
+    "props": "city",
+    "surface": "asphalt",
+    "mood": "night",
+    "night": true,
+    "buildingColors": [
+      "#131a2a",
+      "#1a1f2e",
+      "#0f1622"
+    ],
+    "windowColor": "#ffd27a"
+  }
+}

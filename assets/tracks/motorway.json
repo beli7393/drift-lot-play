@@ -1,0 +1,114 @@
+{
+  "id": "motorway",
+  "name": "NIGHT RING",
+  "subtitle": "Motorway ring at night",
+  "difficulty": {
+    "level": 8,
+    "label": "Veteran"
+  },
+  "unlockScore": 3470,
+  "width": 18,
+  "layout": [
+    [
+      -128,
+      -30
+    ],
+    [
+      -86,
+      -50
+    ],
+    [
+      -32,
+      -58
+    ],
+    [
+      26,
+      -58
+    ],
+    [
+      78,
+      -50
+    ],
+    [
+      116,
+      -32
+    ],
+    [
+      136,
+      -2
+    ],
+    [
+      130,
+      28
+    ],
+    [
+      102,
+      46
+    ],
+    [
+      58,
+      54
+    ],
+    [
+      6,
+      52
+    ],
+    [
+      -46,
+      54
+    ],
+    [
+      -94,
+      44
+    ],
+    [
+      -128,
+      22
+    ],
+    [
+      -138,
+      -6
+    ]
+  ],
+  "tuning": {
+    "engineForce": 17,
+    "grip": 8.2,
+    "gripHandbrake": 1.25,
+    "steerRate": 1.62,
+    "steerHighSpeedCut": 0.28,
+    "gripLossSpeed": 18
+  },
+  "theme": {
+    "sky": "#05070f",
+    "skyTop": "#02030a",
+    "fog": "#070b18",
+    "fogNear": 100,
+    "fogFar": 280,
+    "ground": "#0e1218",
+    "shoulder": "#181e28",
+    "road": "#1a1e26",
+    "roadLine": "#e8edf2",
+    "centerLine": "#ffcc33",
+    "hemiSky": "#7f9cd6",
+    "hemiGround": "#0b0e14",
+    "hemiInt": 0.72,
+    "sunColor": "#a8c0ff",
+    "sunInt": 1,
+    "sunPos": [
+      60,
+      90,
+      30
+    ],
+    "accent": "#ff2e88",
+    "props": "motorway",
+    "surface": "concrete",
+    "mood": "night",
+    "night": true,
+    "windowColor": "#bfe0ff",
+    "buildingColors": [
+      "#101626",
+      "#151b2a",
+      "#0b101d"
+    ]
+  }
+}
