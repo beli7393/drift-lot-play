@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v197.js">
+<link rel="modulepreload" href="game-v198.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -445,9 +445,9 @@
       <div class="flow-title">
         <p class="kicker">Career</p>
         <div class="career-title-row">
-          <h2>The lot circuit</h2>
+          <h2>Career ladder</h2>
           <span class="career-wallet">
-            <span class="credits">Stars <b id="careerStars">0 / 57</b></span>
+            <span class="credits">Stars <b id="careerStars">0 / 24</b></span>
             <span class="credits">Credits <b id="careerCredits">0</b></span>
           </span>
         </div>
@@ -457,12 +457,12 @@
     <p id="careerGoal" class="career-goal"></p>
   </div>
   <div class="career-scroll">
+    <p class="career-section-label">8 events in order · 3 stars each</p>
+    <div id="careerList" class="career-list"></div>
     <p class="career-section-label">Daily challenge</p>
     <div id="dailyCard"></div>
     <p class="career-section-label">Weekly event</p>
     <div id="weeklyCard"></div>
-    <p class="career-section-label">Events</p>
-    <div id="careerList" class="career-list"></div>
   </div>
 </div>
 
@@ -576,7 +576,7 @@
         <li><b>Daily challenge</b> &mdash; one run on today's track and mode. Beat the target to start or keep your daily streak.</li>
         <li><b>Daily goal</b> &mdash; a small target: a Free run score or Rush gates. It feeds your rival ladder.</li>
         <li><b>Weekly event</b> &mdash; three laps of time attack on a set track and car. Set your best lap for the week.</li>
-        <li><b>Career</b> &mdash; events on the lot circuit. Each event pays credits and up to three stars.</li>
+        <li><b>Career</b> &mdash; 8 ladder events in order. Each lends its car and has a score goal plus a place or time goal. Meet one goal to open the next event; up to three stars per event.</li>
         <li><b>Rival ladder</b> &mdash; three daily rivals: VEX at 900, NOVA at 1,300 and SABLE at 1,800. Beat a score to move up.</li>
         <li><b>Achievements</b> &mdash; each one pays credits once, when you unlock it.</li>
         <li><b>Photo mode</b> &mdash; press P, or tap Photo mode in the pause menu. Swing, zoom, pick a filter and save or share the photo.</li>
@@ -948,7 +948,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v197.js"></script>
+<script type="module" src="game-v198.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
