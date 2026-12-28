@@ -1,0 +1,1010 @@
+[
+  {
+    "run": 1,
+    "url": "https://beli7393.github.io/drift-lot-play/?loadtest=1",
+    "titleBootHidden": 2251.7000000029802,
+    "titleUsableWallMs": 2290,
+    "bytesBeforeTitle": 77945,
+    "requestsBeforeTitle": 5,
+    "tapAt": 9117.90000000596,
+    "raceReadyAt": 24537.30000001192,
+    "firstRaceFrameAt": 24551.30000001192,
+    "tapToReadyMs": 15419.40000000596,
+    "tapToFirstFrameMs": 15433.40000000596,
+    "raceWallMs": 24575,
+    "totalBytes": 732519,
+    "requests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 6,
+        "end": 722,
+        "ms": 716,
+        "bytes": 14895,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 485,
+        "end": 1532,
+        "ms": 1047,
+        "bytes": 8327,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 485,
+        "end": 1922,
+        "ms": 1437,
+        "bytes": 15099,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 485,
+        "end": 1741,
+        "ms": 1256,
+        "bytes": 11050,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 485,
+        "end": 2224,
+        "ms": 1739,
+        "bytes": 28574,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2287,
+        "end": 4059,
+        "ms": 1772,
+        "bytes": 14939,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2287,
+        "end": 4236,
+        "ms": 1949,
+        "bytes": 15086,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2287,
+        "end": 4142,
+        "ms": 1855,
+        "bytes": 14259,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2288,
+        "end": 4358,
+        "ms": 2070,
+        "bytes": 16087,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/ui3/hero-apex-tall.webp",
+        "type": "Image",
+        "status": 200,
+        "start": 2288,
+        "end": 6152,
+        "ms": 3864,
+        "bytes": 28430,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-core.js",
+        "type": "Script",
+        "status": 200,
+        "start": 2364,
+        "end": 9071,
+        "ms": 6707,
+        "bytes": 102187,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 3685,
+        "end": 7779,
+        "ms": 4094,
+        "bytes": 62393,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/quality-probe.js",
+        "type": "Script",
+        "status": 200,
+        "start": 3685,
+        "end": 4693,
+        "ms": 1008,
+        "bytes": 4990,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/first-race-coach.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4693,
+        "end": 6273,
+        "ms": 1580,
+        "bytes": 12251,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/results-goal.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4693,
+        "end": 5821,
+        "ms": 1128,
+        "bytes": 6890,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 10294,
+        "ms": 2467,
+        "bytes": 16032,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 9303,
+        "ms": 1476,
+        "bytes": 8381,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 10114,
+        "ms": 2287,
+        "bytes": 14892,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 10353,
+        "ms": 2526,
+        "bytes": 15197,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 10414,
+        "ms": 2587,
+        "bytes": 15062,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7827,
+        "end": 10262,
+        "ms": 2435,
+        "bytes": 14295,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-career.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9128,
+        "end": 11586,
+        "ms": 2458,
+        "bytes": 35328,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-records.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9128,
+        "end": 9933,
+        "ms": 805,
+        "bytes": 1936,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-engine.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9128,
+        "end": 15989,
+        "ms": 6861,
+        "bytes": 253517,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/cars/suzuki-carry-pickup.glb",
+        "type": "Fetch",
+        "status": 200,
+        "start": 19598,
+        "end": 0,
+        "ms": -19598,
+        "bytes": 0,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-ghost.js",
+        "type": "Script",
+        "status": 200,
+        "start": 19598,
+        "end": 20078,
+        "ms": 480,
+        "bytes": 2422,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/hdri/qwantani_puresky_1k.hdr",
+        "type": "Fetch",
+        "status": 0,
+        "start": 24558,
+        "end": 0,
+        "ms": -24558,
+        "bytes": 0,
+        "failed": ""
+      }
+    ],
+    "beforeTitleRequests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 6,
+        "end": 722,
+        "ms": 716,
+        "bytes": 14895,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 485,
+        "end": 1532,
+        "ms": 1047,
+        "bytes": 8327,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 485,
+        "end": 1922,
+        "ms": 1437,
+        "bytes": 15099,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 485,
+        "end": 1741,
+        "ms": 1256,
+        "bytes": 11050,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 485,
+        "end": 2224,
+        "ms": 1739,
+        "bytes": 28574,
+        "failed": ""
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "url": "https://beli7393.github.io/drift-lot-play/?loadtest=1",
+    "fcp": 2256,
+    "titleBootHidden": 2266,
+    "titleUsableWallMs": 2294,
+    "bytesBeforeTitle": 77959,
+    "requestsBeforeTitle": 5,
+    "tapAt": 9142.5,
+    "raceReadyAt": 25216.40000000596,
+    "firstRaceFrameAt": 25234.90000000596,
+    "tapToReadyMs": 16073.90000000596,
+    "tapToFirstFrameMs": 16092.40000000596,
+    "raceWallMs": 25276,
+    "totalBytes": 732513,
+    "requests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 5,
+        "end": 722,
+        "ms": 717,
+        "bytes": 14892,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 521,
+        "end": 1532,
+        "ms": 1011,
+        "bytes": 8356,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 521,
+        "end": 1951,
+        "ms": 1430,
+        "bytes": 15067,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 521,
+        "end": 1801,
+        "ms": 1280,
+        "bytes": 11062,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 521,
+        "end": 2251,
+        "ms": 1730,
+        "bytes": 28582,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2294,
+        "end": 4144,
+        "ms": 1850,
+        "bytes": 14913,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2294,
+        "end": 4385,
+        "ms": 2091,
+        "bytes": 15159,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2294,
+        "end": 4355,
+        "ms": 2061,
+        "bytes": 14226,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2294,
+        "end": 4443,
+        "ms": 2149,
+        "bytes": 16043,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/ui3/hero-apex-tall.webp",
+        "type": "Image",
+        "status": 200,
+        "start": 2294,
+        "end": 6001,
+        "ms": 3707,
+        "bytes": 28475,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-core.js",
+        "type": "Script",
+        "status": 200,
+        "start": 2374,
+        "end": 9102,
+        "ms": 6728,
+        "bytes": 102186,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 3711,
+        "end": 7804,
+        "ms": 4093,
+        "bytes": 62327,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/quality-probe.js",
+        "type": "Script",
+        "status": 200,
+        "start": 3711,
+        "end": 4779,
+        "ms": 1068,
+        "bytes": 4988,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/first-race-coach.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4779,
+        "end": 6307,
+        "ms": 1528,
+        "bytes": 12267,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/results-goal.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4779,
+        "end": 5882,
+        "ms": 1103,
+        "bytes": 6872,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 10324,
+        "ms": 2474,
+        "bytes": 16033,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 9334,
+        "ms": 1484,
+        "bytes": 8413,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 10143,
+        "ms": 2293,
+        "bytes": 14931,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 10387,
+        "ms": 2537,
+        "bytes": 15073,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 10449,
+        "ms": 2599,
+        "bytes": 15148,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 7850,
+        "end": 10266,
+        "ms": 2416,
+        "bytes": 14350,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-career.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9154,
+        "end": 11620,
+        "ms": 2466,
+        "bytes": 35474,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-records.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9158,
+        "end": 9966,
+        "ms": 808,
+        "bytes": 1705,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-engine.js",
+        "type": "Script",
+        "status": 200,
+        "start": 9158,
+        "end": 16018,
+        "ms": 6860,
+        "bytes": 253514,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/cars/suzuki-carry-pickup.glb",
+        "type": "Fetch",
+        "status": 200,
+        "start": 21256,
+        "end": 0,
+        "ms": -21256,
+        "bytes": 0,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-ghost.js",
+        "type": "Script",
+        "status": 200,
+        "start": 21256,
+        "end": 21754,
+        "ms": 498,
+        "bytes": 2457,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/hdri/qwantani_puresky_1k.hdr",
+        "type": "Fetch",
+        "status": 0,
+        "start": 25248,
+        "end": 0,
+        "ms": -25248,
+        "bytes": 0,
+        "failed": ""
+      }
+    ],
+    "beforeTitleRequests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 5,
+        "end": 722,
+        "ms": 717,
+        "bytes": 14892,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 521,
+        "end": 1532,
+        "ms": 1011,
+        "bytes": 8356,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 521,
+        "end": 1951,
+        "ms": 1430,
+        "bytes": 15067,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 521,
+        "end": 1801,
+        "ms": 1280,
+        "bytes": 11062,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 521,
+        "end": 2251,
+        "ms": 1730,
+        "bytes": 28582,
+        "failed": ""
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "url": "https://beli7393.github.io/drift-lot-play/?loadtest=1",
+    "titleBootHidden": 2496.2000000029802,
+    "titleUsableWallMs": 2569,
+    "bytesBeforeTitle": 78013,
+    "requestsBeforeTitle": 5,
+    "tapAt": 8665.40000000596,
+    "raceReadyAt": 24902.79999999702,
+    "firstRaceFrameAt": 24909.79999999702,
+    "tapToReadyMs": 16237.39999999106,
+    "tapToFirstFrameMs": 16244.39999999106,
+    "raceWallMs": 24943,
+    "totalBytes": 732674,
+    "requests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 3,
+        "end": 695,
+        "ms": 692,
+        "bytes": 14894,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 479,
+        "end": 1386,
+        "ms": 907,
+        "bytes": 8413,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 479,
+        "end": 2433,
+        "ms": 1954,
+        "bytes": 15065,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 479,
+        "end": 1745,
+        "ms": 1266,
+        "bytes": 11077,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 487,
+        "end": 2466,
+        "ms": 1979,
+        "bytes": 28564,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2560,
+        "end": 4204,
+        "ms": 1644,
+        "bytes": 14949,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2560,
+        "end": 4595,
+        "ms": 2035,
+        "bytes": 15197,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2560,
+        "end": 4413,
+        "ms": 1853,
+        "bytes": 14251,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 2562,
+        "end": 4627,
+        "ms": 2065,
+        "bytes": 16011,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/ui3/hero-apex-tall.webp",
+        "type": "Image",
+        "status": 200,
+        "start": 2562,
+        "end": 6392,
+        "ms": 3830,
+        "bytes": 28534,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-core.js",
+        "type": "Script",
+        "status": 200,
+        "start": 2636,
+        "end": 8626,
+        "ms": 5990,
+        "bytes": 102192,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 3963,
+        "end": 8052,
+        "ms": 4089,
+        "bytes": 62268,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/quality-probe.js",
+        "type": "Script",
+        "status": 200,
+        "start": 3963,
+        "end": 4982,
+        "ms": 1019,
+        "bytes": 5012,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/first-race-coach.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4982,
+        "end": 6577,
+        "ms": 1595,
+        "bytes": 12210,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/results-goal.js",
+        "type": "Script",
+        "status": 200,
+        "start": 4982,
+        "end": 6095,
+        "ms": 1113,
+        "bytes": 6932,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800-italic.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 10956,
+        "ms": 2615,
+        "bytes": 16059,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 9904,
+        "ms": 1563,
+        "bytes": 8409,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-600.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 10773,
+        "ms": 2432,
+        "bytes": 14928,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-800.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 10984,
+        "ms": 2643,
+        "bytes": 15078,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 11014,
+        "ms": 2673,
+        "bytes": 15157,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-500.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 8341,
+        "end": 10897,
+        "ms": 2556,
+        "bytes": 14296,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-career.js",
+        "type": "Script",
+        "status": 200,
+        "start": 8697,
+        "end": 11946,
+        "ms": 3249,
+        "bytes": 35488,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-records.js",
+        "type": "Script",
+        "status": 200,
+        "start": 8697,
+        "end": 9549,
+        "ms": 852,
+        "bytes": 1713,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-engine.js",
+        "type": "Script",
+        "status": 200,
+        "start": 8697,
+        "end": 16339,
+        "ms": 7642,
+        "bytes": 253495,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/cars/suzuki-carry-pickup.glb",
+        "type": "Fetch",
+        "status": 0,
+        "start": 21311,
+        "end": 0,
+        "ms": -21311,
+        "bytes": 0,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184-ghost.js",
+        "type": "Script",
+        "status": 200,
+        "start": 21311,
+        "end": 21753,
+        "ms": 442,
+        "bytes": 2482,
+        "failed": ""
+      }
+    ],
+    "beforeTitleRequests": [
+      {
+        "url": "/drift-lot-play/?loadtest=1",
+        "type": "Document",
+        "status": 200,
+        "start": 3,
+        "end": 695,
+        "ms": 692,
+        "bytes": 14894,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/bungee-400.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 479,
+        "end": 1386,
+        "ms": 907,
+        "bytes": 8413,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/assets/barlow-condensed-700.woff2",
+        "type": "Font",
+        "status": 200,
+        "start": 479,
+        "end": 2433,
+        "ms": 1954,
+        "bytes": 15065,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/game-v184.js",
+        "type": "Script",
+        "status": 200,
+        "start": 479,
+        "end": 1745,
+        "ms": 1266,
+        "bytes": 11077,
+        "failed": ""
+      },
+      {
+        "url": "/drift-lot-play/style-boot.css",
+        "type": "Stylesheet",
+        "status": 200,
+        "start": 487,
+        "end": 2466,
+        "ms": 1979,
+        "bytes": 28564,
+        "failed": ""
+      }
+    ]
+  }
+]
