@@ -59,13 +59,24 @@ export function statsFlagFromSearch(search) {
 }
 
 /* Readout text: average fps, quality mode and, in Medium/auto, the current
-   adaptive quality step (level 0..max). Low and High have no step. */
+   adaptive quality step (level 0..max). Low and High have no step. When the
+   race info carries them, it also shows the render ratio and whether the
+   start guard fired. */
 export function statsText(fps, quality, info) {
-  const base = fpsText(fps, quality);
-  if (!info || info.auto !== true) return base;
-  const max = Number.isFinite(Number(info.max)) && Number(info.max) >= 0 ? Math.round(Number(info.max)) : 4;
-  const level = Math.max(0, Math.min(max, Math.round(Number(info.level) || 0)));
-  return base + " · step " + level + "/" + max;
+  let text = fpsText(fps, quality);
+  if (info && info.auto === true) {
+    const max = Number.isFinite(Number(info.max)) && Number(info.max) >= 0 ? Math.round(Number(info.max)) : 4;
+    const level = Math.max(0, Math.min(max, Math.round(Number(info.level) || 0)));
+    text += " · step " + level + "/" + max;
+  }
+  if (info && info.ratio != null && Number.isFinite(Number(info.ratio))) {
+    const ratio = Math.round(Number(info.ratio) * 100) / 100;
+    text += " · " + ratio + "x";
+  }
+  if (info && info.guard != null) {
+    text += (info.guard === true || info.guard === "fired") ? " · guard fired" : " · guard off";
+  }
+  return text;
 }
 
 export function adaptiveLevelText(level, locked) {

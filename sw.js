@@ -184,6 +184,9 @@
    lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
    No rule change.   v176: First race shows one short drift lesson: hold GAS, brake, steer in, hold
          BRAKE + steer. It fades out after the first good drift or 20 s.
+   v181: race start frame guard. If real frames stay over 25 ms in the first
+         5 s of a race, High and Auto step once to 1x render and one quality
+         step lower, with no climb back that race. Stats line shows it.
    v180: strong phones (8 GB RAM, 8 cores) draw High and Auto at 1.25x again so
          thin shapes stay sharp; other phones keep 1x. No car, track or rule change.
    v179: faster on phones. High preset renders at phone pixels (1x), scenery uses a
@@ -194,7 +197,7 @@
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v180";
+const CACHE = "driftlot-v181";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -239,16 +242,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v180.js",
-  "game-v180-engine.js",
-  "game-v180-career.js",
-  "game-v180-hub.js",
-  "game-v180-modes.js",
-  "game-v180-tracks.js",
-  "game-v180-share.js",
-  "game-v180-ghost.js",
-  "game-v180-records.js",
-  "game-v180-weekly.js",
+  "game-v181.js",
+  "game-v181-engine.js",
+  "game-v181-career.js",
+  "game-v181-hub.js",
+  "game-v181-modes.js",
+  "game-v181-tracks.js",
+  "game-v181-share.js",
+  "game-v181-ghost.js",
+  "game-v181-records.js",
+  "game-v181-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
