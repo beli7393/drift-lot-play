@@ -641,3 +641,4 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 #todayCard .today-compact-countdown{color:var(--u-yellow);white-space:nowrap}
 #todayCard .today-compact-go{font-family:var(--font);font-size:16px;line-height:1;color:var(--u-cream)}
 }
+#frameGuardNotice{position:fixed;z-index:7;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);margin:0;padding:5px 10px;border-radius:4px;background:var(--surface);border:1px solid var(--line);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--paper);text-align:center;pointer-events:none;opacity:.94;white-space:nowrap;max-width:calc(100vw - 24px);text-shadow:0 2px 8px rgba(0,0,0,.8)}

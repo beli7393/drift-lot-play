@@ -205,7 +205,7 @@
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v204";
+const CACHE = "driftlot-v205";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -251,31 +251,31 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v204.js",
-  "game-v204-core.js",
-  "game-v204-showroom.js",
-  "game-v204-audio.js",
-  "game-v204-scenery.js",
-  "game-v204-runtime.js",
-  "game-v204-garage-screen.js",
-  "game-v204-stats-screen.js",
-  "game-v204-glb.js",
-  "game-v204-landmarks.js",
-  "game-v204-engine.js",
-  "game-v204-career.js",
-  "game-v204-hub.js",
-  "game-v204-modes.js",
-  "game-v204-tracks.js",
-  "game-v204-share.js",
-  "game-v204-ghost.js",
-  "game-v204-records.js",
-  "game-v204-weekly.js",
+  "game-v205.js",
+  "game-v205-core.js",
+  "game-v205-showroom.js",
+  "game-v205-audio.js",
+  "game-v205-scenery.js",
+  "game-v205-runtime.js",
+  "game-v205-garage-screen.js",
+  "game-v205-stats-screen.js",
+  "game-v205-glb.js",
+  "game-v205-landmarks.js",
+  "game-v205-engine.js",
+  "game-v205-career.js",
+  "game-v205-hub.js",
+  "game-v205-modes.js",
+  "game-v205-tracks.js",
+  "game-v205-share.js",
+  "game-v205-ghost.js",
+  "game-v205-records.js",
+  "game-v205-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
 ];
 
-/* v204: first-load split. Only CORE files install before the first race; the
+/* v205: first-load split. Only CORE files install before the first race; the
    rest cache on demand or when the page asks to warm them after the race
    starts, so other cars' art, menus, audio and guide never compete with the
    title or first race. */
@@ -307,16 +307,16 @@ const LAZY_PATHS = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v204-showroom.js",
-  "game-v204-audio.js",
-  "game-v204-garage-screen.js",
-  "game-v204-stats-screen.js",
-  "game-v204-career.js",
-  "game-v204-hub.js",
-  "game-v204-modes.js",
-  "game-v204-share.js",
-  "game-v204-records.js",
-  "game-v204-weekly.js",
+  "game-v205-showroom.js",
+  "game-v205-audio.js",
+  "game-v205-garage-screen.js",
+  "game-v205-stats-screen.js",
+  "game-v205-career.js",
+  "game-v205-hub.js",
+  "game-v205-modes.js",
+  "game-v205-share.js",
+  "game-v205-records.js",
+  "game-v205-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
