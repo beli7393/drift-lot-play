@@ -40,7 +40,7 @@
   #boot .boot-bar i { display: block; width: 40%; height: 100%; background: #ffd400; animation: bootslide 1s ease-in-out infinite; }
   #boot.failed .boot-bar { display: none; }
   #boot .boot-msg { margin: 0; font-size: 12px; color: #c9c1ea; }
-  #boot:not(.hidden) ~ #screen-start .title-hero img { display: none; }
+  #boot:not(.hidden) ~ #app #screen-start { display: none; }
   #screen-start { animation: none; }
   @keyframes bootslide { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
 </style>
@@ -947,15 +947,9 @@
       time: 60, rival: Object.freeze({ name: 'ROOK', skill: 0.45, phase: 0.0, pace: 2.18 }),
       reward: 14523
     });
-    function afterBoot(fn) {
-      var tries = 0;
-      (function check() {
-        if (window.__driftBooted) { fn(); return; }
-        if (tries++ > 400) return;
-        setTimeout(check, 50);
-      })();
-    }
-    afterBoot(function () {
+    function loadExtras() {
+      if (extrasDone) return;
+      extrasDone = true;
       var link = document.createElement('link');
       link.rel = 'stylesheet';
       link.href = 'style.css';
@@ -964,7 +958,32 @@
       probe.type = 'module';
       probe.src = 'quality-probe.js';
       document.body.appendChild(probe);
-    });
+      if (window.__driftLoadTitleExtras) window.__driftLoadTitleExtras();
+    }
+    var extrasDone = false;
+    function bootPhase() {
+      return window.__driftBootPhase ? window.__driftBootPhase() : 'title';
+    }
+    function waitingForRaceFrame() {
+      return bootPhase() === 'race' || (window.__driftRaceReadyAt && !window.__driftFirstRaceFrameAt);
+    }
+    function extrasTick() {
+      if (!window.__driftBooted) { setTimeout(extrasTick, 100); return; }
+      if (waitingForRaceFrame()) { setTimeout(extrasTick, 200); return; }
+      if (window.__driftFirstRaceFrameAt) {
+        setTimeout(function () { if (!extrasDone) loadExtras(); }, 1600);
+        return;
+      }
+      if (bootPhase() === 'title') {
+        setTimeout(function () {
+          if (bootPhase() === 'title' && !window.__driftRaceReadyAt) loadExtras();
+          else extrasTick();
+        }, 750);
+        return;
+      }
+      loadExtras();
+    }
+    setTimeout(extrasTick, 50);
     var swDone = false;
     function register() {
       if (swDone) return;
@@ -974,29 +993,18 @@
     }
     function swTick() {
       if (!window.__driftBooted) { setTimeout(swTick, 300); return; }
-      var start = document.getElementById('screen-start');
-      if (!document.body.classList.contains('racing') && start && !start.classList.contains('hidden')) {
-        register();
+      if (waitingForRaceFrame()) { setTimeout(swTick, 300); return; }
+      if (window.__driftFirstRaceFrameAt) { setTimeout(register, 12000); return; }
+      if (bootPhase() === 'title') {
+        setTimeout(function () {
+          if (bootPhase() === 'title' && !window.__driftFirstRaceFrameAt) register();
+          else swTick();
+        }, 1500);
         return;
       }
-      if (window.__driftRaceReadyAt && window.__driftFirstRaceFrameAt) { setTimeout(register, 12000); return; }
-      setTimeout(swTick, 300);
+      setTimeout(register, 500);
     }
     setTimeout(swTick, 1500);
-    function titleExtrasTick() {
-      if (!window.__driftBooted) { setTimeout(titleExtrasTick, 100); return; }
-      var start = document.getElementById('screen-start');
-      if (!document.body.classList.contains('racing') && start && !start.classList.contains('hidden')) {
-        if (window.__driftLoadTitleExtras) window.__driftLoadTitleExtras();
-        return;
-      }
-      if (window.__driftRaceReadyAt && window.__driftFirstRaceFrameAt) {
-        setTimeout(function () { if (window.__driftLoadTitleExtras) window.__driftLoadTitleExtras(); }, 1600);
-        return;
-      }
-      setTimeout(titleExtrasTick, 200);
-    }
-    setTimeout(titleExtrasTick, 700);
     var samplesDone = false;
     (function sampleTick() {
       if (window.__driftFirstRaceFrameAt && !samplesDone) {
