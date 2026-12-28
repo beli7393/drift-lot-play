@@ -576,3 +576,9 @@ body.reduce-motion #screen-start:before,body.reduce-motion #screen-start:after,b
 #screen-start .title-actions #startBtn{min-height:56px;font-size:24px;padding:8px 12px}
 #screen-start .title-actions>button:not(#startBtn){min-height:44px}
 }
+
+/* v197: compact one-line ghost result row. Text and both 44 px buttons stay
+   on one row at 360x640 and 390x844. */
+#screen-over.results-screen #bestGhostRow{flex-wrap:nowrap!important;justify-content:space-between!important;gap:6px!important;padding:4px 8px!important}
+#screen-over.results-screen #bestGhostLine{flex:1 1 auto!important;min-width:0!important;text-align:left!important;font-size:11px!important;line-height:1.2!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+#screen-over.results-screen #bestGhostRow .ghost{flex:0 0 auto!important;min-height:44px!important;min-width:44px!important;padding:4px 8px!important;font-size:10px!important}

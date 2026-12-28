@@ -205,7 +205,7 @@
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v196";
+const CACHE = "driftlot-v197";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -251,25 +251,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v196.js",
-  "game-v196-core.js",
-  "game-v196-showroom.js",
-  "game-v196-audio.js",
-  "game-v196-scenery.js",
-  "game-v196-runtime.js",
-  "game-v196-garage-screen.js",
-  "game-v196-stats-screen.js",
-  "game-v196-glb.js",
-  "game-v196-landmarks.js",
-  "game-v196-engine.js",
-  "game-v196-career.js",
-  "game-v196-hub.js",
-  "game-v196-modes.js",
-  "game-v196-tracks.js",
-  "game-v196-share.js",
-  "game-v196-ghost.js",
-  "game-v196-records.js",
-  "game-v196-weekly.js",
+  "game-v197.js",
+  "game-v197-core.js",
+  "game-v197-showroom.js",
+  "game-v197-audio.js",
+  "game-v197-scenery.js",
+  "game-v197-runtime.js",
+  "game-v197-garage-screen.js",
+  "game-v197-stats-screen.js",
+  "game-v197-glb.js",
+  "game-v197-landmarks.js",
+  "game-v197-engine.js",
+  "game-v197-career.js",
+  "game-v197-hub.js",
+  "game-v197-modes.js",
+  "game-v197-tracks.js",
+  "game-v197-share.js",
+  "game-v197-ghost.js",
+  "game-v197-records.js",
+  "game-v197-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
