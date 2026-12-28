@@ -205,7 +205,7 @@
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v203";
+const CACHE = "driftlot-v204";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
@@ -227,7 +227,7 @@ const FILES = [
   "assets/ui3/city-pack.webp",
   "assets/ui3/snow-rally.webp",
   "assets/ui3/muscle-440.webp",
-  "assets/hdri/qwantani_puresky_1k.hdr",
+  "assets/hdri/qwantani_puresky_512.hdr",
   "assets/icon-180.png",
   "assets/icon-192.png",
   "assets/icon-512.png",
@@ -251,29 +251,78 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v203.js",
-  "game-v203-core.js",
-  "game-v203-showroom.js",
-  "game-v203-audio.js",
-  "game-v203-scenery.js",
-  "game-v203-runtime.js",
-  "game-v203-garage-screen.js",
-  "game-v203-stats-screen.js",
-  "game-v203-glb.js",
-  "game-v203-landmarks.js",
-  "game-v203-engine.js",
-  "game-v203-career.js",
-  "game-v203-hub.js",
-  "game-v203-modes.js",
-  "game-v203-tracks.js",
-  "game-v203-share.js",
-  "game-v203-ghost.js",
-  "game-v203-records.js",
-  "game-v203-weekly.js",
+  "game-v204.js",
+  "game-v204-core.js",
+  "game-v204-showroom.js",
+  "game-v204-audio.js",
+  "game-v204-scenery.js",
+  "game-v204-runtime.js",
+  "game-v204-garage-screen.js",
+  "game-v204-stats-screen.js",
+  "game-v204-glb.js",
+  "game-v204-landmarks.js",
+  "game-v204-engine.js",
+  "game-v204-career.js",
+  "game-v204-hub.js",
+  "game-v204-modes.js",
+  "game-v204-tracks.js",
+  "game-v204-share.js",
+  "game-v204-ghost.js",
+  "game-v204-records.js",
+  "game-v204-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
 ];
+
+/* v204: first-load split. Only CORE files install before the first race; the
+   rest cache on demand or when the page asks to warm them after the race
+   starts, so other cars' art, menus, audio and guide never compete with the
+   title or first race. */
+const LAZY_PATHS = [
+  "guide/index.html",
+  "assets/ui3/city-pack.webp",
+  "assets/ui3/snow-rally.webp",
+  "assets/ui3/muscle-440.webp",
+  "assets/icon-180.png",
+  "assets/icon-192.png",
+  "assets/icon-512.png",
+  "assets/icon-maskable-512.png",
+  "assets/cars/thumbs/kei_flatbed.webp",
+  "assets/cars/thumbs/wedge_86.webp",
+  "assets/cars/thumbs/tire_wagon.webp",
+  "assets/cars/thumbs/tube_kart.webp",
+  "assets/cars/thumbs/boso_sedan.webp",
+  "assets/cars/thumbs/whale_tail.webp",
+  "assets/cars/thumbs/blower_rod.webp",
+  "assets/cars/thumbs/group_b.webp",
+  "assets/cars/thumbs/rig_18.webp",
+  "assets/cars/thumbs/prism_zero.webp",
+  "CREDITS.md",
+  "assets/sfx/engine-loop.ogg",
+  "assets/sfx/engine-loop.mp3",
+  "assets/sfx/tire-squeal.ogg",
+  "assets/sfx/tire-squeal.mp3",
+  "assets/sfx/crash.ogg",
+  "assets/sfx/crash.mp3",
+  "assets/sfx/menu-click.ogg",
+  "assets/sfx/menu-click.mp3",
+  "game-v204-showroom.js",
+  "game-v204-audio.js",
+  "game-v204-garage-screen.js",
+  "game-v204-stats-screen.js",
+  "game-v204-career.js",
+  "game-v204-hub.js",
+  "game-v204-modes.js",
+  "game-v204-share.js",
+  "game-v204-records.js",
+  "game-v204-weekly.js",
+  "quality-probe.js",
+  "first-race-coach.js",
+  "results-goal.js"
+];
+const PRECACHE_FILES = FILES.filter(function (path) { return LAZY_PATHS.indexOf(path) < 0; });
+const LAZY_FILES = FILES.filter(function (path) { return LAZY_PATHS.indexOf(path) >= 0; });
 
 function url(path) {
   return new URL(path, SCOPE).href;
@@ -295,7 +344,25 @@ function cacheable(request) {
   const carModel = /\/assets\/cars\/[A-Za-z0-9_-]+\.glb$/.test(clean);
   if (!PRECACHED.has(clean) && !carModel) return false;
   const match = /game-v(\d+)(?:-[a-z]+)?\.js$/.exec(clean);
-  return !match || match[1] === VERSION;
+  return !match || "v" + match[1] === VERSION;
+}
+
+/* Cache one missing file. Warm failures are ignored so one offline-unusable
+   extra never breaks the rest of the offline cache. */
+async function warmFile(cache, key) {
+  const hit = await cache.match(key, { ignoreSearch: true });
+  if (hit) return;
+  try {
+    const res = await fetch(new Request(key));
+    if (res && res.ok) await cache.put(key, res.clone());
+  } catch (err) { /* try the next file */ }
+}
+
+async function warmLazyFiles() {
+  const cache = await caches.open(CACHE);
+  for (let i = 0; i < LAZY_FILES.length; i += 1) {
+    await warmFile(cache, url(LAZY_FILES[i]));
+  }
 }
 
 self.addEventListener("install", function (event) {
@@ -303,8 +370,8 @@ self.addEventListener("install", function (event) {
     const existed = (await caches.keys()).indexOf(CACHE) !== -1;
     const cache = await caches.open(CACHE);
     try {
-      await cache.addAll(FILES.map(function (path) {
-        return new Request(url(path), { cache: "reload" });
+      await cache.addAll(PRECACHE_FILES.map(function (path) {
+        return new Request(url(path));
       }));
     } catch (err) {
       /* All or nothing: a failed first install leaves no partial cache. */
@@ -362,6 +429,12 @@ async function cacheFirst(event, request) {
     return new Response("", { status: 504 });
   }
 }
+
+self.addEventListener("message", function (event) {
+  const data = event.data;
+  if (!data || data.type !== "warm-lazy") return;
+  event.waitUntil(warmLazyFiles());
+});
 
 self.addEventListener("fetch", function (event) {
   const request = event.request;
