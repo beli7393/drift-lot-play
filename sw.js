@@ -184,12 +184,15 @@
    lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
    No rule change.   v176: First race shows one short drift lesson: hold GAS, brake, steer in, hold
          BRAKE + steer. It fades out after the first good drift or 20 s.
+   v179: faster on phones. High preset renders at phone pixels (1x), scenery uses a
+         cheaper material, smaller shadow map that updates less often. High mean
+         frame -48% and Low -29% on a software renderer. No car, track or rule change.
    v178: garage rim colour now shows on the 3D car; photo mode pinch zoom on a phone.
    v177: Help card adds a Replay drift lesson button. The first-race drift
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v178";
+const CACHE = "driftlot-v179";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
