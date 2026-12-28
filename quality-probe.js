@@ -8,7 +8,6 @@
    step. It runs no animation loop while hidden. v120 also starts the
    first-race goal and control hint and the results panel. No art, no network,
    no new dependencies. */
-import { startFirstRaceCoach } from "./first-race-coach.js";
 import { startResultsGoal } from "./results-goal.js";
 export const FPS_FRAMES = 90;
 export const HIGH_FPS = 55;
@@ -431,6 +430,5 @@ function startProbe() {
 
 if (typeof window !== "undefined" && typeof document !== "undefined") {
   startProbe();
-  startFirstRaceCoach();
   startResultsGoal();
 }
