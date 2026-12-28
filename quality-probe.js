@@ -1,8 +1,6 @@
-/* SLIDE CITY v113: first-load frame probe and small fps counter.
-   Runs as a module after game-v120.js. Measures 90 frames once on the first
-   load, picks Low, Medium or High from the result, clicks the matching
-   Settings button so the game saves the pick and applies it, then stores a
-   small marker so later loads skip the measure. A long-press in the top-left
+/* SLIDE CITY v113/v202: small fps counter and saved quality tools.
+   v202 moved the quality pick to the one-time ask and the Settings button;
+   the old pure 90-frame helpers stay for tests. A long-press in the top-left
    corner, the F key, the Settings switch or ?stats=1 in the URL toggles a
    small readout. The readout shows the current average fps and the quality
    step. It runs no animation loop while hidden. v120 also starts the
@@ -376,56 +374,11 @@ function startProbe() {
     if (pressTimer || inCorner(e.clientX, e.clientY)) e.preventDefault();
   }, true);
 
-  /* ---------- first-load 90-frame measure, once ---------- */
-  function applyPick(pick, fps) {
-    const value = qualityButtonValue(pick);
-    const triesAt = Date.now();
-    function attempt() {
-      const btn = doc.querySelector('[data-quality="' + value + '"]');
-      if (!btn || win.__driftBooted !== true) {
-        if (Date.now() - triesAt < 30000) win.setTimeout(attempt, 120);
-        return;
-      }
-      if (hasMeasured(storage)) return;
-      btn.click();
-      saveMeasured(storage, pick, fps);
-      syncMediumButton();
-    }
-    attempt();
-  }
-
-  function measureOnce() {
-    if (hasMeasured(storage) || typeof win.requestAnimationFrame !== "function") return;
-    let frames = 0;
-    let first = 0;
-    let last = 0;
-    function tick(ts) {
-      if (!first) {
-        first = ts;
-      } else {
-        frames += 1;
-        last = ts;
-      }
-      if (frames < FPS_FRAMES) {
-        win.requestAnimationFrame(tick);
-        return;
-      }
-      const fps = frames * 1000 / (last - first);
-      /* The first measure runs on the title screen, where there is no 3D race.
-         It can find a very slow device for Low, but it must not lock a phone
-         to High from a title screen result: Medium (auto) starts with the
-         full look and steps down in the race only if frames need it. */
-      const measured = pickQuality(fps);
-      const pick = measured === "high" ? "medium" : measured;
-      applyPick(pick, fps);
-    }
-    win.requestAnimationFrame(tick);
-  }
-
   syncMediumButton();
   watchSettings();
   watchQualityLevel();
-  measureOnce();
+  /* v202: the player runs "Find best settings" from Settings after the
+     one-time ask, so there is no silent first-load probe click. */
 }
 
 if (typeof window !== "undefined" && typeof document !== "undefined") {

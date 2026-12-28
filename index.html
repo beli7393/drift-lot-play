@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v201.js">
+<link rel="modulepreload" href="game-v202.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -797,6 +797,15 @@
       <p id="qualityNote" class="set-note"></p>
       <p id="qualityLevel" class="set-note"></p>
       <button id="qualityLockBtn" class="big ghost" type="button" aria-pressed="false" aria-label="Lock current quality level">Lock level</button>
+      <button id="qualityFindBtn" class="big" type="button">Find best settings</button>
+      <p id="qualityPickNote" class="set-note" role="status" aria-live="polite"></p>
+      <div id="qualityAsk" class="set-note hidden">
+        <p class="set-note">Let the game find the best settings for this phone? The check takes about 4 seconds.</p>
+        <div class="btn-row">
+          <button id="qualityAskRun" class="big" type="button">Run check</button>
+          <button id="qualityAskSkip" class="ghost" type="button">Keep current</button>
+        </div>
+      </div>
     </section>
 
     <section class="set-group" aria-labelledby="phoneTitle">
@@ -954,7 +963,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v201.js"></script>
+<script type="module" src="game-v202.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
