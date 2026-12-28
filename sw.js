@@ -184,6 +184,11 @@
    lamps, tall tail lamps, a bed headboard guard, mud flaps and steel rims.
    No rule change.   v176: First race shows one short drift lesson: hold GAS, brake, steer in, hold
          BRAKE + steer. It fades out after the first good drift or 20 s.
+   v183: faster first load. Boot CSS split, quality/coach/goal chunks deferred
+         until after the title is interactive, career/records start after the
+         title, audio samples and service worker registration wait until the
+         title is idle or the first race frame runs. Title and race HUD styles
+         stay on style-boot.css; full style.css loads after boot.
    v182: small-screen layout pass. Landscape phones keep the title clear of
          overlap, results stay in two columns with clear ghost controls, photo
          filter chips are 40px, and the More list stays on screen. No rule change.
@@ -200,13 +205,14 @@
          cue runs once more in the next race, then clears itself. No rule change.
  */
 
-const CACHE = "driftlot-v182";
+const CACHE = "driftlot-v183";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
   "index.html",
   "offline.html",
+  "style-boot.css",
   "style.css",
   "manifest.webmanifest",
   "guide/index.html",
@@ -245,16 +251,16 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v182.js",
-  "game-v182-engine.js",
-  "game-v182-career.js",
-  "game-v182-hub.js",
-  "game-v182-modes.js",
-  "game-v182-tracks.js",
-  "game-v182-share.js",
-  "game-v182-ghost.js",
-  "game-v182-records.js",
-  "game-v182-weekly.js",
+  "game-v183.js",
+  "game-v183-engine.js",
+  "game-v183-career.js",
+  "game-v183-hub.js",
+  "game-v183-modes.js",
+  "game-v183-tracks.js",
+  "game-v183-share.js",
+  "game-v183-ghost.js",
+  "game-v183-records.js",
+  "game-v183-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
