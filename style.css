@@ -605,3 +605,39 @@ body.button-size-small .tbtn[data-input="left"],body.button-size-small .tbtn[dat
 body.button-size-small .tbtn[data-input="brake"]{width:52px;height:52px;font-size:10px}
 body.button-size-large .tbtn[data-input="left"],body.button-size-large .tbtn[data-input="right"]{width:86px;height:86px;font-size:23px}
 body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-size:12px}
+
+/* v203: compact Today card for the Daily Run on the title screen. It replaces
+   the older title daily buttons and collapses to one tap line on 360x640. */
+#screen-start>#dailyPlay,#screen-start>#dailyRunBtn,#screen-start>.title-daily,#screen-start>.title-daily-challenge{display:none!important}
+#screen-start>#todayCard{z-index:4;order:0;display:flex;flex-direction:column;gap:7px;width:min(100%,608px);margin:0 0 12px;padding:11px 14px 10px;font-family:var(--font);color:var(--u-cream);background:linear-gradient(180deg,#14233d,#0c1728);border:3px solid var(--u-ink-deep);border-left:6px solid var(--u-cyan);border-radius:12px;box-shadow:5px 5px 0 var(--u-pink);text-align:left;cursor:pointer;touch-action:manipulation}
+#screen-start>#todayCard:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--u-pink)}
+#screen-start>#todayCard:focus-visible{outline:3px solid var(--u-cream);outline-offset:3px}
+#screen-start>#todayCard[data-state="done"]{border-left-color:var(--u-yellow)}
+#todayCard .today-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+#todayCard .today-kicker{display:inline-flex;align-items:center;min-height:20px;padding:2px 8px 1px;font-family:var(--font);font-size:9px;font-weight:800;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:var(--u-ink-text);background:var(--u-yellow);border:2px solid var(--u-ink-deep);border-radius:6px;box-shadow:2px 2px 0 var(--u-ink-deep)}
+#todayCard .today-countdown{font-family:var(--mono);font-size:11px;font-weight:700;line-height:1.2;letter-spacing:.03em;color:#b8dfea;white-space:nowrap}
+#todayCard .today-body{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+#todayCard .today-pick{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+#todayCard .today-main{font-family:var(--display);font-size:clamp(16px,4.4vw,20px);font-weight:800;line-height:1.1;letter-spacing:.01em;color:var(--u-cream);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#todayCard .today-meta{font-size:11px;font-weight:700;line-height:1.25;color:#c6d8e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#todayCard .today-play{flex:0 0 auto;min-height:44px;padding:8px 12px;font-family:var(--font);font-size:12px;font-weight:800;line-height:1.15;letter-spacing:.03em;color:var(--u-ink-text);background:linear-gradient(180deg,#7ce8ff,#38d6ff);border:2px solid var(--u-ink-deep);border-radius:9px;box-shadow:3px 3px 0 var(--u-pink);cursor:pointer;touch-action:manipulation}
+#todayCard .today-play:hover{background:linear-gradient(180deg,#a5f1ff,#5ce0ff)}
+#todayCard .today-play:disabled{background:#1a3a4a;color:#b8dfea;border-color:#2f8aa3;box-shadow:2px 2px 0 var(--u-ink-deep);cursor:default}
+#todayCard .today-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px;border-top:1px solid rgba(124,232,255,.2);font-size:11px;font-weight:700;line-height:1.2;color:#a9c5d5;min-width:0}
+#todayCard .today-best{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#todayCard .today-streak{color:var(--u-yellow);white-space:nowrap}
+#todayCard .today-compact{display:none}
+@media (max-width:819px) and (orientation:portrait) and (max-height:700px){
+#screen-start>#todayCard{margin:0 0 8px;padding:8px 11px 7px;gap:5px;border-width:2px;border-left-width:5px;border-radius:10px;box-shadow:3px 3px 0 var(--u-pink)}
+#todayCard .today-main{font-size:16px}
+#todayCard .today-meta,#todayCard .today-foot{font-size:10px}
+#todayCard .today-play{min-height:42px;padding:6px 10px;font-size:11px}
+}
+@media (max-width:380px) and (max-height:660px){
+#screen-start>#todayCard{gap:0;min-height:44px;margin:0 0 8px;padding:0;border-width:2px;border-left-width:4px;border-radius:9px;box-shadow:3px 3px 0 var(--u-pink);overflow:hidden}
+#todayCard .today-top,#todayCard .today-body,#todayCard .today-foot{display:none}
+#todayCard .today-compact{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:42px;padding:8px 10px;font-family:var(--mono);font-size:11px;font-weight:800;line-height:1.2;letter-spacing:.01em;color:var(--u-cream)}
+#todayCard .today-compact-title{color:var(--u-cyan);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#todayCard .today-compact-countdown{color:var(--u-yellow);white-space:nowrap}
+#todayCard .today-compact-go{font-family:var(--font);font-size:16px;line-height:1;color:var(--u-cream)}
+}
