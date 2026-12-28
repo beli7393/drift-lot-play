@@ -978,7 +978,7 @@
         setTimeout(function () {
           if (bootPhase() === 'title' && !window.__driftRaceReadyAt) loadExtras();
           else extrasTick();
-        }, 750);
+        }, 1400);
         return;
       }
       loadExtras();
@@ -999,7 +999,7 @@
         setTimeout(function () {
           if (bootPhase() === 'title' && !window.__driftFirstRaceFrameAt) register();
           else swTick();
-        }, 1500);
+        }, 1800);
         return;
       }
       setTimeout(register, 500);
