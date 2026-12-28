@@ -598,3 +598,10 @@ body.reduce-motion #screen-start:before,body.reduce-motion #screen-start:after,b
 /* v199: square result share picture fits the share panel on small phones. */
 #shareImage{display:block;width:min(100%,720px);height:auto;aspect-ratio:1/1;object-fit:contain;margin:0 auto;border-radius:10px}
 #sharePanel .share-card{max-height:94vh;overflow:auto}
+
+/* v201: control fit settings. Button size changes only steer and brake; normal keeps current sizes. */
+.set-scale{display:flex;justify-content:space-between;max-width:220px;margin:-4px 0 4px;font-family:var(--mono);font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+body.button-size-small .tbtn[data-input="left"],body.button-size-small .tbtn[data-input="right"]{width:62px;height:62px;font-size:17px}
+body.button-size-small .tbtn[data-input="brake"]{width:52px;height:52px;font-size:10px}
+body.button-size-large .tbtn[data-input="left"],body.button-size-large .tbtn[data-input="right"]{width:86px;height:86px;font-size:23px}
+body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-size:12px}
