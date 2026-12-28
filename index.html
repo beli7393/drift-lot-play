@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v191.js">
+<link rel="modulepreload" href="game-v192.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -344,25 +344,55 @@
   <div id="trackList" class="track-list"></div>
   <p class="keys" id="tracksHint">Tap a track to race.</p></div>
 
-<div id="screen-over" class="screen hidden">
-  <div class="flow-head">
+<div id="screen-over" class="screen results-screen hidden">
+  <div class="flow-head results-topbar">
     <button id="overBack" class="flow-back" type="button">Back</button>
-    <div class="flow-title">
-      <p class="kicker" id="endKicker">Time up</p>
-      <h2 id="overTitle">Run over</h2>
+    <div class="results-top-meta">
+      <span class="results-kicker">SLIDE CITY</span>
+      <span id="endKicker" class="results-stamp">Time up</span>
     </div>
   </div>
+  <header class="results-head">
+    <h2 id="overTitle" class="results-finish">FINISH</h2>
+    <span class="results-rule" aria-hidden="true"></span>
+    <p class="results-meta"><span id="finalTitle">Track</span><span class="results-dot" aria-hidden="true">&#9670;</span><span id="modeResult">Free run</span></p>
+  </header>
   <div id="overFirstPlace" class="first-place-banner hidden" role="status"><b>1st PLACE</b><span>Race winner</span></div>
-  <p id="finalTitle" class="track-title"></p>
-  <p id="modeResult" class="mode-result"></p>
-  <p id="finalCrashTip" class="result-tip hidden" role="status"></p>
-  <div id="bestGhostRow" class="result-ghost-row" hidden>
-    <p id="bestGhostLine" class="result-ghost-line" role="status"></p>
-    <button id="bestGhostShareBtn" class="ghost result-ghost-share" type="button" hidden>Share ghost</button>
-    <button id="bestGhostClearBtn" class="ghost result-ghost-clear" type="button" hidden>Clear ghost</button>
+  <div class="results-main" id="resultsHero">
+    <div class="results-place-card" id="placeCard">
+      <span class="results-label">PLACE</span>
+      <b id="finalPlace">1st</b>
+      <span class="results-place-foot">FINISH POSITION</span>
+    </div>
+    <div class="results-score-card">
+      <span class="results-label" id="finalScoreLabel">Score</span>
+      <b id="finalScore">0</b>
+      <span id="finalCreditsEarned" class="results-credit-pill">+0</span>
+    </div>
   </div>
-  <p id="newBest" hidden>New best</p>
-  <div id="stars" class="stars" aria-label="0 of 3 stars"><span>★</span><span>★</span><span>★</span></div>
+  <div id="bestBadge" class="results-best-badge" hidden>
+    <span class="results-medal" aria-hidden="true">&#9733;</span>
+    <span class="results-best-copy">
+      <span class="results-best-kicker">PERSONAL BEST</span>
+      <strong id="newBest">New best</strong>
+    </span>
+  </div>
+  <div class="results-time-row">
+    <div class="results-time-card">
+      <span class="results-label">YOUR TIME</span>
+      <b id="finalTime">--</b>
+    </div>
+    <div class="results-mini">
+      <span class="results-label" id="finalLapLabel">Best lap</span>
+      <b id="finalLap">--</b>
+    </div>
+    <div class="results-mini">
+      <span class="results-label">YOUR BEST</span>
+      <b id="finalBest">Best 0</b>
+    </div>
+  </div>
+  <p id="finalCredits" class="results-credit-line">Run +0 &middot; Balance 0</p>
+  <div id="stars" class="stars" aria-label="0 of 3 stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
   <p id="ratingNote" class="rating-note" hidden><b id="ratingLabel">Rating 0 of 3</b><span id="ratingNext">Next star at 5,000</span><span id="ratingTrack" class="rating-track" aria-hidden="true"><i id="ratingFill"></i></span></p>
   <div id="overNextGoal" class="next-goal" role="status" hidden>
     <span class="next-goal-kicker">Next run</span>
@@ -370,37 +400,24 @@
     <span class="next-goal-detail"></span>
     <span class="next-goal-tip"></span>
   </div>
-  <div class="results-hero" id="resultsHero">
-    <div class="result-hero-card" id="placeCard">
-      <span class="label">Place</span>
-      <b id="finalPlace">1st</b>
-    </div>
-    <div class="final">
-      <span class="label" id="finalScoreLabel">Score</span>
-      <b id="finalScore">0</b>
-    </div>
-    <div class="result-hero-card">
-      <span class="label">Credits</span>
-      <b id="finalCreditsEarned">+0</b>
-    </div>
-  </div>
-  <p id="finalBest" class="result-best">Best 0</p>
-  <p id="finalCredits">Run +0 · Balance 0</p>
   <div class="results-grid results-secondary">
-    <div><span class="label">Your time</span><b id="finalTime">--</b></div>
-    <div><span class="label" id="finalLapLabel">Best lap</span><b id="finalLap">--</b></div>
     <div><span class="label">Drift score</span><b id="finalDriftScore">0</b></div>
     <div><span class="label">Distance</span><b id="finalDistance">0 m</b></div>
     <div><span class="label">Top speed</span><b id="finalTopSpeed">0 km/h</b></div>
     <div><span class="label">Longest drift</span><b id="finalDrift">0.0 s</b></div>
   </div>
-  <p id="finalCarBest" class="car-best"></p>
-  <p id="finalBanks">0 banks</p>
+  <p id="finalCrashTip" class="result-tip hidden" role="status"></p>
+  <p class="results-notes"><span id="finalCarBest" class="car-best"></span><span id="finalBanks">0 banks</span></p>
   <p id="unlockNote" class="unlock-note"></p>
+  <div id="bestGhostRow" class="result-ghost-row" hidden>
+    <p id="bestGhostLine" class="result-ghost-line" role="status"></p>
+    <button id="bestGhostShareBtn" class="ghost result-ghost-share" type="button" hidden>Share ghost</button>
+    <button id="bestGhostClearBtn" class="ghost result-ghost-clear" type="button" hidden>Clear ghost</button>
+  </div>
   <div class="btn-row result-actions">
-    <button id="againBtn" class="big" type="button">Retry</button>
-    <button id="raceAgainBtn" class="big ghost" type="button">Race again</button>
+    <button id="againBtn" class="big solid" type="button">Retry</button>
     <button id="nextRaceBtn" class="big solid" type="button">Next race</button>
+    <button id="raceAgainBtn" class="big ghost" type="button">Race again</button>
     <button id="shareBtn" class="big ghost" type="button">Share card</button>
     <button id="overMoreBtn" class="big ghost" type="button" aria-expanded="false" aria-controls="overMore">More</button>
   </div>
@@ -926,7 +943,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v191.js"></script>
+<script type="module" src="game-v192.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
