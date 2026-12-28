@@ -274,3 +274,58 @@ body.high-contrast #boostFx{display:none}
 #helpDriftLesson{margin-top:10px;padding:10px 16px;min-height:44px;box-sizing:border-box;font-family:var(--font);font-size:14px;font-weight:800;letter-spacing:.02em;color:var(--u-cream);background:var(--u-ink-deep);border:2px solid var(--u-cyan);border-radius:8px;cursor:pointer;touch-action:manipulation}
 #helpDriftLesson:active{transform:translateY(1px)}
 #helpDriftLesson:focus-visible{outline:2px solid var(--u-yellow);outline-offset:3px}
+
+/* v182 small-screen layout pass. Landscape phones: keep the title screens
+   clear of each other, keep results in two columns, and keep photo chips 40px. */
+@media (orientation:landscape) and (max-height:480px) and (max-width:960px) {
+  #screen-start>#titleRecords {
+    top: 42px;
+    right: 10px;
+    bottom: auto;
+    width: auto;
+    max-width: min(36vw, 240px);
+    padding: 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+  }
+  #screen-start>#titleRecords .title-records-head,
+  #screen-start>#titleRecords .records-empty,
+  #screen-start>#titleRecords .record-list { display: none; }
+  #screen-start>#titleRecords .whats-new-btn { min-height: 44px; }
+
+  #screen-over>#resultsGoalPanel {
+    gap: 2px !important;
+    padding: 4px 6px !important;
+    border-width: 2px !important;
+    border-left-width: 4px !important;
+  }
+  #screen-over>#resultsGoalPanel .rg-row { gap: 4px !important; }
+  #screen-over>#resultsGoalPanel .rg-cell { gap: 0 !important; }
+  #screen-over>#resultsGoalPanel .rg-label { font-size: 9px !important; line-height: 1.1 !important; white-space: nowrap !important; }
+  #screen-over>#resultsGoalPanel .rg-value { font-size: 13px !important; line-height: 1.1 !important; }
+  #screen-over>#resultsGoalPanel :is(.rg-status,.rg-earned) { margin: 0 !important; font-size: 10px !important; line-height: 1.15 !important; }
+  #screen-over>#resultsGoalPanel .rg-next {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 40px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 2px 6px !important;
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  #screen-over>#resultsGoalPanel :is(.rg-target,.rg-target-kicker,.rg-target-text) { margin: 0 !important; font-size: 10px !important; line-height: 1.15 !important; }
+  #screen-over>#bestGhostRow { flex-wrap: nowrap !important; padding: 2px 6px !important; gap: 2px 5px !important; }
+  #screen-over #bestGhostLine { flex: 1 1 auto !important; min-width: 0 !important; font-size: 10px !important; line-height: 1.15 !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+  #screen-over #bestGhostClearBtn, #screen-over #bestGhostShareBtn { flex: 0 0 auto !important; min-height: 40px !important; min-width: 40px !important; padding: 0 6px !important; font-size: 9.5px !important; }
+  #screen-over:has(#overMore:not([hidden]))>*:not(.flow-head):not(.result-actions):not(#overMore) { display: none !important; }
+}
+@media (max-width: 700px), (pointer: coarse) {
+  .photo-filter { min-height: 40px; min-width: 40px; }
+}
