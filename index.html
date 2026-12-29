@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v211.js">
+<link rel="modulepreload" href="game-v212.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -350,7 +350,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v211</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v212</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -537,6 +537,19 @@
     <p id="careerGoal" class="career-goal"></p>
   </div>
   <div class="career-scroll">
+    <p class="career-section-label">Rival record</p>
+    <section class="rival-record" aria-labelledby="rivalRecordTitle">
+      <p id="rivalRecordTitle" class="rival-record-title">Your record against the rivals</p>
+      <div class="rival-record-grid">
+        <div><span class="label">Races</span><b id="rivalRaces">0</b></div>
+        <div><span class="label">Wins</span><b id="rivalWins">0</b></div>
+        <div><span class="label">Podiums</span><b id="rivalPodiums">0</b></div>
+        <div><span class="label">Best place</span><b id="rivalBest">--</b></div>
+      </div>
+      <p id="rivalRoster" class="rival-roster"></p>
+      <p id="rivalForm" class="rival-form"></p>
+      <p class="rival-record-note">Win a race and the rivals get a little faster next time in that mode. Finish last and they ease off. Rookie stays beatable and Pro stays hard.</p>
+    </section>
     <p class="career-section-label">8 events in order · 3 stars each</p>
     <div id="careerList" class="career-list"></div>
     <p class="career-section-label">Daily challenge</p>
@@ -684,11 +697,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v211</p>
-      <h2 id="whatsNewTitle">What's new in v211</h2>
+      <p class="kicker">v212</p>
+      <h2 id="whatsNewTitle">What's new in v212</h2>
     </div>
   </div>
-  <p class="wn-lede">v211 makes every race feel like a race. Three rival cars line up behind the start line and follow the track with simple steering, each at a slightly different speed. Pick Rookie, Racer or Pro in Settings; the choice is saved. Your place shows live in the race, for example 2 of 4, and the finish order stays on the results screen. A light touch with a rival gives a small bump only and never counts as a wall hit. Rivals use the same low-cost instanced car model and the frame-time guard is unchanged.</p>
+  <p class="wn-lede">v212 turns the rival race into a long fight. Each level has its own three named rivals, and the same trio returns every race. One is fast on straights, one is quick in corners and one is steady. Beat them and they get a little faster next time in that mode; finish last and they ease off. Your races, wins, podiums and best place are saved on the career screen. Each mode keeps its own rival form, and the pace always stays close to the level you picked. No new cars, money or draw calls were added.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1054,7 +1067,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v211.js"></script>
+<script type="module" src="game-v212.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
