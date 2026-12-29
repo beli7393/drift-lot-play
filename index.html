@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v215.js">
+<link rel="modulepreload" href="game-v216.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -130,8 +130,8 @@
 <div class="number-row"><b id="chain" class="metric">0</b><span id="mult">×1</span></div>
 <span id="comboTag" class="combo-tag" aria-live="polite"></span>
 <span id="comboAlert" class="combo-alert" role="status" aria-live="polite"></span>
-<div id="nitroMeter" class="nitro" role="meter" aria-label="NOS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
-<span class="nitro-label">NOS</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
+<div id="nitroMeter" class="nitro" role="meter" aria-label="NITRO gauge" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
+<span class="nitro-label">NITRO</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
 </div>
 </div>
 
@@ -200,7 +200,7 @@
 <div class="touch-side">
 <button class="tbtn small" data-input="brake" aria-label="Brake">BRAKE</button>
 <button class="tbtn gas" data-input="gas" aria-label="Gas">GAS</button>
-<button class="tbtn small nitro" data-input="nitro" aria-label="NOS">NOS</button>
+<button class="tbtn small nitro" data-input="nitro" aria-label="NITRO boost">NITRO</button>
 </div>
 </div>
 
@@ -350,7 +350,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v215</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v216</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -367,7 +367,7 @@
       <button id="installDismiss" class="install-dismiss" type="button" aria-label="Hide add to home screen hint">Later</button>
     </div>
   </div>
-  <p class="keys" id="controlsHint">Touch: steer with ◀ ▶ · GAS drives · Hold BRAKE and steer to drift · NOS boosts</p>  <p class="best" id="startBest"></p>
+  <p class="keys" id="controlsHint">Touch: steer with ◀ ▶ · GAS drives · Hold BRAKE and steer to drift · NITRO boosts</p>  <p class="best" id="startBest"></p>
   <p class="promo-line" id="promoLine">Run a game shop? <a href="https://beli7393.github.io/resonance-play/shops.html" target="_blank" rel="noopener noreferrer">Stock Resonance, a co-op sci-fi card game for 1–4 players</a>.</p>
 </div>
 
@@ -791,10 +791,10 @@
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
       <p class="kicker">v215</p>
-      <h2 id="whatsNewTitle">What's new in v215</h2>
+      <h2 id="whatsNewTitle">What's new in v216</h2>
     </div>
   </div>
-  <p class="wn-lede">v215 cuts the wait from opening the game to the race start. The first race warms the engine, track assets, garage and menu chunks in the background after the title appears, and the selected track is preloaded while you are on the mode screen or in the garage. Heavy garage preview and photo work moves behind the Start race tap, and shader warm-up runs during the countdown instead of before race ready. Cup, career, save v5 and all race rules are unchanged. No new features, image assets or fonts were added.</p>
+  <p class="wn-lede">v216 makes nitrous manual: boost starts only when the player taps the on-screen NITRO button, presses the nitro key or gamepad A, and a visible gauge shows how much is left. Drifting and banking no longer fire boost by themselves. It also removes the largest sources of phone frame hitches found by profiling: per-frame arrays and objects on the render path, shadow and material churn, and frame-guard sampling allocations. 60 fps auto quality, the countdown lights and the load path are unchanged. No new features, image assets or fonts were added.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1160,7 +1160,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v215.js"></script>
+<script type="module" src="game-v216.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

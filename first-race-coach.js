@@ -714,7 +714,7 @@ export function tipText(id, controls, keyMap) {
   }
   if (id === "nitro") {
     if (controls === "keyboard") return "Press " + keyLabel(km.nitro || "n") + " for nitro";
-    return "Tap NOS for a boost";
+    return "Tap NITRO for a boost";
   }
   return "";
 }
