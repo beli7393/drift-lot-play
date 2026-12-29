@@ -1,0 +1,77 @@
+{
+ "base": "http://127.0.0.1:45071/",
+ "nitroHold": {
+  "vib": [
+   {
+    "pattern": 12,
+    "t": 16175
+   }
+  ],
+  "state": "active"
+ },
+ "crashHold": {
+  "vib": [
+   {
+    "pattern": 25,
+    "t": 18728
+   }
+  ],
+  "rq": {
+   "id": "city",
+   "m": "play",
+   "x": 63.806432159732196,
+   "z": -31.868901080111844,
+   "h": 1.7403497964468135,
+   "v": 3.710650056124201,
+   "c": 1,
+   "p": 0,
+   "r": 0,
+   "lap": 0,
+   "bestLap": 0,
+   "score": 166,
+   "timeLeft": 77.36833333332883,
+   "settled": false,
+   "combo": 0,
+   "mult": 1,
+   "crashes": 2,
+   "impactCooldown": 0.4666666666666668,
+   "crashCooldown": 0.816666666666667
+  },
+  "wall": {
+   "combo": 0,
+   "mult": 1,
+   "impactCooldown": 0.4666666666666668,
+   "crashCooldown": 0.816666666666667,
+   "crashes": 2,
+   "last": {
+    "type": "crash",
+    "at": 18728,
+    "lost": 600,
+    "impact": 16.09535843313631,
+    "cause": "edge",
+    "cooldown": 0.9,
+    "shake": false,
+    "shakeSeconds": 0.28,
+    "shakePower": 0.62
+   },
+   "alert": "HARD HIT · COMBO RESET",
+   "alertClass": "combo-alert show hard",
+   "toast": "Crash · Combo resetHard wall hit",
+   "shakeReady": false
+  }
+ },
+ "pauseVisible": true,
+ "toggle": {
+  "visible": true,
+  "text": "On",
+  "pressed": "true",
+  "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+  "after": {
+   "text": "Off",
+   "pressed": "false",
+   "savedVibration": false,
+   "note": "Short buzz on a hard hit, on nitro start and on the finish."
+  }
+ },
+ "errors": []
+}

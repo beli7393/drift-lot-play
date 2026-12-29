@@ -1,0 +1,188 @@
+{
+ "label": "after-v243-local",
+ "base": "http://127.0.0.1:35387/",
+ "viewport": "390x844",
+ "quality": "high",
+ "trials": {
+  "steer": [
+   {
+    "h0": 2.3118735637671177,
+    "h1": 2.413411974594811,
+    "inputMs": 53,
+    "carMs": 53
+   },
+   {
+    "h0": 2.38759248374481,
+    "h1": 2.663457712696853,
+    "inputMs": 24,
+    "carMs": 24
+   },
+   {
+    "h0": 2.6109569064236773,
+    "h1": 2.785148261099997,
+    "inputMs": 52,
+    "carMs": 52
+   },
+   {
+    "h0": 2.717258004874431,
+    "h1": 2.717258004874431,
+    "inputMs": 96,
+    "carMs": null
+   },
+   {
+    "h0": 2.60125944556839,
+    "h1": 2.646772701038058,
+    "inputMs": 21,
+    "carMs": 21
+   }
+  ],
+  "brake": [
+   {
+    "v0": 8.559856743195894,
+    "v1": 6.806088330670749,
+    "inputMs": 25,
+    "carMs": 99
+   },
+   {
+    "v0": 6.682127023760922,
+    "v1": 5.077163169412226,
+    "inputMs": 19,
+    "carMs": 113
+   },
+   {
+    "v0": 7.463102311188498,
+    "v1": 4.353419029920325,
+    "inputMs": 9,
+    "carMs": 82
+   },
+   {
+    "v0": 7.094333324283648,
+    "v1": 4.5145674884485985,
+    "inputMs": 41,
+    "carMs": 81
+   },
+   {
+    "v0": 8.037965717526154,
+    "v1": 3.6462375894602106,
+    "inputMs": 51,
+    "carMs": 51
+   }
+  ],
+  "nitro": [
+   {
+    "t0": 18088,
+    "inputMs": 12,
+    "stateMs": 1,
+    "observerMs": 1,
+    "frameSampleMs": 12
+   },
+   {
+    "t0": 32285,
+    "inputMs": 75,
+    "stateMs": 1,
+    "observerMs": 1,
+    "frameSampleMs": 75
+   },
+   {
+    "t0": 46584,
+    "inputMs": 50,
+    "stateMs": 1,
+    "observerMs": 1,
+    "frameSampleMs": 50
+   }
+  ],
+  "pause": [
+   {
+    "pauseAt": 49377,
+    "pointerdownAt": 49364,
+    "bubbleAt": 49377,
+    "pausedInHandler": true,
+    "clickAt": 49457,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 2
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 95
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 95
+     }
+    ],
+    "stateMs": 13,
+    "clickMs": 95
+   },
+   {
+    "pauseAt": 50134,
+    "pointerdownAt": 50123,
+    "bubbleAt": 50133,
+    "pausedInHandler": true,
+    "clickAt": 50206,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 1
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 84
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 84
+     }
+    ],
+    "stateMs": 10,
+    "clickMs": 84
+   },
+   {
+    "pauseAt": 50837,
+    "pointerdownAt": 50822,
+    "bubbleAt": 50836,
+    "pausedInHandler": true,
+    "clickAt": 50912,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 1
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 91
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 91
+     }
+    ],
+    "stateMs": 14,
+    "clickMs": 91
+   }
+  ]
+ },
+ "frameMs": {
+  "baseline": {
+   "median": 53,
+   "samples": 7
+  },
+  "after": {
+   "median": 86,
+   "samples": 439
+  }
+ },
+ "notes": {},
+ "samples": [],
+ "errors": []
+}

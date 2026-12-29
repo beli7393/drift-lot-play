@@ -1,0 +1,188 @@
+{
+ "label": "baseline-live-high",
+ "base": "https://beli7393.github.io/drift-lot-play/",
+ "viewport": "390x844",
+ "quality": "high",
+ "trials": {
+  "steer": [
+   {
+    "h0": 2.3006345906403016,
+    "h1": 2.40006321975196,
+    "inputMs": 146,
+    "carMs": 146
+   },
+   {
+    "h0": 2.3553500453886684,
+    "h1": 2.5787426189656015,
+    "inputMs": 35,
+    "carMs": 35
+   },
+   {
+    "h0": 2.515423862190155,
+    "h1": 2.733943157667097,
+    "inputMs": 26,
+    "carMs": 26
+   },
+   {
+    "h0": 2.566962619094366,
+    "h1": 2.593367024528341,
+    "inputMs": 40,
+    "carMs": 40
+   },
+   {
+    "h0": 2.0482849453959684,
+    "h1": 2.0665731914811527,
+    "inputMs": 7,
+    "carMs": 53
+   }
+  ],
+  "brake": [
+   {
+    "v0": 18.152361662069524,
+    "v1": 12.739497960021987,
+    "inputMs": 23,
+    "carMs": 23
+   },
+   {
+    "v0": 11.433209227790337,
+    "v1": 7.027701172384594,
+    "inputMs": 39,
+    "carMs": 39
+   },
+   {
+    "v0": 8.626510297327213,
+    "v1": 4.198347832126016,
+    "inputMs": 43,
+    "carMs": 43
+   },
+   {
+    "v0": 8.564329917123144,
+    "v1": 4.643806100355336,
+    "inputMs": 35,
+    "carMs": 35
+   },
+   {
+    "v0": 8.009373474789852,
+    "v1": 3.371824988615703,
+    "inputMs": 36,
+    "carMs": 36
+   }
+  ],
+  "nitro": [
+   {
+    "t0": 15668,
+    "inputMs": 20,
+    "stateMs": 20,
+    "observerMs": 20,
+    "frameSampleMs": 20
+   },
+   {
+    "t0": 26104,
+    "inputMs": 22,
+    "stateMs": 100,
+    "observerMs": 100,
+    "frameSampleMs": 100
+   },
+   {
+    "t0": 36044,
+    "inputMs": 23,
+    "stateMs": 23,
+    "observerMs": 23,
+    "frameSampleMs": 23
+   }
+  ],
+  "pause": [
+   {
+    "pauseAt": 38880,
+    "pointerdownAt": 38794,
+    "bubbleAt": 38794,
+    "pausedInHandler": false,
+    "clickAt": 38867,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 2
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 75
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 75
+     }
+    ],
+    "stateMs": 86,
+    "clickMs": 75
+   },
+   {
+    "pauseAt": 39579,
+    "pointerdownAt": 39477,
+    "bubbleAt": 39477,
+    "pausedInHandler": false,
+    "clickAt": 39561,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 2
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 86
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 86
+     }
+    ],
+    "stateMs": 102,
+    "clickMs": 86
+   },
+   {
+    "pauseAt": 40276,
+    "pointerdownAt": 40186,
+    "bubbleAt": 40186,
+    "pausedInHandler": false,
+    "clickAt": 40262,
+    "events": [
+     {
+      "type": "pointerdown",
+      "target": "#pauseBtn",
+      "t": 1
+     },
+     {
+      "type": "pointerup",
+      "target": "#pauseBtn",
+      "t": 77
+     },
+     {
+      "type": "click",
+      "target": "#pauseBtn",
+      "t": 77
+     }
+    ],
+    "stateMs": 90,
+    "clickMs": 77
+   }
+  ]
+ },
+ "frameMs": {
+  "baseline": {
+   "median": 44,
+   "samples": 9
+  },
+  "after": {
+   "median": 52,
+   "samples": 629
+  }
+ },
+ "notes": {},
+ "samples": [],
+ "errors": []
+}
