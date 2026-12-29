@@ -75,6 +75,7 @@ Reskin it, ship it, sell your game.
 ## TRAFFIC RUN
 
 TRAFFIC RUN is a solo score chase on NEON DISTRICT and SEABOARD. Drive forward and dodge slow traffic. Your score is distance in metres plus a dodge bonus: each dodge adds 100 times your dodge combo, and each dodge raises the combo for the next one. One traffic hit ends the run at once. The results screen shows distance, dodges, score and best. Your best score is saved for each track.
+TRAFFIC RUN records are on the Stats screen: best distance, best dodges, runs played and one line per track.
 
 ## Controls
 
