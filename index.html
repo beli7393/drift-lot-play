@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v207.js">
+<link rel="modulepreload" href="game-v208.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -197,12 +197,24 @@
 <div class="pause-panel">
 <p class="kicker">Race paused</p>
 <h2 id="pauseTitle">Paused</h2>
+<div class="pause-best">
+<span class="pause-best-copy">
+<span class="pause-best-label">Best time</span>
+<span id="pauseTrackName" class="pause-best-track">Track</span>
+</span>
+<b id="pauseBestTime" class="pause-best-time">--</b>
+</div>
 <p id="pauseHint" class="pause-hint"></p>
 <div class="pause-actions">
-<button id="pauseResume" class="big" type="button">Resume</button>
-<button id="pauseRestart" class="big ghost" type="button">Restart run</button>
-<button id="pauseQuit" class="big ghost" type="button">Quit to title</button>
-<div class="btn-row pause-tools">
+<button id="pauseResume" class="big solid" type="button">Resume</button>
+<button id="pauseRestart" class="big ghost" type="button">Restart race</button>
+<button id="pauseQuit" class="big ghost" type="button">Quit to menu</button>
+</div>
+<div class="pause-mute-row">
+<span class="pause-mute-label">Mute sound</span>
+<button id="pauseMute" class="toggle" type="button" aria-pressed="false" aria-label="Mute sound: Off">Off</button>
+</div>
+<div class="pause-tools">
 <button id="pauseSettings" class="ghost" type="button">Settings</button>
 <button id="pauseHelp" class="ghost" type="button">Help</button>
 <button id="pauseFpsToggle" class="ghost" type="button" aria-pressed="false" aria-label="FPS readout: Off">FPS readout: Off</button>
@@ -211,11 +223,10 @@
 </div>
 </div>
 </div>
-</div>
 <div id="pauseConfirm" class="pause-confirm hidden" role="alertdialog" aria-modal="true" aria-labelledby="pauseConfirmTitle">
 <div class="pause-panel">
-<h3 id="pauseConfirmTitle">Restart run?</h3>
-<p id="pauseConfirmBody" class="pause-hint">This run will end and start again from the countdown.</p>
+<h3 id="pauseConfirmTitle">Restart race?</h3>
+<p id="pauseConfirmBody" class="pause-hint">This race will end and start again from the countdown.</p>
 <div class="btn-row">
 <button id="pauseConfirmYes" class="big danger solid" type="button">Restart</button>
 <button id="pauseConfirmNo" class="big ghost" type="button">Cancel</button>
@@ -1018,7 +1029,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v207.js"></script>
+<script type="module" src="game-v208.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
@@ -1050,7 +1061,7 @@
     }
     setTimeout(bootWatch, 8000);
   })();
-  /* v207: the service worker is registered and the offline cache runs from
+  /* v208: the service worker is registered and the offline cache runs from
      the title boot chunk, behind its real progress bar on the first visit.
      Full CSS, the frame probe and first-race coach still load after the
      title screen is interactive. */

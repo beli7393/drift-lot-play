@@ -1,4 +1,4 @@
-/* SLIDE CITY offline cache (v207).
+/* SLIDE CITY offline cache (v208).
    CACHE is the version key. It matches the game-vNN*.js bundle names, so a
    new build uses a new cache and the activate step deletes every old cache.
    FILES lists the whole offline game: the page shell, every JS bundle, the 16
@@ -8,7 +8,7 @@
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay. */
 
-const CACHE = "driftlot-v207";
+const CACHE = "driftlot-v208";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -71,25 +71,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v207.js",
-  "game-v207-core.js",
-  "game-v207-showroom.js",
-  "game-v207-audio.js",
-  "game-v207-scenery.js",
-  "game-v207-runtime.js",
-  "game-v207-garage-screen.js",
-  "game-v207-stats-screen.js",
-  "game-v207-glb.js",
-  "game-v207-landmarks.js",
-  "game-v207-engine.js",
-  "game-v207-career.js",
-  "game-v207-hub.js",
-  "game-v207-modes.js",
-  "game-v207-tracks.js",
-  "game-v207-share.js",
-  "game-v207-ghost.js",
-  "game-v207-records.js",
-  "game-v207-weekly.js",
+  "game-v208.js",
+  "game-v208-core.js",
+  "game-v208-showroom.js",
+  "game-v208-audio.js",
+  "game-v208-scenery.js",
+  "game-v208-runtime.js",
+  "game-v208-garage-screen.js",
+  "game-v208-stats-screen.js",
+  "game-v208-glb.js",
+  "game-v208-landmarks.js",
+  "game-v208-engine.js",
+  "game-v208-career.js",
+  "game-v208-hub.js",
+  "game-v208-modes.js",
+  "game-v208-tracks.js",
+  "game-v208-share.js",
+  "game-v208-ghost.js",
+  "game-v208-records.js",
+  "game-v208-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
