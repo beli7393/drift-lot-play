@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v208.js">
+<link rel="modulepreload" href="game-v209.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -102,7 +102,18 @@
 <div id="impactRing" aria-hidden="true"></div>
 <div id="chainBar" aria-hidden="true"><i></i></div>
 <div id="nitroGlow" aria-hidden="true"></div>
-<div id="countdown" class="countdown hidden" aria-live="assertive" aria-atomic="true"></div>
+<div id="startGantry" class="start-gantry hidden" aria-label="Start gantry">
+  <div class="start-gantry-card">
+    <p class="start-gantry-kicker">START GRID</p>
+    <div class="start-gantry-lights" aria-hidden="true">
+      <span class="start-light" data-light="0"></span>
+      <span class="start-light" data-light="1"></span>
+      <span class="start-light" data-light="2"></span>
+    </div>
+    <div id="countdown" class="countdown hidden" aria-live="assertive" aria-atomic="true"></div>
+    <p class="start-gantry-hint">Tap, Esc or gamepad A to skip</p>
+  </div>
+</div>
 
 <div id="hud">
 <div class="hud-block score-block">
@@ -337,7 +348,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v179</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v209</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -670,11 +681,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v179</p>
-      <h2 id="whatsNewTitle">What's new in v179</h2>
+      <p class="kicker">v209</p>
+      <h2 id="whatsNewTitle">What's new in v209</h2>
     </div>
   </div>
-  <p class="wn-lede">v179 is a speed pass for phones. The High preset now renders at phone screen size instead of 1.25 times it, with every effect kept. Scenery, buildings and trees use a cheaper material, and shadows use a smaller map that updates less often. On a software renderer the average frame got 48 percent faster in High and 29 percent faster in Low. No car, track or rule change.</p>
+  <p class="wn-lede">v209 adds a proper race start countdown. A dark, yellow and cream start gantry card shows three lights and a big 3-2-1 count, then all three lights turn green for GO. The race clock and the car stay still until green. Tap, Esc or gamepad A skips the countdown and starts the race at once. Each light and green have a short sound cue after the first race frame.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1029,7 +1040,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v208.js"></script>
+<script type="module" src="game-v209.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
@@ -1061,7 +1072,7 @@
     }
     setTimeout(bootWatch, 8000);
   })();
-  /* v208: the service worker is registered and the offline cache runs from
+  /* v209: the service worker is registered and the offline cache runs from
      the title boot chunk, behind its real progress bar on the first visit.
      Full CSS, the frame probe and first-race coach still load after the
      title screen is interactive. */
