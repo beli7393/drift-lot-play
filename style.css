@@ -812,7 +812,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 @media (max-width:380px){.cup-final{padding:8px 10px calc(12px + env(safe-area-inset-bottom))}.cup-final-card{padding:10px 8px}.cup-table{font-size:10px}.cup-final-grid b{font-size:14px}}
 #screen-over.cup-race .results-main,#screen-over.cup-race #overFirstPlace{display:none!important}
 
-/* v214: Cup event card, poster standings and staged champion screen. */
+/* v215: Cup event card, poster standings and staged champion screen. */
 .cup-intro{display:flex;flex-direction:column;justify-content:flex-start;gap:6px;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:linear-gradient(160deg,#0b0a24,#160b2a 55%,#1e0c1d);color:#fff7e6}
 .cup-intro.hidden{display:none!important}
 .cup-intro-head{width:100%;max-width:520px;margin:4px auto 0;flex:0 0 auto}
