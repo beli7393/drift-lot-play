@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v228.js">
+<link rel="modulepreload" href="game-v229.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -350,7 +350,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v228</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v229</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -791,11 +791,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v228</p>
-      <h2 id="whatsNewTitle">What's new in v228</h2>
+      <p class="kicker">v229</p>
+      <h2 id="whatsNewTitle">What's new in v229</h2>
     </div>
   </div>
-  <p class="wn-lede">v228 cuts RAINLINE overdraw. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks. The wet road sheen is sampled without anisotropy, so the road shader costs less. RAINLINE keeps its rain, lamp reflections and teal wet-road sheen. v228 bakes the wet-road sheen into the road draw on RAINLINE and the other wet tracks, so the road draws once. The wet-road sheen keeps its colour, alpha, repeat and brightness. v228 cuts SEABOARD fill cost. The dry-road sheen is baked into the road draw instead of a second additive road layer, and the player underglow quad is smaller. v228 cuts transparent overdraw too: Puddles are removed and the road sheen is baked into the road draw. v228 cuts race frame spikes. Shader compiles and effect buffer uploads move into the countdown. Title record work waits until the title screen is back. Phone GPU settings stay at 0.85x render scale and 128 shadow map. SEABOARD keeps its road sheen look. Wet-night tracks keep their sheen, glow layers and neon feel. Cup, Daily, Career, Time Trial and TRAFFIC RUN records and share cards are unchanged.</p>
+  <p class="wn-lede">v229 cuts overdraw on HARBOR, GREEN HELL and MIDNIGHT BAY. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks on those tracks. The wet sheen map is sampled without anisotropy on all wet tracks. All three tracks keep their rain, lamp reflections and wet-road look. v229 cuts RAINLINE overdraw. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks. The wet road sheen is sampled without anisotropy, so the road shader costs less. RAINLINE keeps its rain, lamp reflections and teal wet-road sheen. v229 bakes the wet-road sheen into the road draw on RAINLINE and the other wet tracks, so the road draws once. The wet-road sheen keeps its colour, alpha, repeat and brightness. v229 cuts SEABOARD fill cost. The dry-road sheen is baked into the road draw instead of a second additive road layer, and the player underglow quad is smaller. v229 cuts transparent overdraw too: Puddles are removed and the road sheen is baked into the road draw. v229 cuts race frame spikes. Shader compiles and effect buffer uploads move into the countdown. Title record work waits until the title screen is back. Phone GPU settings stay at 0.85x render scale and 128 shadow map. SEABOARD keeps its road sheen look. Wet-night tracks keep their sheen, glow layers and neon feel. Cup, Daily, Career, Time Trial and TRAFFIC RUN records and share cards are unchanged.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1161,7 +1161,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v228.js"></script>
+<script type="module" src="game-v229.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
