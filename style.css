@@ -960,7 +960,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #statsTrafficRun .traffic-record-row b{text-align:left;flex-basis:100%}
 }
 
-/* v241: Frame report card. Compact poster-style card in the pause/settings
+/* v242: Frame report card. Compact poster-style card in the pause/settings
    style. Fits 360x640 and 390x844 without clipping or scrolling. */
 .frame-report-panel{z-index:42;padding:8px;overflow:hidden;align-items:center;justify-content:center}
 .frame-report-card{width:100%;max-width:420px;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);overflow:hidden!important;display:flex;flex-direction:column;gap:8px;padding:14px 12px 12px;background:var(--u-ink-2);border:3px solid #000;border-top:8px solid var(--u-yellow);border-radius:18px;box-shadow:6px 6px 0 var(--u-yellow),0 18px 44px rgba(0,0,0,.55)}
@@ -1003,3 +1003,129 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 #minimapMarker.on{display:block}
 #minimapMarker.hidden,#minimap.hidden + #minimapMarker,body.sweeping #minimapMarker,body.startline #minimapMarker,body.gatezone #minimapMarker,body.countdown-on #minimapMarker{display:none!important}
 #minimapMarker i{position:absolute;left:0;top:0;width:18.2px;height:18.2px;background-size:100% 100%;background-repeat:no-repeat;transform-origin:50% 50%;will-change:transform}
+
+/* ===== v242: phone landscape + notch / home-bar safe-area layout =====
+   Landscape-only layout corrections. No gameplay or rendering rules here.
+   Left/right insets cover a notch in landscape; bottom covers the home bar. */
+@media (orientation:landscape) and (max-height:480px) and (max-width:960px){
+  :root{
+    --v242-st: max(10px, calc(env(safe-area-inset-top) + 4px));
+    --v242-sb: max(6px, calc(env(safe-area-inset-bottom) + 4px));
+    --v242-sl: max(10px, calc(env(safe-area-inset-left) + 6px));
+    --v242-sr: max(10px, calc(env(safe-area-inset-right) + 6px));
+    --hud-safe-top: var(--v242-st);
+    --hud-row-top: calc(var(--hud-safe-top) + 98px);
+    --minimap-size: 86px;
+    --minimap-top: calc(var(--hud-safe-top) + 146px);
+    --belt-top: calc(var(--minimap-top) + var(--minimap-size) + 8px);
+    --pause-top: calc(var(--hud-safe-top) + 118px);
+    --tutorial-top: var(--hud-row-top);
+    --coach-mobile-top: calc(var(--hud-safe-top) + 156px);
+  }
+
+  /* --- Race HUD, minimap + marker, pause/mute, touch controls --- */
+  #hud{padding: var(--v242-st) var(--v242-sr) 0 var(--v242-sl);gap:6px}
+  #hud .hud-block{max-width:100%}
+  /* v242 hid the minimap in landscape but left the marker floating over the speed HUD. */
+  #minimap:not(.hidden){display:block!important;top:var(--minimap-top);right:var(--v242-sr);width:86px;height:86px;border-radius:8px}
+  body.sweeping #minimap,body.startline #minimap,body.gatezone #minimap,body.countdown-on #minimap{display:none!important}
+  #minimapMarker{top:var(--minimap-top);right:var(--v242-sr);width:86px;height:86px}
+  .pause-open{left:var(--v242-sl);right:auto;top:var(--pause-top);width:44px;height:44px;min-height:44px;padding:0;font-size:13px}
+  .mute-open{left:calc(var(--v242-sl) + 50px);right:auto;top:var(--pause-top)}
+  #touch{padding:0 var(--v242-sr) var(--v242-sb) var(--v242-sl)}
+  .tbtn.nitro{right:calc(var(--v242-sr) + 132px);bottom:var(--v242-sb)}
+  #tutorialCard{left:var(--v242-sl);bottom:calc(var(--v242-sb) + 84px)}
+  #rushGateHint{bottom:calc(var(--v242-sb) + 4px)}
+
+  /* --- Screen side padding for notch / rounded corners in landscape --- */
+  #screen-modes, #screen-tracks, #screen-garage, #screen-over, #screen-result{padding-left:max(14px, calc(env(safe-area-inset-left) + 10px))!important;padding-right:max(14px, calc(env(safe-area-inset-right) + 10px))!important}
+
+  /* --- Mode select: compact 2-up header rows so every card is reachable without clipping --- */
+  #screen-modes:not(.hidden){padding-top:max(10px, calc(env(safe-area-inset-top) + 6px))!important;padding-bottom:max(10px, calc(env(safe-area-inset-bottom) + 6px))!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;align-content:start;align-items:stretch;justify-content:stretch}
+  #screen-modes>*{grid-column:1 / -1;min-width:0}
+  #screen-modes>#cupEntry{grid-column:1}
+  #screen-modes>#weeklyCupEntry{grid-column:2}
+  #screen-modes>.flow-head{grid-column:1 / -1;display:flex;height:44px;min-height:44px;max-height:44px;margin:0;align-items:center;gap:8px;overflow:visible}
+  #screen-modes .flow-title{display:flex;flex-direction:column;justify-content:center;min-width:0}
+  #screen-modes .flow-title h2:after{display:none!important;content:none!important}
+  #screen-modes .flow-title .kicker{margin:0 0 1px;padding:0;font-size:9px;line-height:1}
+  #screen-modes .flow-head h2{margin:0!important;font-size:17px!important;line-height:1!important;height:auto!important;min-height:0}
+  #screen-modes #cupEntry,#screen-modes #weeklyCupEntry{min-height:52px;margin:0;padding:4px 10px}
+  #screen-modes .mode-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;width:100%;max-width:none;margin:0}
+  #screen-modes .mode-list .mode-card{min-height:50px!important;padding:3px 8px!important;row-gap:1px}
+  #screen-modes .mode-card b{font-size:13px;line-height:1.05}
+  #screen-modes .mode-card .mode-card-blurb{font-size:9.5px;line-height:1.08}
+  #screen-modes #modesDaily{margin:0!important;font-size:9px;line-height:1.15;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* --- Track select --- */
+  #screen-tracks{padding-top:max(14px, calc(env(safe-area-inset-top) + 10px))!important;padding-bottom:max(20px, calc(env(safe-area-inset-bottom) + 10px))!important}
+
+  /* --- Garage --- */
+  #screen-garage{padding-top:max(34px, calc(env(safe-area-inset-top) + 28px))!important;padding-bottom:max(24px, calc(env(safe-area-inset-bottom) + 10px))!important}
+  #screen-garage .garage-head{margin-left:0;margin-right:0}
+
+  /* --- Finish screen: clear the top hazard strip and the home bar --- */
+  #screen-over.results-screen,#screen-result.results-screen{padding-top:max(16px, calc(env(safe-area-inset-top) + 12px))!important;padding-bottom:max(24px, calc(env(safe-area-inset-bottom) + 10px))!important}
+
+  /* --- Pause card: compact two-column landscape panel, all controls visible --- */
+  #pause.pause-menu{padding:var(--v242-st) var(--v242-sr) var(--v242-sb) var(--v242-sl)!important;justify-content:center;align-items:center;overflow-y:auto;overflow-x:hidden}
+  #pause.pause-menu>.pause-panel{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);grid-template-rows:auto auto auto auto auto;column-gap:10px;row-gap:5px;align-items:start;width:100%;max-width:700px;padding:8px 12px 10px}
+  #pause.pause-menu>.pause-panel>.kicker{grid-column:1 / -1;justify-self:center;padding:2px 9px;font-size:8px;line-height:1.1}
+  #pause.pause-menu>.pause-panel>h2{grid-column:1;grid-row:2;justify-self:center;font-size:32px;line-height:.9}
+  #pause.pause-menu>.pause-panel>.pause-best{grid-column:1;grid-row:3;padding:5px 9px;gap:8px}
+  #pause.pause-menu>.pause-panel>#pauseHint{grid-column:1;grid-row:4;font-size:9px;line-height:1.25}
+  #pause.pause-menu>.pause-panel>.pause-actions{grid-column:1;grid-row:5;gap:5px}
+  #pause.pause-menu>.pause-panel>.pause-actions .big{min-height:42px!important;padding:6px 8px!important;font-size:14px!important;line-height:1;border-width:2px!important;border-radius:8px!important;box-shadow:2px 2px 0 #000!important}
+  #pause.pause-menu>.pause-panel>.pause-mute-row{grid-column:2;grid-row:2 / span 2;flex-direction:column;justify-content:center;gap:4px;padding:5px 8px}
+  #pause.pause-menu>.pause-panel>.pause-mute-row #pauseMute{min-height:38px!important;min-width:64px;padding:4px 10px;font-size:10px}
+  #pause.pause-menu>.pause-panel>.pause-tools{grid-column:2;grid-row:4 / span 2;gap:4px;align-content:start}
+  #pause.pause-menu>.pause-panel>.pause-tools button{min-height:38px!important;padding:4px 5px!important;font-size:10px!important;line-height:1.08!important;border-radius:6px!important}
+}
+
+/* v242 follow-up: narrow landscape finish columns, compact track header, narrow mode cards */
+@media (orientation:landscape) and (max-height:480px) and (max-width:960px){
+  /* The old two-column rules force width:calc(50% - 6px)!important on every item,
+     which halves each grid cell and wrapped FINISH at 667x375. */
+  #screen-over.results-screen>*,#screen-result.results-screen>*{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important}
+  #screen-over.results-screen .result-actions,#screen-result.results-screen .result-actions{width:100%!important}
+  /* Compact track header so the first track card clears the bottom safe area. */
+  #screen-tracks .flow-head{display:flex;height:44px;min-height:44px;max-height:44px;margin:0;align-items:center;gap:8px;overflow:visible}
+  #screen-tracks .flow-title{display:flex;flex-direction:column;justify-content:center;min-width:0}
+  #screen-tracks .flow-title h2:after{display:none!important;content:none!important}
+  #screen-tracks .flow-title .kicker{margin:0 0 1px;padding:0;font-size:9px;line-height:1}
+  #screen-tracks .flow-head h2{margin:0!important;font-size:18px!important;line-height:1.05!important;height:auto!important;min-height:0}
+  #screen-tracks .flow-back{min-height:44px;padding:4px 10px;font-size:13px}
+}
+@media (orientation:landscape) and (max-height:480px) and (max-width:720px){
+  /* 667x375: cup cards were half width and the three-column cup layout broke text
+     into vertical letters. Stack cup info and drop the decorative CTA label. */
+  #screen-modes #cupEntry,#screen-modes #weeklyCupEntry{
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+    grid-template-areas:"top" "track" "meta" "best"!important;
+    column-gap:0!important;row-gap:0!important;align-content:center!important;
+    padding:3px 8px!important;min-height:52px!important;
+  }
+  #screen-modes #cupEntry .weekly-cup-go,#screen-modes #weeklyCupEntry .weekly-cup-go{display:none!important}
+  #screen-modes #cupEntry .weekly-cup-kicker,#screen-modes #weeklyCupEntry .weekly-cup-kicker{font-size:8px!important;padding:1px 4px!important}
+  #screen-modes #cupEntry .weekly-cup-week,#screen-modes #weeklyCupEntry .weekly-cup-week{font-size:10px!important}
+  #screen-modes #cupEntry .weekly-cup-track,#screen-modes #weeklyCupEntry .weekly-cup-track{font-size:13px!important;line-height:1.05!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #screen-modes #cupEntry .weekly-cup-meta,#screen-modes #weeklyCupEntry .weekly-cup-meta,
+  #screen-modes #cupEntry .weekly-cup-best,#screen-modes #weeklyCupEntry .weekly-cup-best{font-size:9px!important;line-height:1.1!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #screen-modes .mode-list .mode-card{grid-template-columns:22px minmax(0,1fr) auto!important;column-gap:5px!important;min-height:48px!important;padding:2px 6px!important}
+  #screen-modes .mode-card .mode-card-art{width:22px!important;height:22px!important}
+  #screen-modes .mode-card .mode-card-art svg{width:15px!important;height:15px!important}
+  #screen-modes .mode-card b{font-size:11.5px!important;line-height:1.05!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #screen-modes .mode-card .mode-card-best{font-size:8px!important;padding:1px 4px!important;max-width:92px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #screen-modes .mode-card .mode-card-blurb{font-size:9px!important}
+}
+
+@media (orientation:landscape) and (max-height:480px) and (max-width:960px){
+  /* Keep the corner BRAKE hint clear of the combo HUD and the coach card. */
+  #brakeHint.brake-hint{top:auto;bottom:calc(var(--v242-sb) + 88px)}
+}
+
+/* v242: portrait safe-area fixes for the notch and home bar (zero insets keep the old padding). */
+@media (orientation:portrait){
+  #screen-garage{padding-top:max(34px, calc(env(safe-area-inset-top) + 10px))!important;padding-bottom:max(18px, calc(env(safe-area-inset-bottom) + 8px))!important}
+  #screen-modes,#screen-tracks{padding-bottom:max(20px, calc(env(safe-area-inset-bottom) + 8px))!important}
+}
