@@ -960,7 +960,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #statsTrafficRun .traffic-record-row b{text-align:left;flex-basis:100%}
 }
 
-/* v242: Frame report card. Compact poster-style card in the pause/settings
+/* v243: Frame report card. Compact poster-style card in the pause/settings
    style. Fits 360x640 and 390x844 without clipping or scrolling. */
 .frame-report-panel{z-index:42;padding:8px;overflow:hidden;align-items:center;justify-content:center}
 .frame-report-card{width:100%;max-width:420px;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);overflow:hidden!important;display:flex;flex-direction:column;gap:8px;padding:14px 12px 12px;background:var(--u-ink-2);border:3px solid #000;border-top:8px solid var(--u-yellow);border-radius:18px;box-shadow:6px 6px 0 var(--u-yellow),0 18px 44px rgba(0,0,0,.55)}
@@ -1004,16 +1004,16 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 #minimapMarker.hidden,#minimap.hidden + #minimapMarker,body.sweeping #minimapMarker,body.startline #minimapMarker,body.gatezone #minimapMarker,body.countdown-on #minimapMarker{display:none!important}
 #minimapMarker i{position:absolute;left:0;top:0;width:18.2px;height:18.2px;background-size:100% 100%;background-repeat:no-repeat;transform-origin:50% 50%;will-change:transform}
 
-/* ===== v242: phone landscape + notch / home-bar safe-area layout =====
+/* ===== v243: phone landscape + notch / home-bar safe-area layout =====
    Landscape-only layout corrections. No gameplay or rendering rules here.
    Left/right insets cover a notch in landscape; bottom covers the home bar. */
 @media (orientation:landscape) and (max-height:480px) and (max-width:960px){
   :root{
-    --v242-st: max(10px, calc(env(safe-area-inset-top) + 4px));
-    --v242-sb: max(6px, calc(env(safe-area-inset-bottom) + 4px));
-    --v242-sl: max(10px, calc(env(safe-area-inset-left) + 6px));
-    --v242-sr: max(10px, calc(env(safe-area-inset-right) + 6px));
-    --hud-safe-top: var(--v242-st);
+    --v243-st: max(10px, calc(env(safe-area-inset-top) + 4px));
+    --v243-sb: max(6px, calc(env(safe-area-inset-bottom) + 4px));
+    --v243-sl: max(10px, calc(env(safe-area-inset-left) + 6px));
+    --v243-sr: max(10px, calc(env(safe-area-inset-right) + 6px));
+    --hud-safe-top: var(--v243-st);
     --hud-row-top: calc(var(--hud-safe-top) + 98px);
     --minimap-size: 86px;
     --minimap-top: calc(var(--hud-safe-top) + 146px);
@@ -1024,18 +1024,18 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   }
 
   /* --- Race HUD, minimap + marker, pause/mute, touch controls --- */
-  #hud{padding: var(--v242-st) var(--v242-sr) 0 var(--v242-sl);gap:6px}
+  #hud{padding: var(--v243-st) var(--v243-sr) 0 var(--v243-sl);gap:6px}
   #hud .hud-block{max-width:100%}
-  /* v242 hid the minimap in landscape but left the marker floating over the speed HUD. */
-  #minimap:not(.hidden){display:block!important;top:var(--minimap-top);right:var(--v242-sr);width:86px;height:86px;border-radius:8px}
+  /* v243 hid the minimap in landscape but left the marker floating over the speed HUD. */
+  #minimap:not(.hidden){display:block!important;top:var(--minimap-top);right:var(--v243-sr);width:86px;height:86px;border-radius:8px}
   body.sweeping #minimap,body.startline #minimap,body.gatezone #minimap,body.countdown-on #minimap{display:none!important}
-  #minimapMarker{top:var(--minimap-top);right:var(--v242-sr);width:86px;height:86px}
-  .pause-open{left:var(--v242-sl);right:auto;top:var(--pause-top);width:44px;height:44px;min-height:44px;padding:0;font-size:13px}
-  .mute-open{left:calc(var(--v242-sl) + 50px);right:auto;top:var(--pause-top)}
-  #touch{padding:0 var(--v242-sr) var(--v242-sb) var(--v242-sl)}
-  .tbtn.nitro{right:calc(var(--v242-sr) + 132px);bottom:var(--v242-sb)}
-  #tutorialCard{left:var(--v242-sl);bottom:calc(var(--v242-sb) + 84px)}
-  #rushGateHint{bottom:calc(var(--v242-sb) + 4px)}
+  #minimapMarker{top:var(--minimap-top);right:var(--v243-sr);width:86px;height:86px}
+  .pause-open{left:var(--v243-sl);right:auto;top:var(--pause-top);width:44px;height:44px;min-height:44px;padding:0;font-size:13px}
+  .mute-open{left:calc(var(--v243-sl) + 50px);right:auto;top:var(--pause-top)}
+  #touch{padding:0 var(--v243-sr) var(--v243-sb) var(--v243-sl)}
+  .tbtn.nitro{right:calc(var(--v243-sr) + 132px);bottom:var(--v243-sb)}
+  #tutorialCard{left:var(--v243-sl);bottom:calc(var(--v243-sb) + 84px)}
+  #rushGateHint{bottom:calc(var(--v243-sb) + 4px)}
 
   /* --- Screen side padding for notch / rounded corners in landscape --- */
   #screen-modes, #screen-tracks, #screen-garage, #screen-over, #screen-result{padding-left:max(14px, calc(env(safe-area-inset-left) + 10px))!important;padding-right:max(14px, calc(env(safe-area-inset-right) + 10px))!important}
@@ -1068,7 +1068,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #screen-over.results-screen,#screen-result.results-screen{padding-top:max(16px, calc(env(safe-area-inset-top) + 12px))!important;padding-bottom:max(24px, calc(env(safe-area-inset-bottom) + 10px))!important}
 
   /* --- Pause card: compact two-column landscape panel, all controls visible --- */
-  #pause.pause-menu{padding:var(--v242-st) var(--v242-sr) var(--v242-sb) var(--v242-sl)!important;justify-content:center;align-items:center;overflow-y:auto;overflow-x:hidden}
+  #pause.pause-menu{padding:var(--v243-st) var(--v243-sr) var(--v243-sb) var(--v243-sl)!important;justify-content:center;align-items:center;overflow-y:auto;overflow-x:hidden}
   #pause.pause-menu>.pause-panel{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);grid-template-rows:auto auto auto auto auto;column-gap:10px;row-gap:5px;align-items:start;width:100%;max-width:700px;padding:8px 12px 10px}
   #pause.pause-menu>.pause-panel>.kicker{grid-column:1 / -1;justify-self:center;padding:2px 9px;font-size:8px;line-height:1.1}
   #pause.pause-menu>.pause-panel>h2{grid-column:1;grid-row:2;justify-self:center;font-size:32px;line-height:.9}
@@ -1082,7 +1082,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #pause.pause-menu>.pause-panel>.pause-tools button{min-height:38px!important;padding:4px 5px!important;font-size:10px!important;line-height:1.08!important;border-radius:6px!important}
 }
 
-/* v242 follow-up: narrow landscape finish columns, compact track header, narrow mode cards */
+/* v243 follow-up: narrow landscape finish columns, compact track header, narrow mode cards */
 @media (orientation:landscape) and (max-height:480px) and (max-width:960px){
   /* The old two-column rules force width:calc(50% - 6px)!important on every item,
      which halves each grid cell and wrapped FINISH at 667x375. */
@@ -1121,11 +1121,18 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 
 @media (orientation:landscape) and (max-height:480px) and (max-width:960px){
   /* Keep the corner BRAKE hint clear of the combo HUD and the coach card. */
-  #brakeHint.brake-hint{top:auto;bottom:calc(var(--v242-sb) + 88px)}
+  #brakeHint.brake-hint{top:auto;bottom:calc(var(--v243-sb) + 88px)}
 }
 
-/* v242: portrait safe-area fixes for the notch and home bar (zero insets keep the old padding). */
+/* v243: portrait safe-area fixes for the notch and home bar (zero insets keep the old padding). */
 @media (orientation:portrait){
   #screen-garage{padding-top:max(34px, calc(env(safe-area-inset-top) + 10px))!important;padding-bottom:max(18px, calc(env(safe-area-inset-bottom) + 8px))!important}
   #screen-modes,#screen-tracks{padding-bottom:max(20px, calc(env(safe-area-inset-bottom) + 8px))!important}
 }
+
+
+/* v243: touch controls answer without browser gesture delay. The buttons
+   handle input on pointerdown, so they must not wait for tap or scroll rules. */
+.tbtn{-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:none}
+.pause-open{-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:none}
+.pause-actions button,.pause-tools button,.pause-mute-row button,.pause-confirm button{touch-action:manipulation}
