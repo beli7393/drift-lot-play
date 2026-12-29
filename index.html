@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v209.js">
+<link rel="modulepreload" href="game-v210.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -129,6 +129,7 @@
 <span class="label">Combo</span>
 <div class="number-row"><b id="chain" class="metric">0</b><span id="mult">×1</span></div>
 <span id="comboTag" class="combo-tag" aria-live="polite"></span>
+<span id="comboAlert" class="combo-alert" role="status" aria-live="polite"></span>
 <div id="nitroMeter" class="nitro" role="meter" aria-label="NOS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="ready">
 <span class="nitro-label">NOS</span>      <span class="nitro-track"><i id="nitroFill"></i></span>
 </div>
@@ -348,7 +349,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v209</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v210</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -681,11 +682,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v209</p>
-      <h2 id="whatsNewTitle">What's new in v209</h2>
+      <p class="kicker">v210</p>
+      <h2 id="whatsNewTitle">What's new in v210</h2>
     </div>
   </div>
-  <p class="wn-lede">v209 adds a proper race start countdown. A dark, yellow and cream start gantry card shows three lights and a big 3-2-1 count, then all three lights turn green for GO. The race clock and the car stay still until green. Tap, Esc or gamepad A skips the countdown and starts the race at once. Each light and green have a short sound cue after the first race frame.</p>
+  <p class="wn-lede">v210 makes crashes and wall scrapes feel real. A light wall scrape takes part of your combo, shows a small warning flash near the combo meter and plays a soft scrape sound. A hard hit adds a short camera shake and a bigger combo loss, then resets the combo meter with a clear reason. Short cool-downs stop one crash from firing the effect many times. Touch, keyboard and gamepad all use the same physics, and nothing covers the road on a phone.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1040,7 +1041,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v209.js"></script>
+<script type="module" src="game-v210.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

@@ -726,6 +726,17 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #pause.pause-menu .pause-panel .pause-tools button{min-height:44px;padding:6px 5px;font-size:10px}
 }
 
+/* v210: compact wall scrape and hard hit feedback near the combo meter.
+   Small warning pill only; no full screen flash and nothing that hides the road. */
+.chain-block{position:relative}
+.combo-alert{position:absolute;top:100%;left:50%;z-index:8;margin-top:3px;padding:2px 7px;max-width:calc(100vw - 24px);font-family:var(--font);font-size:10px;font-weight:800;letter-spacing:.08em;line-height:1.15;white-space:nowrap;color:var(--u-ink-text);background:var(--u-yellow);border:2px solid var(--u-ink-deep);border-radius:4px;box-shadow:2px 2px 0 var(--u-ink-deep);pointer-events:none;opacity:0;transform:translate(-50%,-3px);transition:opacity .12s ease-out,transform .12s ease-out}
+.combo-alert.show{opacity:1;transform:translate(-50%,0);animation:v210-alert .42s ease-out}
+.combo-alert.warn{background:var(--u-yellow);color:var(--u-ink-text)}
+.combo-alert.hard{background:var(--u-cream);color:var(--u-ink-text);border-color:var(--u-pink);box-shadow:3px 3px 0 var(--u-pink)}
+@keyframes v210-alert{0%{opacity:.35} 35%{opacity:1} 100%{opacity:.88}}
+@media (max-width:380px) and (max-height:700px){.combo-alert{font-size:8px;padding:1px 5px;letter-spacing:.05em}}
+@media (prefers-reduced-motion: reduce){.combo-alert.show{animation:none}}
+
 /* v209: start gantry countdown card, dark / yellow / cream poster style.
    Three lights step down with 3-2-1, then all turn green for GO. Big digits
    read at 360x640 and the card stays inside 360x640, 390x844 and 1920x1080. */
