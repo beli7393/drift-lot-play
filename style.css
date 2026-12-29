@@ -960,7 +960,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   #statsTrafficRun .traffic-record-row b{text-align:left;flex-basis:100%}
 }
 
-/* v238: Frame report card. Compact poster-style card in the pause/settings
+/* v239: Frame report card. Compact poster-style card in the pause/settings
    style. Fits 360x640 and 390x844 without clipping or scrolling. */
 .frame-report-panel{z-index:42;padding:8px;overflow:hidden;align-items:center;justify-content:center}
 .frame-report-card{width:100%;max-width:420px;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);overflow:hidden!important;display:flex;flex-direction:column;gap:8px;padding:14px 12px 12px;background:var(--u-ink-2);border:3px solid #000;border-top:8px solid var(--u-yellow);border-radius:18px;box-shadow:6px 6px 0 var(--u-yellow),0 18px 44px rgba(0,0,0,.55)}
@@ -999,3 +999,7 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
   .frame-report-card .share-note{font-size:10px}
   .frame-report-card .report-actions .big{min-height:44px;font-size:11px}
 }
+#minimapMarker{position:fixed;top:var(--minimap-top,calc(max(10px,env(safe-area-inset-top)) + 128px));right:12px;width:86px;height:86px;z-index:6;pointer-events:none;display:none}
+#minimapMarker.on{display:block}
+#minimapMarker.hidden,#minimap.hidden + #minimapMarker,body.sweeping #minimapMarker,body.startline #minimapMarker,body.gatezone #minimapMarker,body:has(.countdown:not(.hidden)) #minimapMarker{display:none!important}
+#minimapMarker i{position:absolute;left:0;top:0;width:18.2px;height:18.2px;background-size:100% 100%;background-repeat:no-repeat;transform-origin:50% 50%;will-change:transform}
