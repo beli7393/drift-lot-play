@@ -1,0 +1,434 @@
+{
+ "base": "http://127.0.0.1:42175/",
+ "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+ "viewport": {
+  "width": 390,
+  "height": 844
+ },
+ "scenarios": {
+  "A_on_default": {
+   "switchBefore": {
+    "supported": true,
+    "text": "On",
+    "pressed": "true",
+    "savedVibration": true,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "race": {
+    "label": "A-on-default",
+    "supported": true,
+    "nitroStateAfterDown": "active",
+    "nitroStateNow": "active",
+    "crashLast": {
+     "type": "crash",
+     "at": 13905,
+     "lost": 600,
+     "impact": 16.095358433136305,
+     "cause": "edge",
+     "cooldown": 0.9,
+     "shake": false,
+     "shakeSeconds": 0.28,
+     "shakePower": 0.62
+    },
+    "overVisible": true,
+    "markers": {
+     "nitroStart": 13138,
+     "nitroEnd": 13752,
+     "crashStart": 13858,
+     "finishStart": 14177,
+     "end": 15541
+    },
+    "allCalls": [
+     {
+      "pattern": 12,
+      "t": 13140
+     },
+     {
+      "pattern": 25,
+      "t": 13904
+     },
+     {
+      "pattern": 25,
+      "t": 14283
+     }
+    ],
+    "nitroCalls": [
+     {
+      "pattern": 12,
+      "t": 13140
+     }
+    ],
+    "crashCalls": [
+     {
+      "pattern": 25,
+      "t": 13904
+     }
+    ],
+    "finishCalls": [
+     {
+      "pattern": 25,
+      "t": 14283
+     }
+    ],
+    "outsideCalls": [],
+    "delaysMs": {
+     "nitroDownToActive": 5,
+     "nitroCall": 2,
+     "crashCall": 46,
+     "finishCall": 106,
+     "finishWindow": 1364
+    },
+    "totalCalls": 3,
+    "nitroDown": {
+     "state": "active",
+     "buttonState": "active",
+     "active": true,
+     "downMs": 5
+    },
+    "pageErrors": []
+   }
+  },
+  "B_off_switch": {
+   "switchBefore": {
+    "supported": true,
+    "text": "On",
+    "pressed": "true",
+    "savedVibration": true,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "switchAfter": {
+    "supported": true,
+    "text": "Off",
+    "pressed": "false",
+    "savedVibration": false,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "race": {
+    "label": "B-off-switch",
+    "supported": true,
+    "nitroStateAfterDown": "active",
+    "nitroStateNow": "active",
+    "crashLast": {
+     "type": "crash",
+     "at": 12727,
+     "lost": 600,
+     "impact": 16.095358433136308,
+     "cause": "edge",
+     "cooldown": 0.9,
+     "shake": false,
+     "shakeSeconds": 0.28,
+     "shakePower": 0.62
+    },
+    "overVisible": true,
+    "markers": {
+     "nitroStart": 11987,
+     "nitroEnd": 12593,
+     "crashStart": 12696,
+     "finishStart": 12993,
+     "end": 14266
+    },
+    "allCalls": [],
+    "nitroCalls": [],
+    "crashCalls": [],
+    "finishCalls": [],
+    "outsideCalls": [],
+    "delaysMs": {
+     "nitroDownToActive": 3,
+     "nitroCall": null,
+     "crashCall": null,
+     "finishCall": null,
+     "finishWindow": 1273
+    },
+    "totalCalls": 0,
+    "nitroDown": {
+     "state": "active",
+     "buttonState": "active",
+     "active": true,
+     "downMs": 3
+    },
+    "pageErrors": []
+   }
+  },
+  "C_off_after_reload": {
+   "switchState": {
+    "supported": true,
+    "text": "Off",
+    "pressed": "false",
+    "savedVibration": false,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "race": {
+    "label": "C-off-after-reload",
+    "supported": true,
+    "nitroStateAfterDown": "active",
+    "nitroStateNow": "active",
+    "crashLast": {
+     "type": "crash",
+     "at": 13621,
+     "lost": 600,
+     "impact": 16.09535843313631,
+     "cause": "edge",
+     "cooldown": 0.9,
+     "shake": false,
+     "shakeSeconds": 0.28,
+     "shakePower": 0.62
+    },
+    "overVisible": true,
+    "markers": {
+     "nitroStart": 12898,
+     "nitroEnd": 13504,
+     "crashStart": 13607,
+     "finishStart": 13888,
+     "end": 15213
+    },
+    "allCalls": [],
+    "nitroCalls": [],
+    "crashCalls": [],
+    "finishCalls": [],
+    "outsideCalls": [],
+    "delaysMs": {
+     "nitroDownToActive": 4,
+     "nitroCall": null,
+     "crashCall": null,
+     "finishCall": null,
+     "finishWindow": 1325
+    },
+    "totalCalls": 0,
+    "nitroDown": {
+     "state": "active",
+     "buttonState": "active",
+     "active": true,
+     "downMs": 4
+    },
+    "pageErrors": []
+   }
+  },
+  "D_on_after_reload": {
+   "switchBefore": {
+    "supported": true,
+    "text": "Off",
+    "pressed": "false",
+    "savedVibration": false,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "switchAfterToggle": {
+    "supported": true,
+    "text": "On",
+    "pressed": "true",
+    "savedVibration": true,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "switchAfterReload": {
+    "supported": true,
+    "text": "On",
+    "pressed": "true",
+    "savedVibration": true,
+    "note": "Short buzz on a hard hit, on nitro start and on the finish.",
+    "settingsVisible": true
+   },
+   "race": {
+    "label": "D-on-after-reload",
+    "supported": true,
+    "nitroStateAfterDown": "active",
+    "nitroStateNow": "active",
+    "crashLast": {
+     "type": "crash",
+     "at": 12926,
+     "lost": 600,
+     "impact": 16.095358433136315,
+     "cause": "edge",
+     "cooldown": 0.9,
+     "shake": false,
+     "shakeSeconds": 0.28,
+     "shakePower": 0.62
+    },
+    "overVisible": true,
+    "markers": {
+     "nitroStart": 12146,
+     "nitroEnd": 12756,
+     "crashStart": 12860,
+     "finishStart": 13197,
+     "end": 14564
+    },
+    "allCalls": [
+     {
+      "pattern": 12,
+      "t": 12147
+     },
+     {
+      "pattern": 25,
+      "t": 12925
+     },
+     {
+      "pattern": 25,
+      "t": 13320
+     }
+    ],
+    "nitroCalls": [
+     {
+      "pattern": 12,
+      "t": 12147
+     }
+    ],
+    "crashCalls": [
+     {
+      "pattern": 25,
+      "t": 12925
+     }
+    ],
+    "finishCalls": [
+     {
+      "pattern": 25,
+      "t": 13320
+     }
+    ],
+    "outsideCalls": [],
+    "delaysMs": {
+     "nitroDownToActive": 3,
+     "nitroCall": 1,
+     "crashCall": 65,
+     "finishCall": 123,
+     "finishWindow": 1367
+    },
+    "totalCalls": 3,
+    "nitroDown": {
+     "state": "active",
+     "buttonState": "active",
+     "active": true,
+     "downMs": 3
+    },
+    "pageErrors": []
+   }
+  },
+  "E_vibrate_deleted": {
+   "deleted": {
+    "prototypeHas": false,
+    "ownHas": false,
+    "type": "undefined"
+   },
+   "switchState": {
+    "supported": false,
+    "text": "On",
+    "pressed": "true",
+    "savedVibration": true,
+    "note": "This device does not vibrate.",
+    "settingsVisible": true
+   },
+   "race": {
+    "label": "E-vibrate-deleted",
+    "supported": false,
+    "nitroStateAfterDown": "active",
+    "nitroStateNow": "active",
+    "crashLast": {
+     "type": "crash",
+     "at": 14030,
+     "lost": 600,
+     "impact": 16.09535843313631,
+     "cause": "edge",
+     "cooldown": 0.9,
+     "shake": false,
+     "shakeSeconds": 0.28,
+     "shakePower": 0.62
+    },
+    "overVisible": true,
+    "markers": {
+     "nitroStart": 13185,
+     "nitroEnd": 13812,
+     "crashStart": 13924,
+     "finishStart": 14305,
+     "end": 15671
+    },
+    "allCalls": [],
+    "nitroCalls": [],
+    "crashCalls": [],
+    "finishCalls": [],
+    "outsideCalls": [],
+    "delaysMs": {
+     "nitroDownToActive": 3,
+     "nitroCall": null,
+     "crashCall": null,
+     "finishCall": null,
+     "finishWindow": 1366
+    },
+    "totalCalls": 0,
+    "nitroDown": {
+     "state": "active",
+     "buttonState": "active",
+     "active": true,
+     "downMs": 3
+    },
+    "pageErrors": []
+   }
+  }
+ },
+ "summary": {
+  "A_on_default": {
+   "nitroPatterns": [
+    12
+   ],
+   "crashPatterns": [
+    25
+   ],
+   "finishPatterns": [
+    25
+   ],
+   "totalCalls": 3,
+   "nitroActive": true,
+   "crashSeen": true,
+   "finishScreen": true,
+   "pageErrors": 0
+  },
+  "B_off_switch": {
+   "nitroPatterns": [],
+   "crashPatterns": [],
+   "finishPatterns": [],
+   "totalCalls": 0,
+   "nitroActive": true,
+   "crashSeen": true,
+   "finishScreen": true,
+   "pageErrors": 0
+  },
+  "C_off_after_reload": {
+   "nitroPatterns": [],
+   "crashPatterns": [],
+   "finishPatterns": [],
+   "totalCalls": 0,
+   "nitroActive": true,
+   "crashSeen": true,
+   "finishScreen": true,
+   "pageErrors": 0
+  },
+  "D_on_after_reload": {
+   "nitroPatterns": [
+    12
+   ],
+   "crashPatterns": [
+    25
+   ],
+   "finishPatterns": [
+    25
+   ],
+   "totalCalls": 3,
+   "nitroActive": true,
+   "crashSeen": true,
+   "finishScreen": true,
+   "pageErrors": 0
+  },
+  "E_vibrate_deleted": {
+   "nitroPatterns": [],
+   "crashPatterns": [],
+   "finishPatterns": [],
+   "totalCalls": 0,
+   "nitroActive": true,
+   "crashSeen": true,
+   "finishScreen": true,
+   "pageErrors": 0
+  }
+ }
+}
