@@ -1,14 +1,14 @@
 /* SLIDE CITY offline cache (v209).
    CACHE is the version key. It matches the game-vNN*.js bundle names, so a
    new build uses a new cache and the activate step deletes every old cache.
-   FILES lists the whole offline game: the page shell, every JS bundle, the 16
+   FILES lists the whole offline game: the page shell, every JS bundle, the 18
    track assets under assets/tracks/, fonts, icons, car photos, UI art, HDRI
    and sounds. The page asks the worker to cache all of FILES on the first
    visit and shows a real progress bar from the worker's progress messages.
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay. */
 
-const CACHE = "driftlot-v217";
+const CACHE = "driftlot-v218";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -36,6 +36,8 @@ const FILES = [
   "assets/tracks/midnightbay.json",
   "assets/tracks/firegorge.json",
   "assets/tracks/neondistrict.json",
+  "assets/tracks/backstreet.json",
+  "assets/tracks/seaboard.json",
   "assets/bungee-400.woff2",
   "assets/barlow-condensed-500.woff2",
   "assets/barlow-condensed-600.woff2",
@@ -71,25 +73,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v217.js",
-  "game-v217-core.js",
-  "game-v217-showroom.js",
-  "game-v217-audio.js",
-  "game-v217-scenery.js",
-  "game-v217-runtime.js",
-  "game-v217-garage-screen.js",
-  "game-v217-stats-screen.js",
-  "game-v217-glb.js",
-  "game-v217-landmarks.js",
-  "game-v217-engine.js",
-  "game-v217-career.js",
-  "game-v217-hub.js",
-  "game-v217-modes.js",
-  "game-v217-tracks.js",
-  "game-v217-share.js",
-  "game-v217-ghost.js",
-  "game-v217-records.js",
-  "game-v217-weekly.js",
+  "game-v218.js",
+  "game-v218-core.js",
+  "game-v218-showroom.js",
+  "game-v218-audio.js",
+  "game-v218-scenery.js",
+  "game-v218-runtime.js",
+  "game-v218-garage-screen.js",
+  "game-v218-stats-screen.js",
+  "game-v218-glb.js",
+  "game-v218-landmarks.js",
+  "game-v218-engine.js",
+  "game-v218-career.js",
+  "game-v218-hub.js",
+  "game-v218-modes.js",
+  "game-v218-tracks.js",
+  "game-v218-share.js",
+  "game-v218-ghost.js",
+  "game-v218-records.js",
+  "game-v218-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

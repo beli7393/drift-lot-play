@@ -1,0 +1,114 @@
+{
+  "id": "seaboard",
+  "name": "SEABOARD",
+  "subtitle": "Wide coastal sweepers",
+  "difficulty": {
+    "level": 18,
+    "label": "Immortal"
+  },
+  "unlockScore": 3300,
+  "width": 19.2,
+  "layout": [
+    [
+      -153,
+      -41
+    ],
+    [
+      -108,
+      -70
+    ],
+    [
+      -50,
+      -83
+    ],
+    [
+      14,
+      -79
+    ],
+    [
+      72,
+      -59
+    ],
+    [
+      121,
+      -22
+    ],
+    [
+      144,
+      23
+    ],
+    [
+      133,
+      65
+    ],
+    [
+      95,
+      95
+    ],
+    [
+      41,
+      106
+    ],
+    [
+      -18,
+      97
+    ],
+    [
+      -76,
+      103
+    ],
+    [
+      -130,
+      83
+    ],
+    [
+      -160,
+      40
+    ],
+    [
+      -166,
+      -5
+    ]
+  ],
+  "tuning": {
+    "engineForce": 17.6,
+    "grip": 8,
+    "gripHandbrake": 1.2,
+    "steerRate": 1.5,
+    "steerHighSpeedCut": 0.24,
+    "gripLossSpeed": 27
+  },
+  "theme": {
+    "sky": "#63c7df",
+    "skyTop": "#1f5a99",
+    "fog": "#c9e7e8",
+    "fogNear": 120,
+    "fogFar": 340,
+    "ground": "#d9c58c",
+    "shoulder": "#eedfb4",
+    "road": "#3d444a",
+    "roadLine": "#f7f4e6",
+    "centerLine": "#ff8a4c",
+    "hemiSky": "#fff4dc",
+    "hemiGround": "#6b5b42",
+    "hemiInt": 1.03,
+    "sunColor": "#fff0c4",
+    "sunInt": 2.35,
+    "sunPos": [
+      110,
+      65,
+      20
+    ],
+    "accent": "#ff7a45",
+    "props": "seaboard",
+    "surface": "asphalt",
+    "mood": "morning",
+    "buildingColors": [
+      "#e8dcc0",
+      "#c9b28b",
+      "#f2ead5"
+    ],
+    "windowColor": "#ffe0a6",
+    "previewWarm": "#ffb06b"
+  }
+}

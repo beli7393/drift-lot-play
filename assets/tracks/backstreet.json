@@ -1,0 +1,132 @@
+{
+  "id": "backstreet",
+  "name": "BACKSTREET",
+  "subtitle": "Tight neon city circuit",
+  "difficulty": {
+    "level": 17,
+    "label": "Paragon"
+  },
+  "unlockScore": 2700,
+  "width": 10.8,
+  "layout": [
+    [
+      -67,
+      -38
+    ],
+    [
+      -41,
+      -44
+    ],
+    [
+      -19,
+      -33
+    ],
+    [
+      4,
+      -41
+    ],
+    [
+      24,
+      -31
+    ],
+    [
+      48,
+      -37
+    ],
+    [
+      63,
+      -19
+    ],
+    [
+      50,
+      -2
+    ],
+    [
+      27,
+      -8
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      30,
+      18
+    ],
+    [
+      54,
+      11
+    ],
+    [
+      65,
+      29
+    ],
+    [
+      41,
+      41
+    ],
+    [
+      15,
+      31
+    ],
+    [
+      -9,
+      42
+    ],
+    [
+      -37,
+      36
+    ],
+    [
+      -56,
+      17
+    ],
+    [
+      -71,
+      -9
+    ]
+  ],
+  "tuning": {
+    "engineForce": 15.2,
+    "grip": 8.4,
+    "gripHandbrake": 1.28,
+    "steerRate": 2.22,
+    "steerHighSpeedCut": 0.44,
+    "gripLossSpeed": 13
+  },
+  "theme": {
+    "sky": "#170b2c",
+    "skyTop": "#05030f",
+    "fog": "#130e24",
+    "fogNear": 60,
+    "fogFar": 190,
+    "ground": "#10111b",
+    "shoulder": "#1c1a2a",
+    "road": "#17161f",
+    "roadLine": "#ece6ff",
+    "centerLine": "#ff3d9a",
+    "hemiSky": "#b198ff",
+    "hemiGround": "#120b20",
+    "hemiInt": 0.8,
+    "sunColor": "#ffc4ea",
+    "sunInt": 1.12,
+    "sunPos": [
+      46,
+      76,
+      22
+    ],
+    "accent": "#ff3d9a",
+    "props": "backstreet",
+    "surface": "asphalt",
+    "mood": "night",
+    "night": true,
+    "lightColor": "#ffb3e6",
+    "buildingColors": [
+      "#1b102c",
+      "#26153f",
+      "#140c22"
+    ],
+    "windowColor": "#ff8bd0",
+    "previewWarm": "#ff4fa8"
+  }
+}
