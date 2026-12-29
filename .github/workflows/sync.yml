@@ -38,5 +38,5 @@ jobs:
             echo "no changes"
           else
             git commit -m "$SYNC_MSG"
-            git push origin HEAD:deploy-v242-20261229
+            git push origin HEAD:main
           fi
