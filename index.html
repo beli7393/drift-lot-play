@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v231.js">
+<link rel="modulepreload" href="game-v232.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -231,7 +231,7 @@
 <button id="pauseSettings" class="ghost" type="button">Settings</button>
 <button id="pauseHelp" class="ghost" type="button">Help</button>
 <button id="pauseFpsToggle" class="ghost" type="button" aria-pressed="false" aria-label="FPS readout: Off">FPS readout: Off</button>
-<button id="pauseReport" class="ghost" type="button">Send phone report</button>
+<button id="pauseReport" class="ghost pause-report-line" type="button">Phone feels slow? Open Frame report</button>
 <button id="photoPause" class="pause-photo ghost hidden" type="button" aria-label="Photo mode">Photo mode</button>
 </div>
 </div>
@@ -350,7 +350,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v231</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v232</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -791,11 +791,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v231</p>
-      <h2 id="whatsNewTitle">What's new in v231</h2>
+      <p class="kicker">v232</p>
+      <h2 id="whatsNewTitle">What's new in v232</h2>
     </div>
   </div>
-  <p class="wn-lede">v231 cuts RAINLINE rain lines and wet-road glow quads further. Light rain drops from 380 to 260 streaks with 14 splashes, and lamp pools, lamp streaks and sign reflections each cover about a third less area while every instance stays. v231 cuts NEON DISTRICT and BACKSTREET lamp reflections and lightens the race HUD map redraw and rival place checks. Lamp glow pools are smaller with every glow instance kept, and the map and place HUD allocate less each tick. v231 cuts overdraw on HARBOR, GREEN HELL and MIDNIGHT BAY. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks on those tracks. The wet sheen map is sampled without anisotropy on all wet tracks. All three tracks keep their rain, lamp reflections and wet-road look. v231 cuts RAINLINE overdraw. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks. The wet road sheen is sampled without anisotropy, so the road shader costs less. RAINLINE keeps its rain, lamp reflections and teal wet-road sheen. v231 bakes the wet-road sheen into the road draw on RAINLINE and the other wet tracks, so the road draws once. The wet-road sheen keeps its colour, alpha, repeat and brightness. v231 cuts SEABOARD fill cost. The dry-road sheen is baked into the road draw instead of a second additive road layer, and the player underglow quad is smaller. v231 cuts transparent overdraw too: Puddles are removed and the road sheen is baked into the road draw. v231 cuts race frame spikes. Shader compiles and effect buffer uploads move into the countdown. Title record work waits until the title screen is back. Phone GPU settings stay at 0.85x render scale and 128 shadow map. SEABOARD keeps its road sheen look. Wet-night tracks keep their sheen, glow layers and neon feel. Cup, Daily, Career, Time Trial and TRAFFIC RUN records and share cards are unchanged.</p>
+  <p class="wn-lede">v232 adds a Frame report for the phone. Open it from Settings or from the small line on the pause card. It reads the last 10 seconds of race frames, or samples 10 seconds of race rendering while the report is open, then shows mean frame time, p95, worst frame, the share of frames over 33 ms, current quality level and render scale, DPR, screen size, and device memory and cores when the browser gives them. Copy puts one short text block with the version number on the clipboard. Share opens the phone's share sheet where the browser supports it. The report stays on the phone until you send it. Driving, look, draw calls and the settings pick are unchanged. v232 cuts RAINLINE rain lines and wet-road glow quads further. Light rain drops from 380 to 260 streaks with 14 splashes, and lamp pools, lamp streaks and sign reflections each cover about a third less area while every instance stays. v232 cuts NEON DISTRICT and BACKSTREET lamp reflections and lightens the race HUD map redraw and rival place checks. Lamp glow pools are smaller with every glow instance kept, and the map and place HUD allocate less each tick. v232 cuts overdraw on HARBOR, GREEN HELL and MIDNIGHT BAY. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks on those tracks. The wet sheen map is sampled without anisotropy on all wet tracks. All three tracks keep their rain, lamp reflections and wet-road look. v232 cuts RAINLINE overdraw. The wet-road lamp pools and reflections are smaller, and light rain uses fewer streaks. The wet road sheen is sampled without anisotropy, so the road shader costs less. RAINLINE keeps its rain, lamp reflections and teal wet-road sheen. v232 bakes the wet-road sheen into the road draw on RAINLINE and the other wet tracks, so the road draws once. The wet-road sheen keeps its colour, alpha, repeat and brightness. v232 cuts SEABOARD fill cost. The dry-road sheen is baked into the road draw instead of a second additive road layer, and the player underglow quad is smaller. v232 cuts transparent overdraw too: Puddles are removed and the road sheen is baked into the road draw. v232 cuts race frame spikes. Shader compiles and effect buffer uploads move into the countdown. Title record work waits until the title screen is back. Phone GPU settings stay at 0.85x render scale and 128 shadow map. SEABOARD keeps its road sheen look. Wet-night tracks keep their sheen, glow layers and neon feel. Cup, Daily, Career, Time Trial and TRAFFIC RUN records and share cards are unchanged.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -1013,8 +1013,8 @@
         <button id="fpsReadoutToggle" class="toggle" type="button" aria-pressed="false" aria-label="FPS readout: Off">Off</button>
       </div>
       <p class="set-note">Shows the current average fps and quality step in the top-left corner. Off by default. Press F, long-press the top-left corner, or add ?stats=1 to the URL to turn it on or off.</p>
-      <button id="phoneReportBtn" class="big ghost" type="button">Send phone report</button>
-      <p class="set-note">Builds a short report on this phone. Nothing is sent by itself. No upload and no tracking.</p>
+      <button id="phoneReportBtn" class="big ghost" type="button">Frame report</button>
+      <p class="set-note">Samples 10 seconds of race frames and builds a short report on this phone. Copy or share it yourself. Nothing is sent by itself. No upload and no tracking.</p>
     </section>
 
     <section class="set-group" aria-labelledby="accessTitle">
@@ -1069,19 +1069,33 @@
 </div>
 
 
-<div id="reportPanel" class="share-panel report-panel hidden" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
-  <div class="share-card report-card">
+<div id="reportPanel" class="share-panel report-panel frame-report-panel hidden" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="share-card report-card frame-report-card">
     <div class="share-head">
-      <h3 id="reportTitle">Phone report</h3>
+      <div>
+        <p class="kicker">Phone check</p>
+        <h3 id="reportTitle">Frame report</h3>
+      </div>
       <button id="reportClose" class="big ghost" type="button">Close</button>
     </div>
-    <pre id="reportText" class="report-text" tabindex="0" aria-label="Phone report text"></pre>
-    <div class="share-actions report-actions">
-      <button id="reportCopyBtn" class="big" type="button">Copy</button>
-      <button id="reportShareBtn" class="big ghost" type="button">Share</button>
-      <a id="reportMailLink" class="big ghost report-mail" href="mailto:mizeandmagic@outlook.com">Email report</a>
+    <p id="reportStatus" class="report-status" role="status" aria-live="polite">Sampling 10 seconds of race rendering...</p>
+    <div id="frameReportGrid" class="fr-grid" aria-label="Frame report values">
+      <div class="fr-cell fr-wide"><span>Sample</span><b id="frFrames">--</b></div>
+      <div class="fr-cell"><span>Mean frame</span><b id="frMean">--</b></div>
+      <div class="fr-cell"><span>p95 frame</span><b id="frP95">--</b></div>
+      <div class="fr-cell"><span>Worst frame</span><b id="frWorst">--</b></div>
+      <div class="fr-cell"><span>Over 33 ms</span><b id="frOver">--</b></div>
+      <div class="fr-cell fr-wide"><span>Quality</span><b id="frQuality">--</b></div>
+      <div class="fr-cell fr-wide"><span>Render scale</span><b id="frScale">--</b></div>
+      <div class="fr-cell fr-wide"><span>Screen</span><b id="frScreen">--</b></div>
+      <div class="fr-cell fr-wide"><span>Device</span><b id="frDevice">--</b></div>
     </div>
-    <p id="reportNote" class="share-note" role="status" aria-live="polite">Ready on this phone only. Nothing is sent until you copy, share or email it.</p>
+    <p id="reportNote" class="share-note" role="status" aria-live="polite">Ready on this phone only. Nothing is sent until you copy or share it.</p>
+    <div class="share-actions report-actions">
+      <button id="reportCopyBtn" class="big" type="button">Copy report</button>
+      <button id="reportShareBtn" class="big ghost hidden" type="button">Share</button>
+    </div>
+    <pre id="reportText" class="report-text" hidden aria-hidden="true"></pre>
   </div>
 </div>
 
@@ -1161,7 +1175,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v231.js"></script>
+<script type="module" src="game-v232.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
