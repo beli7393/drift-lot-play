@@ -642,3 +642,36 @@ body.button-size-large .tbtn[data-input="brake"]{width:72px;height:72px;font-siz
 #todayCard .today-compact-go{font-family:var(--font);font-size:16px;line-height:1;color:var(--u-cream)}
 }
 #frameGuardNotice{position:fixed;z-index:7;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);margin:0;padding:5px 10px;border-radius:4px;background:var(--surface);border:1px solid var(--line);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--paper);text-align:center;pointer-events:none;opacity:.94;white-space:nowrap;max-width:calc(100vw - 24px);text-shadow:0 2px 8px rgba(0,0,0,.8)}
+
+/* v207: local Time Trial ladder panel on the results screen. Dark with yellow
+   and cream, one column, readable at 390 px wide. */
+#screen-over #ttPanel{display:flex;flex-direction:column;gap:8px;width:100%;padding:10px;background:#0a070f;border:3px solid #000;border-radius:14px;box-shadow:4px 4px 0 var(--y);color:var(--u-cream)}
+#screen-over #ttPanel[hidden]{display:none!important}
+#screen-over #ttPanel .tt-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#screen-over #ttPanel .tt-heading{display:flex;flex-direction:column;gap:2px;min-width:0}
+#screen-over #ttPanel .tt-kicker{font-family:var(--mono);font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--u-cream);opacity:.8}
+#screen-over #ttPanel .tt-best{font-family:var(--display);font-size:clamp(18px,5.6vw,24px);font-weight:900;line-height:1;letter-spacing:.01em;color:var(--y);font-variant-numeric:tabular-nums}
+#screen-over #ttPanel .tt-ghost{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+#screen-over #ttPanel .tt-ghost-label{font-family:var(--mono);font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--u-cream)}
+#screen-over #ttPanel #ttGhostToggle{min-width:56px;min-height:44px;margin:0;padding:6px 12px;font-family:var(--mono);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--u-cream)!important;background:var(--u-ink-2)!important;border:2px solid var(--u-cream)!important;border-radius:8px;box-shadow:2px 2px 0 #000}
+#screen-over #ttPanel #ttGhostToggle.on{color:#000!important;background:var(--y)!important;border-color:#000!important}
+#screen-over #ttPanel .tt-list{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+#screen-over #ttPanel .tt-row{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 8px;background:var(--u-ink-2);border:2px solid #000;border-radius:10px}
+#screen-over #ttPanel .tt-row.best{border-color:var(--y);background:#141006}
+#screen-over #ttPanel .tt-rank{display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:26px;height:26px;font-family:var(--display);font-size:15px;font-weight:900;color:var(--u-cream);background:#000;border:2px solid #000;border-radius:50%}
+#screen-over #ttPanel .tt-row.best .tt-rank{color:#000;background:var(--y)}
+#screen-over #ttPanel .tt-when{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1 1 auto}
+#screen-over #ttPanel .tt-time{font-family:var(--display);font-size:clamp(17px,5vw,21px);font-weight:900;line-height:1.05;color:var(--u-cream);font-variant-numeric:tabular-nums}
+#screen-over #ttPanel .tt-meta{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.02em;color:var(--u-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#screen-over #ttPanel .tt-tag{flex:0 0 auto;padding:2px 7px;font-family:var(--mono);font-size:8.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#000;background:var(--y);border:2px solid #000;border-radius:999px}
+#screen-over #ttPanel .tt-empty{margin:0;font-family:var(--font);font-size:12px;line-height:1.3;color:var(--u-cream);opacity:.8}
+#screen-over #ttPanel .tt-empty[hidden]{display:none!important}
+#screen-over #ttPanel .tt-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#screen-over #ttPanel .tt-note{flex:1 1 120px;margin:0;font-family:var(--mono);font-size:10px;line-height:1.25;color:var(--u-cream);min-width:0}
+#screen-over #ttPanel .tt-note:empty{display:none}
+#screen-over #ttPanel #ttClearBtn{min-height:44px!important;min-width:44px!important;margin:0!important;padding:6px 12px!important;font-family:var(--mono);font-size:10px!important;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--u-cream)!important;background:var(--u-ink-2)!important;border:2px solid var(--u-cream)!important;border-radius:8px!important;box-shadow:2px 2px 0 #000!important}
+#screen-over #ttPanel #ttClearBtn.confirm{color:#000!important;background:var(--y)!important;border-color:#000!important}
+#screen-over.results-screen.results-intro #ttPanel{animation:results-pop .24s cubic-bezier(.2,.8,.2,1) .78s both}
+@media (prefers-reduced-motion:reduce){
+  #screen-over.results-screen.results-intro #ttPanel{animation:none!important}
+}
