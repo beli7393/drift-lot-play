@@ -7,10 +7,11 @@
    visit and shows a real progress bar from the worker's progress messages.
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay.
-   v245: adds a per-mode best-run ghost stored next to the save, with a Settings
-   switch, a finish hint and a 20 KB combined save + ghost limit. */
+   v246: adds a per-mode best-run ghost stored next to the save, with a Settings
+   switch, a finish hint and a 20 KB combined save + ghost limit. Also adds a
+   live signed gap chip to the best run, on the HUD tick and hidden off play. */
 
-const CACHE = "driftlot-v245";
+const CACHE = "driftlot-v246";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -75,25 +76,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v245.js",
-  "game-v245-core.js",
-  "game-v245-showroom.js",
-  "game-v245-audio.js",
-  "game-v245-scenery.js",
-  "game-v245-runtime.js",
-  "game-v245-garage-screen.js",
-  "game-v245-stats-screen.js",
-  "game-v245-glb.js",
-  "game-v245-landmarks.js",
-  "game-v245-engine.js",
-  "game-v245-career.js",
-  "game-v245-hub.js",
-  "game-v245-modes.js",
-  "game-v245-tracks.js",
-  "game-v245-share.js",
-  "game-v245-ghost.js",
-  "game-v245-records.js",
-  "game-v245-weekly.js",
+  "game-v246.js",
+  "game-v246-core.js",
+  "game-v246-showroom.js",
+  "game-v246-audio.js",
+  "game-v246-scenery.js",
+  "game-v246-runtime.js",
+  "game-v246-garage-screen.js",
+  "game-v246-stats-screen.js",
+  "game-v246-glb.js",
+  "game-v246-landmarks.js",
+  "game-v246-engine.js",
+  "game-v246-career.js",
+  "game-v246-hub.js",
+  "game-v246-modes.js",
+  "game-v246-tracks.js",
+  "game-v246-share.js",
+  "game-v246-ghost.js",
+  "game-v246-records.js",
+  "game-v246-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
