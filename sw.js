@@ -8,7 +8,7 @@
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay. */
 
-const CACHE = "driftlot-v218";
+const CACHE = "driftlot-v219";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -73,25 +73,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v218.js",
-  "game-v218-core.js",
-  "game-v218-showroom.js",
-  "game-v218-audio.js",
-  "game-v218-scenery.js",
-  "game-v218-runtime.js",
-  "game-v218-garage-screen.js",
-  "game-v218-stats-screen.js",
-  "game-v218-glb.js",
-  "game-v218-landmarks.js",
-  "game-v218-engine.js",
-  "game-v218-career.js",
-  "game-v218-hub.js",
-  "game-v218-modes.js",
-  "game-v218-tracks.js",
-  "game-v218-share.js",
-  "game-v218-ghost.js",
-  "game-v218-records.js",
-  "game-v218-weekly.js",
+  "game-v219.js",
+  "game-v219-core.js",
+  "game-v219-showroom.js",
+  "game-v219-audio.js",
+  "game-v219-scenery.js",
+  "game-v219-runtime.js",
+  "game-v219-garage-screen.js",
+  "game-v219-stats-screen.js",
+  "game-v219-glb.js",
+  "game-v219-landmarks.js",
+  "game-v219-engine.js",
+  "game-v219-career.js",
+  "game-v219-hub.js",
+  "game-v219-modes.js",
+  "game-v219-tracks.js",
+  "game-v219-share.js",
+  "game-v219-ghost.js",
+  "game-v219-records.js",
+  "game-v219-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
