@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v210.js">
+<link rel="modulepreload" href="game-v211.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -140,6 +140,7 @@
 <div class="number-row"><b id="speed" class="metric" aria-label="Speed 0 km/h">0</b><i>km/h</i></div>
 <div class="speed-bar" aria-hidden="true"><i id="speedFill"></i></div>
 <div class="time-row"><span class="label" id="timeLabel">Time</span><b id="time">90</b> <span class="lp"><span class="label">Lap</span><b id="hudLap" aria-label="Lap time 0.00s">0.00s</b></span></div>
+<div class="line place-line" id="racePlaceLine"><span class="label">Place</span><b id="racePlace">1 of 4</b></div>
 <div class="line mode-line hidden" id="modeLineWrap"><span class="label" id="modeLabel">Split</span><b id="modeValue">--</b></div>
 <div class="line ghost-line hidden" id="ghostLine"><span class="label">Ghost</span><b id="ghostGap">--</b></div>
 <div class="line friend-ghost-line hidden" id="friendGhostTag" role="status"></div>
@@ -349,7 +350,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v210</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v211</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -422,6 +423,7 @@
     <span class="results-rule" aria-hidden="true"></span>
     <p class="results-meta"><span id="finalTitle">Track</span><span class="results-dot" aria-hidden="true">&#9670;</span><span id="modeResult">Free run</span></p>
   </header>
+  <p id="finalOrder" class="results-order" hidden></p>
   <div id="overFirstPlace" class="first-place-banner hidden" role="status"><b>1st PLACE</b><span>Race winner</span></div>
   <div class="results-main" id="resultsHero">
     <div class="results-place-card" id="placeCard">
@@ -682,11 +684,11 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v210</p>
-      <h2 id="whatsNewTitle">What's new in v210</h2>
+      <p class="kicker">v211</p>
+      <h2 id="whatsNewTitle">What's new in v211</h2>
     </div>
   </div>
-  <p class="wn-lede">v210 makes crashes and wall scrapes feel real. A light wall scrape takes part of your combo, shows a small warning flash near the combo meter and plays a soft scrape sound. A hard hit adds a short camera shake and a bigger combo loss, then resets the combo meter with a clear reason. Short cool-downs stop one crash from firing the effect many times. Touch, keyboard and gamepad all use the same physics, and nothing covers the road on a phone.</p>
+  <p class="wn-lede">v211 makes every race feel like a race. Three rival cars line up behind the start line and follow the track with simple steering, each at a slightly different speed. Pick Rookie, Racer or Pro in Settings; the choice is saved. Your place shows live in the race, for example 2 of 4, and the finish order stays on the results screen. A light touch with a rival gives a small bump only and never counts as a wall hit. Rivals use the same low-cost instanced car model and the frame-time guard is unchanged.</p>
   <ol id="whatsNewList" class="wn-list"></ol>
 </div>
 
@@ -843,7 +845,18 @@
         <button class="seg-btn" data-difficulty="hard" type="button" aria-pressed="false">Hard</button>
       </div>
       <p id="difficultyNote" class="set-note"></p>
-      <p class="set-note">Difficulty changes rivals in Career, Elimination, Knockout and Traffic rush. Free run, Time attack and Rush have no opponents. Event cash stays the same.</p>
+      <p class="set-note">Difficulty changes event targets and the special-mode rivals in Career, Elimination, Knockout and Traffic rush. Event cash stays the same.</p>
+    </section>
+
+    <section class="set-group" aria-labelledby="rivalLevelTitle">
+      <h3 id="rivalLevelTitle">Rival cars</h3>
+      <div class="seg" role="group" aria-label="Rival level">
+        <button class="seg-btn" data-rival-level="rookie" type="button" aria-pressed="false">Rookie</button>
+        <button class="seg-btn selected" data-rival-level="racer" type="button" aria-pressed="true">Racer</button>
+        <button class="seg-btn" data-rival-level="pro" type="button" aria-pressed="false">Pro</button>
+      </div>
+      <p id="rivalLevelNote" class="set-note"></p>
+      <p class="set-note">Rookie is easy to beat. Racer is a fair fight. Pro is a real fight. Your pick is saved on this device and used in every race with rival cars.</p>
     </section>
 
     <section class="set-group" aria-labelledby="assistsTitle">
@@ -1041,7 +1054,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v210.js"></script>
+<script type="module" src="game-v211.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
