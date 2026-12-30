@@ -1,0 +1,254 @@
+{
+ "viewport": "1920x1080",
+ "cars": {
+  "kei_flatbed": {
+   "file": "live/v265-garage/kei_flatbed-1920x1080.png",
+   "hasGlb": true,
+   "ms": 3169,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 18638
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/kei_flatbed.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "wedge_86": {
+   "file": "live/v265-garage/wedge_86-1920x1080.png",
+   "hasGlb": true,
+   "ms": 3027,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 25318
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/wedge_86.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "tire_wagon": {
+   "file": "live/v265-garage/tire_wagon-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2645,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 40508
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/tire_wagon.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "tube_kart": {
+   "file": "live/v265-garage/tube_kart-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2799,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 38775
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/tube_kart.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "boso_sedan": {
+   "file": "live/v265-garage/boso_sedan-1920x1080.png",
+   "hasGlb": true,
+   "ms": 4396,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 82945
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/boso_sedan.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "whale_tail": {
+   "file": "live/v265-garage/whale_tail-1920x1080.png",
+   "hasGlb": true,
+   "ms": 4132,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 24749
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/whale_tail.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "blower_rod": {
+   "file": "live/v265-garage/blower_rod-1920x1080.png",
+   "hasGlb": true,
+   "ms": 3396,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 25165
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/blower_rod.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "group_b": {
+   "file": "live/v265-garage/group_b-1920x1080.png",
+   "hasGlb": true,
+   "ms": 4962,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 122881
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/group_b.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "rig_18": {
+   "file": "live/v265-garage/rig_18-1920x1080.png",
+   "hasGlb": true,
+   "ms": 3931,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 115555
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/rig_18.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "prism_zero": {
+   "file": "live/v265-garage/prism_zero-1920x1080.png",
+   "hasGlb": true,
+   "ms": 7832,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 62937
+   },
+   "cardSrc": "http://127.0.0.1:36371/assets/cars/thumbs/prism_zero.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "pocket_hatch": {
+   "file": "live/v265-garage/pocket_hatch-1920x1080.png",
+   "hasGlb": false,
+   "ms": 5781,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "EEIIIYQQQgghhBBCCCGEEEIIIYS4Q/w/d+Xvr3dqOA4AAAAASUVORK5CYII=",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "rental_rocket": {
+   "file": "live/v265-garage/rental_rocket-1920x1080.png",
+   "hasGlb": false,
+   "ms": 3616,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "QgghhBBCCCGEEEIIIYQQQgghhBBCCCH4v4dAh/9OIrYXAAAAAElFTkSuQmCC",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "panel_van": {
+   "file": "live/v265-garage/panel_van-1920x1080.png",
+   "hasGlb": false,
+   "ms": 4520,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "giAIgiAIgiAIgiAIgiAIgiAIgiCswP8D4n4lmEqeaN0AAAAASUVORK5CYII=",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "sunday_coupe": {
+   "file": "live/v265-garage/sunday_coupe-1920x1080.png",
+   "hasGlb": false,
+   "ms": 4878,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "QgghhBBCCCGEEEIIIYQQQgghxO/K/wHa3Wna7kee2QAAAABJRU5ErkJggg==",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "track_hatch": {
+   "file": "live/v265-garage/track_hatch-1920x1080.png",
+   "hasGlb": false,
+   "ms": 4005,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "giAIgiAIgiAIgiAIgiAIgiAIgjA3+X+g+OVm0KSpVgAAAABJRU5ErkJggg==",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "torque_box": {
+   "file": "live/v265-garage/torque_box-1920x1080.png",
+   "hasGlb": false,
+   "ms": 3906,
+   "glb": {
+    "status": "failed",
+    "active": false,
+    "quality": "high",
+    "tris": 0
+   },
+   "cardSrc": "IYQQQgghhBBCCCGEEEIIIYQQQoirzP8DDDXUqDCHjcEAAAAASUVORK5CYII=",
+   "cardVisible": true,
+   "holdGlb": true
+  }
+ },
+ "errors": [],
+ "consoleErrors": [],
+ "layout": {
+  "screen": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "preview": {
+   "x": 385,
+   "y": 526,
+   "w": 619,
+   "h": 292
+  },
+  "rail": {
+   "x": 430,
+   "y": 251,
+   "w": 1060,
+   "h": 187
+  },
+  "scrollH": 3608,
+  "clientH": 1080,
+  "innerH": 1080
+ }
+}

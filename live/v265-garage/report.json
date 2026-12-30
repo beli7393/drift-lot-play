@@ -1,0 +1,182 @@
+{
+ "version": "v265",
+ "cache": "driftlot-v265",
+ "cause": "The garage turntable builds the car with buildCarModel(showroom:true), and car.js requestGlb() waited for window.__driftHoldGlb to clear on the first race green light. While the hold was set (before the first race), the turntable stayed on the procedural fallback body; the card thumbs for GLB cars are static renders of the real model, so card and turntable did not match. Fix: requestGlb() skips the hold for showroom models so the real model loads when the garage opens.",
+ "tests": {
+  "command": "npm test",
+  "tests": 978,
+  "pass": 978,
+  "fail": 0
+ },
+ "firstLoadGzipBytes": {
+  "files": {
+   "index.html": 18993,
+   "style.css": 80432,
+   "game-v265.js": 10901
+  },
+  "total": 110326,
+  "limitBytes": 1572864
+ },
+ "webkitCapture": {
+  "viewports": [
+   "390x844",
+   "1920x1080"
+  ],
+  "carsPerViewport": 16,
+  "pageErrors": 0,
+  "consoleErrors": 0,
+  "files": "live/v265-garage/<carId>-<WxH>.png",
+  "manifests": [
+   "live/v265-garage/390x844.json",
+   "live/v265-garage/1920x1080.json"
+  ]
+ },
+ "cars": [
+  {
+   "id": "kei_flatbed",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/kei_flatbed-390x844.png",
+    "live/v265-garage/kei_flatbed-1920x1080.png"
+   ]
+  },
+  {
+   "id": "wedge_86",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/wedge_86-390x844.png",
+    "live/v265-garage/wedge_86-1920x1080.png"
+   ]
+  },
+  {
+   "id": "tire_wagon",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/tire_wagon-390x844.png",
+    "live/v265-garage/tire_wagon-1920x1080.png"
+   ]
+  },
+  {
+   "id": "tube_kart",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/tube_kart-390x844.png",
+    "live/v265-garage/tube_kart-1920x1080.png"
+   ]
+  },
+  {
+   "id": "boso_sedan",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/boso_sedan-390x844.png",
+    "live/v265-garage/boso_sedan-1920x1080.png"
+   ]
+  },
+  {
+   "id": "whale_tail",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/whale_tail-390x844.png",
+    "live/v265-garage/whale_tail-1920x1080.png"
+   ]
+  },
+  {
+   "id": "blower_rod",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/blower_rod-390x844.png",
+    "live/v265-garage/blower_rod-1920x1080.png"
+   ]
+  },
+  {
+   "id": "group_b",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/group_b-390x844.png",
+    "live/v265-garage/group_b-1920x1080.png"
+   ]
+  },
+  {
+   "id": "rig_18",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/rig_18-390x844.png",
+    "live/v265-garage/rig_18-1920x1080.png"
+   ]
+  },
+  {
+   "id": "prism_zero",
+   "model": "real GLB model",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/prism_zero-390x844.png",
+    "live/v265-garage/prism_zero-1920x1080.png"
+   ]
+  },
+  {
+   "id": "pocket_hatch",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/pocket_hatch-390x844.png",
+    "live/v265-garage/pocket_hatch-1920x1080.png"
+   ]
+  },
+  {
+   "id": "rental_rocket",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/rental_rocket-390x844.png",
+    "live/v265-garage/rental_rocket-1920x1080.png"
+   ]
+  },
+  {
+   "id": "panel_van",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/panel_van-390x844.png",
+    "live/v265-garage/panel_van-1920x1080.png"
+   ]
+  },
+  {
+   "id": "sunday_coupe",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/sunday_coupe-390x844.png",
+    "live/v265-garage/sunday_coupe-1920x1080.png"
+   ]
+  },
+  {
+   "id": "track_hatch",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/track_hatch-390x844.png",
+    "live/v265-garage/track_hatch-1920x1080.png"
+   ]
+  },
+  {
+   "id": "torque_box",
+   "model": "procedural model (same as live card thumb)",
+   "cardThumbMatchesModel": true,
+   "proofs": [
+    "live/v265-garage/torque_box-390x844.png",
+    "live/v265-garage/torque_box-1920x1080.png"
+   ]
+  }
+ ],
+ "thumbCheck": "All 16 card thumbs match the model: the 10 GLB cars use a cached WebP rendered from the real model, and the 6 procedural cars render the same buildCarModel showroom build live. No thumb is a different car, so no model change was needed.",
+ "unchanged": "itch, store, hub, menus, v263 race look, damage and the card preview images were not touched."
+}
