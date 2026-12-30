@@ -1,0 +1,140 @@
+{
+ "version": "v264",
+ "cache": "driftlot-v264",
+ "tests": {
+  "command": "npm test",
+  "tests": 975,
+  "pass": 975,
+  "fail": 0
+ },
+ "firstLoadGzipBytes": {
+  "files": {
+   "index.html": 18973,
+   "style.css": 80432,
+   "game-v264.js": 10901
+  },
+  "total": 110306,
+  "limitBytes": 1572864
+ },
+ "webkitCapture": {
+  "viewports": [
+   "390x844",
+   "1920x1080"
+  ],
+  "carsPerViewport": 16,
+  "pageErrors": 0,
+  "consoleErrors": 0
+ },
+ "rebuilt": [
+  {
+   "id": "kei_flatbed",
+   "name": "KEI FLATBED",
+   "proof": "live/v264-cars/kei_flatbed.png",
+   "beforeAfter": "live/v264-cars/kei_flatbed-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept; kei kit trim removed"
+  },
+  {
+   "id": "wedge_86",
+   "name": "WEDGE 86",
+   "proof": "live/v264-cars/wedge_86.png",
+   "beforeAfter": "live/v264-cars/wedge_86-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "tire_wagon",
+   "name": "TIRE WAGON",
+   "proof": "live/v264-cars/tire_wagon.png",
+   "beforeAfter": "live/v264-cars/tire_wagon-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "tube_kart",
+   "name": "TUBE KART",
+   "proof": "live/v264-cars/tube_kart.png",
+   "beforeAfter": "live/v264-cars/tube_kart-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "boso_sedan",
+   "name": "BOSO SEDAN",
+   "proof": "live/v264-cars/boso_sedan.png",
+   "beforeAfter": "live/v264-cars/boso_sedan-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "whale_tail",
+   "name": "WHALE TAIL",
+   "proof": "live/v264-cars/whale_tail.png",
+   "beforeAfter": "live/v264-cars/whale_tail-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "blower_rod",
+   "name": "BLOWER ROD",
+   "proof": "live/v264-cars/blower_rod.png",
+   "beforeAfter": "live/v264-cars/blower_rod-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "group_b",
+   "name": "GROUP B",
+   "proof": "live/v264-cars/group_b.png",
+   "beforeAfter": "live/v264-cars/group_b-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "rig_18",
+   "name": "GT3 APEX",
+   "proof": "live/v264-cars/rig_18.png",
+   "beforeAfter": "live/v264-cars/rig_18-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  },
+  {
+   "id": "prism_zero",
+   "name": "PRISM ZERO",
+   "proof": "live/v264-cars/prism_zero.png",
+   "beforeAfter": "live/v264-cars/prism_zero-before-after.png",
+   "change": "procedural detachable bumper/mirror hidden with GLB body; factory rim finish kept"
+  }
+ ],
+ "matched": [
+  {
+   "id": "pocket_hatch",
+   "name": "POCKET HATCH",
+   "proof": "live/v264-cars/pocket_hatch.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  },
+  {
+   "id": "rental_rocket",
+   "name": "RENTAL ROCKET",
+   "proof": "live/v264-cars/rental_rocket.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  },
+  {
+   "id": "panel_van",
+   "name": "PANEL VAN",
+   "proof": "live/v264-cars/panel_van.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  },
+  {
+   "id": "sunday_coupe",
+   "name": "SUNDAY COUPE",
+   "proof": "live/v264-cars/sunday_coupe.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  },
+  {
+   "id": "track_hatch",
+   "name": "TRACK HATCH",
+   "proof": "live/v264-cars/track_hatch.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  },
+  {
+   "id": "torque_box",
+   "name": "TORQUE BOX",
+   "proof": "live/v264-cars/torque_box.png",
+   "change": "none (procedural body already rendered like its preview); day lamp halo/beam toned down"
+  }
+ ],
+ "previews": "live/v264-cars/previews/ (unchanged garage card images)",
+ "capture": "live/v264-cars/raw/after (390x844) and raw/before (390x844), manifests raw/*.json"
+}
