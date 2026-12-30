@@ -1,0 +1,155 @@
+{
+ "label": "before",
+ "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot/dist/deploy",
+ "base": "http://127.0.0.1:43407/",
+ "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+ "startedAt": "2026-12-30T00:42:54.141Z",
+ "viewports": {
+  "390x844": {
+   "name": "390x844",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "base": "http://127.0.0.1:43407/",
+   "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot/dist/deploy",
+   "label": "before",
+   "scenarios": {
+    "badge": {
+     "present": false,
+     "text": null,
+     "cards": 8,
+     "modeIds": [
+      "free",
+      "timeAttack",
+      "checkpointRush",
+      "elimination",
+      "knockout",
+      "rush",
+      "trafficRun",
+      "tandem"
+     ],
+     "rawTitleCount": [
+      "e8 modes",
+      "8"
+     ]
+    },
+    "camera": {
+     "lowSpeedSamples": 5,
+     "highSpeedSamples": 26,
+     "lowFov": 62,
+     "lowSpeedFov": 62,
+     "highFov": 73.2590554259035,
+     "maxSpeed": 30.4,
+     "maxLag": 0,
+     "settledLag": null,
+     "frames": {
+      "frames": 60,
+      "meanMs": 31.37,
+      "medianMs": 29,
+      "p95Ms": 50,
+      "maxMs": 65,
+      "fps": 31.9,
+      "over33ms": 22
+     },
+     "profile": {
+      "drawCalls": 22,
+      "triangles": 22346,
+      "pointsDrawn": 0,
+      "sceneMeshes": 161,
+      "qualityMode": "high",
+      "adaptiveLevel": 0
+     }
+    },
+    "lookKey": null,
+    "lookTouch": null,
+    "hit": null
+   },
+   "errors": [],
+   "layout": {
+    "badgeDynamic": null,
+    "hoodSaved": null,
+    "lookButtonInViewport": null,
+    "lookButtonNoOverlap": null,
+    "lookKeyFront": null,
+    "lookTouchFront": null,
+    "fovRange": false,
+    "chaseLag": false,
+    "hitShake": null
+   }
+  },
+  "360x640": {
+   "name": "360x640",
+   "viewport": {
+    "width": 360,
+    "height": 640
+   },
+   "base": "http://127.0.0.1:43407/",
+   "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot/dist/deploy",
+   "label": "before",
+   "scenarios": {
+    "badge": {
+     "present": false,
+     "text": null,
+     "cards": 8,
+     "modeIds": [
+      "free",
+      "timeAttack",
+      "checkpointRush",
+      "elimination",
+      "knockout",
+      "rush",
+      "trafficRun",
+      "tandem"
+     ],
+     "rawTitleCount": [
+      "e8 modes",
+      "8"
+     ]
+    },
+    "camera": {
+     "lowSpeedSamples": 5,
+     "highSpeedSamples": 28,
+     "lowFov": 62,
+     "lowSpeedFov": 62,
+     "highFov": 73.80185612237666,
+     "maxSpeed": 30.3,
+     "maxLag": 0,
+     "settledLag": null,
+     "frames": {
+      "frames": 60,
+      "meanMs": 28.87,
+      "medianMs": 24,
+      "p95Ms": 47,
+      "maxMs": 61,
+      "fps": 34.6,
+      "over33ms": 18
+     },
+     "profile": {
+      "drawCalls": 22,
+      "triangles": 22346,
+      "pointsDrawn": 0,
+      "sceneMeshes": 161,
+      "qualityMode": "high",
+      "adaptiveLevel": 0
+     }
+    },
+    "lookKey": null,
+    "lookTouch": null,
+    "hit": null
+   },
+   "errors": [],
+   "layout": {
+    "badgeDynamic": null,
+    "hoodSaved": null,
+    "lookButtonInViewport": null,
+    "lookButtonNoOverlap": null,
+    "lookKeyFront": null,
+    "lookTouchFront": null,
+    "fovRange": false,
+    "chaseLag": false,
+    "hitShake": null
+   }
+  }
+ }
+}
