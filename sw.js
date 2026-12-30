@@ -7,13 +7,14 @@
    visit and shows a real progress bar from the worker's progress messages.
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay.
-   v254: first car uses the light GLB, sky uses the 256 HDR, and the paint shop
+   v255: first car uses the light GLB, sky uses the 256 HDR, and the paint shop
    uses the shared garage looks module. The v253 best-run ghost stays.
-   v254: adds a per-mode best-run ghost stored next to the save, with a Settings
+   v255: adds a per-mode best-run ghost stored next to the save, with a Settings
    switch, a finish hint and a 20 KB combined save + ghost limit. Also adds a
    live signed gap chip to the best run, on the HUD tick and hidden off play. */
 
-const CACHE = "driftlot-v254";
+/* v255: old saves migrate once at load with a version tag, a backup key and a plain loss message. */
+const CACHE = "driftlot-v255";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -78,25 +79,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v254.js",
-  "game-v254-core.js",
-  "game-v254-showroom.js",
-  "game-v254-audio.js",
-  "game-v254-scenery.js",
-  "game-v254-runtime.js",
-  "game-v254-garage-screen.js",
-  "game-v254-stats-screen.js",
-  "game-v254-glb.js",
-  "game-v254-landmarks.js",
-  "game-v254-engine.js",
-  "game-v254-career.js",
-  "game-v254-hub.js",
-  "game-v254-modes.js",
-  "game-v254-tracks.js",
-  "game-v254-share.js",
-  "game-v254-ghost.js",
-  "game-v254-records.js",
-  "game-v254-weekly.js",
+  "game-v255.js",
+  "game-v255-core.js",
+  "game-v255-showroom.js",
+  "game-v255-audio.js",
+  "game-v255-scenery.js",
+  "game-v255-runtime.js",
+  "game-v255-garage-screen.js",
+  "game-v255-stats-screen.js",
+  "game-v255-glb.js",
+  "game-v255-landmarks.js",
+  "game-v255-engine.js",
+  "game-v255-career.js",
+  "game-v255-hub.js",
+  "game-v255-modes.js",
+  "game-v255-tracks.js",
+  "game-v255-share.js",
+  "game-v255-ghost.js",
+  "game-v255-records.js",
+  "game-v255-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
