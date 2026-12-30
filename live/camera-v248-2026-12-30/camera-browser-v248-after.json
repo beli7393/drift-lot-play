@@ -1,0 +1,425 @@
+{
+ "label": "after",
+ "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot",
+ "base": "http://127.0.0.1:46439/",
+ "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+ "startedAt": "2026-12-30T00:43:18.338Z",
+ "viewports": {
+  "390x844": {
+   "name": "390x844",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "base": "http://127.0.0.1:46439/",
+   "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot",
+   "label": "after",
+   "scenarios": {
+    "badge": {
+     "present": true,
+     "text": "8 modes",
+     "cards": 8,
+     "modeIds": [
+      "free",
+      "timeAttack",
+      "checkpointRush",
+      "elimination",
+      "knockout",
+      "rush",
+      "trafficRun",
+      "tandem"
+     ],
+     "rawTitleCount": [
+      "e8 modes",
+      "8"
+     ]
+    },
+    "hood": {
+     "savedHood": {
+      "cameraMode": "hood",
+      "pressed": "true",
+      "text": "Hood",
+      "inViewport": true
+     },
+     "afterReload": {
+      "saved": "hood",
+      "hoodPressed": "true",
+      "chasePressed": "false"
+     }
+    },
+    "camera": {
+     "lowSpeedSamples": 5,
+     "highSpeedSamples": 26,
+     "lowFov": 62,
+     "lowSpeedFov": 62,
+     "highFov": 77.9813217194897,
+     "maxSpeed": 30.3,
+     "maxLag": 0.105,
+     "settledLag": 0,
+     "settledHeading": 1.5486383589162074,
+     "settledCamHeading": 1.5486563257691053,
+     "frames": {
+      "frames": 60,
+      "meanMs": 33.18,
+      "medianMs": 31,
+      "p95Ms": 52,
+      "maxMs": 56,
+      "fps": 30.1,
+      "over33ms": 26
+     },
+     "profile": {
+      "drawCalls": 22,
+      "triangles": 22346,
+      "pointsDrawn": 0,
+      "sceneMeshes": 161,
+      "qualityMode": "high",
+      "adaptiveLevel": 0
+     }
+    },
+    "lookKey": {
+     "before": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 68.96869715165299,
+      "lag": -0.023554189888978172,
+      "heading": 1.4413484360879814,
+      "camHeading": 1.4649026259769595,
+      "hitShake": false,
+      "pose": {
+       "x": 51.1159353124383,
+       "y": 4.82214308374555,
+       "z": -37.110078396545624,
+       "fov": 68.96869715165299
+      },
+      "dot": -10.31,
+      "dist": 10.31,
+      "x": 61.363738332523845,
+      "z": -35.939034836621836,
+      "h": 1.4413484360879814,
+      "v": 16.853738915898056
+     },
+     "held": {
+      "lookBack": true,
+      "cameraMode": "chase",
+      "fov": 71.23569999337755,
+      "lag": -0.12910220543687723,
+      "heading": 0.6623422345792997,
+      "camHeading": 0.791444440016177,
+      "hitShake": false,
+      "pose": {
+       "x": 72.51432187947421,
+       "y": 4.36296401905975,
+       "z": -23.867179435714352,
+       "fov": 71.23569999337755
+      },
+      "dot": 9.42,
+      "dist": 9.62,
+      "x": 65.2001073524007,
+      "z": -30.11502508592286,
+      "h": 0.6623422345792997,
+      "v": 21.779482269987653
+     },
+     "released": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 77.94818027698372,
+      "lag": -0.06775200616680083,
+      "heading": 0.2677851234405235,
+      "camHeading": 0.33553712960732435,
+      "hitShake": false,
+      "pose": {
+       "x": 65.52069889494706,
+       "y": 4.9969643337480525,
+       "z": -27.39423278717654,
+       "fov": 77.94818027698372
+      },
+      "dot": -12.47,
+      "dist": 12.51,
+      "x": 69.78921281991909,
+      "z": -15.63571117034231,
+      "h": 0.2677851234405235,
+      "v": 32.72592435684664
+     }
+    },
+    "lookTouch": {
+     "held": {
+      "lookBack": true,
+      "cameraMode": "chase",
+      "fov": 77.99985729334621,
+      "lag": -0.07640485257177285,
+      "heading": -0.06996131360310942,
+      "camHeading": 0.006443538968663426,
+      "hitShake": false,
+      "pose": {
+       "x": 69.5390486194545,
+       "y": 4.4827552820074885,
+       "z": 8.703356178889948,
+       "fov": 77.99985729334621
+      },
+      "dot": 9.62,
+      "dist": 9.7,
+      "x": 68.94435142339923,
+      "z": -0.9815278405826593,
+      "h": -0.06996131360310942,
+      "v": 35.140730434892
+     },
+     "released": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 77.99999992593209,
+      "lag": -0.08184494991370728,
+      "heading": -0.45938532204428206,
+      "camHeading": -0.3775403721305748,
+      "hitShake": false,
+      "pose": {
+       "x": 65.86766971957016,
+       "y": 4.967197547693027,
+       "z": 5.060647085878902,
+       "fov": 77.99999992593209
+      },
+      "dot": -12.89,
+      "dist": 12.94,
+      "x": 61.187718694732254,
+      "z": 17.123240614159887,
+      "h": -0.45938532204428206,
+      "v": 36.68108229123824
+     },
+     "rect": {
+      "x": 314,
+      "y": 594,
+      "w": 53,
+      "h": 53,
+      "inViewport": true,
+      "overlapsNitro": false,
+      "pressed": true
+     }
+    },
+    "hit": {
+     "before": false,
+     "sawShake": true,
+     "after": true
+    }
+   },
+   "errors": [],
+   "layout": {
+    "badgeDynamic": true,
+    "hoodSaved": true,
+    "lookButtonInViewport": true,
+    "lookButtonNoOverlap": true,
+    "lookKeyFront": true,
+    "lookTouchFront": true,
+    "fovRange": true,
+    "chaseLag": true,
+    "hitShake": true
+   }
+  },
+  "360x640": {
+   "name": "360x640",
+   "viewport": {
+    "width": 360,
+    "height": 640
+   },
+   "base": "http://127.0.0.1:46439/",
+   "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot",
+   "label": "after",
+   "scenarios": {
+    "badge": {
+     "present": true,
+     "text": "8 modes",
+     "cards": 8,
+     "modeIds": [
+      "free",
+      "timeAttack",
+      "checkpointRush",
+      "elimination",
+      "knockout",
+      "rush",
+      "trafficRun",
+      "tandem"
+     ],
+     "rawTitleCount": [
+      "e8 modes",
+      "8"
+     ]
+    },
+    "hood": {
+     "savedHood": {
+      "cameraMode": "hood",
+      "pressed": "true",
+      "text": "Hood",
+      "inViewport": true
+     },
+     "afterReload": {
+      "saved": "hood",
+      "hoodPressed": "true",
+      "chasePressed": "false"
+     }
+    },
+    "camera": {
+     "lowSpeedSamples": 5,
+     "highSpeedSamples": 24,
+     "lowFov": 62,
+     "lowSpeedFov": 62,
+     "highFov": 77.95536256538846,
+     "maxSpeed": 30.3,
+     "maxLag": 0.107,
+     "settledLag": 0,
+     "settledHeading": 1.5537270319658907,
+     "settledCamHeading": 1.5537308720253753,
+     "frames": {
+      "frames": 60,
+      "meanMs": 30.55,
+      "medianMs": 30,
+      "p95Ms": 49,
+      "maxMs": 58,
+      "fps": 32.7,
+      "over33ms": 20
+     },
+     "profile": {
+      "drawCalls": 22,
+      "triangles": 22346,
+      "pointsDrawn": 0,
+      "sceneMeshes": 161,
+      "qualityMode": "high",
+      "adaptiveLevel": 0
+     }
+    },
+    "lookKey": {
+     "before": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 72.24672944021016,
+      "lag": -0.009820381711961312,
+      "heading": 1.483658372124057,
+      "camHeading": 1.4934787538360184,
+      "hitShake": true,
+      "pose": {
+       "x": 49.168296895204776,
+       "y": 4.885145043842514,
+       "z": -38.11934061236799,
+       "fov": 72.24672944021016
+      },
+      "dot": -11.02,
+      "dist": 11.02,
+      "x": 60.142619436287106,
+      "z": -37.1125442811461,
+      "h": 1.483658372124057,
+      "v": 19.997616807703125
+     },
+     "held": {
+      "lookBack": true,
+      "cameraMode": "chase",
+      "fov": 68.23569094162866,
+      "lag": -0.19345711370121443,
+      "heading": 0.89201105160297,
+      "camHeading": 1.0854681653041844,
+      "hitShake": false,
+      "pose": {
+       "x": 72.05527315976097,
+       "y": 4.310254491426688,
+       "z": -29.91283274872968,
+       "fov": 68.23569094162866
+      },
+      "dot": 9.15,
+      "dist": 9.56,
+      "x": 63.18850692794244,
+      "z": -33.48857220697232,
+      "h": 0.89201105160297,
+      "v": 17.207289195739143
+     },
+     "released": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 77.25475064671882,
+      "lag": -0.07118432283409143,
+      "heading": 0.399269454292944,
+      "camHeading": 0.47045377712703546,
+      "hitShake": false,
+      "pose": {
+       "x": 62.617179244109074,
+       "y": 4.981399317057664,
+       "z": -32.75573799920877,
+       "fov": 77.25475064671882
+      },
+      "dot": -12.59,
+      "dist": 12.64,
+      "x": 68.55042228696166,
+      "z": -21.596895112163562,
+      "h": 0.399269454292944,
+      "v": 30.470524501471417
+     }
+    },
+    "lookTouch": {
+     "held": {
+      "lookBack": true,
+      "cameraMode": "chase",
+      "fov": 77.995345829489,
+      "lag": -0.07473073182148995,
+      "heading": 0.10404571842729027,
+      "camHeading": 0.17877645024878022,
+      "hitShake": false,
+      "pose": {
+       "x": 72.30383378845819,
+       "y": 4.45747836190137,
+       "z": 1.2512644432145419,
+       "fov": 77.995345829489
+      },
+      "dot": 9.79,
+      "dist": 9.87,
+      "x": 70.02384023217452,
+      "z": -8.35294997220822,
+      "h": 0.10404571842729027,
+      "v": 34.06000582232158
+     },
+     "released": {
+      "lookBack": false,
+      "cameraMode": "chase",
+      "fov": 77.99999833635073,
+      "lag": -0.07356253315417682,
+      "heading": -0.35988070983434195,
+      "camHeading": -0.2863181766801651,
+      "hitShake": false,
+      "pose": {
+       "x": 67.24131630284971,
+       "y": 4.993926436149434,
+       "z": 0.6098264585957485,
+       "fov": 77.99999833635073
+      },
+      "dot": -13.39,
+      "dist": 13.44,
+      "x": 63.54744768334465,
+      "z": 13.53162495288865,
+      "h": -0.35988070983434195,
+      "v": 36.49653232068277
+     },
+     "rect": {
+      "x": 284,
+      "y": 390,
+      "w": 53,
+      "h": 53,
+      "inViewport": true,
+      "overlapsNitro": false,
+      "pressed": true
+     }
+    },
+    "hit": {
+     "before": false,
+     "sawShake": true,
+     "after": true
+    }
+   },
+   "errors": [],
+   "layout": {
+    "badgeDynamic": true,
+    "hoodSaved": true,
+    "lookButtonInViewport": true,
+    "lookButtonNoOverlap": true,
+    "lookKeyFront": true,
+    "lookTouchFront": true,
+    "fovRange": true,
+    "chaseLag": true,
+    "hitShake": true
+   }
+  }
+ }
+}
