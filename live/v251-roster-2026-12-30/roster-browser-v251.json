@@ -1,0 +1,2649 @@
+{
+ "version": "v251",
+ "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot",
+ "base": "http://127.0.0.1:38455/",
+ "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+ "startedAt": "2026-12-30T02:15:50.922Z",
+ "viewports": {
+  "390x844": {
+   "viewport": {
+    "name": "390x844",
+    "width": 390,
+    "height": 844
+   },
+   "scenarios": {
+    "title": {
+     "trackCount": "18 tracks",
+     "carCount": "16 cars"
+    },
+    "modesInitial": {
+     "chips": [
+      {
+       "id": "kei_flatbed",
+       "name": "KEI FLATBED",
+       "cls": "Rookie",
+       "pressed": "true",
+       "selected": true
+      }
+     ],
+     "count": "1 owned",
+     "overflow": false
+    },
+    "initial": {
+     "cards": [
+      {
+       "id": "kei_flatbed",
+       "cls": "rookie",
+       "status": "Selected",
+       "name": "KEI FLATBED",
+       "classLabel": "Rookie",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      },
+      {
+       "id": "pocket_hatch",
+       "cls": "rookie",
+       "status": "1,200 cr",
+       "name": "POCKET HATCH",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rental_rocket",
+       "cls": "rookie",
+       "status": "1,800 cr",
+       "name": "RENTAL ROCKET",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "wedge_86",
+       "cls": "street",
+       "status": "6,500 cr",
+       "name": "WEDGE 86",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "panel_van",
+       "cls": "street",
+       "status": "9,000 cr",
+       "name": "PANEL VAN",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "sunday_coupe",
+       "cls": "street",
+       "status": "12,000 cr",
+       "name": "SUNDAY COUPE",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "blower_rod",
+       "cls": "muscle",
+       "status": "38,000 cr",
+       "name": "BLOWER ROD",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "torque_box",
+       "cls": "muscle",
+       "status": "42,000 cr",
+       "name": "TORQUE BOX",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tire_wagon",
+       "cls": "drift",
+       "status": "50,000 cr",
+       "name": "TIRE WAGON",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "boso_sedan",
+       "cls": "drift",
+       "status": "54,000 cr",
+       "name": "BOSO SEDAN",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "whale_tail",
+       "cls": "drift",
+       "status": "58,000 cr",
+       "name": "WHALE TAIL",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rig_18",
+       "cls": "pro",
+       "status": "90,000 cr",
+       "name": "GT3 APEX",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "prism_zero",
+       "cls": "pro",
+       "status": "130,000 cr",
+       "name": "PRISM ZERO",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "rookie",
+       "head": "Rookie3 cars",
+       "cards": 3
+      },
+      {
+       "key": "street",
+       "head": "Street3 cars",
+       "cards": 3
+      },
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      },
+      {
+       "key": "muscle",
+       "head": "Muscle2 cars",
+       "cards": 2
+      },
+      {
+       "key": "drift",
+       "head": "Drift3 cars",
+       "cards": 3
+      },
+      {
+       "key": "pro",
+       "head": "Pro2 cars",
+       "cards": 2
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "1 of 16",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "KEI FLATBED",
+      "cls": "Rookie",
+      "tag": "Starter · RWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "filterSport": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "1 of 3",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "TUBE KART",
+      "cls": "Sport",
+      "tag": "Nimble · RWD",
+      "price": "22,000 credits",
+      "action": "Buy · 22,000 credits",
+      "actionState": "buy",
+      "actionDisabled": false,
+      "note": "Buy this car to unlock its upgrades."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "locked": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "3 of 3",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "30,000 credits",
+      "action": "Buy · 30,000 credits",
+      "actionState": "buy",
+      "actionDisabled": false,
+      "note": "Buy this car to unlock its upgrades."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "bought": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "Selected",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "3 of 3",
+     "credits": "10,000",
+     "saveCredits": 10000,
+     "owned": [
+      "kei_flatbed",
+      "track_hatch"
+     ],
+     "selected": "track_hatch",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "modesAfter": {
+     "chips": [
+      {
+       "id": "kei_flatbed",
+       "name": "KEI FLATBED",
+       "cls": "Rookie",
+       "pressed": "false",
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "name": "TRACK HATCH",
+       "cls": "Sport",
+       "pressed": "true",
+       "selected": true
+      }
+     ],
+     "count": "2 owned",
+     "overflow": false
+    },
+    "reloaded": {
+     "cards": [
+      {
+       "id": "kei_flatbed",
+       "cls": "rookie",
+       "status": "Owned",
+       "name": "KEI FLATBED",
+       "classLabel": "Rookie",
+       "locked": false,
+       "owned": true,
+       "selected": false
+      },
+      {
+       "id": "pocket_hatch",
+       "cls": "rookie",
+       "status": "1,200 cr",
+       "name": "POCKET HATCH",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rental_rocket",
+       "cls": "rookie",
+       "status": "1,800 cr",
+       "name": "RENTAL ROCKET",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "wedge_86",
+       "cls": "street",
+       "status": "6,500 cr",
+       "name": "WEDGE 86",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "panel_van",
+       "cls": "street",
+       "status": "9,000 cr",
+       "name": "PANEL VAN",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "sunday_coupe",
+       "cls": "street",
+       "status": "12,000 cr",
+       "name": "SUNDAY COUPE",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "Selected",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      },
+      {
+       "id": "blower_rod",
+       "cls": "muscle",
+       "status": "38,000 cr",
+       "name": "BLOWER ROD",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "torque_box",
+       "cls": "muscle",
+       "status": "42,000 cr",
+       "name": "TORQUE BOX",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tire_wagon",
+       "cls": "drift",
+       "status": "50,000 cr",
+       "name": "TIRE WAGON",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "boso_sedan",
+       "cls": "drift",
+       "status": "54,000 cr",
+       "name": "BOSO SEDAN",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "whale_tail",
+       "cls": "drift",
+       "status": "58,000 cr",
+       "name": "WHALE TAIL",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rig_18",
+       "cls": "pro",
+       "status": "90,000 cr",
+       "name": "GT3 APEX",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "prism_zero",
+       "cls": "pro",
+       "status": "130,000 cr",
+       "name": "PRISM ZERO",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "rookie",
+       "head": "Rookie3 cars",
+       "cards": 3
+      },
+      {
+       "key": "street",
+       "head": "Street3 cars",
+       "cards": 3
+      },
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      },
+      {
+       "key": "muscle",
+       "head": "Muscle2 cars",
+       "cards": 2
+      },
+      {
+       "key": "drift",
+       "head": "Drift3 cars",
+       "cards": 3
+      },
+      {
+       "key": "pro",
+       "head": "Pro2 cars",
+       "cards": 2
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "9 of 16",
+     "credits": "10,000",
+     "saveCredits": 10000,
+     "owned": [
+      "kei_flatbed",
+      "track_hatch"
+     ],
+     "selected": "track_hatch",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "race": {
+     "mode": "play",
+     "gameMode": "free",
+     "carId": "track_hatch",
+     "cfg": {
+      "grip": 10,
+      "gripHandbrake": 1.02168,
+      "engineForce": 24.8,
+      "handbrakeTurn": 1.743996,
+      "steerRate": 1.8156,
+      "stabilityGain": 2.4,
+      "stabilityAngle": 0.78
+     },
+     "driftSetup": {
+      "sheet": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "parts": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "grades": {
+       "grip": 92.7,
+       "drift": 86.8,
+       "stability": 88
+      },
+      "applied": {
+       "power": 0.87,
+       "grip": 0.885,
+       "drift": 0.793,
+       "stability": 0.75
+      }
+     },
+     "setups": {
+      "kei_flatbed": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "wedge_86": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "tire_wagon": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "tube_kart": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "boso_sedan": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "whale_tail": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "blower_rod": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "group_b": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "rig_18": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "prism_zero": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "pocket_hatch": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "rental_rocket": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "panel_van": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "sunday_coupe": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "track_hatch": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "torque_box": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      }
+     },
+     "parts": {
+      "kei_flatbed": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "wedge_86": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "tire_wagon": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "tube_kart": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "boso_sedan": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "whale_tail": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "blower_rod": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "group_b": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "rig_18": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "prism_zero": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "pocket_hatch": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "rental_rocket": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "panel_van": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "sunday_coupe": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "track_hatch": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "torque_box": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      }
+     },
+     "credits": 10000
+    }
+   },
+   "errors": [],
+   "consoleErrors": [],
+   "checks": {
+    "titleCounts": true,
+    "modesInitialOwnedOnly": true,
+    "sixteenCars": true,
+    "sixClassGroups": true,
+    "allCarsHavePriceOrOwned": true,
+    "lockedCarsShowPrice": true,
+    "filterButtons": true,
+    "filterSportWorks": true,
+    "lockedCarShowsPriceAndBuy": true,
+    "buyChargedCredits": true,
+    "buyCardMovedToOwned": true,
+    "reloadKeptOwnership": true,
+    "modesAfterOwnedOnly": true,
+    "raceUsedBoughtCar": true,
+    "noHorizontalPageOverflow": true,
+    "noPageErrors": true
+   }
+  },
+  "360x640": {
+   "viewport": {
+    "name": "360x640",
+    "width": 360,
+    "height": 640
+   },
+   "scenarios": {
+    "title": {
+     "trackCount": "18 tracks",
+     "carCount": "16 cars"
+    },
+    "modesInitial": {
+     "chips": [
+      {
+       "id": "kei_flatbed",
+       "name": "KEI FLATBED",
+       "cls": "Rookie",
+       "pressed": "true",
+       "selected": true
+      }
+     ],
+     "count": "1 owned",
+     "overflow": false
+    },
+    "initial": {
+     "cards": [
+      {
+       "id": "kei_flatbed",
+       "cls": "rookie",
+       "status": "Selected",
+       "name": "KEI FLATBED",
+       "classLabel": "Rookie",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      },
+      {
+       "id": "pocket_hatch",
+       "cls": "rookie",
+       "status": "1,200 cr",
+       "name": "POCKET HATCH",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rental_rocket",
+       "cls": "rookie",
+       "status": "1,800 cr",
+       "name": "RENTAL ROCKET",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "wedge_86",
+       "cls": "street",
+       "status": "6,500 cr",
+       "name": "WEDGE 86",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "panel_van",
+       "cls": "street",
+       "status": "9,000 cr",
+       "name": "PANEL VAN",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "sunday_coupe",
+       "cls": "street",
+       "status": "12,000 cr",
+       "name": "SUNDAY COUPE",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "blower_rod",
+       "cls": "muscle",
+       "status": "38,000 cr",
+       "name": "BLOWER ROD",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "torque_box",
+       "cls": "muscle",
+       "status": "42,000 cr",
+       "name": "TORQUE BOX",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tire_wagon",
+       "cls": "drift",
+       "status": "50,000 cr",
+       "name": "TIRE WAGON",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "boso_sedan",
+       "cls": "drift",
+       "status": "54,000 cr",
+       "name": "BOSO SEDAN",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "whale_tail",
+       "cls": "drift",
+       "status": "58,000 cr",
+       "name": "WHALE TAIL",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rig_18",
+       "cls": "pro",
+       "status": "90,000 cr",
+       "name": "GT3 APEX",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "prism_zero",
+       "cls": "pro",
+       "status": "130,000 cr",
+       "name": "PRISM ZERO",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "rookie",
+       "head": "Rookie3 cars",
+       "cards": 3
+      },
+      {
+       "key": "street",
+       "head": "Street3 cars",
+       "cards": 3
+      },
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      },
+      {
+       "key": "muscle",
+       "head": "Muscle2 cars",
+       "cards": 2
+      },
+      {
+       "key": "drift",
+       "head": "Drift3 cars",
+       "cards": 3
+      },
+      {
+       "key": "pro",
+       "head": "Pro2 cars",
+       "cards": 2
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "1 of 16",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "KEI FLATBED",
+      "cls": "Rookie",
+      "tag": "Starter · RWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "filterSport": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "1 of 3",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "TUBE KART",
+      "cls": "Sport",
+      "tag": "Nimble · RWD",
+      "price": "22,000 credits",
+      "action": "Buy · 22,000 credits",
+      "actionState": "buy",
+      "actionDisabled": false,
+      "note": "Buy this car to unlock its upgrades."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "locked": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "30,000 cr",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "3 of 3",
+     "credits": "40,000",
+     "saveCredits": 40000,
+     "owned": [
+      "kei_flatbed"
+     ],
+     "selected": "kei_flatbed",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "30,000 credits",
+      "action": "Buy · 30,000 credits",
+      "actionState": "buy",
+      "actionDisabled": false,
+      "note": "Buy this car to unlock its upgrades."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "bought": {
+     "cards": [
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "Selected",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      }
+     ],
+     "groups": [
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "3 of 3",
+     "credits": "10,000",
+     "saveCredits": 10000,
+     "owned": [
+      "kei_flatbed",
+      "track_hatch"
+     ],
+     "selected": "track_hatch",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "modesAfter": {
+     "chips": [
+      {
+       "id": "kei_flatbed",
+       "name": "KEI FLATBED",
+       "cls": "Rookie",
+       "pressed": "false",
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "name": "TRACK HATCH",
+       "cls": "Sport",
+       "pressed": "true",
+       "selected": true
+      }
+     ],
+     "count": "2 owned",
+     "overflow": false
+    },
+    "reloaded": {
+     "cards": [
+      {
+       "id": "kei_flatbed",
+       "cls": "rookie",
+       "status": "Owned",
+       "name": "KEI FLATBED",
+       "classLabel": "Rookie",
+       "locked": false,
+       "owned": true,
+       "selected": false
+      },
+      {
+       "id": "pocket_hatch",
+       "cls": "rookie",
+       "status": "1,200 cr",
+       "name": "POCKET HATCH",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rental_rocket",
+       "cls": "rookie",
+       "status": "1,800 cr",
+       "name": "RENTAL ROCKET",
+       "classLabel": "Rookie",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "wedge_86",
+       "cls": "street",
+       "status": "6,500 cr",
+       "name": "WEDGE 86",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "panel_van",
+       "cls": "street",
+       "status": "9,000 cr",
+       "name": "PANEL VAN",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "sunday_coupe",
+       "cls": "street",
+       "status": "12,000 cr",
+       "name": "SUNDAY COUPE",
+       "classLabel": "Street",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tube_kart",
+       "cls": "sport",
+       "status": "22,000 cr",
+       "name": "TUBE KART",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "group_b",
+       "cls": "sport",
+       "status": "26,000 cr",
+       "name": "GROUP B",
+       "classLabel": "Sport",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "track_hatch",
+       "cls": "sport",
+       "status": "Selected",
+       "name": "TRACK HATCH",
+       "classLabel": "Sport",
+       "locked": false,
+       "owned": true,
+       "selected": true
+      },
+      {
+       "id": "blower_rod",
+       "cls": "muscle",
+       "status": "38,000 cr",
+       "name": "BLOWER ROD",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "torque_box",
+       "cls": "muscle",
+       "status": "42,000 cr",
+       "name": "TORQUE BOX",
+       "classLabel": "Muscle",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "tire_wagon",
+       "cls": "drift",
+       "status": "50,000 cr",
+       "name": "TIRE WAGON",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "boso_sedan",
+       "cls": "drift",
+       "status": "54,000 cr",
+       "name": "BOSO SEDAN",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "whale_tail",
+       "cls": "drift",
+       "status": "58,000 cr",
+       "name": "WHALE TAIL",
+       "classLabel": "Drift",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "rig_18",
+       "cls": "pro",
+       "status": "90,000 cr",
+       "name": "GT3 APEX",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      },
+      {
+       "id": "prism_zero",
+       "cls": "pro",
+       "status": "130,000 cr",
+       "name": "PRISM ZERO",
+       "classLabel": "Pro",
+       "locked": true,
+       "owned": false,
+       "selected": false
+      }
+     ],
+     "groups": [
+      {
+       "key": "rookie",
+       "head": "Rookie3 cars",
+       "cards": 3
+      },
+      {
+       "key": "street",
+       "head": "Street3 cars",
+       "cards": 3
+      },
+      {
+       "key": "sport",
+       "head": "Sport3 cars",
+       "cards": 3
+      },
+      {
+       "key": "muscle",
+       "head": "Muscle2 cars",
+       "cards": 2
+      },
+      {
+       "key": "drift",
+       "head": "Drift3 cars",
+       "cards": 3
+      },
+      {
+       "key": "pro",
+       "head": "Pro2 cars",
+       "cards": 2
+      }
+     ],
+     "filters": [
+      {
+       "key": "all",
+       "label": "All",
+       "count": "16",
+       "on": true,
+       "pressed": "true"
+      },
+      {
+       "key": "rookie",
+       "label": "Rookie",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "street",
+       "label": "Street",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "sport",
+       "label": "Sport",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "muscle",
+       "label": "Muscle",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "drift",
+       "label": "Drift",
+       "count": "3",
+       "on": false,
+       "pressed": "false"
+      },
+      {
+       "key": "pro",
+       "label": "Pro",
+       "count": "2",
+       "on": false,
+       "pressed": "false"
+      }
+     ],
+     "counter": "9 of 16",
+     "credits": "10,000",
+     "saveCredits": 10000,
+     "owned": [
+      "kei_flatbed",
+      "track_hatch"
+     ],
+     "selected": "track_hatch",
+     "preview": {
+      "name": "TRACK HATCH",
+      "cls": "Sport",
+      "tag": "Nimble · FWD",
+      "price": "Owned",
+      "action": "Start race",
+      "actionState": "drive",
+      "actionDisabled": false,
+      "note": "Selected car. Upgrades apply now."
+     },
+     "overflow": {
+      "page": false,
+      "rail": true,
+      "filter": true
+     }
+    },
+    "race": {
+     "mode": "play",
+     "gameMode": "free",
+     "carId": "track_hatch",
+     "cfg": {
+      "grip": 10,
+      "gripHandbrake": 1.02168,
+      "engineForce": 24.8,
+      "handbrakeTurn": 1.743996,
+      "steerRate": 1.8156,
+      "stabilityGain": 2.4,
+      "stabilityAngle": 0.78
+     },
+     "driftSetup": {
+      "sheet": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "parts": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "grades": {
+       "grip": 92.7,
+       "drift": 86.8,
+       "stability": 88
+      },
+      "applied": {
+       "power": 0.87,
+       "grip": 0.885,
+       "drift": 0.793,
+       "stability": 0.75
+      }
+     },
+     "setups": {
+      "kei_flatbed": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "wedge_86": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "tire_wagon": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "tube_kart": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "boso_sedan": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "whale_tail": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "blower_rod": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "group_b": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "rig_18": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "prism_zero": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "pocket_hatch": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "rental_rocket": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "panel_van": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "sunday_coupe": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "track_hatch": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      },
+      "torque_box": {
+       "camber": -3,
+       "toe": 0.2,
+       "gearing": 4,
+       "pressure": 33,
+       "diff": 90,
+       "steer": 56,
+       "ackermann": 10,
+       "suspension": 2.75,
+       "downforce": 40
+      }
+     },
+     "parts": {
+      "kei_flatbed": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "wedge_86": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "tire_wagon": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "tube_kart": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "boso_sedan": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "whale_tail": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "blower_rod": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "group_b": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "rig_18": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "prism_zero": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "pocket_hatch": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "rental_rocket": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "panel_van": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "sunday_coupe": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "track_hatch": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      },
+      "torque_box": {
+       "engine": 0,
+       "turbo": 0,
+       "tyres": 0,
+       "suspension": 0,
+       "weight": 0,
+       "brakes": 0,
+       "spoiler": 0
+      }
+     },
+     "credits": 10000
+    }
+   },
+   "errors": [],
+   "consoleErrors": [],
+   "checks": {
+    "titleCounts": true,
+    "modesInitialOwnedOnly": true,
+    "sixteenCars": true,
+    "sixClassGroups": true,
+    "allCarsHavePriceOrOwned": true,
+    "lockedCarsShowPrice": true,
+    "filterButtons": true,
+    "filterSportWorks": true,
+    "lockedCarShowsPriceAndBuy": true,
+    "buyChargedCredits": true,
+    "buyCardMovedToOwned": true,
+    "reloadKeptOwnership": true,
+    "modesAfterOwnedOnly": true,
+    "raceUsedBoughtCar": true,
+    "noHorizontalPageOverflow": true,
+    "noPageErrors": true
+   }
+  }
+ }
+}
