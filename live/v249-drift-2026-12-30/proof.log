@@ -1,0 +1,84 @@
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+{
+ "jsonPath": ".tmp-prof/drift-v249/drift-browser-v249.json",
+ "summary": {
+  "390x844": {
+   "title": {
+    "modesText": "8 modes",
+    "modeCards": 8,
+    "trackText": "18 tracks",
+    "staleSixteen": false,
+    "rawTrackCount": [
+     "\n18 tracks",
+     "18"
+    ]
+   },
+   "checks": {
+    "titleModes": true,
+    "titleTracks": true,
+    "titleNoStaleSixteen": true,
+    "comboGrew": true,
+    "bankedShown": true,
+    "bothHudNumbers": true,
+    "crashCutCombo": true,
+    "crashLostShare": true,
+    "crashBankedShare": true,
+    "noPageErrors": true
+   },
+   "drift": {
+    "comboBefore": 307,
+    "comboAfter": 0,
+    "bankedBefore": 440,
+    "bankedAfter": 660,
+    "scoreBefore": 748,
+    "scoreAfter": 660,
+    "lost": 88,
+    "gainBanked": 220,
+    "lostShare": 0.28664495114006516,
+    "bankedShare": 0.7166123778501629,
+    "firstPositiveChain": 2,
+    "maxChain": 347
+   },
+   "errors": []
+  },
+  "360x640": {
+   "title": {
+    "modesText": "8 modes",
+    "modeCards": 8,
+    "trackText": "18 tracks",
+    "staleSixteen": false,
+    "rawTrackCount": [
+     "\n18 tracks",
+     "18"
+    ]
+   },
+   "checks": {
+    "titleModes": true,
+    "titleTracks": true,
+    "titleNoStaleSixteen": true,
+    "comboGrew": true,
+    "bankedShown": true,
+    "bothHudNumbers": true,
+    "crashCutCombo": true,
+    "crashLostShare": true,
+    "crashBankedShare": true,
+    "noPageErrors": true
+   },
+   "drift": {
+    "comboBefore": 307,
+    "comboAfter": 0,
+    "bankedBefore": 442,
+    "bankedAfter": 661,
+    "scoreBefore": 749,
+    "scoreAfter": 661,
+    "lost": 88,
+    "gainBanked": 219,
+    "lostShare": 0.28664495114006516,
+    "bankedShare": 0.7133550488599348,
+    "firstPositiveChain": 3,
+    "maxChain": 347
+   },
+   "errors": []
+  }
+ }
+}
