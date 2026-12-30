@@ -109,20 +109,101 @@ merged by material. Changes are noted under each model.
   recoloured by the game; wheels split into four wheel groups so they spin and
   steer; body and wheel meshes merged by material.
 
-## Roster cars (v266)
+## v268: one model per car (all 16 cars)
 
-The six roster cars now show real car models too. Each one reuses the real
-CC BY 4.0 model from the list above that matches its preview shape. No new
-model files were added; the game loads the same GLB files and caches them on
-demand. Card pictures in `assets/cars/thumbs/` were re-rendered from those
-models.
+Every car in Slide City has its own model file. No GLB file is used by two
+cars. Each shared file stayed on the car it fits best; the other car got its
+own free CC BY 4.0 model from the `carros` catalogue. Six model files are new
+in v268 (see the last six entries below). All six were downloaded unchanged
+from the catalogue: body paint material recoloured by the game, wheels split
+into four wheel groups so they spin and steer, body and wheel meshes merged by
+material. Textures are the original catalogue textures.
 
-- POCKET HATCH: Toyota Corolla AE86 Trueno (`toyota-ae86.glb`) - by Lexyc16, CC BY 4.0 (see WEDGE 86)
-- RENTAL ROCKET: Toyota Corolla AE86 Trueno (`toyota-ae86.glb`) - by Lexyc16, CC BY 4.0 (see WEDGE 86)
-- PANEL VAN: 1995 Volvo V40 Touring (`volvo-v40.glb`) - by tonielpro520, CC BY 4.0 (see TIRE WAGON)
-- SUNDAY COUPE: Porsche 911 (930) Turbo 1975 (`porsche-911.glb`) - by Lexyc16, CC BY 4.0 (see WHALE TAIL)
-- TRACK HATCH: Ford Capri Group B (`ford-capri-group.glb`) - by Tiaan.Pretorius, CC BY 4.0 (see GROUP B)
-- TORQUE BOX: 2024 Ford Mustang GT3 (`ford-mustang-gt3.glb`) - by kevin (ケビン), CC BY 4.0 (see RIG 18)
+| Car | Model file | Model | Author | Licence | Source |
+|---|---|---|---|---|---|
+| KEI FLATBED | `suzuki-carry-pickup-lite.glb` | Carry Pickup (lite copy) | by__Rx | CC BY 4.0 | https://sketchfab.com/3d-models/none-e1654a399b9d448a9a7ce200410ac91d |
+| POCKET HATCH | `honda-civic.glb` | 1991 Honda Civic EG6 | rifdanzz | CC BY 4.0 | https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251 |
+| RENTAL ROCKET | `ford-escort.glb` | 1986 Ford Escort XR3 | Ezo | CC BY 4.0 | https://sketchfab.com/3d-models/69eb711566834234b5dfbde3c6d4ee0a |
+| WEDGE 86 | `toyota-ae86.glb` | 1980s Hot Hatch | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1980s-hot-hatch |
+| PANEL VAN | `vw-kombi.glb` | VW Kombi 1969 LowPoly | Scuderia Morello | CC BY 4.0 | https://sketchfab.com/3d-models/f6a7b54ec6d24d8e95992f68be6c930c |
+| SUNDAY COUPE | `volkswagen-fusca.glb` | VW Fusca / Beetle | cacatua | CC BY 4.0 | https://sketchfab.com/3d-models/2c7d8fc79824428b97ce5f56629d0ed1 |
+| TUBE KART | `mclaren-f1-mcl35m.glb` | Sports Car 01 | vinish.dev | CC BY 4.0 | https://vinish.dev/free-3d-models/low-poly-cars |
+| GROUP B | `ford-capri-group.glb` | Rally Car 01 | vinish.dev | CC BY 4.0 | https://vinish.dev/free-3d-models/low-poly-cars |
+| TRACK HATCH | `subaru-impreza.glb` | Subaru Impreza WRX STi 2004 Custom | MAC ULT ARTS | CC BY 4.0 | https://sketchfab.com/3d-models/08296bc950364621b6174a3078bb19e0 |
+| BLOWER ROD | `ford-model-v2.glb` | Ford Model T v2 Downloadable | Libau Media | CC BY 4.0 | https://sketchfab.com/3d-models/none-028ff3c03a284216801eb05623c5b2a3 |
+| TORQUE BOX | `dodge-challenger.glb` | (FREE) Dodge Challenger SRT | SDC PERFORMANCE | CC BY 4.0 | https://sketchfab.com/3d-models/38a1fd572beb433fa2d26d8c1070c8fa |
+| TIRE WAGON | `volvo-v40.glb` | 1990s Family Sedan | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1990s-family-sedan |
+| BOSO SEDAN | `nissan-cefiro-a31.glb` | 1990s Compact Hatchback | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1990s-compact-hatchback |
+| WHALE TAIL | `porsche-911.glb` | 1970s Japanese Coupe | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1970s-japanese-coupe |
+| GT3 APEX | `ford-mustang-gt3.glb` | 2024 Ford Mustang GT3 | kevin (ケビン) | CC BY 4.0 | https://sketchfab.com/3d-models/none-d2b7823f48f147e99e857ee825d089cc |
+| PRISM ZERO | `lamborghini-countach-25th.glb` | 1989 Lamborghini Countach 25th Anniversary | Ddiaz Design | CC BY 4.0 | https://sketchfab.com/3d-models/none-75acd9a580574e128c0886d2bc5a2b21 |
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+The ten original `carros` models are kept in `assets/cars/orig/`; their full
+credit, licence and change notes are under "Real car models" above. The Mint
+CC0 and vinish.dev files are listed under "Trial car models" above.
+
+### New in v268: POCKET HATCH - Honda Civic
+- Title: 1991 Honda Civic EG6
+- Author: rifdanzz (https://sketchfab.com/rifdanzz)
+- Source: https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/honda-civic.glb` (carros catalogue `honda-civic`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
+
+### New in v268: RENTAL ROCKET - Ford Escort XR3
+- Title: 1986 Ford Escort XR3
+- Author: Ezo (https://sketchfab.com/EzoYEAHH)
+- Source: https://sketchfab.com/3d-models/69eb711566834234b5dfbde3c6d4ee0a
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/ford-escort.glb` (carros catalogue `ford-escort`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
+
+### New in v268: PANEL VAN - VW Kombi
+- Title: VW Kombi 1969 LowPoly
+- Author: Scuderia Morello (https://sketchfab.com/scudmorello)
+- Source: https://sketchfab.com/3d-models/f6a7b54ec6d24d8e95992f68be6c930c
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/vw-kombi.glb` (carros catalogue `vw-kombi`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
+
+### New in v268: SUNDAY COUPE - Volkswagen Fusca
+- Title: VW Fusca / Beetle
+- Author: cacatua (https://sketchfab.com/cacatua)
+- Source: https://sketchfab.com/3d-models/2c7d8fc79824428b97ce5f56629d0ed1
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/volkswagen-fusca.glb` (carros catalogue `volkswagen-fusca`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
+
+### New in v268: TRACK HATCH - Subaru Impreza WRX STi
+- Title: Subaru Impreza WRX STi 2004 Custom
+- Author: MAC ULT ARTS (https://sketchfab.com/MACULTARTS)
+- Source: https://sketchfab.com/3d-models/08296bc950364621b6174a3078bb19e0
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/subaru-impreza.glb` (carros catalogue `subaru-impreza`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
+
+### New in v268: TORQUE BOX - Dodge Challenger SRT
+- Title: (FREE) Dodge Challenger SRT
+- Author: SDC PERFORMANCE (https://sketchfab.com/Lambo_SC04)
+- Source: https://sketchfab.com/3d-models/38a1fd572beb433fa2d26d8c1070c8fa
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/dodge-challenger.glb` (carros catalogue `dodge-challenger`)
+- Changes: none to the model file; body paint material recoloured by the game;
+  wheels split into four wheel groups at runtime; body and wheel meshes merged
+  by material.
 
 ## Environment
 

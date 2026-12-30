@@ -1,0 +1,252 @@
+{
+ "label": "after",
+ "viewport": "390x844",
+ "cars": {
+  "pocket_hatch": {
+   "name": "POCKET HATCH",
+   "file": "live/v268-cars/raw/race/pocket_hatch-390x844.png",
+   "ms": 13329,
+   "info": {
+    "glb": {
+     "carId": "pocket_hatch",
+     "active": true,
+     "quality": "high",
+     "buckets": 9,
+     "wheelBuckets": 8,
+     "glbWheels": 4,
+     "tris": 18197,
+     "status": "ready",
+     "paint": "#2f9e8f"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  },
+  "rental_rocket": {
+   "name": "RENTAL ROCKET",
+   "file": "live/v268-cars/raw/race/rental_rocket-390x844.png",
+   "ms": 9001,
+   "info": {
+    "glb": {
+     "carId": "rental_rocket",
+     "active": true,
+     "quality": "high",
+     "buckets": 13,
+     "wheelBuckets": 12,
+     "glbWheels": 4,
+     "tris": 15740,
+     "status": "ready",
+     "paint": "#d9a441"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  },
+  "panel_van": {
+   "name": "PANEL VAN",
+   "file": "live/v268-cars/raw/race/panel_van-390x844.png",
+   "ms": 7228,
+   "info": {
+    "glb": {
+     "carId": "panel_van",
+     "active": true,
+     "quality": "high",
+     "buckets": 7,
+     "wheelBuckets": 16,
+     "glbWheels": 4,
+     "tris": 11294,
+     "status": "ready",
+     "paint": "#8a9ba8"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  },
+  "sunday_coupe": {
+   "name": "SUNDAY COUPE",
+   "file": "live/v268-cars/raw/race/sunday_coupe-390x844.png",
+   "ms": 9647,
+   "info": {
+    "glb": {
+     "carId": "sunday_coupe",
+     "active": true,
+     "quality": "high",
+     "buckets": 7,
+     "wheelBuckets": 4,
+     "glbWheels": 4,
+     "tris": 13062,
+     "status": "ready",
+     "paint": "#c05a7a"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  },
+  "track_hatch": {
+   "name": "TRACK HATCH",
+   "file": "live/v268-cars/raw/race/track_hatch-390x844.png",
+   "ms": 9555,
+   "info": {
+    "glb": {
+     "carId": "track_hatch",
+     "active": true,
+     "quality": "high",
+     "buckets": 16,
+     "wheelBuckets": 16,
+     "glbWheels": 4,
+     "tris": 42128,
+     "status": "ready",
+     "paint": "#2c7be5"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  },
+  "torque_box": {
+   "name": "TORQUE BOX",
+   "file": "live/v268-cars/raw/race/torque_box-390x844.png",
+   "ms": 8068,
+   "info": {
+    "glb": {
+     "carId": "torque_box",
+     "active": true,
+     "quality": "high",
+     "buckets": 16,
+     "wheelBuckets": 28,
+     "glbWheels": 4,
+     "tris": 51130,
+     "status": "ready",
+     "paint": "#7a2e2e"
+    },
+    "look": {
+     "quality": "high",
+     "env": "hdri",
+     "materials": 35
+    },
+    "mode": "play",
+    "x": -86.397216796875,
+    "z": -17.311767578125,
+    "h": 2.763809965898755
+   }
+  }
+ },
+ "errors": [],
+ "consoleErrors": [],
+ "previews": {
+  "kei_flatbed": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/kei_flatbed.webp",
+   "w": 480,
+   "h": 270
+  },
+  "pocket_hatch": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/pocket_hatch.webp",
+   "w": 480,
+   "h": 270
+  },
+  "rental_rocket": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/rental_rocket.webp",
+   "w": 480,
+   "h": 270
+  },
+  "wedge_86": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/wedge_86.webp",
+   "w": 480,
+   "h": 270
+  },
+  "panel_van": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/panel_van.webp",
+   "w": 480,
+   "h": 270
+  },
+  "sunday_coupe": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/sunday_coupe.webp",
+   "w": 480,
+   "h": 270
+  },
+  "tube_kart": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/tube_kart.webp",
+   "w": 480,
+   "h": 270
+  },
+  "group_b": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/group_b.webp",
+   "w": 480,
+   "h": 270
+  },
+  "track_hatch": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/track_hatch.webp",
+   "w": 480,
+   "h": 270
+  },
+  "blower_rod": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/blower_rod.webp",
+   "w": 480,
+   "h": 270
+  },
+  "torque_box": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/torque_box.webp",
+   "w": 480,
+   "h": 270
+  },
+  "tire_wagon": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/tire_wagon.webp",
+   "w": 480,
+   "h": 270
+  },
+  "boso_sedan": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/boso_sedan.webp",
+   "w": 480,
+   "h": 270
+  },
+  "whale_tail": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/whale_tail.webp",
+   "w": 480,
+   "h": 270
+  },
+  "rig_18": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/rig_18.webp",
+   "w": 480,
+   "h": 270
+  },
+  "prism_zero": {
+   "src": "http://127.0.0.1:42201/assets/cars/thumbs/prism_zero.webp",
+   "w": 480,
+   "h": 270
+  }
+ }
+}

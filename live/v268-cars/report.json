@@ -1,0 +1,322 @@
+{
+ "version": "v268",
+ "cache": "driftlot-v268",
+ "goal": "every car has its own GLB model file and matches its card picture",
+ "tests": {
+  "total": 992,
+  "pass": 992,
+  "fail": 0,
+  "new": "tests/v268-unique-models.test.js fails if two cars point at the same GLB file"
+ },
+ "firstLoadGzipBytes": 112102,
+ "firstLoadParts": [
+  "index.html",
+  "style.css",
+  "game-v268.js"
+ ],
+ "under1_5MB": true,
+ "roster": [
+  {
+   "car": "KEI FLATBED",
+   "id": "kei_flatbed",
+   "file": "suzuki-carry-pickup-lite.glb",
+   "model": "Carry Pickup (lite copy, Pedroso catalogue)",
+   "author": "by__Rx",
+   "licence": "CC BY 4.0",
+   "note": "existing",
+   "bytes": 787616
+  },
+  {
+   "car": "POCKET HATCH",
+   "id": "pocket_hatch",
+   "file": "honda-civic.glb",
+   "model": "1991 Honda Civic EG6",
+   "author": "rifdanzz",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 331484
+  },
+  {
+   "car": "RENTAL ROCKET",
+   "id": "rental_rocket",
+   "file": "ford-escort.glb",
+   "model": "1986 Ford Escort XR3",
+   "author": "Ezo",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 489428
+  },
+  {
+   "car": "WEDGE 86",
+   "id": "wedge_86",
+   "file": "toyota-ae86.glb",
+   "model": "1980s Hot Hatch",
+   "author": "Mint",
+   "licence": "CC0 1.0",
+   "note": "existing, kept",
+   "bytes": 1191280
+  },
+  {
+   "car": "PANEL VAN",
+   "id": "panel_van",
+   "file": "vw-kombi.glb",
+   "model": "VW Kombi 1969 LowPoly",
+   "author": "Scuderia Morello",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 485396
+  },
+  {
+   "car": "SUNDAY COUPE",
+   "id": "sunday_coupe",
+   "file": "volkswagen-fusca.glb",
+   "model": "VW Fusca / Beetle",
+   "author": "cacatua",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 4211900
+  },
+  {
+   "car": "TUBE KART",
+   "id": "tube_kart",
+   "file": "mclaren-f1-mcl35m.glb",
+   "model": "Sports Car 01",
+   "author": "vinish.dev",
+   "licence": "CC BY 4.0",
+   "note": "existing",
+   "bytes": 597220
+  },
+  {
+   "car": "GROUP B",
+   "id": "group_b",
+   "file": "ford-capri-group.glb",
+   "model": "Rally Car 01",
+   "author": "vinish.dev",
+   "licence": "CC BY 4.0",
+   "note": "existing, kept",
+   "bytes": 2635068
+  },
+  {
+   "car": "TRACK HATCH",
+   "id": "track_hatch",
+   "file": "subaru-impreza.glb",
+   "model": "Subaru Impreza WRX STi 2004 Custom",
+   "author": "MAC ULT ARTS",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 669040
+  },
+  {
+   "car": "BLOWER ROD",
+   "id": "blower_rod",
+   "file": "ford-model-v2.glb",
+   "model": "Ford Model T v2 Downloadable",
+   "author": "Libau Media",
+   "licence": "CC BY 4.0",
+   "note": "existing",
+   "bytes": 419072
+  },
+  {
+   "car": "TORQUE BOX",
+   "id": "torque_box",
+   "file": "dodge-challenger.glb",
+   "model": "(FREE) Dodge Challenger SRT",
+   "author": "SDC PERFORMANCE",
+   "licence": "CC BY 4.0",
+   "note": "new",
+   "bytes": 1632772
+  },
+  {
+   "car": "TIRE WAGON",
+   "id": "tire_wagon",
+   "file": "volvo-v40.glb",
+   "model": "1990s Family Sedan",
+   "author": "Mint",
+   "licence": "CC0 1.0",
+   "note": "existing, kept",
+   "bytes": 622888
+  },
+  {
+   "car": "BOSO SEDAN",
+   "id": "boso_sedan",
+   "file": "nissan-cefiro-a31.glb",
+   "model": "1990s Compact Hatchback",
+   "author": "Mint",
+   "licence": "CC0 1.0",
+   "note": "existing",
+   "bytes": 1026860
+  },
+  {
+   "car": "WHALE TAIL",
+   "id": "whale_tail",
+   "file": "porsche-911.glb",
+   "model": "1970s Japanese Coupe",
+   "author": "Mint",
+   "licence": "CC0 1.0",
+   "note": "existing, kept",
+   "bytes": 364500
+  },
+  {
+   "car": "GT3 APEX",
+   "id": "rig_18",
+   "file": "ford-mustang-gt3.glb",
+   "model": "2024 Ford Mustang GT3",
+   "author": "kevin (\u30b1\u30d3\u30f3)",
+   "licence": "CC BY 4.0",
+   "note": "existing, kept",
+   "bytes": 1117312
+  },
+  {
+   "car": "PRISM ZERO",
+   "id": "prism_zero",
+   "file": "lamborghini-countach-25th.glb",
+   "model": "1989 Lamborghini Countach 25th Anniversary",
+   "author": "Ddiaz Design",
+   "licence": "CC BY 4.0",
+   "note": "existing",
+   "bytes": 1555048
+  }
+ ],
+ "changedCars": [
+  "pocket_hatch",
+  "rental_rocket",
+  "panel_van",
+  "sunday_coupe",
+  "track_hatch",
+  "torque_box"
+ ],
+ "models": {
+  "390x844": {
+   "pocket_hatch": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 8,
+    "bodyBuckets": 9,
+    "tris": 18197
+   },
+   "rental_rocket": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 12,
+    "bodyBuckets": 13,
+    "tris": 15740
+   },
+   "panel_van": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 16,
+    "bodyBuckets": 7,
+    "tris": 11294
+   },
+   "sunday_coupe": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 4,
+    "bodyBuckets": 7,
+    "tris": 13062
+   },
+   "track_hatch": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 16,
+    "bodyBuckets": 16,
+    "tris": 42128
+   },
+   "torque_box": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 28,
+    "bodyBuckets": 16,
+    "tris": 51130
+   }
+  },
+  "1920x1080": {
+   "pocket_hatch": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 8,
+    "bodyBuckets": 9,
+    "tris": 18197
+   },
+   "rental_rocket": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 12,
+    "bodyBuckets": 13,
+    "tris": 15740
+   },
+   "panel_van": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 16,
+    "bodyBuckets": 7,
+    "tris": 11294
+   },
+   "sunday_coupe": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 4,
+    "bodyBuckets": 7,
+    "tris": 13062
+   },
+   "track_hatch": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 16,
+    "bodyBuckets": 16,
+    "tris": 42128
+   },
+   "torque_box": {
+    "status": "ready",
+    "active": true,
+    "wheelBuckets": 28,
+    "bodyBuckets": 16,
+    "tris": 51130
+   }
+  }
+ },
+ "errors": {
+  "390x844": {
+   "race": [],
+   "garage": []
+  },
+  "1920x1080": {
+   "race": [],
+   "garage": []
+  }
+ },
+ "proof": {
+  "dir": "live/v268-cars/",
+  "images": [
+   "panel_van-1920x1080.png",
+   "panel_van-390x844.png",
+   "pocket_hatch-1920x1080.png",
+   "pocket_hatch-390x844.png",
+   "rental_rocket-1920x1080.png",
+   "rental_rocket-390x844.png",
+   "sunday_coupe-1920x1080.png",
+   "sunday_coupe-390x844.png",
+   "torque_box-1920x1080.png",
+   "torque_box-390x844.png",
+   "track_hatch-1920x1080.png",
+   "track_hatch-390x844.png"
+  ],
+  "json": [
+   "race-390x844.json",
+   "race-1920x1080.json",
+   "raw/garage/garage-390x844.json",
+   "raw/garage/garage-1920x1080.json",
+   "raw/race/*.png",
+   "raw/garage/*.png"
+  ],
+  "thumbs": [
+   "assets/cars/thumbs/pocket_hatch.webp",
+   "assets/cars/thumbs/rental_rocket.webp",
+   "assets/cars/thumbs/panel_van.webp",
+   "assets/cars/thumbs/sunday_coupe.webp",
+   "assets/cars/thumbs/track_hatch.webp",
+   "assets/cars/thumbs/torque_box.webp"
+  ]
+ },
+ "notes": "Model files load on demand over HTTP; only the first-car lite model and the 16 card pictures are precached. Frame rate on a real phone was not measured; the proof reports model triangles and wheel split per car."
+}
