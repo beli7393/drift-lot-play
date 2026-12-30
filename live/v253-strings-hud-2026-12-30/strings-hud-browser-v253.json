@@ -1,0 +1,1462 @@
+{
+ "version": "v253",
+ "root": "/workspace/chats/1125558358786c5584c5172b/drift-lot",
+ "startedAt": "2026-12-30T03:29:58.750Z",
+ "viewports": {
+  "390x844": {
+   "viewport": {
+    "name": "390x844",
+    "width": 390,
+    "height": 844
+   },
+   "host": "local",
+   "title": {
+    "badges": {
+     "modes": "8 modes",
+     "tracks": "18 tracks",
+     "cars": "16 cars"
+    },
+    "modeCards": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ],
+    "modeCount": 8,
+    "modeBadgeButton": "What's new in v253",
+    "buttons": [
+     {
+      "id": "todayPlay",
+      "text": "Play daily",
+      "aria": "Play daily. TORQUE BOX, DUST HIGHWAY, Free run",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Free run",
+      "aria": "Choose Free run mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Time attack",
+      "aria": "Choose Time attack mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Rush",
+      "aria": "Choose Rush mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Elimination",
+      "aria": "Choose Elimination mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Knockout",
+      "aria": "Choose Knockout mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Traffic rush",
+      "aria": "Choose Traffic rush mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "TRAFFIC RUN",
+      "aria": "Choose TRAFFIC RUN mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Tandem battle",
+      "aria": "Choose Tandem battle mode",
+      "disabled": false
+     },
+     {
+      "id": "startBtn",
+      "text": "Play",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "garageBtn",
+      "text": "Garage",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "careerBtn",
+      "text": "Career",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "statsBtn",
+      "text": "Stats",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "helpBtn",
+      "text": "Help",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "whatsNewBtn",
+      "text": "What's new in v253",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "settingsBtn",
+      "text": "Settings",
+      "aria": null,
+      "disabled": false
+     }
+    ],
+    "startVisible": true
+   },
+   "whatsNew": {
+    "heading": "What's new in v253",
+    "kicker": "v253",
+    "lede": [
+     "v253 fixes the stale text across the game. The guide now matches the running build with 18 tracks, 16 cars and 8 modes, and it covers Tandem battle and the Setup sheet. The manifest lists the real counts and has no dead shortcuts."
+    ],
+    "items": [
+     "What's New shows only this build's notes.",
+     "Guide numbers match the running game: 18 tracks, 16 cars, 8 modes.",
+     "Tandem battle and the Setup sheet are documented in the guide.",
+     "Title badges, gap, score, combo and credits use one HUD text module, so counts stay in step with the game."
+    ],
+    "fullText": "Back v253 What's new in v253 v253 fixes the stale text across the game. The guide now matches the running build with 18 tracks, 16 cars and 8 modes, and it covers Tandem battle and the Setup sheet. The manifest lists the real counts and has no dead shortcuts. What's New shows only this build's notes. Guide numbers match the running game: 18 tracks, 16 cars, 8 modes. Tandem battle and the Setup sheet are documented in the guide. Title badges, gap, score, combo and credits use one HUD text module, so counts stay in step with the game.",
+    "visible": true,
+    "rows": 0,
+    "listCount": 4,
+    "hasOldCarListId": false
+   },
+   "whatsNewClosed": true,
+   "garage": {
+    "carNames": [
+     "KEI FLATBED",
+     "POCKET HATCH",
+     "RENTAL ROCKET",
+     "WEDGE 86",
+     "PANEL VAN",
+     "SUNDAY COUPE",
+     "TUBE KART",
+     "GROUP B",
+     "TRACK HATCH",
+     "BLOWER ROD",
+     "TORQUE BOX",
+     "TIRE WAGON",
+     "BOSO SEDAN",
+     "WHALE TAIL",
+     "GT3 APEX",
+     "PRISM ZERO"
+    ],
+    "carCount": 16,
+    "sliders": 9,
+    "parts": 7
+   },
+   "trackPicker": {
+    "names": [
+     "NEON DISTRICT",
+     "SUNSET COAST",
+     "RIDGE PASS",
+     "DOCKYARD RUN",
+     "DUST HIGHWAY",
+     "RAIN HARBOR",
+     "FROST PASS",
+     "NIGHT RING",
+     "OLD TOWN",
+     "SUNRISE VALLEY",
+     "RED CANYON",
+     "STONE QUARRY",
+     "GREEN HELL",
+     "MIDNIGHT BAY",
+     "FIRE GORGE",
+     "RAINLINE",
+     "BACKSTREET",
+     "SEABOARD"
+    ],
+    "count": 18
+   },
+   "buttonResults": [
+    {
+     "button": "#whatsNewBtn",
+     "screen": "#screen-whatsnew",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#helpBtn",
+     "screen": "#screen-help",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#garageBtn",
+     "screen": "#screen-garage",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#careerBtn",
+     "screen": "#screen-career",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#settingsBtn",
+     "screen": "#screen-settings",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#statsBtn",
+     "screen": "#statsClose",
+     "opened": true,
+     "closed": true
+    },
+    {
+     "button": "#startBtn",
+     "screen": "#screen-modes",
+     "opened": true,
+     "closed": true
+    }
+   ],
+   "modeScreen": {
+    "visible": true,
+    "cards": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ],
+    "count": 8
+   },
+   "modeCardSelects": [
+    {
+     "label": "Free run",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Time attack",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Rush",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Elimination",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Knockout",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Traffic rush",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "TRAFFIC RUN",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Tandem battle",
+     "selected": true,
+     "openedTracks": true
+    }
+   ],
+   "guide": {
+    "meta": "SLIDE CITY player guide: phone play, controls, eight modes including Tandem battle, Setup sheet, credits and upgrades, 16 cars, 18 tracks, eight-event career, achievements and tips.",
+    "kicker": "Player Guide · Phone play · 18 tracks · 16 cars · 8 modes",
+    "commit": "Numbers match game code at build v253, updated 30 Dec 2026.",
+    "staleMatches": [],
+    "hasNew": true,
+    "counts": {
+     "tracks": 18,
+     "cars": 16,
+     "modes": 8,
+     "setupControls": 9,
+     "setupParts": 7
+    },
+    "whatsNewItems": 13,
+    "tracks": [
+     {
+      "name": "NEON DISTRICT",
+      "subtitle": "Night streets · 362.98 m",
+      "difficulty": "EASY · 1/18",
+      "width": "15 m",
+      "gripLoss": "26 m/s",
+      "stars": "10,970 / 12,070 / 13,150",
+      "unlock": "Open from the start"
+     },
+     {
+      "name": "SUNSET COAST",
+      "subtitle": "Coastal road at sunset · 419.13 m",
+      "difficulty": "MEDIUM · 2/18",
+      "width": "13 m",
+      "gripLoss": "20 m/s",
+      "stars": "9,160 / 10,410 / 11,170",
+      "unlock": "Finish NEON DISTRICT, or score 12,480 on it"
+     },
+     {
+      "name": "RIDGE PASS",
+      "subtitle": "Mountain pass · 369.90 m",
+      "difficulty": "HARD · 3/18",
+      "width": "10 m",
+      "gripLoss": "15 m/s",
+      "stars": "2,390 / 3,130 / 3,360",
+      "unlock": "Finish SUNSET COAST, or score 10,580 on it"
+     },
+     {
+      "name": "DOCKYARD RUN",
+      "subtitle": "Industrial dock · 427.05 m",
+      "difficulty": "EXPERT · 4/18",
+      "width": "12 m",
+      "gripLoss": "12 m/s",
+      "stars": "7,320 / 8,660 / 8,990",
+      "unlock": "Finish RIDGE PASS, or score 3,190 on it"
+     },
+     {
+      "name": "DUST HIGHWAY",
+      "subtitle": "Desert highway · 604.16 m",
+      "difficulty": "PRO · 5/18",
+      "width": "16 m",
+      "gripLoss": "22 m/s",
+      "stars": "5,760 / 5,780 / 6,390",
+      "unlock": "Finish DOCKYARD RUN, or score 8,660 on it"
+     },
+     {
+      "name": "RAIN HARBOR",
+      "subtitle": "Rain-soaked harbor · 451.01 m",
+      "difficulty": "ELITE · 6/18",
+      "width": "14 m",
+      "gripLoss": "10 m/s",
+      "stars": "8,070 / 10,150 / 10,610",
+      "unlock": "Finish DUST HIGHWAY, or score 6,050 on it"
+     },
+     {
+      "name": "FROST PASS",
+      "subtitle": "Snow pass · 407.36 m",
+      "difficulty": "MASTER · 7/18",
+      "width": "9 m",
+      "gripLoss": "6 m/s",
+      "stars": "2,340 / 3,000 / 3,660",
+      "unlock": "Finish RAIN HARBOR, or score 10,050 on it"
+     },
+     {
+      "name": "NIGHT RING",
+      "subtitle": "Motorway ring at night · 652.78 m",
+      "difficulty": "VETERAN · 8/18",
+      "width": "18 m",
+      "gripLoss": "18 m/s",
+      "stars": "3,730 / 3,800 / 4,230",
+      "unlock": "Finish FROST PASS, or score 3,470 on it"
+     },
+     {
+      "name": "OLD TOWN",
+      "subtitle": "Tight market streets · 343.31 m",
+      "difficulty": "ACE · 9/18",
+      "width": "11 m",
+      "gripLoss": "14 m/s",
+      "stars": "2,740 / 3,370 / 4,280",
+      "unlock": "Finish NIGHT RING, or score 4,000 on it"
+     },
+     {
+      "name": "SUNRISE VALLEY",
+      "subtitle": "Fast sweepers at dawn · 838.82 m",
+      "difficulty": "MYTHIC · 10/18",
+      "width": "17 m",
+      "gripLoss": "30 m/s",
+      "stars": "1,780 / 1,800 / 2,010",
+      "unlock": "Finish OLD TOWN, or score 4,060 on it"
+     },
+     {
+      "name": "RED CANYON",
+      "subtitle": "Tight rock switchbacks · 692.20 m",
+      "difficulty": "APEX · 11/18",
+      "width": "10.4 m",
+      "gripLoss": "21 m/s",
+      "stars": "820 / 1,160 / 1,370",
+      "unlock": "Finish SUNRISE VALLEY, or score 1,910 on it"
+     },
+     {
+      "name": "STONE QUARRY",
+      "subtitle": "Wide pit with a blind hairpin · 764.10 m",
+      "difficulty": "ICON · 12/18",
+      "width": "12.5 m",
+      "gripLoss": "16 m/s",
+      "stars": "2,260 / 2,730 / 2,810",
+      "unlock": "Finish RED CANYON, or score 1,290 on it"
+     },
+     {
+      "name": "GREEN HELL",
+      "subtitle": "Forest road loop · 745.36 m",
+      "difficulty": "HERO · 13/18",
+      "width": "13.5 m",
+      "gripLoss": "24 m/s",
+      "stars": "1,700 / 1,910 / 2,130",
+      "unlock": "Finish STONE QUARRY, or score 2,670 on it"
+     },
+     {
+      "name": "MIDNIGHT BAY",
+      "subtitle": "Wet night street circuit · 735.86 m",
+      "difficulty": "TITAN · 14/18",
+      "width": "12.8 m",
+      "gripLoss": "28 m/s",
+      "stars": "2,090 / 2,470 / 2,690",
+      "unlock": "Finish GREEN HELL, or score 2,020 on it"
+     },
+     {
+      "name": "FIRE GORGE",
+      "subtitle": "Canyon descent · 771.18 m",
+      "difficulty": "CHAMPION · 15/18",
+      "width": "13.6 m",
+      "gripLoss": "25 m/s",
+      "stars": "2,050 / 2,400 / 2,590",
+      "unlock": "Finish MIDNIGHT BAY, or score 2,550 on it"
+     },
+     {
+      "name": "RAINLINE",
+      "subtitle": "Rainy night city grid · 636.91 m",
+      "difficulty": "LEGEND · 16/18",
+      "width": "11.6 m",
+      "gripLoss": "17 m/s",
+      "stars": "5,000 / 30,000 / 70,000",
+      "unlock": "Finish FIRE GORGE, or score 2,600 on it"
+     },
+     {
+      "name": "BACKSTREET",
+      "subtitle": "Tight neon city circuit · 488.23 m",
+      "difficulty": "PARAGON · 17/18",
+      "width": "10.8 m",
+      "gripLoss": "13 m/s",
+      "stars": "1,900 / 2,600 / 3,450",
+      "unlock": "Finish RAINLINE, or score 2,700 on it"
+     },
+     {
+      "name": "SEABOARD",
+      "subtitle": "Wide coastal sweepers · 815.51 m",
+      "difficulty": "IMMORTAL · 18/18",
+      "width": "19.2 m",
+      "gripLoss": "27 m/s",
+      "stars": "1,000 / 1,100 / 1,200",
+      "unlock": "Finish BACKSTREET, or score 3,300 on it"
+     }
+    ],
+    "cars": [
+     {
+      "name": "KEI FLATBED",
+      "subtitle": "Starter · RWD · Rookie class",
+      "topSpeed": "112 km/h",
+      "accel": "23.1",
+      "grip": "8.72",
+      "drift": "9.36",
+      "weight": "0.68",
+      "nitroPower": "5.0",
+      "nitroTime": "1.6 s",
+      "price": "0 CR"
+     },
+     {
+      "name": "POCKET HATCH",
+      "subtitle": "Street · FWD · Rookie class",
+      "topSpeed": "116 km/h",
+      "accel": "23.6",
+      "grip": "8.60",
+      "drift": "9.10",
+      "weight": "0.72",
+      "nitroPower": "5.2",
+      "nitroTime": "1.6 s",
+      "price": "1,200 CR"
+     },
+     {
+      "name": "RENTAL ROCKET",
+      "subtitle": "Street · RWD · Rookie class",
+      "topSpeed": "118 km/h",
+      "accel": "24.2",
+      "grip": "8.40",
+      "drift": "9.20",
+      "weight": "0.76",
+      "nitroPower": "5.4",
+      "nitroTime": "1.65 s",
+      "price": "1,800 CR"
+     },
+     {
+      "name": "WEDGE 86",
+      "subtitle": "Street · RWD · Street class",
+      "topSpeed": "128 km/h",
+      "accel": "22.1",
+      "grip": "8.50",
+      "drift": "8.80",
+      "weight": "0.92",
+      "nitroPower": "5.6",
+      "nitroTime": "1.7 s",
+      "price": "6,500 CR"
+     },
+     {
+      "name": "PANEL VAN",
+      "subtitle": "Heavy · RWD · Street class",
+      "topSpeed": "130 km/h",
+      "accel": "23.2",
+      "grip": "8.60",
+      "drift": "9.20",
+      "weight": "1.12",
+      "nitroPower": "6.0",
+      "nitroTime": "1.9 s",
+      "price": "9,000 CR"
+     },
+     {
+      "name": "SUNDAY COUPE",
+      "subtitle": "Street · RWD · Street class",
+      "topSpeed": "132 km/h",
+      "accel": "23.0",
+      "grip": "8.70",
+      "drift": "9.20",
+      "weight": "0.90",
+      "nitroPower": "6.2",
+      "nitroTime": "1.8 s",
+      "price": "12,000 CR"
+     },
+     {
+      "name": "TUBE KART",
+      "subtitle": "Nimble · RWD · Sport class",
+      "topSpeed": "126 km/h",
+      "accel": "26.9",
+      "grip": "11.08",
+      "drift": "9.08",
+      "weight": "0.57",
+      "nitroPower": "7.2",
+      "nitroTime": "1.9 s",
+      "price": "22,000 CR"
+     },
+     {
+      "name": "GROUP B",
+      "subtitle": "Rally · AWD · Sport class",
+      "topSpeed": "146 km/h",
+      "accel": "24.2",
+      "grip": "10.00",
+      "drift": "7.80",
+      "weight": "0.96",
+      "nitroPower": "8.8",
+      "nitroTime": "2.1 s",
+      "price": "26,000 CR"
+     },
+     {
+      "name": "TRACK HATCH",
+      "subtitle": "Nimble · FWD · Sport class",
+      "topSpeed": "140 km/h",
+      "accel": "24.8",
+      "grip": "10.00",
+      "drift": "8.00",
+      "weight": "0.82",
+      "nitroPower": "7.4",
+      "nitroTime": "2 s",
+      "price": "30,000 CR"
+     },
+     {
+      "name": "BLOWER ROD",
+      "subtitle": "Brute · RWD · Muscle class",
+      "topSpeed": "140 km/h",
+      "accel": "26.0",
+      "grip": "7.00",
+      "drift": "9.20",
+      "weight": "0.98",
+      "nitroPower": "8.6",
+      "nitroTime": "1.8 s",
+      "price": "38,000 CR"
+     },
+     {
+      "name": "TORQUE BOX",
+      "subtitle": "Brute · RWD · Muscle class",
+      "topSpeed": "140 km/h",
+      "accel": "24.0",
+      "grip": "8.00",
+      "drift": "9.00",
+      "weight": "1.10",
+      "nitroPower": "8.4",
+      "nitroTime": "2 s",
+      "price": "42,000 CR"
+     },
+     {
+      "name": "TIRE WAGON",
+      "subtitle": "Momentum · RWD · Drift class",
+      "topSpeed": "132 km/h",
+      "accel": "21.7",
+      "grip": "9.80",
+      "drift": "10.00",
+      "weight": "1.18",
+      "nitroPower": "6.0",
+      "nitroTime": "1.8 s",
+      "price": "50,000 CR"
+     },
+     {
+      "name": "BOSO SEDAN",
+      "subtitle": "Angle · RWD · Drift class",
+      "topSpeed": "138 km/h",
+      "accel": "22.0",
+      "grip": "8.20",
+      "drift": "8.75",
+      "weight": "1.24",
+      "nitroPower": "7.6",
+      "nitroTime": "2 s",
+      "price": "54,000 CR"
+     },
+     {
+      "name": "WHALE TAIL",
+      "subtitle": "Pendulum · RWD · Drift class",
+      "topSpeed": "142 km/h",
+      "accel": "24.6",
+      "grip": "9.00",
+      "drift": "8.40",
+      "weight": "0.90",
+      "nitroPower": "7.8",
+      "nitroTime": "1.9 s",
+      "price": "58,000 CR"
+     },
+     {
+      "name": "GT3 APEX",
+      "subtitle": "Heavy · RWD · Pro class",
+      "topSpeed": "140 km/h",
+      "accel": "22.0",
+      "grip": "7.80",
+      "drift": "6.80",
+      "weight": "1.85",
+      "nitroPower": "8.0",
+      "nitroTime": "2.4 s",
+      "price": "90,000 CR"
+     },
+     {
+      "name": "PRISM ZERO",
+      "subtitle": "Top · AWD · Pro class",
+      "topSpeed": "166 km/h",
+      "accel": "25.3",
+      "grip": "9.00",
+      "drift": "7.40",
+      "weight": "0.85",
+      "nitroPower": "10.5",
+      "nitroTime": "2.4 s",
+      "price": "130,000 CR"
+     }
+    ],
+    "modes": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ]
+   },
+   "expected": {
+    "counts": {
+     "tracks": 18,
+     "cars": 16,
+     "modes": 8
+    },
+    "targets": "NEON DISTRICT 25.12 s, SUNSET COAST 26.35 s, RIDGE PASS 32.43 s, DOCKYARD RUN 32.38 s, DUST HIGHWAY 29.36 s, RAIN HARBOR 29.81 s, FROST PASS 39.78 s, NIGHT RING 29.57 s, OLD TOWN 40.72 s, SUNRISE VALLEY 36.46 s, RED CANYON 49.10 s, STONE QUARRY 44.01 s, GREEN HELL 37.60 s, MIDNIGHT BAY 48.59 s, FIRE GORGE 50.20 s, RAINLINE 40.30 s, BACKSTREET 50.40 s, SEABOARD 36.80 s"
+   },
+   "checks": {
+    "whatsNewOnlyThisBuild": true,
+    "guideTracksMatch": true,
+    "guideCarsMatch": true,
+    "guideModesMatch": true,
+    "guideTargetsMatch": true,
+    "guideSetupMatch": true,
+    "guideNoStale": true,
+    "guideTocSetup": true,
+    "guideMatchesRunningTracks": true,
+    "guideMatchesRunningCars": true,
+    "guideMatchesRunningModes": true,
+    "guideMatchesRunningSetup": true,
+    "titleBadgesMatch": true,
+    "allTitleButtonsHaveLabels": true,
+    "titleButtonsOpenAndClose": true,
+    "allTitleModeCardsSelect": true,
+    "noPageErrors": true
+   },
+   "errors": [],
+   "consoleErrors": [],
+   "guideErrors": []
+  },
+  "360x640": {
+   "viewport": {
+    "name": "360x640",
+    "width": 360,
+    "height": 640
+   },
+   "host": "local",
+   "title": {
+    "badges": {
+     "modes": "8 modes",
+     "tracks": "18 tracks",
+     "cars": "16 cars"
+    },
+    "modeCards": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ],
+    "modeCount": 8,
+    "modeBadgeButton": "What's new in v253",
+    "buttons": [
+     {
+      "id": "",
+      "text": "Free run",
+      "aria": "Choose Free run mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Time attack",
+      "aria": "Choose Time attack mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Rush",
+      "aria": "Choose Rush mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Elimination",
+      "aria": "Choose Elimination mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Knockout",
+      "aria": "Choose Knockout mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Traffic rush",
+      "aria": "Choose Traffic rush mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "TRAFFIC RUN",
+      "aria": "Choose TRAFFIC RUN mode",
+      "disabled": false
+     },
+     {
+      "id": "",
+      "text": "Tandem battle",
+      "aria": "Choose Tandem battle mode",
+      "disabled": false
+     },
+     {
+      "id": "startBtn",
+      "text": "Play",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "garageBtn",
+      "text": "Garage",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "careerBtn",
+      "text": "Career",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "statsBtn",
+      "text": "Stats",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "helpBtn",
+      "text": "Help",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "whatsNewBtn",
+      "text": "What's new in v253",
+      "aria": null,
+      "disabled": false
+     },
+     {
+      "id": "settingsBtn",
+      "text": "Settings",
+      "aria": null,
+      "disabled": false
+     }
+    ],
+    "startVisible": true
+   },
+   "whatsNew": {
+    "heading": "What's new in v253",
+    "kicker": "v253",
+    "lede": [
+     "v253 fixes the stale text across the game. The guide now matches the running build with 18 tracks, 16 cars and 8 modes, and it covers Tandem battle and the Setup sheet. The manifest lists the real counts and has no dead shortcuts."
+    ],
+    "items": [
+     "What's New shows only this build's notes.",
+     "Guide numbers match the running game: 18 tracks, 16 cars, 8 modes.",
+     "Tandem battle and the Setup sheet are documented in the guide.",
+     "Title badges, gap, score, combo and credits use one HUD text module, so counts stay in step with the game."
+    ],
+    "fullText": "Back v253 What's new in v253 v253 fixes the stale text across the game. The guide now matches the running build with 18 tracks, 16 cars and 8 modes, and it covers Tandem battle and the Setup sheet. The manifest lists the real counts and has no dead shortcuts. What's New shows only this build's notes. Guide numbers match the running game: 18 tracks, 16 cars, 8 modes. Tandem battle and the Setup sheet are documented in the guide. Title badges, gap, score, combo and credits use one HUD text module, so counts stay in step with the game.",
+    "visible": true,
+    "rows": 0,
+    "listCount": 4,
+    "hasOldCarListId": false
+   },
+   "whatsNewClosed": true,
+   "garage": {
+    "carNames": [
+     "KEI FLATBED",
+     "POCKET HATCH",
+     "RENTAL ROCKET",
+     "WEDGE 86",
+     "PANEL VAN",
+     "SUNDAY COUPE",
+     "TUBE KART",
+     "GROUP B",
+     "TRACK HATCH",
+     "BLOWER ROD",
+     "TORQUE BOX",
+     "TIRE WAGON",
+     "BOSO SEDAN",
+     "WHALE TAIL",
+     "GT3 APEX",
+     "PRISM ZERO"
+    ],
+    "carCount": 16,
+    "sliders": 9,
+    "parts": 7
+   },
+   "trackPicker": {
+    "names": [
+     "NEON DISTRICT",
+     "SUNSET COAST",
+     "RIDGE PASS",
+     "DOCKYARD RUN",
+     "DUST HIGHWAY",
+     "RAIN HARBOR",
+     "FROST PASS",
+     "NIGHT RING",
+     "OLD TOWN",
+     "SUNRISE VALLEY",
+     "RED CANYON",
+     "STONE QUARRY",
+     "GREEN HELL",
+     "MIDNIGHT BAY",
+     "FIRE GORGE",
+     "RAINLINE",
+     "BACKSTREET",
+     "SEABOARD"
+    ],
+    "count": 18
+   },
+   "buttonResults": [
+    {
+     "button": "#whatsNewBtn",
+     "screen": "#screen-whatsnew",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#helpBtn",
+     "screen": "#screen-help",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#garageBtn",
+     "screen": "#screen-garage",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#careerBtn",
+     "screen": "#screen-career",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#settingsBtn",
+     "screen": "#screen-settings",
+     "opened": true,
+     "closed": true,
+     "startingTitleHidden": false
+    },
+    {
+     "button": "#statsBtn",
+     "screen": "#statsClose",
+     "opened": true,
+     "closed": true
+    },
+    {
+     "button": "#startBtn",
+     "screen": "#screen-modes",
+     "opened": true,
+     "closed": true
+    }
+   ],
+   "modeScreen": {
+    "visible": true,
+    "cards": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ],
+    "count": 8
+   },
+   "modeCardSelects": [
+    {
+     "label": "Free run",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Time attack",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Rush",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Elimination",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Knockout",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Traffic rush",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "TRAFFIC RUN",
+     "selected": true,
+     "openedTracks": true
+    },
+    {
+     "label": "Tandem battle",
+     "selected": true,
+     "openedTracks": true
+    }
+   ],
+   "guide": {
+    "meta": "SLIDE CITY player guide: phone play, controls, eight modes including Tandem battle, Setup sheet, credits and upgrades, 16 cars, 18 tracks, eight-event career, achievements and tips.",
+    "kicker": "Player Guide · Phone play · 18 tracks · 16 cars · 8 modes",
+    "commit": "Numbers match game code at build v253, updated 30 Dec 2026.",
+    "staleMatches": [],
+    "hasNew": true,
+    "counts": {
+     "tracks": 18,
+     "cars": 16,
+     "modes": 8,
+     "setupControls": 9,
+     "setupParts": 7
+    },
+    "whatsNewItems": 13,
+    "tracks": [
+     {
+      "name": "NEON DISTRICT",
+      "subtitle": "Night streets · 362.98 m",
+      "difficulty": "EASY · 1/18",
+      "width": "15 m",
+      "gripLoss": "26 m/s",
+      "stars": "10,970 / 12,070 / 13,150",
+      "unlock": "Open from the start"
+     },
+     {
+      "name": "SUNSET COAST",
+      "subtitle": "Coastal road at sunset · 419.13 m",
+      "difficulty": "MEDIUM · 2/18",
+      "width": "13 m",
+      "gripLoss": "20 m/s",
+      "stars": "9,160 / 10,410 / 11,170",
+      "unlock": "Finish NEON DISTRICT, or score 12,480 on it"
+     },
+     {
+      "name": "RIDGE PASS",
+      "subtitle": "Mountain pass · 369.90 m",
+      "difficulty": "HARD · 3/18",
+      "width": "10 m",
+      "gripLoss": "15 m/s",
+      "stars": "2,390 / 3,130 / 3,360",
+      "unlock": "Finish SUNSET COAST, or score 10,580 on it"
+     },
+     {
+      "name": "DOCKYARD RUN",
+      "subtitle": "Industrial dock · 427.05 m",
+      "difficulty": "EXPERT · 4/18",
+      "width": "12 m",
+      "gripLoss": "12 m/s",
+      "stars": "7,320 / 8,660 / 8,990",
+      "unlock": "Finish RIDGE PASS, or score 3,190 on it"
+     },
+     {
+      "name": "DUST HIGHWAY",
+      "subtitle": "Desert highway · 604.16 m",
+      "difficulty": "PRO · 5/18",
+      "width": "16 m",
+      "gripLoss": "22 m/s",
+      "stars": "5,760 / 5,780 / 6,390",
+      "unlock": "Finish DOCKYARD RUN, or score 8,660 on it"
+     },
+     {
+      "name": "RAIN HARBOR",
+      "subtitle": "Rain-soaked harbor · 451.01 m",
+      "difficulty": "ELITE · 6/18",
+      "width": "14 m",
+      "gripLoss": "10 m/s",
+      "stars": "8,070 / 10,150 / 10,610",
+      "unlock": "Finish DUST HIGHWAY, or score 6,050 on it"
+     },
+     {
+      "name": "FROST PASS",
+      "subtitle": "Snow pass · 407.36 m",
+      "difficulty": "MASTER · 7/18",
+      "width": "9 m",
+      "gripLoss": "6 m/s",
+      "stars": "2,340 / 3,000 / 3,660",
+      "unlock": "Finish RAIN HARBOR, or score 10,050 on it"
+     },
+     {
+      "name": "NIGHT RING",
+      "subtitle": "Motorway ring at night · 652.78 m",
+      "difficulty": "VETERAN · 8/18",
+      "width": "18 m",
+      "gripLoss": "18 m/s",
+      "stars": "3,730 / 3,800 / 4,230",
+      "unlock": "Finish FROST PASS, or score 3,470 on it"
+     },
+     {
+      "name": "OLD TOWN",
+      "subtitle": "Tight market streets · 343.31 m",
+      "difficulty": "ACE · 9/18",
+      "width": "11 m",
+      "gripLoss": "14 m/s",
+      "stars": "2,740 / 3,370 / 4,280",
+      "unlock": "Finish NIGHT RING, or score 4,000 on it"
+     },
+     {
+      "name": "SUNRISE VALLEY",
+      "subtitle": "Fast sweepers at dawn · 838.82 m",
+      "difficulty": "MYTHIC · 10/18",
+      "width": "17 m",
+      "gripLoss": "30 m/s",
+      "stars": "1,780 / 1,800 / 2,010",
+      "unlock": "Finish OLD TOWN, or score 4,060 on it"
+     },
+     {
+      "name": "RED CANYON",
+      "subtitle": "Tight rock switchbacks · 692.20 m",
+      "difficulty": "APEX · 11/18",
+      "width": "10.4 m",
+      "gripLoss": "21 m/s",
+      "stars": "820 / 1,160 / 1,370",
+      "unlock": "Finish SUNRISE VALLEY, or score 1,910 on it"
+     },
+     {
+      "name": "STONE QUARRY",
+      "subtitle": "Wide pit with a blind hairpin · 764.10 m",
+      "difficulty": "ICON · 12/18",
+      "width": "12.5 m",
+      "gripLoss": "16 m/s",
+      "stars": "2,260 / 2,730 / 2,810",
+      "unlock": "Finish RED CANYON, or score 1,290 on it"
+     },
+     {
+      "name": "GREEN HELL",
+      "subtitle": "Forest road loop · 745.36 m",
+      "difficulty": "HERO · 13/18",
+      "width": "13.5 m",
+      "gripLoss": "24 m/s",
+      "stars": "1,700 / 1,910 / 2,130",
+      "unlock": "Finish STONE QUARRY, or score 2,670 on it"
+     },
+     {
+      "name": "MIDNIGHT BAY",
+      "subtitle": "Wet night street circuit · 735.86 m",
+      "difficulty": "TITAN · 14/18",
+      "width": "12.8 m",
+      "gripLoss": "28 m/s",
+      "stars": "2,090 / 2,470 / 2,690",
+      "unlock": "Finish GREEN HELL, or score 2,020 on it"
+     },
+     {
+      "name": "FIRE GORGE",
+      "subtitle": "Canyon descent · 771.18 m",
+      "difficulty": "CHAMPION · 15/18",
+      "width": "13.6 m",
+      "gripLoss": "25 m/s",
+      "stars": "2,050 / 2,400 / 2,590",
+      "unlock": "Finish MIDNIGHT BAY, or score 2,550 on it"
+     },
+     {
+      "name": "RAINLINE",
+      "subtitle": "Rainy night city grid · 636.91 m",
+      "difficulty": "LEGEND · 16/18",
+      "width": "11.6 m",
+      "gripLoss": "17 m/s",
+      "stars": "5,000 / 30,000 / 70,000",
+      "unlock": "Finish FIRE GORGE, or score 2,600 on it"
+     },
+     {
+      "name": "BACKSTREET",
+      "subtitle": "Tight neon city circuit · 488.23 m",
+      "difficulty": "PARAGON · 17/18",
+      "width": "10.8 m",
+      "gripLoss": "13 m/s",
+      "stars": "1,900 / 2,600 / 3,450",
+      "unlock": "Finish RAINLINE, or score 2,700 on it"
+     },
+     {
+      "name": "SEABOARD",
+      "subtitle": "Wide coastal sweepers · 815.51 m",
+      "difficulty": "IMMORTAL · 18/18",
+      "width": "19.2 m",
+      "gripLoss": "27 m/s",
+      "stars": "1,000 / 1,100 / 1,200",
+      "unlock": "Finish BACKSTREET, or score 3,300 on it"
+     }
+    ],
+    "cars": [
+     {
+      "name": "KEI FLATBED",
+      "subtitle": "Starter · RWD · Rookie class",
+      "topSpeed": "112 km/h",
+      "accel": "23.1",
+      "grip": "8.72",
+      "drift": "9.36",
+      "weight": "0.68",
+      "nitroPower": "5.0",
+      "nitroTime": "1.6 s",
+      "price": "0 CR"
+     },
+     {
+      "name": "POCKET HATCH",
+      "subtitle": "Street · FWD · Rookie class",
+      "topSpeed": "116 km/h",
+      "accel": "23.6",
+      "grip": "8.60",
+      "drift": "9.10",
+      "weight": "0.72",
+      "nitroPower": "5.2",
+      "nitroTime": "1.6 s",
+      "price": "1,200 CR"
+     },
+     {
+      "name": "RENTAL ROCKET",
+      "subtitle": "Street · RWD · Rookie class",
+      "topSpeed": "118 km/h",
+      "accel": "24.2",
+      "grip": "8.40",
+      "drift": "9.20",
+      "weight": "0.76",
+      "nitroPower": "5.4",
+      "nitroTime": "1.65 s",
+      "price": "1,800 CR"
+     },
+     {
+      "name": "WEDGE 86",
+      "subtitle": "Street · RWD · Street class",
+      "topSpeed": "128 km/h",
+      "accel": "22.1",
+      "grip": "8.50",
+      "drift": "8.80",
+      "weight": "0.92",
+      "nitroPower": "5.6",
+      "nitroTime": "1.7 s",
+      "price": "6,500 CR"
+     },
+     {
+      "name": "PANEL VAN",
+      "subtitle": "Heavy · RWD · Street class",
+      "topSpeed": "130 km/h",
+      "accel": "23.2",
+      "grip": "8.60",
+      "drift": "9.20",
+      "weight": "1.12",
+      "nitroPower": "6.0",
+      "nitroTime": "1.9 s",
+      "price": "9,000 CR"
+     },
+     {
+      "name": "SUNDAY COUPE",
+      "subtitle": "Street · RWD · Street class",
+      "topSpeed": "132 km/h",
+      "accel": "23.0",
+      "grip": "8.70",
+      "drift": "9.20",
+      "weight": "0.90",
+      "nitroPower": "6.2",
+      "nitroTime": "1.8 s",
+      "price": "12,000 CR"
+     },
+     {
+      "name": "TUBE KART",
+      "subtitle": "Nimble · RWD · Sport class",
+      "topSpeed": "126 km/h",
+      "accel": "26.9",
+      "grip": "11.08",
+      "drift": "9.08",
+      "weight": "0.57",
+      "nitroPower": "7.2",
+      "nitroTime": "1.9 s",
+      "price": "22,000 CR"
+     },
+     {
+      "name": "GROUP B",
+      "subtitle": "Rally · AWD · Sport class",
+      "topSpeed": "146 km/h",
+      "accel": "24.2",
+      "grip": "10.00",
+      "drift": "7.80",
+      "weight": "0.96",
+      "nitroPower": "8.8",
+      "nitroTime": "2.1 s",
+      "price": "26,000 CR"
+     },
+     {
+      "name": "TRACK HATCH",
+      "subtitle": "Nimble · FWD · Sport class",
+      "topSpeed": "140 km/h",
+      "accel": "24.8",
+      "grip": "10.00",
+      "drift": "8.00",
+      "weight": "0.82",
+      "nitroPower": "7.4",
+      "nitroTime": "2 s",
+      "price": "30,000 CR"
+     },
+     {
+      "name": "BLOWER ROD",
+      "subtitle": "Brute · RWD · Muscle class",
+      "topSpeed": "140 km/h",
+      "accel": "26.0",
+      "grip": "7.00",
+      "drift": "9.20",
+      "weight": "0.98",
+      "nitroPower": "8.6",
+      "nitroTime": "1.8 s",
+      "price": "38,000 CR"
+     },
+     {
+      "name": "TORQUE BOX",
+      "subtitle": "Brute · RWD · Muscle class",
+      "topSpeed": "140 km/h",
+      "accel": "24.0",
+      "grip": "8.00",
+      "drift": "9.00",
+      "weight": "1.10",
+      "nitroPower": "8.4",
+      "nitroTime": "2 s",
+      "price": "42,000 CR"
+     },
+     {
+      "name": "TIRE WAGON",
+      "subtitle": "Momentum · RWD · Drift class",
+      "topSpeed": "132 km/h",
+      "accel": "21.7",
+      "grip": "9.80",
+      "drift": "10.00",
+      "weight": "1.18",
+      "nitroPower": "6.0",
+      "nitroTime": "1.8 s",
+      "price": "50,000 CR"
+     },
+     {
+      "name": "BOSO SEDAN",
+      "subtitle": "Angle · RWD · Drift class",
+      "topSpeed": "138 km/h",
+      "accel": "22.0",
+      "grip": "8.20",
+      "drift": "8.75",
+      "weight": "1.24",
+      "nitroPower": "7.6",
+      "nitroTime": "2 s",
+      "price": "54,000 CR"
+     },
+     {
+      "name": "WHALE TAIL",
+      "subtitle": "Pendulum · RWD · Drift class",
+      "topSpeed": "142 km/h",
+      "accel": "24.6",
+      "grip": "9.00",
+      "drift": "8.40",
+      "weight": "0.90",
+      "nitroPower": "7.8",
+      "nitroTime": "1.9 s",
+      "price": "58,000 CR"
+     },
+     {
+      "name": "GT3 APEX",
+      "subtitle": "Heavy · RWD · Pro class",
+      "topSpeed": "140 km/h",
+      "accel": "22.0",
+      "grip": "7.80",
+      "drift": "6.80",
+      "weight": "1.85",
+      "nitroPower": "8.0",
+      "nitroTime": "2.4 s",
+      "price": "90,000 CR"
+     },
+     {
+      "name": "PRISM ZERO",
+      "subtitle": "Top · AWD · Pro class",
+      "topSpeed": "166 km/h",
+      "accel": "25.3",
+      "grip": "9.00",
+      "drift": "7.40",
+      "weight": "0.85",
+      "nitroPower": "10.5",
+      "nitroTime": "2.4 s",
+      "price": "130,000 CR"
+     }
+    ],
+    "modes": [
+     "Free run",
+     "Time attack",
+     "Rush",
+     "Elimination",
+     "Knockout",
+     "Traffic rush",
+     "TRAFFIC RUN",
+     "Tandem battle"
+    ]
+   },
+   "expected": {
+    "counts": {
+     "tracks": 18,
+     "cars": 16,
+     "modes": 8
+    },
+    "targets": "NEON DISTRICT 25.12 s, SUNSET COAST 26.35 s, RIDGE PASS 32.43 s, DOCKYARD RUN 32.38 s, DUST HIGHWAY 29.36 s, RAIN HARBOR 29.81 s, FROST PASS 39.78 s, NIGHT RING 29.57 s, OLD TOWN 40.72 s, SUNRISE VALLEY 36.46 s, RED CANYON 49.10 s, STONE QUARRY 44.01 s, GREEN HELL 37.60 s, MIDNIGHT BAY 48.59 s, FIRE GORGE 50.20 s, RAINLINE 40.30 s, BACKSTREET 50.40 s, SEABOARD 36.80 s"
+   },
+   "checks": {
+    "whatsNewOnlyThisBuild": true,
+    "guideTracksMatch": true,
+    "guideCarsMatch": true,
+    "guideModesMatch": true,
+    "guideTargetsMatch": true,
+    "guideSetupMatch": true,
+    "guideNoStale": true,
+    "guideTocSetup": true,
+    "guideMatchesRunningTracks": true,
+    "guideMatchesRunningCars": true,
+    "guideMatchesRunningModes": true,
+    "guideMatchesRunningSetup": true,
+    "titleBadgesMatch": true,
+    "allTitleButtonsHaveLabels": true,
+    "titleButtonsOpenAndClose": true,
+    "allTitleModeCardsSelect": true,
+    "noPageErrors": true
+   },
+   "errors": [],
+   "consoleErrors": [],
+   "guideErrors": []
+  }
+ },
+ "summary": {
+  "failed": [],
+  "checks": {
+   "390x844": {
+    "whatsNewOnlyThisBuild": true,
+    "guideTracksMatch": true,
+    "guideCarsMatch": true,
+    "guideModesMatch": true,
+    "guideTargetsMatch": true,
+    "guideSetupMatch": true,
+    "guideNoStale": true,
+    "guideTocSetup": true,
+    "guideMatchesRunningTracks": true,
+    "guideMatchesRunningCars": true,
+    "guideMatchesRunningModes": true,
+    "guideMatchesRunningSetup": true,
+    "titleBadgesMatch": true,
+    "allTitleButtonsHaveLabels": true,
+    "titleButtonsOpenAndClose": true,
+    "allTitleModeCardsSelect": true,
+    "noPageErrors": true
+   },
+   "360x640": {
+    "whatsNewOnlyThisBuild": true,
+    "guideTracksMatch": true,
+    "guideCarsMatch": true,
+    "guideModesMatch": true,
+    "guideTargetsMatch": true,
+    "guideSetupMatch": true,
+    "guideNoStale": true,
+    "guideTocSetup": true,
+    "guideMatchesRunningTracks": true,
+    "guideMatchesRunningCars": true,
+    "guideMatchesRunningModes": true,
+    "guideMatchesRunningSetup": true,
+    "titleBadgesMatch": true,
+    "allTitleButtonsHaveLabels": true,
+    "titleButtonsOpenAndClose": true,
+    "allTitleModeCardsSelect": true,
+    "noPageErrors": true
+   }
+  }
+ }
+}

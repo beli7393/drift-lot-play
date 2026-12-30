@@ -2,7 +2,7 @@
   "id": "./",
   "name": "SLIDE CITY",
   "short_name": "SLIDE CITY",
-  "description": "A 3D drift game. 90 seconds. Fifteen tracks. Fourteen cars. Keep the slide alive.",
+  "description": "A 3D drift game. 90 seconds. Eighteen tracks. Sixteen cars. Eight modes, including Tandem battle and the Setup sheet. Keep the slide alive.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "./",
@@ -38,34 +38,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Quick Run",
-      "short_name": "Quick",
-      "description": "Jump into a free run",
-      "url": "./?run=quick",
-      "icons": [
-        {
-          "src": "assets/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Career",
-      "short_name": "Career",
-      "description": "Open the career circuit",
-      "url": "./?screen=career",
-      "icons": [
-        {
-          "src": "assets/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
     }
   ]
 }
