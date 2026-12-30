@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v260.js">
+<link rel="modulepreload" href="game-v261.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -221,6 +221,7 @@
 <b id="pauseBestTime" class="pause-best-time">--</b>
 </div>
 <p id="pauseHint" class="pause-hint"></p>
+<p id="pauseDamage" class="pause-hint pause-damage">Damage: none</p>
 <div class="pause-actions">
 <button id="pauseResume" class="big solid" type="button">Resume</button>
 <button id="pauseRestart" class="big ghost" type="button">Restart race</button>
@@ -359,7 +360,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v260</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v261</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -830,16 +831,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v260</p>
-      <h2 id="whatsNewTitle">What's new in v260</h2>
+      <p class="kicker">v261</p>
+      <h2 id="whatsNewTitle">What's new in v261</h2>
     </div>
   </div>
-  <p class="wn-lede">v260 adds a code-made sound layer: an engine note that follows revs and gear, tyre squeal that rises with slip, a collision hit and a short drift-score tick. Sound starts off and is saved from one Settings switch.</p>
+  <p class="wn-lede">v261 adds damage: a hard hit can knock off the front bumper, rear bumper or a side mirror. Parts drop as debris for 3 seconds, a lost rear wing cuts grip 12% and a lost front bumper cuts downforce 15%. Damage resets at every race start.</p>
   <ul class="wn-list">
-    <li>Engine note follows revs and gear, with a drop on every gear shift.</li>
-    <li>Tyre squeal grows with drift angle and slip, and a hit sounds on collision.</li>
-    <li>A short tick marks each banked drift score.</li>
-    <li>One Settings Sound switch saves your choice and starts off; audio stops on pause, finish and tab hidden.</li>
+    <li>Four detachable parts: both side mirrors, the rear bumper and the front bumper. The mirror goes first at about 6 kJ.</li>
+    <li>Impact energy follows hit speed and angle: a light wall scrape never detaches a part, a hard head-on hit does.</li>
+    <li>A lost rear wing cuts grip 12%, a lost front bumper cuts downforce 15%, and a lost mirror changes only the look.</li>
+    <li>Debris is culled after 3 seconds. The pause card shows the current grip and downforce penalty.</li>
+    <li>Look pass: brighter paint reflections, glass and glowing lamps, sharper wheels with panel lines, a stronger sun and sky, a soft contact shadow under the car, a cleaner worn road, and cones, tyre walls, banners, light poles and crowds at every bend.</li>
   </ul>
 </div>
 
@@ -1245,7 +1247,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v260.js"></script>
+<script type="module" src="game-v261.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
