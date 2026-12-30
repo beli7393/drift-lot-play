@@ -7,16 +7,18 @@
    visit and shows a real progress bar from the worker's progress messages.
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay.
-   v250: adds a per-mode best-run ghost stored next to the save, with a Settings
+   v255: first car uses the light GLB, sky uses the 256 HDR, and the paint shop
+   uses the shared garage looks module. The v253 best-run ghost stays.
+   v255: adds a per-mode best-run ghost stored next to the save, with a Settings
    switch, a finish hint and a 20 KB combined save + ghost limit. Also adds a
    live signed gap chip to the best run, on the HUD tick and hidden off play. */
 
-const CACHE = "driftlot-v250";
+/* v255: old saves migrate once at load with a version tag, a backup key and a plain loss message. */
+const CACHE = "driftlot-v255";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
 const FILES = [
-  "./",
   "index.html",
   "offline.html",
   "style-boot.css",
@@ -52,7 +54,8 @@ const FILES = [
   "assets/ui3/city-pack.webp",
   "assets/ui3/snow-rally.webp",
   "assets/ui3/muscle-440.webp",
-  "assets/hdri/qwantani_puresky_512.hdr",
+  "assets/sky/qwantani_puresky_256.hdr",
+  "assets/cars/suzuki-carry-pickup-lite.glb",
   "assets/icon-180.png",
   "assets/icon-192.png",
   "assets/icon-512.png",
@@ -76,25 +79,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v250.js",
-  "game-v250-core.js",
-  "game-v250-showroom.js",
-  "game-v250-audio.js",
-  "game-v250-scenery.js",
-  "game-v250-runtime.js",
-  "game-v250-garage-screen.js",
-  "game-v250-stats-screen.js",
-  "game-v250-glb.js",
-  "game-v250-landmarks.js",
-  "game-v250-engine.js",
-  "game-v250-career.js",
-  "game-v250-hub.js",
-  "game-v250-modes.js",
-  "game-v250-tracks.js",
-  "game-v250-share.js",
-  "game-v250-ghost.js",
-  "game-v250-records.js",
-  "game-v250-weekly.js",
+  "game-v255.js",
+  "game-v255-core.js",
+  "game-v255-showroom.js",
+  "game-v255-audio.js",
+  "game-v255-scenery.js",
+  "game-v255-runtime.js",
+  "game-v255-garage-screen.js",
+  "game-v255-stats-screen.js",
+  "game-v255-glb.js",
+  "game-v255-landmarks.js",
+  "game-v255-engine.js",
+  "game-v255-career.js",
+  "game-v255-hub.js",
+  "game-v255-modes.js",
+  "game-v255-tracks.js",
+  "game-v255-share.js",
+  "game-v255-ghost.js",
+  "game-v255-records.js",
+  "game-v255-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
@@ -167,7 +170,7 @@ async function cacheAll(port) {
     if (!res || !res.ok) throw new Error("cache failed (" + (res ? res.status : 0) + "): " + path);
     const buf = await res.arrayBuffer();
     let keep = true;
-    if (path === "./" || path === "index.html") {
+    if (path === "index.html") {
       if (typeof TextDecoder !== "undefined") keep = fitsVersion(new TextDecoder().decode(buf));
     }
     if (keep) {
@@ -245,12 +248,12 @@ async function networkFirst(event, request) {
       let same = true;
       if (typeof copy.text === "function") same = fitsVersion(await copy.text());
       /* A newer page is returned online but never saved into the old cache. */
-      if (same) await cache.put(url("./"), res.clone());
+      if (same) await cache.put(url("index.html"), res.clone());
     }
     return res;
   } catch (err) {
     const cached = (await cache.match(request, { ignoreSearch: true })) ||
-      (await cache.match(url("./")));
+      (await cache.match(url("index.html")));
     if (cached) return cached;
     const offline = await cache.match(url("offline.html"));
     if (offline) return offline;

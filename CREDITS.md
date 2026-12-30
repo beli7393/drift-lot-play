@@ -64,7 +64,7 @@ merged by material. Changes are noted under each model.
 ### WHALE TAIL: Porsche 911 930 Turbo
 - Title: Porsche 911 (930) Turbo 1975
 - Author: Lexyc16 (https://sketchfab.com/Lexyc16)
-- Source: https://sketchfab.com/3d-models/de1ffd344c41481892511f7fd332c136
+- Source: https://sketchfab.com/3d-models/de1ffd344c41481892521f7fd332c136
 - License: CC Attribution 4.0 (CC BY 4.0)
 - Changes: textures resized to 512 px and recompressed; body paint material
   recoloured by the game; wheels split into four wheel groups so they spin and
