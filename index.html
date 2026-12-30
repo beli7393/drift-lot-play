@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v253.js">
+<link rel="modulepreload" href="game-v254.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -358,7 +358,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v253</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v254</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -829,16 +829,16 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v253</p>
-      <h2 id="whatsNewTitle">What's new in v253</h2>
+      <p class="kicker">v254</p>
+      <h2 id="whatsNewTitle">What's new in v254</h2>
     </div>
   </div>
-  <p class="wn-lede">v253 fixes the stale text across the game. The guide now matches the running build with 18 tracks, 16 cars and 8 modes, and it covers Tandem battle and the Setup sheet. The manifest lists the real counts and has no dead shortcuts.</p>
+  <p class="wn-lede">v254 cuts the first load. The starter car uses the light GLB model and the sky uses the 256 HDR. The paint shop now uses the shared garage looks module with paints, rims, spoilers and body kits.</p>
   <ul class="wn-list">
-    <li>What's New shows only this build's notes.</li>
-    <li>Guide numbers match the running game: 18 tracks, 16 cars, 8 modes.</li>
-    <li>Tandem battle and the Setup sheet are documented in the guide.</li>
-    <li>Title badges, gap, score, combo and credits use one HUD text module, so counts stay in step with the game.</li>
+    <li>The first car and the sky use smaller files, so the first race loads less.</li>
+    <li>Paints, rims, spoilers and body kits come from the shared garage looks module.</li>
+    <li>Paint choices save per car and stay after a reload.</li>
+    <li>The offline cache fills in one pass with the new light assets.</li>
   </ul>
 </div>
 
@@ -1244,7 +1244,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v253.js"></script>
+<script type="module" src="game-v254.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
