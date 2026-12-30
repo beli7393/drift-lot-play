@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v266.js">
+<link rel="modulepreload" href="game-v267.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -97,6 +97,7 @@
 <canvas id="scene" aria-label="3D slide city"></canvas>
 <canvas id="speedLines" aria-hidden="true"></canvas>
 <div id="edgeBlur" aria-hidden="true"></div>
+<div id="nitroPulse" aria-hidden="true"></div>
 <canvas id="rainGlass" class="rain-glass" aria-hidden="true"></canvas>
 <div id="hitFlash" aria-hidden="true"></div>
 <div id="impactRing" aria-hidden="true"></div>
@@ -831,19 +832,21 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v266</p>
-      <h2 id="whatsNewTitle">What's new in v266</h2>
+      <p class="kicker">v267</p>
+      <h2 id="whatsNewTitle">What's new in v267</h2>
     </div>
   </div>
-  <p class="wn-lede">v266 gives the last six garage cars real 3D models. POCKET HATCH, RENTAL ROCKET, PANEL VAN, SUNDAY COUPE, TRACK HATCH and TORQUE BOX now use real car models in the race, the garage turntable and the card picture, so no car is a blocky code-built body. Handling, damage and menus are unchanged.</p>
+  <p class="wn-lede">v267 gives the race the same poster look as the menus. Drift smoke is soft and light, tyre marks fade after about 6 seconds, speed streaks sit near the screen edges above about 90 km/h, and nitro adds a slow vignette pulse. The race HUD is redrawn in ink and yellow. Car models, the garage, the hub and the menus are unchanged from v266.</p>
   <ul class="wn-list">
-    <li>Six real models: the six roster cars now load the real model that their preview was built on (AE86 hatch for POCKET HATCH and RENTAL ROCKET, Volvo estate for PANEL VAN, 911 coupe for SUNDAY COUPE, Capri rally coupe for TRACK HATCH, Mustang GT3 coupe for TORQUE BOX).</li>
-    <li>New card pictures for the six cars are rendered from those real models, so the card, the garage turntable and the race car are the same car.</li>
-    <li>Still in from v265: the garage turntable loads the real model as soon as the garage opens, with the same paint, rims, wing and lamps as the race car.</li>
-    <li>Still in from v264: race cars match their preview picture. The real bodies hide the leftover procedural bumper and mirror parts, factory rim colours match each preview, and day lamps read clean.</li>
-    <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look, with 44 px tap targets.</li>
-    <li>Still in from v261: v261 adds damage: a hard hit can knock off the front bumper, rear bumper or a side mirror. Four detachable parts: both side mirrors, the rear bumper and the front bumper. The mirror goes first at about 6 kJ.</li>
-    <li>v261 damage rules stay on: Impact energy follows hit speed and angle: a light wall scrape never detaches a part, a hard head-on hit does. A lost rear wing cuts grip 12%, a lost front bumper cuts downforce 15%, and a lost mirror changes only the look. Debris is culled after 3 seconds. The pause card shows the current grip and downforce penalty. Damage resets at every race start.</li>
+    <li>Drift smoke: soft sprite puffs at the rear tyres. Spawn rate and size follow the slip angle and speed, and each puff fades in about 0.6 s. One fixed pool of 60 sprites draws every puff.</li>
+    <li>Tyre marks: dark strips under sliding tyres that fade out after about 6 s. Low quality skips the marks.</li>
+    <li>Speed feel: short streaks near the screen edges above about 90 km/h, plus a slight yellow vignette pulse while nitro is on. Both are 2D layers, so they add no WebGL draw calls.</li>
+    <li>Race HUD: combo, score, speed and the nitro gauge use the v262 racing-poster style: ink cards, black edges, yellow labels, pink offset shadows. Tap targets stay 44 px or more, and the HUD does not overlap at 360x640 or 390x844.</li>
+    <li>Still in from v266: the six roster cars (POCKET HATCH, RENTAL ROCKET, PANEL VAN, SUNDAY COUPE, TRACK HATCH and TORQUE BOX) use real models, and the card, the garage turntable and the race car are the same car.</li>
+    <li>Still in from v264: race cars match their preview picture, with factory rim colours and clean day lamps.</li>
+    <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look.</li>
+    <li>Still in from v261: v261 adds damage: a hard hit can knock off the front bumper, rear bumper or a side mirror. Four detachable parts: both side mirrors, the rear bumper and the front bumper.</li>
+    <li>Impact energy follows hit speed and angle: a light wall scrape never detaches a part, a hard hit does. A lost rear wing cuts grip 12%, a lost front bumper cuts downforce 15%, and a lost mirror changes only the look. Debris is culled after 3 seconds. The pause card shows the current grip and downforce penalty. Damage resets at every race start.</li>
   </ul>
 </div>
 
@@ -1249,7 +1252,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v266.js"></script>
+<script type="module" src="game-v267.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

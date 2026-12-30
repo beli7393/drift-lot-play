@@ -1,0 +1,247 @@
+{
+ "version": "v267",
+ "cache": "driftlot-v267",
+ "browser": "26.0",
+ "tests": {
+  "total": 987,
+  "pass": 987,
+  "fail": 0
+ },
+ "gzip": {
+  "parts": [
+   "index.html",
+   "style.css",
+   "game-v267.js"
+  ],
+  "rawBytes": 594758,
+  "gzipBytes": 112267,
+  "gzipKB": 109.6,
+  "under1_5MB": true
+ },
+ "errors": [],
+ "consoleErrors": [],
+ "viewports": {
+  "360x640": {
+   "before": {
+    "drawCallsPerFrame": 48.21,
+    "frameMsMean": 231.0,
+    "frameMsP95": 601,
+    "trianglesPerFrame": 25159.4,
+    "smokePool": {
+     "pooled": 300,
+     "active": 66,
+     "cap": 300,
+     "puffed": 123
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 68,
+     "cap": 480,
+     "dropped": 68
+    },
+    "speedLines": {
+     "count": 20,
+     "intensity": 0.7273750022941624,
+     "boost": false,
+     "level": 1,
+     "low": false
+    }
+   },
+   "after": {
+    "drawCallsPerFrame": 47.56,
+    "frameMsMean": 190.9,
+    "frameMsP95": 484,
+    "trianglesPerFrame": 26686.2,
+    "smokePool": {
+     "pooled": 60,
+     "active": 23,
+     "cap": 60,
+     "puffed": 134
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 54,
+     "cap": 480,
+     "dropped": 70
+    },
+    "speedLinesDrift": {
+     "count": 0,
+     "intensity": 0,
+     "boost": false,
+     "level": 1,
+     "low": false
+    },
+    "speedLinesNitro": {
+     "count": 33,
+     "intensity": 1,
+     "boost": true,
+     "level": 1,
+     "low": false
+    }
+   },
+   "hud": {
+    "overlaps": 0,
+    "innerOverlaps": 0,
+    "offscreenBlocks": 0,
+    "minTapW": 48,
+    "minTapH": 48,
+    "smallTargets": 0
+   },
+   "errors": [],
+   "consoleErrors": []
+  },
+  "390x844": {
+   "before": {
+    "drawCallsPerFrame": 49.8,
+    "frameMsMean": 301.7,
+    "frameMsP95": 664,
+    "trianglesPerFrame": 28527.8,
+    "smokePool": {
+     "pooled": 300,
+     "active": 67,
+     "cap": 300,
+     "puffed": 127
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 70,
+     "cap": 480,
+     "dropped": 70
+    },
+    "speedLines": {
+     "count": 21,
+     "intensity": 0.7542676104208752,
+     "boost": false,
+     "level": 1,
+     "low": false
+    }
+   },
+   "after": {
+    "drawCallsPerFrame": 53.07,
+    "frameMsMean": 238.0,
+    "frameMsP95": 529,
+    "trianglesPerFrame": 28533.5,
+    "smokePool": {
+     "pooled": 60,
+     "active": 28,
+     "cap": 60,
+     "puffed": 141
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 54,
+     "cap": 480,
+     "dropped": 68
+    },
+    "speedLinesDrift": {
+     "count": 0,
+     "intensity": 0,
+     "boost": false,
+     "level": 1,
+     "low": false
+    },
+    "speedLinesNitro": {
+     "count": 33,
+     "intensity": 1,
+     "boost": true,
+     "level": 1,
+     "low": false
+    }
+   },
+   "hud": {
+    "overlaps": 0,
+    "innerOverlaps": 0,
+    "offscreenBlocks": 0,
+    "minTapW": 48,
+    "minTapH": 48,
+    "smallTargets": 0
+   },
+   "errors": [],
+   "consoleErrors": []
+  },
+  "1920x1080": {
+   "before": {
+    "drawCallsPerFrame": 50.19,
+    "frameMsMean": 503.7,
+    "frameMsP95": 977,
+    "trianglesPerFrame": 29044.6,
+    "smokePool": {
+     "pooled": 300,
+     "active": 67,
+     "cap": 300,
+     "puffed": 127
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 70,
+     "cap": 480,
+     "dropped": 70
+    },
+    "speedLines": {
+     "count": 21,
+     "intensity": 0.7542676104208752,
+     "boost": false,
+     "level": 1,
+     "low": false
+    }
+   },
+   "after": {
+    "drawCallsPerFrame": 48.9,
+    "frameMsMean": 243.4,
+    "frameMsP95": 433,
+    "trianglesPerFrame": 26533.7,
+    "smokePool": {
+     "pooled": 60,
+     "active": 23,
+     "cap": 60,
+     "puffed": 134
+    },
+    "skidPool": {
+     "pooled": 480,
+     "active": 54,
+     "cap": 480,
+     "dropped": 70
+    },
+    "speedLinesDrift": {
+     "count": 0,
+     "intensity": 0,
+     "boost": false,
+     "level": 1,
+     "low": false
+    },
+    "speedLinesNitro": {
+     "count": 33,
+     "intensity": 1,
+     "boost": true,
+     "level": 1,
+     "low": false
+    }
+   },
+   "hud": {
+    "overlaps": 0,
+    "innerOverlaps": 0,
+    "offscreenBlocks": 0,
+    "minTapW": 48,
+    "minTapH": 48,
+    "smallTargets": 0
+   },
+   "errors": [],
+   "consoleErrors": []
+  }
+ },
+ "files": [
+  "after-race-drift-1920x1080.png",
+  "after-race-drift-360x640.png",
+  "after-race-drift-390x844.png",
+  "after-race-nitro-1920x1080.png",
+  "after-race-nitro-360x640.png",
+  "after-race-nitro-390x844.png",
+  "before-race-drift-1920x1080.png",
+  "before-race-drift-360x640.png",
+  "before-race-drift-390x844.png",
+  "before-race-nitro-1920x1080.png",
+  "before-race-nitro-360x640.png",
+  "before-race-nitro-390x844.png"
+ ],
+ "notes": "before = v266 build, after = v267 build, same headless WebKit software renderer, same drift + nitro scenario per viewport. Frame ms is the headless software renderer, not a phone GPU."
+}

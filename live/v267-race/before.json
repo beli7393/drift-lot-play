@@ -1,0 +1,1074 @@
+{
+ "label": "before",
+ "startedAt": "2026-12-30T21:11:39.115Z",
+ "browser": "26.0",
+ "viewports": {
+  "360x640": {
+   "viewport": "360x640",
+   "screens": {
+    "drift": {
+     "simTime": 1.9,
+     "speedKmh": 80,
+     "smoke": {
+      "pooled": 300,
+      "active": 20,
+      "cap": 300,
+      "puffed": 20
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 16,
+      "cap": 480,
+      "dropped": 16
+     },
+     "speedLines": {
+      "count": 20,
+      "intensity": 0.7273750022941624,
+      "boost": false,
+      "level": 1,
+      "low": false
+     },
+     "effectsLevel": 1
+    },
+    "nitro": {
+     "simTime": 4.95,
+     "speedKmh": 146,
+     "speedLines": {
+      "count": 33,
+      "intensity": 1,
+      "boost": true,
+      "level": 1,
+      "low": false
+     },
+     "edgeBlur": {
+      "opacity": 0.9
+     },
+     "glow": true,
+     "boostFx": 1,
+     "smoke": {
+      "pooled": 300,
+      "active": 7,
+      "cap": 300,
+      "puffed": 57
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 38,
+      "cap": 480,
+      "dropped": 38
+     }
+    },
+    "perf": {
+     "frames": 248,
+     "frameMs": {
+      "frames": 247,
+      "meanMs": 230.984,
+      "p95Ms": 601,
+      "p99Ms": 952,
+      "worstMs": 1422,
+      "over33": 244
+     },
+     "drawCallsPerFrame": 48.21,
+     "trianglesPerFrame": 25159.419,
+     "sections": [
+      {
+       "name": "render",
+       "avgMs": 63.121,
+       "totalMs": 15654,
+       "maxMs": 618,
+       "p95Ms": 153,
+       "pctOfFrame": 27.327
+      },
+      {
+       "name": "effects",
+       "avgMs": 0.565,
+       "totalMs": 140,
+       "maxMs": 11,
+       "p95Ms": 4,
+       "pctOfFrame": 0.244
+      },
+      {
+       "name": "hud",
+       "avgMs": 0.548,
+       "totalMs": 136,
+       "maxMs": 12,
+       "p95Ms": 3,
+       "pctOfFrame": 0.237
+      }
+     ],
+     "simTime": 7.64,
+     "smoke": {
+      "pooled": 300,
+      "active": 66,
+      "cap": 300,
+      "puffed": 123
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 68,
+      "cap": 480,
+      "dropped": 68
+     },
+     "speedLines": {
+      "count": 26,
+      "intensity": 1,
+      "boost": false,
+      "level": 1,
+      "low": false
+     }
+    },
+    "hud": {
+     "viewport": "360x640",
+     "blocks": [
+      {
+       "cls": "hud-block score-block",
+       "x": 14,
+       "y": 10,
+       "w": 68.9,
+       "h": 132,
+       "right": 82.9,
+       "bottom": 142
+      },
+      {
+       "cls": "hud-block chain-block",
+       "x": 90.9,
+       "y": 10,
+       "w": 178.3,
+       "h": 118,
+       "right": 269.1,
+       "bottom": 128
+      },
+      {
+       "cls": "hud-block speed-block",
+       "x": 277.1,
+       "y": 10,
+       "w": 68.9,
+       "h": 136,
+       "right": 346,
+       "bottom": 146
+      }
+     ],
+     "parts": {
+      "#score": {
+       "x": 24,
+       "y": 29,
+       "w": 28.7,
+       "h": 19,
+       "right": 52.7,
+       "bottom": 48
+      },
+      "#hudBestWrap": {
+       "x": 24,
+       "y": 50,
+       "w": 45.8,
+       "h": 14,
+       "right": 69.8,
+       "bottom": 64
+      },
+      "#hudBankedWrap": {
+       "x": 24,
+       "y": 66,
+       "w": 58.9,
+       "h": 28,
+       "right": 82.9,
+       "bottom": 94
+      },
+      "#chain": {
+       "x": 154.1,
+       "y": 65,
+       "w": 27.2,
+       "h": 26,
+       "right": 181.2,
+       "bottom": 91
+      },
+      "#mult": {
+       "x": 187.2,
+       "y": 76,
+       "w": 18.7,
+       "h": 16,
+       "right": 205.9,
+       "bottom": 92
+      },
+      "#comboTag": {
+       "x": 162.9,
+       "y": 94,
+       "w": 34.1,
+       "h": 14,
+       "right": 197.1,
+       "bottom": 108
+      },
+      "#nitroMeter": {
+       "x": 102.9,
+       "y": 114,
+       "w": 154.3,
+       "h": 14,
+       "right": 257.1,
+       "bottom": 128
+      },
+      "#speed": {
+       "x": 245.3,
+       "y": 29,
+       "w": 64.8,
+       "h": 41,
+       "right": 310.1,
+       "bottom": 70
+      },
+      "#time": {
+       "x": 309.5,
+       "y": 88,
+       "w": 15.3,
+       "h": 16,
+       "right": 324.8,
+       "bottom": 104
+      },
+      "#hudLap": {
+       "x": 302.6,
+       "y": 106,
+       "w": 31.5,
+       "h": 12,
+       "right": 334.1,
+       "bottom": 118
+      },
+      "#racePlaceLine": {
+       "x": 277.1,
+       "y": 121,
+       "w": 58.9,
+       "h": 25,
+       "right": 336,
+       "bottom": 146
+      },
+      "#hudPlate": {
+       "x": 144.3,
+       "y": 13,
+       "w": 71.3,
+       "h": 33,
+       "right": 215.7,
+       "bottom": 46
+      },
+      "#comboAlert": {
+       "x": 160.5,
+       "y": 131,
+       "w": 39,
+       "h": 15,
+       "right": 199.5,
+       "bottom": 146
+      }
+     },
+     "overlaps": [],
+     "innerOverlaps": [],
+     "offscreenBlocks": 0,
+     "blockStyle": [
+      {
+       "cls": "hud-block score-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block chain-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 59, 31)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block speed-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      }
+     ],
+     "labelStyle": {
+      "color": "rgb(166, 171, 180)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "12px"
+     },
+     "chainStyle": {
+      "color": "rgb(255, 212, 0)",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "28px"
+     },
+     "tapTargets": {
+      "count": 8,
+      "minW": 48,
+      "minH": 48,
+      "small": [],
+      "targets": [
+       {
+        "id": "",
+        "cls": "tbtn",
+        "label": "Steer left",
+        "w": 64,
+        "h": 64
+       },
+       {
+        "id": "",
+        "cls": "tbtn",
+        "label": "Steer right",
+        "w": 64,
+        "h": 64
+       },
+       {
+        "id": "",
+        "cls": "tbtn small",
+        "label": "Brake",
+        "w": 54,
+        "h": 54
+       },
+       {
+        "id": "",
+        "cls": "tbtn gas",
+        "label": "Gas",
+        "w": 76,
+        "h": 76
+       },
+       {
+        "id": "",
+        "cls": "tbtn small nitro",
+        "label": "NITRO boost",
+        "w": 54,
+        "h": 54
+       },
+       {
+        "id": "lookBackBtn",
+        "cls": "tbtn small look-back",
+        "label": "Look back",
+        "w": 56,
+        "h": 56
+       },
+       {
+        "id": "pauseBtn",
+        "cls": "pause-open",
+        "label": "Pause",
+        "w": 48,
+        "h": 48
+       },
+       {
+        "id": "muteBtn",
+        "cls": "pause-open mute-open muted",
+        "label": "Unmute sound",
+        "w": 48,
+        "h": 48
+       }
+      ]
+     }
+    }
+   },
+   "errors": [],
+   "consoleErrors": []
+  },
+  "390x844": {
+   "viewport": "390x844",
+   "screens": {
+    "drift": {
+     "simTime": 1.9,
+     "speedKmh": 81,
+     "smoke": {
+      "pooled": 300,
+      "active": 25,
+      "cap": 300,
+      "puffed": 25
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 18,
+      "cap": 480,
+      "dropped": 18
+     },
+     "speedLines": {
+      "count": 21,
+      "intensity": 0.7542676104208752,
+      "boost": false,
+      "level": 1,
+      "low": false
+     },
+     "effectsLevel": 1
+    },
+    "nitro": {
+     "simTime": 4.95,
+     "speedKmh": 145,
+     "speedLines": {
+      "count": 33,
+      "intensity": 1,
+      "boost": true,
+      "level": 1,
+      "low": false
+     },
+     "edgeBlur": {
+      "opacity": 0.9
+     },
+     "glow": true,
+     "boostFx": 1,
+     "smoke": {
+      "pooled": 300,
+      "active": 5,
+      "cap": 300,
+      "puffed": 60
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 38,
+      "cap": 480,
+      "dropped": 38
+     }
+    },
+    "perf": {
+     "frames": 200,
+     "frameMs": {
+      "frames": 199,
+      "meanMs": 301.749,
+      "p95Ms": 664,
+      "p99Ms": 1646,
+      "worstMs": 2628,
+      "over33": 197
+     },
+     "drawCallsPerFrame": 49.8,
+     "trianglesPerFrame": 28527.78,
+     "sections": [
+      {
+       "name": "render",
+       "avgMs": 98.405,
+       "totalMs": 19681,
+       "maxMs": 2582,
+       "p95Ms": 184,
+       "pctOfFrame": 32.612
+      },
+      {
+       "name": "hud",
+       "avgMs": 0.86,
+       "totalMs": 172,
+       "maxMs": 18,
+       "p95Ms": 5,
+       "pctOfFrame": 0.285
+      },
+      {
+       "name": "effects",
+       "avgMs": 0.77,
+       "totalMs": 154,
+       "maxMs": 18,
+       "p95Ms": 4,
+       "pctOfFrame": 0.255
+      }
+     ],
+     "simTime": 7.64,
+     "smoke": {
+      "pooled": 300,
+      "active": 67,
+      "cap": 300,
+      "puffed": 127
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 70,
+      "cap": 480,
+      "dropped": 70
+     },
+     "speedLines": {
+      "count": 26,
+      "intensity": 1,
+      "boost": false,
+      "level": 1,
+      "low": false
+     }
+    },
+    "hud": {
+     "viewport": "390x844",
+     "blocks": [
+      {
+       "cls": "hud-block score-block",
+       "x": 14,
+       "y": 10,
+       "w": 79.1,
+       "h": 118,
+       "right": 93.1,
+       "bottom": 128
+      },
+      {
+       "cls": "hud-block chain-block",
+       "x": 101.1,
+       "y": 10,
+       "w": 187.9,
+       "h": 120,
+       "right": 288.9,
+       "bottom": 130
+      },
+      {
+       "cls": "hud-block speed-block",
+       "x": 296.9,
+       "y": 10,
+       "w": 79.1,
+       "h": 128,
+       "right": 376,
+       "bottom": 138
+      }
+     ],
+     "parts": {
+      "#score": {
+       "x": 24,
+       "y": 29,
+       "w": 30.2,
+       "h": 19,
+       "right": 54.2,
+       "bottom": 48
+      },
+      "#hudBestWrap": {
+       "x": 24,
+       "y": 50,
+       "w": 46.4,
+       "h": 14,
+       "right": 70.4,
+       "bottom": 64
+      },
+      "#hudBankedWrap": {
+       "x": 24,
+       "y": 66,
+       "w": 61,
+       "h": 14,
+       "right": 85,
+       "bottom": 80
+      },
+      "#chain": {
+       "x": 168.1,
+       "y": 65,
+       "w": 28.8,
+       "h": 28,
+       "right": 196.9,
+       "bottom": 93
+      },
+      "#mult": {
+       "x": 202.9,
+       "y": 78,
+       "w": 19,
+       "h": 16,
+       "right": 221.9,
+       "bottom": 94
+      },
+      "#comboTag": {
+       "x": 177.9,
+       "y": 96,
+       "w": 34.1,
+       "h": 14,
+       "right": 212.1,
+       "bottom": 110
+      },
+      "#nitroMeter": {
+       "x": 113.1,
+       "y": 116,
+       "w": 163.9,
+       "h": 14,
+       "right": 276.9,
+       "bottom": 130
+      },
+      "#speed": {
+       "x": 270.3,
+       "y": 29,
+       "w": 70.2,
+       "h": 44,
+       "right": 340.5,
+       "bottom": 73
+      },
+      "#time": {
+       "x": 329.3,
+       "y": 91,
+       "w": 15.3,
+       "h": 16,
+       "right": 344.6,
+       "bottom": 107
+      },
+      "#hudLap": {
+       "x": 322.4,
+       "y": 109,
+       "w": 31.5,
+       "h": 12,
+       "right": 353.9,
+       "bottom": 121
+      },
+      "#racePlaceLine": {
+       "x": 303.9,
+       "y": 124,
+       "w": 62.1,
+       "h": 14,
+       "right": 366,
+       "bottom": 138
+      },
+      "#hudPlate": {
+       "x": 159.3,
+       "y": 13,
+       "w": 71.3,
+       "h": 33,
+       "right": 230.7,
+       "bottom": 46
+      },
+      "#comboAlert": {
+       "x": 169.5,
+       "y": 133,
+       "w": 51.1,
+       "h": 19,
+       "right": 220.6,
+       "bottom": 152
+      }
+     },
+     "overlaps": [],
+     "innerOverlaps": [],
+     "offscreenBlocks": 0,
+     "blockStyle": [
+      {
+       "cls": "hud-block score-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block chain-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 59, 31)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block speed-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      }
+     ],
+     "labelStyle": {
+      "color": "rgb(166, 171, 180)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "12px"
+     },
+     "chainStyle": {
+      "color": "rgb(255, 212, 0)",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "29.640001px"
+     },
+     "tapTargets": {
+      "count": 8,
+      "minW": 48,
+      "minH": 48,
+      "small": [],
+      "targets": [
+       {
+        "id": "",
+        "cls": "tbtn",
+        "label": "Steer left",
+        "w": 64,
+        "h": 64
+       },
+       {
+        "id": "",
+        "cls": "tbtn",
+        "label": "Steer right",
+        "w": 64,
+        "h": 64
+       },
+       {
+        "id": "",
+        "cls": "tbtn small",
+        "label": "Brake",
+        "w": 54,
+        "h": 54
+       },
+       {
+        "id": "",
+        "cls": "tbtn gas",
+        "label": "Gas",
+        "w": 76,
+        "h": 76
+       },
+       {
+        "id": "",
+        "cls": "tbtn small nitro",
+        "label": "NITRO boost",
+        "w": 54,
+        "h": 54
+       },
+       {
+        "id": "lookBackBtn",
+        "cls": "tbtn small look-back",
+        "label": "Look back",
+        "w": 56,
+        "h": 56
+       },
+       {
+        "id": "pauseBtn",
+        "cls": "pause-open",
+        "label": "Pause",
+        "w": 48,
+        "h": 48
+       },
+       {
+        "id": "muteBtn",
+        "cls": "pause-open mute-open muted",
+        "label": "Unmute sound",
+        "w": 48,
+        "h": 48
+       }
+      ]
+     }
+    }
+   },
+   "errors": [],
+   "consoleErrors": []
+  },
+  "1920x1080": {
+   "viewport": "1920x1080",
+   "screens": {
+    "drift": {
+     "simTime": 1.9,
+     "speedKmh": 81,
+     "smoke": {
+      "pooled": 300,
+      "active": 25,
+      "cap": 300,
+      "puffed": 25
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 18,
+      "cap": 480,
+      "dropped": 18
+     },
+     "speedLines": {
+      "count": 21,
+      "intensity": 0.7542676104208752,
+      "boost": false,
+      "level": 1,
+      "low": false
+     },
+     "effectsLevel": 1
+    },
+    "nitro": {
+     "simTime": 4.95,
+     "speedKmh": 145,
+     "speedLines": {
+      "count": 33,
+      "intensity": 1,
+      "boost": true,
+      "level": 1,
+      "low": false
+     },
+     "edgeBlur": {
+      "opacity": 0.9
+     },
+     "glow": true,
+     "boostFx": 1,
+     "smoke": {
+      "pooled": 300,
+      "active": 5,
+      "cap": 300,
+      "puffed": 60
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 38,
+      "cap": 480,
+      "dropped": 38
+     }
+    },
+    "perf": {
+     "frames": 189,
+     "frameMs": {
+      "frames": 188,
+      "meanMs": 503.734,
+      "p95Ms": 977,
+      "p99Ms": 2913,
+      "worstMs": 3685,
+      "over33": 186
+     },
+     "drawCallsPerFrame": 50.185,
+     "trianglesPerFrame": 29044.577,
+     "sections": [
+      {
+       "name": "render",
+       "avgMs": 279.127,
+       "totalMs": 52755,
+       "maxMs": 3401,
+       "p95Ms": 535,
+       "pctOfFrame": 55.412
+      },
+      {
+       "name": "hud",
+       "avgMs": 0.884,
+       "totalMs": 167,
+       "maxMs": 10,
+       "p95Ms": 3,
+       "pctOfFrame": 0.175
+      },
+      {
+       "name": "effects",
+       "avgMs": 0.815,
+       "totalMs": 154,
+       "maxMs": 8,
+       "p95Ms": 3,
+       "pctOfFrame": 0.162
+      }
+     ],
+     "simTime": 7.64,
+     "smoke": {
+      "pooled": 300,
+      "active": 67,
+      "cap": 300,
+      "puffed": 127
+     },
+     "skids": {
+      "pooled": 480,
+      "active": 70,
+      "cap": 480,
+      "dropped": 70
+     },
+     "speedLines": {
+      "count": 26,
+      "intensity": 1,
+      "boost": false,
+      "level": 1,
+      "low": false
+     }
+    },
+    "hud": {
+     "viewport": "1920x1080",
+     "blocks": [
+      {
+       "cls": "hud-block score-block",
+       "x": 26,
+       "y": 18,
+       "w": 789.5,
+       "h": 120,
+       "right": 815.5,
+       "bottom": 138
+      },
+      {
+       "cls": "hud-block chain-block",
+       "x": 823.5,
+       "y": 18,
+       "w": 273.1,
+       "h": 136,
+       "right": 1096.5,
+       "bottom": 154
+      },
+      {
+       "cls": "hud-block speed-block",
+       "x": 1104.5,
+       "y": 18,
+       "w": 789.5,
+       "h": 145,
+       "right": 1894,
+       "bottom": 163
+      }
+     ],
+     "parts": {
+      "#score": {
+       "x": 36,
+       "y": 37,
+       "w": 43,
+       "h": 28,
+       "right": 79,
+       "bottom": 65
+      },
+      "#hudBestWrap": {
+       "x": 36,
+       "y": 67,
+       "w": 46.4,
+       "h": 14,
+       "right": 82.4,
+       "bottom": 81
+      },
+      "#hudBankedWrap": {
+       "x": 36,
+       "y": 83,
+       "w": 61,
+       "h": 14,
+       "right": 97,
+       "bottom": 97
+      },
+      "#chain": {
+       "x": 922.9,
+       "y": 73,
+       "w": 46.6,
+       "h": 45,
+       "right": 969.5,
+       "bottom": 118
+      },
+      "#mult": {
+       "x": 975.5,
+       "y": 97,
+       "w": 21.6,
+       "h": 21,
+       "right": 997.1,
+       "bottom": 118
+      },
+      "#comboTag": {
+       "x": 942.9,
+       "y": 120,
+       "w": 34.1,
+       "h": 14,
+       "right": 977.1,
+       "bottom": 134
+      },
+      "#nitroMeter": {
+       "x": 835.5,
+       "y": 140,
+       "w": 249.1,
+       "h": 14,
+       "right": 1084.5,
+       "bottom": 154
+      },
+      "#speed": {
+       "x": 1753.8,
+       "y": 37,
+       "w": 108,
+       "h": 68,
+       "right": 1861.8,
+       "bottom": 105
+      },
+      "#time": {
+       "x": 1796.6,
+       "y": 123,
+       "w": 20.1,
+       "h": 21,
+       "right": 1816.7,
+       "bottom": 144
+      },
+      "#hudLap": {
+       "x": 1848.1,
+       "y": 131,
+       "w": 35.9,
+       "h": 12,
+       "right": 1884,
+       "bottom": 143
+      },
+      "#racePlaceLine": {
+       "x": 1813.8,
+       "y": 146,
+       "w": 70.2,
+       "h": 17,
+       "right": 1884,
+       "bottom": 163
+      },
+      "#hudPlate": {
+       "x": 924.3,
+       "y": 21,
+       "w": 71.3,
+       "h": 33,
+       "right": 995.7,
+       "bottom": 54
+      },
+      "#comboAlert": {
+       "x": 934.5,
+       "y": 157,
+       "w": 51.1,
+       "h": 19,
+       "right": 985.6,
+       "bottom": 176
+      }
+     },
+     "overlaps": [],
+     "innerOverlaps": [],
+     "offscreenBlocks": 0,
+     "blockStyle": [
+      {
+       "cls": "hud-block score-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block chain-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 59, 31)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      },
+      {
+       "cls": "hud-block speed-block",
+       "background": "rgba(5, 7, 13, 0.82)",
+       "bgImage": "none",
+       "borderTop": "3px solid rgb(255, 212, 0)",
+       "radius": "3px",
+       "boxShadow": "rgba(5, 7, 13, 0.82) 0px 0px 0px 4px"
+      }
+     ],
+     "labelStyle": {
+      "color": "rgb(166, 171, 180)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "12px"
+     },
+     "chainStyle": {
+      "color": "rgb(255, 212, 0)",
+      "font": "\"Barlow Condensed\", \"Arial Nar",
+      "size": "48px"
+     },
+     "tapTargets": {
+      "count": 2,
+      "minW": 48,
+      "minH": 48,
+      "small": [],
+      "targets": [
+       {
+        "id": "pauseBtn",
+        "cls": "pause-open",
+        "label": "Pause",
+        "w": 48,
+        "h": 48
+       },
+       {
+        "id": "muteBtn",
+        "cls": "pause-open mute-open muted",
+        "label": "Unmute sound",
+        "w": 48,
+        "h": 48
+       }
+      ]
+     }
+    }
+   },
+   "errors": [],
+   "consoleErrors": []
+  }
+ },
+ "gzip": {
+  "index.html": {
+   "rawBytes": 79684,
+   "gzipBytes": 19225
+  },
+  "style.css": {
+   "rawBytes": 483638,
+   "gzipBytes": 81811
+  },
+  "game-v266.js": {
+   "rawBytes": 30901,
+   "gzipBytes": 10980
+  },
+  "total": {
+   "parts": [
+    "index.html",
+    "style.css",
+    "game-v266.js"
+   ],
+   "rawBytes": 594223,
+   "gzipBytes": 112016,
+   "gzipKB": 109.4,
+   "under1_5MB": true
+  }
+ },
+ "complete": true
+}

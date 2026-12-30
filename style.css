@@ -1463,3 +1463,72 @@ body.left-handed .tbtn.look-back{left:22px;right:auto}
 #pause.pause-menu .pause-panel,#pauseConfirm.pause-confirm .pause-panel{border-top-width:8px}
 #pause.pause-menu .pause-panel .pause-actions .big{border-radius:12px!important}
 #pause.pause-menu .pause-panel #pauseMute.on{box-shadow:3px 3px 0 var(--u-pink)}
+
+/* ===== v267: race look. Drift smoke (one instanced pool), tyre marks that
+   fade after 6 s, edge speed streaks above ~90 km/h with a light nitro
+   vignette pulse, and the race HUD redrawn in the v262 racing-poster system:
+   ink cards, black edges, one yellow accent, pink offset shadows, 44 px tap
+   targets. Nothing here changes the road, the cars or the menus. ===== */
+#nitroPulse{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity 120ms linear;background:radial-gradient(ellipse at 50% 52%,rgba(255,212,0,0) 52%,rgba(255,212,0,.16) 82%,rgba(255,59,31,.34) 100%)}
+body.high-contrast #nitroPulse{display:none}
+#hud{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;gap:6px;max-width:min(100%,820px);margin:0 auto;padding:max(10px,env(safe-area-inset-top)) 10px 0;background:none;text-shadow:none}
+#hud .hud-block{position:relative;background:#0b0c0f;border:2px solid #000;border-top:4px solid #ffd400;border-radius:5px;box-shadow:3px 3px 0 rgba(0,0,0,.55);padding:5px 8px 6px;gap:1px;min-width:0;max-width:100%;text-shadow:none}
+#hud .chain-block{border-top-color:#ff3b1f;align-items:center}
+#hud .score-block{align-items:flex-start}
+#hud .speed-block{align-items:flex-end}
+#hud .label{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:11px;line-height:1.1;letter-spacing:.14em;color:#ffd400;text-transform:uppercase;text-shadow:none}
+#hud .sub{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700;font-size:12px;line-height:1.15;letter-spacing:.04em;color:#cfc7b4;white-space:nowrap}
+#hud .sub b{color:#fff4d6;font-weight:800}
+#hud #hudCredits{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:13px;letter-spacing:.04em;color:#ffd400}
+#hud #score{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-style:italic;font-weight:800;font-size:clamp(24px,6.4vw,36px);line-height:.9;letter-spacing:0;color:#fff4d6}
+#hud #speed{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-style:italic;font-weight:800;font-size:clamp(30px,8.6vw,52px);line-height:.88;letter-spacing:0;color:#fff4d6}
+#hud .speed-block .number-row{align-items:flex-end;gap:4px}
+#hud .speed-block .number-row i{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-style:normal;font-weight:800;font-size:11px;letter-spacing:.1em;color:#ffd400;margin-bottom:3px}
+#hud #chain{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-style:italic;font-weight:800;font-size:clamp(28px,8vw,48px);line-height:.9;letter-spacing:0;color:#ffd400;text-shadow:2px 2px 0 #ff3b1f,4px 4px 0 #000}
+#hud #mult{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:14px;line-height:1.1;color:#0b0c0f;background:#ffd400;border:2px solid #000;border-radius:3px;box-shadow:2px 2px 0 #ff3b1f;padding:1px 6px;text-shadow:none}
+#hud .combo-tag{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:11px;line-height:1.1;letter-spacing:.12em;text-transform:uppercase;color:#ffd400;min-height:14px;text-shadow:none}
+#hud .combo-tag.show,#hud .combo-tag.clean{color:#ffd400;text-shadow:none}
+#hud .hud-plate{display:flex;flex-direction:column;align-items:center;max-width:100%;margin:0 0 3px;padding:2px 8px 3px;line-height:1.02;background:#ffd400!important;border:2px solid #000;border-radius:3px;box-shadow:2px 2px 0 #ff3b1f}
+#hud .hud-plate b{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-style:italic;font-weight:800;font-size:14px;letter-spacing:.02em;color:#0b0c0f;white-space:nowrap}
+#hud .hud-plate span{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:10px;letter-spacing:.08em;color:#33280a;white-space:nowrap}
+#hud #nitroMeter{display:flex;align-items:center;gap:5px;width:100%;max-width:100%;min-width:0;margin-top:5px;padding:3px 5px;background:#000;border:2px solid #ffd400;border-radius:3px;transform:none;box-sizing:border-box}
+#hud .nitro-label{flex:0 0 auto;font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:10px;letter-spacing:.12em;color:#ffd400;text-shadow:none}
+#hud .nitro-track{flex:1 1 auto;min-width:0;width:auto;height:8px;padding:0;border-radius:2px;background:#14161b;box-shadow:none;transform:none;overflow:hidden}
+#hud #nitroFill{background:linear-gradient(90deg,#8a4f00,#ffd400 55%,#ffe45c);box-shadow:none;transition:width 90ms linear}
+#hud #nitroMeter[data-state=active] #nitroFill{background:linear-gradient(90deg,#ffd400,#ffb703 55%,#ff3b1f);box-shadow:none}
+#hud #nitroMeter[data-state=cooling] #nitroFill{background:#4a4a44;box-shadow:none}
+#hud .speed-bar{width:100%;min-width:72px;max-width:100%;height:8px;margin-top:4px;padding:0;background:#14161b;border:2px solid #ffd400;border-radius:3px;transform:none;overflow:hidden;box-sizing:border-box}
+#hud #speedFill{background:linear-gradient(90deg,#ffd400,#ffe45c 60%,#ff3b1f);box-shadow:none}
+#hud .time-row{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:1px 6px;margin-top:3px}
+#hud #time{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:15px;line-height:1.05;letter-spacing:.02em;color:#fff4d6}
+#hud #hudLap{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:13px;line-height:1.05;color:#fff4d6}
+#hud .line{display:flex;align-items:baseline;justify-content:flex-end;gap:4px;white-space:nowrap}
+#hud .line b{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:13px;line-height:1.1;color:#fff4d6}
+#hud #modeValue,#hud #ghostGap,#hud #rivalScore,#hud #targetScore{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:13px}
+@media (max-width:400px){
+  #hud{gap:4px;padding:max(8px,env(safe-area-inset-top)) 6px 0}
+  #hud .hud-block{padding:4px 5px 5px;border-top-width:3px;box-shadow:2px 2px 0 rgba(0,0,0,.55)}
+  #hud .label{font-size:10px;letter-spacing:.1em}
+  #hud .sub{font-size:11px}
+  #hud #score{font-size:22px}
+  #hud #speed{font-size:30px}
+  #hud #chain{font-size:26px;text-shadow:1px 1px 0 #ff3b1f,2px 2px 0 #000}
+  #hud #mult{font-size:12px;padding:0 4px}
+  #hud .hud-plate{padding:1px 6px 2px}
+  #hud .hud-plate b{font-size:12px}
+  #hud .hud-plate span{font-size:9px}
+  #hud .nitro-label{font-size:9px;letter-spacing:.08em}
+  #hud #nitroMeter{margin-top:4px;padding:2px 4px;gap:4px}
+  #hud .nitro-track{height:7px}
+  #hud .speed-bar{height:7px;min-width:56px}
+  #hud #time,#hud .line b,#hud #hudLap{font-size:12px}
+  #hud .combo-tag{font-size:10px;min-height:12px}
+}
+@media (min-width:900px){
+  #hud{padding:max(12px,env(safe-area-inset-top)) 14px 0}
+  #hud .hud-block{padding:6px 10px 7px}
+  /* Keep the corner BRAKE hint and the coach card clear of the taller HUD. */
+  #brakeHint.brake-hint{top:178px;bottom:auto}
+  #coach{top:250px}
+  #coach.show~#toast{top:314px}
+}
