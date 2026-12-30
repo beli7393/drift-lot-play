@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v254.js">
+<link rel="modulepreload" href="game-v255.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -287,6 +287,7 @@
 </div>
 </div>
 <p id="ghostLinkNote" class="ghost-link-note hidden" role="status" aria-live="polite"></p>
+<p id="saveNotice" class="ghost-link-note save-notice hidden" role="status" aria-live="polite"></p>
 <section id="todayCard" class="today-card" aria-label="Today's Daily Run" data-state="todo">
 <div class="today-top">
 <span id="todayKicker" class="today-kicker">Today</span>
@@ -358,7 +359,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v254</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v255</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -829,16 +830,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v254</p>
-      <h2 id="whatsNewTitle">What's new in v254</h2>
+      <p class="kicker">v255</p>
+      <h2 id="whatsNewTitle">What's new in v255</h2>
     </div>
   </div>
-  <p class="wn-lede">v254 cuts the first load. The starter car uses the light GLB model and the sky uses the 256 HDR. The paint shop now uses the shared garage looks module with paints, rims, spoilers and body kits.</p>
+  <p class="wn-lede">v255 makes an old save safe to upgrade. The game migrates the save once at load, writes a version tag, and keeps a backup copy of the old save.</p>
   <ul class="wn-list">
-    <li>The first car and the sky use smaller files, so the first race loads less.</li>
-    <li>Paints, rims, spoilers and body kits come from the shared garage looks module.</li>
-    <li>Paint choices save per car and stay after a reload.</li>
-    <li>The offline cache fills in one pass with the new light assets.</li>
+    <li>Old saves keep their credits, stars and unlocked cars.</li>
+    <li>Car names the roster no longer has are removed with one plain message.</li>
+    <li>A save that is not valid JSON starts fresh without crashing and keeps a backup.</li>
+    <li>The old save stays under a second key so a bad migration can be undone.</li>
+    <li>The version tag is written once; later loads do nothing.</li>
   </ul>
 </div>
 
@@ -1244,7 +1246,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v254.js"></script>
+<script type="module" src="game-v255.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
