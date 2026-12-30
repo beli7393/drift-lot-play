@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v259.js">
+<link rel="modulepreload" href="game-v260.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -227,8 +227,8 @@
 <button id="pauseQuit" class="big ghost" type="button">Quit to menu</button>
 </div>
 <div class="pause-mute-row">
-<span class="pause-mute-label">Mute sound</span>
-<button id="pauseMute" class="toggle" type="button" aria-pressed="false" aria-label="Mute sound: Off">Off</button>
+<span class="pause-mute-label">Sound</span>
+<button id="pauseMute" class="toggle" type="button" aria-pressed="false" aria-label="Sound: Off">Off</button>
 </div>
 <div class="pause-tools">
 <button id="pauseSettings" class="ghost" type="button">Settings</button>
@@ -359,7 +359,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v259</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v260</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -830,16 +830,16 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v259</p>
-      <h2 id="whatsNewTitle">What's new in v259</h2>
+      <p class="kicker">v260</p>
+      <h2 id="whatsNewTitle">What's new in v260</h2>
     </div>
   </div>
-  <p class="wn-lede">v259 makes tyre smoke and skid marks thicker and longer. The smoke cloud is denser, billows higher and lasts about twice as long. Both rear tyres now leave wider, darker twin marks that stay on the road longer.</p>
+  <p class="wn-lede">v260 adds a code-made sound layer: an engine note that follows revs and gear, tyre squeal that rises with slip, a collision hit and a short drift-score tick. Sound starts off and is saved from one Settings switch.</p>
   <ul class="wn-list">
-    <li>Many more smoke puffs fill the drift cloud, with extra puffs on hard slides.</li>
-    <li>A new multi-lobe smoke texture gives every puff a billowy edge and soft gaps.</li>
-    <li>Smoke puffs turn and vary in tone, so the cloud looks natural as it rises and fades.</li>
-    <li>Skid marks are wider, darker and fade out over a longer time.</li>
+    <li>Engine note follows revs and gear, with a drop on every gear shift.</li>
+    <li>Tyre squeal grows with drift angle and slip, and a hit sounds on collision.</li>
+    <li>A short tick marks each banked drift score.</li>
+    <li>One Settings Sound switch saves your choice and starts off; audio stops on pause, finish and tab hidden.</li>
   </ul>
 </div>
 
@@ -946,8 +946,8 @@
     <section class="set-group" aria-labelledby="soundTitle">
       <h3 id="soundTitle">Sound</h3>
       <div class="set-row">
-        <span>Mute all</span>
-        <button id="soundToggle" class="toggle" type="button" aria-pressed="false" aria-label="Mute all">Off</button>
+        <span>Sound</span>
+        <button id="soundToggle" class="toggle" type="button" aria-pressed="false" aria-label="Sound: Off">Off</button>
       </div>
       <label class="set-row">
         <span>Master</span>
@@ -1245,7 +1245,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v259.js"></script>
+<script type="module" src="game-v260.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
@@ -1330,15 +1330,6 @@
       loadExtras();
     }
     setTimeout(extrasTick, 50);
-    var samplesDone = false;
-    (function sampleTick() {
-      if (window.__driftFirstRaceFrameAt && !samplesDone) {
-        samplesDone = true;
-        setTimeout(function () { if (window.__driftRaceSamples) window.__driftRaceSamples(); }, 1200);
-        return;
-      }
-      setTimeout(sampleTick, 200);
-    })();
   })();
 </script>
 <!--eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee--></body>

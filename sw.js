@@ -7,14 +7,14 @@
    visit and shows a real progress bar from the worker's progress messages.
    Later visits find the cache complete, skip the bar and load from the cache.
    Car GLB models are still cached on first use. No file here changes gameplay.
-   v259: first car uses the light GLB, sky uses the 256 HDR, and the paint shop
+   v260: first car uses the light GLB, sky uses the 256 HDR, and the paint shop
    uses the shared garage looks module. The v253 best-run ghost stays.
-   v259: adds a per-mode best-run ghost stored next to the save, with a Settings
+   v260: adds a per-mode best-run ghost stored next to the save, with a Settings
    switch, a finish hint and a 20 KB combined save + ghost limit. Also adds a
    live signed gap chip to the best run, on the HUD tick and hidden off play. */
 
-/* v259: old saves migrate once at load with a version tag, a backup key and a plain loss message. */
-const CACHE = "driftlot-v259";
+/* v260: old saves migrate once at load with a version tag, a backup key and a plain loss message. */
+const CACHE = "driftlot-v260";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -79,25 +79,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v259.js",
-  "game-v259-core.js",
-  "game-v259-showroom.js",
-  "game-v259-audio.js",
-  "game-v259-scenery.js",
-  "game-v259-runtime.js",
-  "game-v259-garage-screen.js",
-  "game-v259-stats-screen.js",
-  "game-v259-glb.js",
-  "game-v259-landmarks.js",
-  "game-v259-engine.js",
-  "game-v259-career.js",
-  "game-v259-hub.js",
-  "game-v259-modes.js",
-  "game-v259-tracks.js",
-  "game-v259-share.js",
-  "game-v259-ghost.js",
-  "game-v259-records.js",
-  "game-v259-weekly.js",
+  "game-v260.js",
+  "game-v260-core.js",
+  "game-v260-showroom.js",
+  "game-v260-audio.js",
+  "game-v260-scenery.js",
+  "game-v260-runtime.js",
+  "game-v260-garage-screen.js",
+  "game-v260-stats-screen.js",
+  "game-v260-glb.js",
+  "game-v260-landmarks.js",
+  "game-v260-engine.js",
+  "game-v260-career.js",
+  "game-v260-hub.js",
+  "game-v260-modes.js",
+  "game-v260-tracks.js",
+  "game-v260-share.js",
+  "game-v260-ghost.js",
+  "game-v260-records.js",
+  "game-v260-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"
