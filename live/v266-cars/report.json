@@ -1,0 +1,219 @@
+{
+ "version": "v266",
+ "cache": "driftlot-v266",
+ "cars": {
+  "pocket_hatch": {
+   "model": "Toyota Corolla AE86 Trueno (AE86-style 1980s 3-door hatch coupe)",
+   "glb": "assets/cars/toyota-ae86.glb",
+   "glb_bytes": 1191280,
+   "author": "Lexyc16",
+   "source": "https://sketchfab.com/3d-models/fe02fba6302e450ea8424591493341ea",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/pocket_hatch.webp",
+   "thumb_bytes": 11592,
+   "proof": [
+    "pocket_hatch-390x844.png",
+    "pocket_hatch-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 25318
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 25318
+    }
+   }
+  },
+  "rental_rocket": {
+   "model": "Toyota Corolla AE86 Trueno (AE86-style 1980s 3-door hatch coupe)",
+   "glb": "assets/cars/toyota-ae86.glb",
+   "glb_bytes": 1191280,
+   "author": "Lexyc16",
+   "source": "https://sketchfab.com/3d-models/fe02fba6302e450ea8424591493341ea",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/rental_rocket.webp",
+   "thumb_bytes": 11526,
+   "proof": [
+    "rental_rocket-390x844.png",
+    "rental_rocket-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 25318
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 25318
+    }
+   }
+  },
+  "panel_van": {
+   "model": "1995 Volvo V40 Touring estate (1990s European long-roof estate / panel van)",
+   "glb": "assets/cars/volvo-v40.glb",
+   "glb_bytes": 622888,
+   "author": "tonielpro520",
+   "source": "https://sketchfab.com/3d-models/6e53093cad6b462ca3fd5366c8743c67",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/panel_van.webp",
+   "thumb_bytes": 12602,
+   "proof": [
+    "panel_van-390x844.png",
+    "panel_van-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 40508
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 40508
+    }
+   }
+  },
+  "sunday_coupe": {
+   "model": "Porsche 911 (930) Turbo 1975 (rounded rear-engine sports coupe with whale-tail wing)",
+   "glb": "assets/cars/porsche-911.glb",
+   "glb_bytes": 364500,
+   "author": "Lexyc16",
+   "source": "https://sketchfab.com/3d-models/de1ffd344c41481892521f7fd332c136",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/sunday_coupe.webp",
+   "thumb_bytes": 12056,
+   "proof": [
+    "sunday_coupe-390x844.png",
+    "sunday_coupe-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 24749
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 24749
+    }
+   }
+  },
+  "track_hatch": {
+   "model": "Ford Capri Group B rally coupe (1980s wide-body rally coupe)",
+   "glb": "assets/cars/ford-capri-group.glb",
+   "glb_bytes": 2635068,
+   "author": "Tiaan.Pretorius",
+   "source": "https://sketchfab.com/3d-models/none-a8821371a98a4ccbad0beee12fd4f3e9",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/track_hatch.webp",
+   "thumb_bytes": 14402,
+   "proof": [
+    "track_hatch-390x844.png",
+    "track_hatch-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 122881
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 122881
+    }
+   }
+  },
+  "torque_box": {
+   "model": "2024 Ford Mustang GT3 (modern American GT/muscle coupe)",
+   "glb": "assets/cars/ford-mustang-gt3.glb",
+   "glb_bytes": 1117312,
+   "author": "kevin (\u30b1\u30d3\u30f3)",
+   "source": "https://sketchfab.com/3d-models/none-d2b7823f48f147e99e857ee825d089cc",
+   "licence": "CC BY 4.0",
+   "thumb": "assets/cars/thumbs/torque_box.webp",
+   "thumb_bytes": 12736,
+   "proof": [
+    "torque_box-390x844.png",
+    "torque_box-1920x1080.png"
+   ],
+   "race_glb_status": {
+    "390x844": "ready",
+    "1920x1080": "ready"
+   },
+   "garage_glb_status": {
+    "390x844": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 115555
+    },
+    "1920x1080": {
+     "status": "ready",
+     "active": true,
+     "quality": "high",
+     "tris": 115555
+    }
+   }
+  }
+ },
+ "gzip_first_load_bytes": 110379,
+ "gzip_limit_bytes": 1572864,
+ "tests": {
+  "total": 982,
+  "pass": 982,
+  "fail": 0
+ },
+ "proof": {
+  "per_car": [
+   "<id>-390x844.png",
+   "<id>-1920x1080.png"
+  ],
+  "columns": [
+   "card picture (new thumb)",
+   "in-game race",
+   "garage turntable"
+  ],
+  "raw": "raw/race, raw/garage, previews"
+ },
+ "errors": [],
+ "consoleErrors": []
+}

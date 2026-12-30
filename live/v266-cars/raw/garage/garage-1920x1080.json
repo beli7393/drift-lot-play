@@ -1,0 +1,114 @@
+{
+ "viewport": "1920x1080",
+ "cars": {
+  "pocket_hatch": {
+   "file": "live/v266-cars/raw/garage/pocket_hatch-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2575,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 25318
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/pocket_hatch.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "rental_rocket": {
+   "file": "live/v266-cars/raw/garage/rental_rocket-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2562,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 25318
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/rental_rocket.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "panel_van": {
+   "file": "live/v266-cars/raw/garage/panel_van-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2485,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 40508
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/panel_van.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "sunday_coupe": {
+   "file": "live/v266-cars/raw/garage/sunday_coupe-1920x1080.png",
+   "hasGlb": true,
+   "ms": 3401,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 24749
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/sunday_coupe.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "track_hatch": {
+   "file": "live/v266-cars/raw/garage/track_hatch-1920x1080.png",
+   "hasGlb": true,
+   "ms": 5907,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 122881
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/track_hatch.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  },
+  "torque_box": {
+   "file": "live/v266-cars/raw/garage/torque_box-1920x1080.png",
+   "hasGlb": true,
+   "ms": 2635,
+   "glb": {
+    "status": "ready",
+    "active": true,
+    "quality": "high",
+    "tris": 115555
+   },
+   "cardSrc": "http://127.0.0.1:35311/assets/cars/thumbs/torque_box.webp",
+   "cardVisible": true,
+   "holdGlb": true
+  }
+ },
+ "errors": [],
+ "consoleErrors": [],
+ "layout": {
+  "screen": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "preview": {
+   "x": 385,
+   "y": 526,
+   "w": 619,
+   "h": 292
+  },
+  "rail": {
+   "x": 430,
+   "y": 251,
+   "w": 1060,
+   "h": 187
+  },
+  "scrollH": 3608,
+  "clientH": 1080,
+  "innerH": 1080
+ }
+}

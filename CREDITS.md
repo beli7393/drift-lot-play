@@ -109,6 +109,21 @@ merged by material. Changes are noted under each model.
   recoloured by the game; wheels split into four wheel groups so they spin and
   steer; body and wheel meshes merged by material.
 
+## Roster cars (v266)
+
+The six roster cars now show real car models too. Each one reuses the real
+CC BY 4.0 model from the list above that matches its preview shape. No new
+model files were added; the game loads the same GLB files and caches them on
+demand. Card pictures in `assets/cars/thumbs/` were re-rendered from those
+models.
+
+- POCKET HATCH: Toyota Corolla AE86 Trueno (`toyota-ae86.glb`) - by Lexyc16, CC BY 4.0 (see WEDGE 86)
+- RENTAL ROCKET: Toyota Corolla AE86 Trueno (`toyota-ae86.glb`) - by Lexyc16, CC BY 4.0 (see WEDGE 86)
+- PANEL VAN: 1995 Volvo V40 Touring (`volvo-v40.glb`) - by tonielpro520, CC BY 4.0 (see TIRE WAGON)
+- SUNDAY COUPE: Porsche 911 (930) Turbo 1975 (`porsche-911.glb`) - by Lexyc16, CC BY 4.0 (see WHALE TAIL)
+- TRACK HATCH: Ford Capri Group B (`ford-capri-group.glb`) - by Tiaan.Pretorius, CC BY 4.0 (see GROUP B)
+- TORQUE BOX: 2024 Ford Mustang GT3 (`ford-mustang-gt3.glb`) - by kevin (ケビン), CC BY 4.0 (see RIG 18)
+
 ## Environment
 
 - Qwantani Pure Sky 1k HDRI, Poly Haven, CC0:

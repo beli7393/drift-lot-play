@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v265.js">
+<link rel="modulepreload" href="game-v266.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -360,7 +360,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v265</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v266</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -831,13 +831,15 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v265</p>
-      <h2 id="whatsNewTitle">What's new in v265</h2>
+      <p class="kicker">v266</p>
+      <h2 id="whatsNewTitle">What's new in v266</h2>
     </div>
   </div>
-  <p class="wn-lede">v265 makes the big garage turntable show the same car as the small picture above its name. Every car in the garage now turns the real car model, with the same paint, rims, wing and lamps as the race car and the card. Handling, damage and menus are unchanged.</p>
+  <p class="wn-lede">v266 gives the last six garage cars real 3D models. POCKET HATCH, RENTAL ROCKET, PANEL VAN, SUNDAY COUPE, TRACK HATCH and TORQUE BOX now use real car models in the race, the garage turntable and the card picture, so no car is a blocky code-built body. Handling, damage and menus are unchanged.</p>
   <ul class="wn-list">
-    <li>Garage turntable: all 16 cars show the real model from the card picture. The turntable is no longer held back until the first race, so the real body loads as soon as the garage opens.</li>
+    <li>Six real models: the six roster cars now load the real model that their preview was built on (AE86 hatch for POCKET HATCH and RENTAL ROCKET, Volvo estate for PANEL VAN, 911 coupe for SUNDAY COUPE, Capri rally coupe for TRACK HATCH, Mustang GT3 coupe for TORQUE BOX).</li>
+    <li>New card pictures for the six cars are rendered from those real models, so the card, the garage turntable and the race car are the same car.</li>
+    <li>Still in from v265: the garage turntable loads the real model as soon as the garage opens, with the same paint, rims, wing and lamps as the race car.</li>
     <li>Still in from v264: race cars match their preview picture. The real bodies hide the leftover procedural bumper and mirror parts, factory rim colours match each preview, and day lamps read clean.</li>
     <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look, with 44 px tap targets.</li>
     <li>Still in from v261: v261 adds damage: a hard hit can knock off the front bumper, rear bumper or a side mirror. Four detachable parts: both side mirrors, the rear bumper and the front bumper. The mirror goes first at about 6 kJ.</li>
@@ -1247,7 +1249,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v265.js"></script>
+<script type="module" src="game-v266.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
