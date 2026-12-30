@@ -1,0 +1,575 @@
+{
+ "startedAt": "2026-12-30T05:08:32.785Z",
+ "browser": "27.2",
+ "cache": "driftlot-v254",
+ "viewports": {
+  "390x844": {
+   "race253": {
+    "atTitle": {
+     "bodyBytes": 2119653,
+     "transferBytes": 2119653,
+     "count": 39,
+     "glbCount": 0
+    },
+    "beforePlay": {
+     "mode": "sweep",
+     "bodyBytes": 2675536,
+     "transferBytes": 2675536,
+     "count": 53,
+     "glb": []
+    },
+    "atPlay": {
+     "bodyBytes": 2675536,
+     "transferBytes": 2675536,
+     "count": 53,
+     "glb": []
+    },
+    "end": {
+     "bodyBytes": 4111090,
+     "transferBytes": 4111090,
+     "count": 64,
+     "glb": [
+      {
+       "file": "suzuki-carry-pickup.glb",
+       "status": 200,
+       "bytes": 946376,
+       "bodyBytes": 946376
+      }
+     ]
+    },
+    "modelAtPlay": {
+     "status": "idle",
+     "active": false,
+     "carId": "torque_box"
+    },
+    "modelAfter": {
+     "model": {
+      "status": "ready",
+      "active": true,
+      "carId": "kei_flatbed"
+     },
+     "live": [
+      {
+       "carId": "vortex",
+       "status": "failed",
+       "active": false
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      }
+     ]
+    },
+    "glbRequests": [
+     {
+      "file": "suzuki-carry-pickup.glb",
+      "url": "http://127.0.0.1:34031/assets/cars/suzuki-carry-pickup.glb",
+      "status": 200,
+      "bytes": 946376,
+      "bodyBytes": 946376
+     }
+    ],
+    "skyRequests": [
+     {
+      "file": "qwantani_puresky_512.hdr",
+      "url": "http://127.0.0.1:34031/assets/hdri/qwantani_puresky_512.hdr",
+      "status": 200,
+      "bytes": 307861,
+      "bodyBytes": 307861
+     }
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "status404": [],
+    "checks": {
+     "noGlbBeforeGreen": true,
+     "modelReadyAfterGreen": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true,
+     "no404": true
+    }
+   },
+   "race254": {
+    "atTitle": {
+     "bodyBytes": 2094763,
+     "transferBytes": 2094763,
+     "count": 38,
+     "glbCount": 0
+    },
+    "beforePlay": {
+     "mode": "sweep",
+     "bodyBytes": 2426575,
+     "transferBytes": 2426575,
+     "count": 52,
+     "glb": []
+    },
+    "atPlay": {
+     "bodyBytes": 2426575,
+     "transferBytes": 2426575,
+     "count": 52,
+     "glb": []
+    },
+    "end": {
+     "bodyBytes": 3646712,
+     "transferBytes": 3646712,
+     "count": 63,
+     "glb": [
+      {
+       "file": "suzuki-carry-pickup-lite.glb",
+       "status": 200,
+       "bytes": 787616,
+       "bodyBytes": 787616
+      }
+     ]
+    },
+    "modelAtPlay": {
+     "status": "idle",
+     "active": false,
+     "carId": "torque_box"
+    },
+    "modelAfter": {
+     "model": {
+      "status": "ready",
+      "active": true,
+      "carId": "kei_flatbed"
+     },
+     "live": [
+      {
+       "carId": "vortex",
+       "status": "failed",
+       "active": false
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      }
+     ]
+    },
+    "glbRequests": [
+     {
+      "file": "suzuki-carry-pickup-lite.glb",
+      "url": "http://127.0.0.1:38219/assets/cars/suzuki-carry-pickup-lite.glb",
+      "status": 200,
+      "bytes": 787616,
+      "bodyBytes": 787616
+     }
+    ],
+    "skyRequests": [
+     {
+      "file": "qwantani_puresky_256.hdr",
+      "url": "http://127.0.0.1:38219/assets/sky/qwantani_puresky_256.hdr",
+      "status": 200,
+      "bytes": 83790,
+      "bodyBytes": 83790
+     }
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "status404": [],
+    "checks": {
+     "noGlbBeforeGreen": true,
+     "modelReadyAfterGreen": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true,
+     "no404": true
+    }
+   },
+   "paint": {
+    "armed": {
+     "cls": "paint-opt locked armed",
+     "aria": "false",
+     "paint": null,
+     "credits": 5000
+    },
+    "bought": {
+     "cls": "paint-opt selected",
+     "aria": "true",
+     "paint": "sunset-tide",
+     "owned": [
+      "sunset-tide"
+     ],
+     "credits": 4400
+    },
+    "afterReload": {
+     "cls": "paint-opt selected",
+     "aria": "true",
+     "paint": "sunset-tide",
+     "owned": [
+      "sunset-tide"
+     ],
+     "credits": 4400
+    },
+    "errors": [],
+    "consoleErrors": [],
+    "checks": {
+     "firstTapArmsOnly": true,
+     "buysAndSaves": true,
+     "sticksAfterReload": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true
+    }
+   },
+   "cache": {
+    "cacheName": "driftlot-v254",
+    "total": 82,
+    "outcome": {
+     "last": {
+      "type": "cache-done",
+      "cache": "driftlot-v254",
+      "version": "v254",
+      "total": 82,
+      "cached": 82,
+      "bytesTotal": 4414096,
+      "ms": 156
+     },
+     "status": {
+      "type": "cache-status",
+      "cache": "driftlot-v254",
+      "version": "v254",
+      "total": 82,
+      "cached": 82,
+      "complete": true,
+      "missing": []
+     },
+     "progress": 83
+    },
+    "requestCount": 82,
+    "uniqueRequested": 82,
+    "missing": [],
+    "not200": [],
+    "dupes": [],
+    "errors": [],
+    "consoleErrors": [],
+    "bytesDuringFill": 4414096,
+    "checks": {
+     "cacheDoneOnePass": true,
+     "cacheComplete": true,
+     "everyFileRequestedOnce": true,
+     "no404": true,
+     "includesNewAssets": true,
+     "noOldAssets": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true
+    }
+   },
+   "transfer": {
+    "v253FirstRaceTransferBytes": 4111090,
+    "v254FirstRaceTransferBytes": 3646712,
+    "savedTransferBytes": 464378,
+    "savedTransferKB": 453.5,
+    "v253FirstRaceBodyBytes": 4111090,
+    "v254FirstRaceBodyBytes": 3646712,
+    "savedBodyBytes": 464378,
+    "savedBodyKB": 453.5,
+    "v253Glb": "suzuki-carry-pickup.glb",
+    "v254Glb": "suzuki-carry-pickup-lite.glb"
+   },
+   "checks": {
+    "transferDownAtLeast300KB": true,
+    "carAppearsAfterGreen": true,
+    "paintSticksAfterReload": true,
+    "onePassCacheFill": true,
+    "no404": true,
+    "noPageErrors": true,
+    "noConsoleErrors": true
+   }
+  },
+  "360x640": {
+   "race253": {
+    "atTitle": {
+     "bodyBytes": 2091439,
+     "transferBytes": 2091439,
+     "count": 38,
+     "glbCount": 0
+    },
+    "beforePlay": {
+     "mode": "sweep",
+     "bodyBytes": 2647322,
+     "transferBytes": 2647322,
+     "count": 52,
+     "glb": []
+    },
+    "atPlay": {
+     "bodyBytes": 2647322,
+     "transferBytes": 2647322,
+     "count": 52,
+     "glb": []
+    },
+    "end": {
+     "bodyBytes": 4082876,
+     "transferBytes": 4082876,
+     "count": 63,
+     "glb": [
+      {
+       "file": "suzuki-carry-pickup.glb",
+       "status": 200,
+       "bytes": 946376,
+       "bodyBytes": 946376
+      }
+     ]
+    },
+    "modelAtPlay": {
+     "status": "idle",
+     "active": false,
+     "carId": "torque_box"
+    },
+    "modelAfter": {
+     "model": {
+      "status": "ready",
+      "active": true,
+      "carId": "kei_flatbed"
+     },
+     "live": [
+      {
+       "carId": "vortex",
+       "status": "failed",
+       "active": false
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      }
+     ]
+    },
+    "glbRequests": [
+     {
+      "file": "suzuki-carry-pickup.glb",
+      "url": "http://127.0.0.1:34031/assets/cars/suzuki-carry-pickup.glb",
+      "status": 200,
+      "bytes": 946376,
+      "bodyBytes": 946376
+     }
+    ],
+    "skyRequests": [
+     {
+      "file": "qwantani_puresky_512.hdr",
+      "url": "http://127.0.0.1:34031/assets/hdri/qwantani_puresky_512.hdr",
+      "status": 200,
+      "bytes": 307861,
+      "bodyBytes": 307861
+     }
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "status404": [],
+    "checks": {
+     "noGlbBeforeGreen": true,
+     "modelReadyAfterGreen": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true,
+     "no404": true
+    }
+   },
+   "race254": {
+    "atTitle": {
+     "bodyBytes": 2094763,
+     "transferBytes": 2094763,
+     "count": 38,
+     "glbCount": 0
+    },
+    "beforePlay": {
+     "mode": "sweep",
+     "bodyBytes": 2426575,
+     "transferBytes": 2426575,
+     "count": 52,
+     "glb": []
+    },
+    "atPlay": {
+     "bodyBytes": 2426575,
+     "transferBytes": 2426575,
+     "count": 52,
+     "glb": []
+    },
+    "end": {
+     "bodyBytes": 3646712,
+     "transferBytes": 3646712,
+     "count": 63,
+     "glb": [
+      {
+       "file": "suzuki-carry-pickup-lite.glb",
+       "status": 200,
+       "bytes": 787616,
+       "bodyBytes": 787616
+      }
+     ]
+    },
+    "modelAtPlay": {
+     "status": "failed",
+     "active": false,
+     "carId": "vortex"
+    },
+    "modelAfter": {
+     "model": {
+      "status": "ready",
+      "active": true,
+      "carId": "kei_flatbed"
+     },
+     "live": [
+      {
+       "carId": "vortex",
+       "status": "failed",
+       "active": false
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      },
+      {
+       "carId": "kei_flatbed",
+       "status": "ready",
+       "active": true
+      }
+     ]
+    },
+    "glbRequests": [
+     {
+      "file": "suzuki-carry-pickup-lite.glb",
+      "url": "http://127.0.0.1:38219/assets/cars/suzuki-carry-pickup-lite.glb",
+      "status": 200,
+      "bytes": 787616,
+      "bodyBytes": 787616
+     }
+    ],
+    "skyRequests": [
+     {
+      "file": "qwantani_puresky_256.hdr",
+      "url": "http://127.0.0.1:38219/assets/sky/qwantani_puresky_256.hdr",
+      "status": 200,
+      "bytes": 83790,
+      "bodyBytes": 83790
+     }
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "status404": [],
+    "checks": {
+     "noGlbBeforeGreen": true,
+     "modelReadyAfterGreen": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true,
+     "no404": true
+    }
+   },
+   "paint": {
+    "armed": {
+     "cls": "paint-opt locked armed",
+     "aria": "false",
+     "paint": null,
+     "credits": 5000
+    },
+    "bought": {
+     "cls": "paint-opt selected",
+     "aria": "true",
+     "paint": "sunset-tide",
+     "owned": [
+      "sunset-tide"
+     ],
+     "credits": 4400
+    },
+    "afterReload": {
+     "cls": "paint-opt selected",
+     "aria": "true",
+     "paint": "sunset-tide",
+     "owned": [
+      "sunset-tide"
+     ],
+     "credits": 4400
+    },
+    "errors": [],
+    "consoleErrors": [],
+    "checks": {
+     "firstTapArmsOnly": true,
+     "buysAndSaves": true,
+     "sticksAfterReload": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true
+    }
+   },
+   "cache": {
+    "cacheName": "driftlot-v254",
+    "total": 82,
+    "outcome": {
+     "last": {
+      "type": "cache-done",
+      "cache": "driftlot-v254",
+      "version": "v254",
+      "total": 82,
+      "cached": 82,
+      "bytesTotal": 4414096,
+      "ms": 153
+     },
+     "status": {
+      "type": "cache-status",
+      "cache": "driftlot-v254",
+      "version": "v254",
+      "total": 82,
+      "cached": 82,
+      "complete": true,
+      "missing": []
+     },
+     "progress": 83
+    },
+    "requestCount": 82,
+    "uniqueRequested": 82,
+    "missing": [],
+    "not200": [],
+    "dupes": [],
+    "errors": [],
+    "consoleErrors": [],
+    "bytesDuringFill": 4414096,
+    "checks": {
+     "cacheDoneOnePass": true,
+     "cacheComplete": true,
+     "everyFileRequestedOnce": true,
+     "no404": true,
+     "includesNewAssets": true,
+     "noOldAssets": true,
+     "noPageErrors": true,
+     "noConsoleErrors": true
+    }
+   },
+   "transfer": {
+    "v253FirstRaceTransferBytes": 4082876,
+    "v254FirstRaceTransferBytes": 3646712,
+    "savedTransferBytes": 436164,
+    "savedTransferKB": 425.9,
+    "v253FirstRaceBodyBytes": 4082876,
+    "v254FirstRaceBodyBytes": 3646712,
+    "savedBodyBytes": 436164,
+    "savedBodyKB": 425.9,
+    "v253Glb": "suzuki-carry-pickup.glb",
+    "v254Glb": "suzuki-carry-pickup-lite.glb"
+   },
+   "checks": {
+    "transferDownAtLeast300KB": true,
+    "carAppearsAfterGreen": true,
+    "paintSticksAfterReload": true,
+    "onePassCacheFill": true,
+    "no404": true,
+    "noPageErrors": true,
+    "noConsoleErrors": true
+   }
+  }
+ },
+ "checks": true,
+ "failures": []
+}
