@@ -1,0 +1,109 @@
+{
+ "label": "v252-local",
+ "url": "http://127.0.0.1:3188/",
+ "atTitle": {
+  "bodyBytes": 1943716,
+  "transferBytes": 1943716,
+  "count": 29,
+  "glbCount": 0
+ },
+ "sw": {
+  "registered": true,
+  "worker": true,
+  "status": {
+   "type": "cache-status",
+   "cache": "driftlot-v252",
+   "version": "v252",
+   "total": 81,
+   "cached": 81,
+   "complete": true,
+   "missing": []
+  }
+ },
+ "atFirstFrame": {
+  "bodyBytes": 2109871,
+  "transferBytes": 2109871,
+  "count": 40,
+  "glb": []
+ },
+ "beforePlay": {
+  "mode": "countdown",
+  "bodyBytes": 2191738,
+  "transferBytes": 2191738,
+  "count": 42,
+  "glb": []
+ },
+ "atPlay": {
+  "bodyBytes": 2191738,
+  "transferBytes": 2191738,
+  "count": 42,
+  "glb": []
+ },
+ "glbAtPlay": {
+  "status": "idle",
+  "active": false,
+  "carId": "torque_box"
+ },
+ "glbAfter": {
+  "model": {
+   "status": "ready",
+   "active": true,
+   "carId": "kei_flatbed"
+  },
+  "models": [
+   {
+    "carId": "vortex",
+    "status": "failed",
+    "active": false
+   },
+   {
+    "carId": "kei_flatbed",
+    "status": "ready",
+    "active": true
+   },
+   {
+    "carId": "kei_flatbed",
+    "status": "ready",
+    "active": true
+   }
+  ]
+ },
+ "end": {
+  "bodyBytes": 3627292,
+  "transferBytes": 3627292,
+  "count": 53,
+  "glb": [
+   {
+    "status": 200,
+    "bodyBytes": 946376,
+    "transfer": 946376
+   }
+  ]
+ },
+ "checks": {
+  "noGlbOnTitle": true,
+  "noGlbBeforePlay": true,
+  "noGlbInPlaySnapshotOrLoadsAfter": true,
+  "noPageErrors": true,
+  "noConsoleErrors": true
+ },
+ "errors": [],
+ "consoleErrors": [],
+ "playResponses": [
+  {
+   "file": "game-v252-glb.js",
+   "status": 200,
+   "transfer": 79506,
+   "bodyBytes": 79506,
+   "enc": ""
+  },
+  {
+   "file": "suzuki-carry-pickup.glb",
+   "status": 200,
+   "transfer": 946376,
+   "bodyBytes": 946376,
+   "enc": ""
+  }
+ ],
+ "status404": []
+}
