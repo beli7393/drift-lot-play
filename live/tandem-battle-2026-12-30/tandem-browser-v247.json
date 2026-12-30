@@ -1,0 +1,981 @@
+{
+ "base": "http://127.0.0.1:46525/",
+ "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+ "startedAt": "2026-12-30T00:25:13.432Z",
+ "viewports": {
+  "390x844": {
+   "name": "390x844",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "appVersion": {
+    "whatsNewBtn": "What's new in v247",
+    "moduleSrc": [
+     "/game-v247.js"
+    ]
+   },
+   "before": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "breakVisible": false,
+    "breakCard": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakYou": "0",
+    "breakRival": "0",
+    "breakNext": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakBack": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakScroll": {
+     "scrollH": 0,
+     "clientH": 0,
+     "scrollW": 0,
+     "clientW": 0
+    },
+    "overVisible": false,
+    "overClass": "screen results-screen hidden",
+    "overTitle": "FINISH",
+    "endKicker": "Time up",
+    "modeResult": "Free run",
+    "finalScoreLabel": "Score",
+    "finalScore": "0",
+    "tandemVisible": false,
+    "lead": "You 0 · Rival 0",
+    "follow": "You 0 · Rival 0",
+    "total": "You 0 · Rival 0",
+    "verdict": "DRAW",
+    "bestLine": "",
+    "againVisible": false,
+    "againText": "Retry",
+    "backVisible": false,
+    "backText": "Back",
+    "actionRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "backRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "tandemRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "overScroll": {
+     "scrollH": 0,
+     "clientH": 0,
+     "scrollW": 0,
+     "clientW": 0
+    },
+    "docScrollW": 390,
+    "save": {
+     "credits": 0,
+     "modeWins": {},
+     "dailyRun": {
+      "date": "",
+      "done": false,
+      "bestScore": 0,
+      "bestTime": 0
+     },
+     "dailyGoal": {
+      "date": "",
+      "kind": "",
+      "mode": "",
+      "target": 0,
+      "done": false,
+      "streak": 0,
+      "lastDone": "",
+      "lastScore": 0
+     },
+     "tandem": {
+      "bestTotal": 0,
+      "bestLead": 0,
+      "bestFollow": 0,
+      "bestMargin": 0,
+      "wins": 0,
+      "runsPlayed": 0
+     },
+     "tracksCity": {
+      "bestScore": 0,
+      "bestTime": 0,
+      "finished": false,
+      "bestStars": 0
+     },
+     "unlockedCount": 18
+    }
+   },
+   "scenarios": {
+    "modeCardVisible": true,
+    "modeCardText": "Tandem battleTwo runsTwo runs. Lead, then follow. Drift hard inside the box.",
+    "trackCards": [
+     {
+      "id": "city",
+      "disabled": false
+     },
+     {
+      "id": "harbor",
+      "disabled": false
+     },
+     {
+      "id": "neondistrict",
+      "disabled": false
+     }
+    ],
+    "leadStart": {
+     "mode": "play",
+     "track": "city",
+     "x": -59.68,
+     "z": -31.35,
+     "v": 7.5,
+     "timeLeft": 29.7,
+     "score": 0,
+     "role": "LEAD",
+     "gap": "+9 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 64.4,
+     "heightPx": 18
+    },
+    "leadLive": {
+     "mode": "play",
+     "track": "city",
+     "x": -11.77,
+     "z": -41.85,
+     "v": 30.4,
+     "timeLeft": 27.3,
+     "score": 99,
+     "role": "LEAD",
+     "gap": "+30 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 70.6,
+     "heightPx": 18
+    },
+    "framesLead": {
+     "frames": 60,
+     "meanMs": 24.63,
+     "medianMs": 23,
+     "p95Ms": 35,
+     "maxMs": 48,
+     "fps": 40.6,
+     "over33ms": 5
+    },
+    "break": {
+     "viewport": {
+      "w": 390,
+      "h": 844
+     },
+     "breakVisible": true,
+     "breakCard": {
+      "x": 14,
+      "y": 234,
+      "w": 362,
+      "h": 376,
+      "bottom": 610,
+      "right": 376,
+      "inViewport": true
+     },
+     "breakYou": "58",
+     "breakRival": "27",
+     "breakNext": {
+      "x": 33,
+      "y": 477,
+      "w": 324,
+      "h": 56,
+      "bottom": 533,
+      "right": 357,
+      "inViewport": true
+     },
+     "breakBack": {
+      "x": 33,
+      "y": 541,
+      "w": 324,
+      "h": 50,
+      "bottom": 591,
+      "right": 357,
+      "inViewport": true
+     },
+     "breakScroll": {
+      "scrollH": 844,
+      "clientH": 844,
+      "scrollW": 390,
+      "clientW": 390
+     },
+     "overVisible": false,
+     "overClass": "screen results-screen hidden",
+     "overTitle": "FINISH",
+     "endKicker": "Time up",
+     "modeResult": "Free run",
+     "finalScoreLabel": "Score",
+     "finalScore": "0",
+     "tandemVisible": false,
+     "lead": "You 0 · Rival 0",
+     "follow": "You 0 · Rival 0",
+     "total": "You 0 · Rival 0",
+     "verdict": "DRAW",
+     "bestLine": "",
+     "againVisible": false,
+     "againText": "Retry",
+     "backVisible": false,
+     "backText": "Back",
+     "actionRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "backRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "tandemRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "overScroll": {
+      "scrollH": 0,
+      "clientH": 0,
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "docScrollW": 390,
+     "save": {
+      "credits": 0,
+      "modeWins": {},
+      "dailyRun": {
+       "date": "",
+       "done": false,
+       "bestScore": 0,
+       "bestTime": 0
+      },
+      "dailyGoal": {
+       "date": "",
+       "kind": "",
+       "mode": "",
+       "target": 0,
+       "done": false,
+       "streak": 0,
+       "lastDone": "",
+       "lastScore": 0
+      },
+      "tandem": {
+       "bestTotal": 0,
+       "bestLead": 0,
+       "bestFollow": 0,
+       "bestMargin": 0,
+       "wins": 0,
+       "runsPlayed": 0
+      },
+      "tracksCity": {
+       "bestScore": 0,
+       "bestTime": 0,
+       "finished": false,
+       "bestStars": 0
+      },
+      "unlockedCount": 18
+     }
+    },
+    "followStart": {
+     "mode": "play",
+     "track": "city",
+     "x": -59.61,
+     "z": -31.46,
+     "v": 7.8,
+     "timeLeft": 29.6,
+     "score": 0,
+     "role": "FOLLOW",
+     "gap": "-5 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 77.7,
+     "heightPx": 18
+    },
+    "end": {
+     "viewport": {
+      "w": 390,
+      "h": 844
+     },
+     "breakVisible": false,
+     "breakCard": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakYou": "58",
+     "breakRival": "27",
+     "breakNext": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakBack": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakScroll": {
+      "scrollH": 0,
+      "clientH": 0,
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "overVisible": true,
+     "overClass": "screen results-screen tandem results-intro",
+     "overTitle": "WIN",
+     "endKicker": "Tandem battle",
+     "modeResult": "Tandem · Win by 17 · 120 to 103",
+     "finalScoreLabel": "TANDEM TOTAL",
+     "finalScore": "120",
+     "tandemVisible": true,
+     "lead": "You 58 · Rival 76",
+     "follow": "You 62 · Rival 27",
+     "total": "You 120 · Rival 103",
+     "verdict": "WIN BY 17",
+     "bestLine": "New best tandem saved · 120",
+     "againVisible": true,
+     "againText": "Retry",
+     "backVisible": true,
+     "backText": "Back",
+     "actionRect": {
+      "x": 20,
+      "y": 559,
+      "w": 171,
+      "h": 51,
+      "bottom": 610,
+      "right": 191,
+      "inViewport": true
+     },
+     "backRect": {
+      "x": 199,
+      "y": 559,
+      "w": 171,
+      "h": 51,
+      "bottom": 610,
+      "right": 370,
+      "inViewport": true
+     },
+     "tandemRect": {
+      "x": 16,
+      "y": 355,
+      "w": 359,
+      "h": 180,
+      "bottom": 535,
+      "right": 374,
+      "inViewport": true
+     },
+     "overScroll": {
+      "scrollH": 844,
+      "clientH": 844,
+      "scrollW": 390,
+      "clientW": 390
+     },
+     "docScrollW": 390,
+     "save": {
+      "credits": 0,
+      "modeWins": {},
+      "dailyRun": {
+       "date": "",
+       "done": false,
+       "bestScore": 0,
+       "bestTime": 0
+      },
+      "dailyGoal": {
+       "date": "",
+       "kind": "",
+       "mode": "",
+       "target": 0,
+       "done": false,
+       "streak": 0,
+       "lastDone": "",
+       "lastScore": 0
+      },
+      "tandem": {
+       "bestTotal": 120,
+       "bestLead": 58,
+       "bestFollow": 62,
+       "bestMargin": 17,
+       "wins": 1,
+       "runsPlayed": 1
+      },
+      "tracksCity": {
+       "bestScore": 0,
+       "bestTime": 0,
+       "finished": false,
+       "bestStars": 0
+      },
+      "unlockedCount": 18
+     }
+    },
+    "errors": []
+   },
+   "layout": {
+    "modeCardFits": true,
+    "hudLineVisible": true,
+    "breakFitsViewport": true,
+    "breakNoHScroll": true,
+    "endVisible": true,
+    "endPrimaryButtonsInViewport": true,
+    "endNoHScroll": true,
+    "endScroll": {
+     "scrollH": 844,
+     "clientH": 844,
+     "scrollW": 390,
+     "clientW": 390
+    },
+    "docScrollW": 390
+   },
+   "errors": []
+  },
+  "360x640": {
+   "name": "360x640",
+   "viewport": {
+    "width": 360,
+    "height": 640
+   },
+   "appVersion": {
+    "whatsNewBtn": "What's new in v247",
+    "moduleSrc": [
+     "/game-v247.js"
+    ]
+   },
+   "before": {
+    "viewport": {
+     "w": 360,
+     "h": 640
+    },
+    "breakVisible": false,
+    "breakCard": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakYou": "0",
+    "breakRival": "0",
+    "breakNext": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakBack": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "breakScroll": {
+     "scrollH": 0,
+     "clientH": 0,
+     "scrollW": 0,
+     "clientW": 0
+    },
+    "overVisible": false,
+    "overClass": "screen results-screen hidden",
+    "overTitle": "FINISH",
+    "endKicker": "Time up",
+    "modeResult": "Free run",
+    "finalScoreLabel": "Score",
+    "finalScore": "0",
+    "tandemVisible": false,
+    "lead": "You 0 · Rival 0",
+    "follow": "You 0 · Rival 0",
+    "total": "You 0 · Rival 0",
+    "verdict": "DRAW",
+    "bestLine": "",
+    "againVisible": false,
+    "againText": "Retry",
+    "backVisible": false,
+    "backText": "Back",
+    "actionRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "backRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "tandemRect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "bottom": 0,
+     "right": 0,
+     "inViewport": true
+    },
+    "overScroll": {
+     "scrollH": 0,
+     "clientH": 0,
+     "scrollW": 0,
+     "clientW": 0
+    },
+    "docScrollW": 360,
+    "save": {
+     "credits": 0,
+     "modeWins": {},
+     "dailyRun": {
+      "date": "",
+      "done": false,
+      "bestScore": 0,
+      "bestTime": 0
+     },
+     "dailyGoal": {
+      "date": "",
+      "kind": "",
+      "mode": "",
+      "target": 0,
+      "done": false,
+      "streak": 0,
+      "lastDone": "",
+      "lastScore": 0
+     },
+     "tandem": {
+      "bestTotal": 0,
+      "bestLead": 0,
+      "bestFollow": 0,
+      "bestMargin": 0,
+      "wins": 0,
+      "runsPlayed": 0
+     },
+     "tracksCity": {
+      "bestScore": 0,
+      "bestTime": 0,
+      "finished": false,
+      "bestStars": 0
+     },
+     "unlockedCount": 18
+    }
+   },
+   "scenarios": {
+    "modeCardVisible": true,
+    "modeCardText": "Tandem battleTwo runsTwo runs. Lead, then follow. Drift hard inside the box.",
+    "trackCards": [
+     {
+      "id": "city",
+      "disabled": false
+     },
+     {
+      "id": "harbor",
+      "disabled": false
+     },
+     {
+      "id": "neondistrict",
+      "disabled": false
+     }
+    ],
+    "leadStart": {
+     "mode": "play",
+     "track": "city",
+     "x": -59.53,
+     "z": -31.47,
+     "v": 8,
+     "timeLeft": 29.6,
+     "score": 0,
+     "role": "LEAD",
+     "gap": "+8 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 64.4,
+     "heightPx": 18
+    },
+    "leadLive": {
+     "mode": "play",
+     "track": "city",
+     "x": -12.96,
+     "z": -41.83,
+     "v": 30.4,
+     "timeLeft": 27.3,
+     "score": 98,
+     "role": "LEAD",
+     "gap": "+31 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 70.6,
+     "heightPx": 18
+    },
+    "framesLead": {
+     "frames": 60,
+     "meanMs": 27.9,
+     "medianMs": 22,
+     "p95Ms": 87,
+     "maxMs": 162,
+     "fps": 35.8,
+     "over33ms": 6
+    },
+    "break": {
+     "viewport": {
+      "w": 360,
+      "h": 640
+     },
+     "breakVisible": true,
+     "breakCard": {
+      "x": 14,
+      "y": 144,
+      "w": 332,
+      "h": 353,
+      "bottom": 496,
+      "right": 346,
+      "inViewport": true
+     },
+     "breakYou": "58",
+     "breakRival": "27",
+     "breakNext": {
+      "x": 29,
+      "y": 367,
+      "w": 302,
+      "h": 56,
+      "bottom": 423,
+      "right": 331,
+      "inViewport": true
+     },
+     "breakBack": {
+      "x": 29,
+      "y": 431,
+      "w": 302,
+      "h": 50,
+      "bottom": 481,
+      "right": 331,
+      "inViewport": true
+     },
+     "breakScroll": {
+      "scrollH": 640,
+      "clientH": 640,
+      "scrollW": 360,
+      "clientW": 360
+     },
+     "overVisible": false,
+     "overClass": "screen results-screen hidden",
+     "overTitle": "FINISH",
+     "endKicker": "Time up",
+     "modeResult": "Free run",
+     "finalScoreLabel": "Score",
+     "finalScore": "0",
+     "tandemVisible": false,
+     "lead": "You 0 · Rival 0",
+     "follow": "You 0 · Rival 0",
+     "total": "You 0 · Rival 0",
+     "verdict": "DRAW",
+     "bestLine": "",
+     "againVisible": false,
+     "againText": "Retry",
+     "backVisible": false,
+     "backText": "Back",
+     "actionRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "backRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "tandemRect": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "overScroll": {
+      "scrollH": 0,
+      "clientH": 0,
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "docScrollW": 360,
+     "save": {
+      "credits": 0,
+      "modeWins": {},
+      "dailyRun": {
+       "date": "",
+       "done": false,
+       "bestScore": 0,
+       "bestTime": 0
+      },
+      "dailyGoal": {
+       "date": "",
+       "kind": "",
+       "mode": "",
+       "target": 0,
+       "done": false,
+       "streak": 0,
+       "lastDone": "",
+       "lastScore": 0
+      },
+      "tandem": {
+       "bestTotal": 0,
+       "bestLead": 0,
+       "bestFollow": 0,
+       "bestMargin": 0,
+       "wins": 0,
+       "runsPlayed": 0
+      },
+      "tracksCity": {
+       "bestScore": 0,
+       "bestTime": 0,
+       "finished": false,
+       "bestStars": 0
+      },
+      "unlockedCount": 18
+     }
+    },
+    "followStart": {
+     "mode": "play",
+     "track": "city",
+     "x": -59.66,
+     "z": -31.42,
+     "v": 7.7,
+     "timeLeft": 29.6,
+     "score": 0,
+     "role": "FOLLOW",
+     "gap": "-5 m",
+     "lineHidden": false,
+     "displayed": true,
+     "widthPx": 77.7,
+     "heightPx": 18
+    },
+    "end": {
+     "viewport": {
+      "w": 360,
+      "h": 640
+     },
+     "breakVisible": false,
+     "breakCard": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakYou": "58",
+     "breakRival": "27",
+     "breakNext": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakBack": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "bottom": 0,
+      "right": 0,
+      "inViewport": true
+     },
+     "breakScroll": {
+      "scrollH": 0,
+      "clientH": 0,
+      "scrollW": 0,
+      "clientW": 0
+     },
+     "overVisible": true,
+     "overClass": "screen results-screen tandem results-intro",
+     "overTitle": "WIN",
+     "endKicker": "Tandem battle",
+     "modeResult": "Tandem · Win by 17 · 120 to 103",
+     "finalScoreLabel": "TANDEM TOTAL",
+     "finalScore": "120",
+     "tandemVisible": true,
+     "lead": "You 58 · Rival 76",
+     "follow": "You 62 · Rival 27",
+     "total": "You 120 · Rival 103",
+     "verdict": "WIN BY 17",
+     "bestLine": "New best tandem saved · 120",
+     "againVisible": true,
+     "againText": "Retry",
+     "backVisible": true,
+     "backText": "Back",
+     "actionRect": {
+      "x": 13,
+      "y": 530,
+      "w": 163,
+      "h": 51,
+      "bottom": 581,
+      "right": 176,
+      "inViewport": true
+     },
+     "backRect": {
+      "x": 184,
+      "y": 530,
+      "w": 163,
+      "h": 51,
+      "bottom": 581,
+      "right": 347,
+      "inViewport": true
+     },
+     "tandemRect": {
+      "x": 10,
+      "y": 345,
+      "w": 340,
+      "h": 166,
+      "bottom": 510,
+      "right": 350,
+      "inViewport": true
+     },
+     "overScroll": {
+      "scrollH": 640,
+      "clientH": 640,
+      "scrollW": 360,
+      "clientW": 360
+     },
+     "docScrollW": 360,
+     "save": {
+      "credits": 0,
+      "modeWins": {},
+      "dailyRun": {
+       "date": "",
+       "done": false,
+       "bestScore": 0,
+       "bestTime": 0
+      },
+      "dailyGoal": {
+       "date": "",
+       "kind": "",
+       "mode": "",
+       "target": 0,
+       "done": false,
+       "streak": 0,
+       "lastDone": "",
+       "lastScore": 0
+      },
+      "tandem": {
+       "bestTotal": 120,
+       "bestLead": 58,
+       "bestFollow": 62,
+       "bestMargin": 17,
+       "wins": 1,
+       "runsPlayed": 1
+      },
+      "tracksCity": {
+       "bestScore": 0,
+       "bestTime": 0,
+       "finished": false,
+       "bestStars": 0
+      },
+      "unlockedCount": 18
+     }
+    },
+    "errors": []
+   },
+   "layout": {
+    "modeCardFits": true,
+    "hudLineVisible": true,
+    "breakFitsViewport": true,
+    "breakNoHScroll": true,
+    "endVisible": true,
+    "endPrimaryButtonsInViewport": true,
+    "endNoHScroll": true,
+    "endScroll": {
+     "scrollH": 640,
+     "clientH": 640,
+     "scrollW": 360,
+     "clientW": 360
+    },
+    "docScrollW": 360
+   },
+   "errors": []
+  }
+ }
+}
