@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v273.js">
+<link rel="modulepreload" href="game-v274.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -361,7 +361,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v266</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v274</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -430,6 +430,28 @@
   <div id="atmospherePicker" class="atmosphere-picker" role="group" aria-label="Time of day"></div>
   <p id="atmosphereBlurb" class="atmosphere-blurb"></p>
   <div id="trackList" class="track-list"></div>
+  <div id="tandemGhostPanel" class="tandem-ghost-panel hidden" aria-label="Tandem ghost">
+    <div class="tandem-ghost-head">
+      <span class="label">Tandem ghost</span>
+      <b id="tandemGhostStatus">Race a friend's ghost side by side. Paste a DLT1- code or pick a ghost file.</b>
+    </div>
+    <textarea id="tandemGhostInput" class="share-code" rows="2" aria-label="Friend tandem ghost code" placeholder="Paste DLT1-... code or ghost file text"></textarea>
+    <div class="btn-row">
+      <button id="tandemGhostLoadBtn" class="big solid" type="button">Load ghost</button>
+      <button id="tandemGhostFileBtn" class="ghost" type="button">Pick ghost file</button>
+      <input id="tandemGhostFile" class="tandem-ghost-file" type="file" accept=".txt,.json,.ghost,text/plain,application/json">
+      <button id="tandemGhostClearBtn" class="ghost hidden" type="button">Clear ghost</button>
+    </div>
+    <p id="tandemGhostMsg" class="set-note" role="status" aria-live="polite"></p>
+    <div id="tandemGhostMine" class="tandem-ghost-mine hidden">
+      <p id="tandemGhostMineLine" class="set-note"></p>
+      <div class="btn-row">
+        <button id="tandemGhostExportBtn" class="ghost" type="button">Get my ghost code</button>
+        <button id="tandemGhostSaveBtn" class="ghost" type="button">Save my ghost file</button>
+      </div>
+      <textarea id="tandemGhostCode" class="share-code hidden" rows="2" readonly aria-label="Your tandem ghost code"></textarea>
+    </div>
+  </div>
   <p class="keys" id="tracksHint">Tap a track to race.</p></div>
 
 <div id="screen-cup-intro" class="screen cup-intro hidden" role="dialog" aria-modal="true" aria-labelledby="cupIntroHeading">
@@ -523,6 +545,12 @@
     <p id="bestGhostLine" class="result-ghost-line" role="status"></p>
     <button id="bestGhostShareBtn" class="ghost result-ghost-share" type="button" hidden>Share ghost</button>
     <button id="bestGhostClearBtn" class="ghost result-ghost-clear" type="button" hidden>Clear ghost</button>
+  </div>
+  <div id="tandemGhostSaveRow" class="result-ghost-row" hidden>
+    <p id="tandemGhostSaveLine" class="result-ghost-line" role="status"></p>
+    <button id="tandemGhostSaveCodeBtn" class="ghost result-ghost-share" type="button">Get ghost code</button>
+    <button id="tandemGhostSaveFileBtn" class="ghost result-ghost-share" type="button">Save ghost file</button>
+    <textarea id="tandemGhostSaveCode" class="share-code hidden" rows="2" readonly aria-label="Your tandem ghost code"></textarea>
   </div>
   <div class="results-time-row">
     <div class="results-time-card">
@@ -832,17 +860,18 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v273</p>
-      <h2 id="whatsNewTitle">What's new in v273</h2>
+      <p class="kicker">v274</p>
+      <h2 id="whatsNewTitle">What's new in v274</h2>
     </div>
   </div>
-  <p class="wn-lede">v273 is a drift feel pass. The front wheels now turn through a real steering lock that narrows with speed. A handbrake press on throttle gives a clutch kick, throttle holds the slide angle, and weight transfer changes grip for every driver with steering help on. Counter-steer help catches a wide slide earlier, so a full-lock drift stays in a readable band.</p>
+  <p class="wn-lede">v274 adds Tandem ghost: race a friend's recorded Tandem run side by side with no server. Finish a Tandem run and send it as a short DLT1- code or a small ghost file. In Tandem, load the code or file, then tap the track to race your friend's see-through car from the start line. A small Lead gap readout shows Ahead, Behind or Even in metres. A bad code shows a clear error, the ghost loads from your device with no network call, and a 60 second run stays under 40 KB.</p>
   <ul class="wn-list">
-    <li>Steering lock: the front wheels turn toward a real lock angle at a set rate and return to centre faster. The lock is wide at low speed and narrows with speed, so low-speed turns stay tight and fast inputs stay calm.</li>
-    <li>Handbrake clutch kick: pressing the handbrake while on the throttle snaps the tail out with a short yaw kick, a small drop in rear grip and a short drive push.</li>
-    <li>Throttle holds the angle: while sliding, more throttle keeps the rear tyres sliding and holds the car near the drift angle. Lifting off lets the car straighten for a clean exit.</li>
-    <li>Counter-steer assist and weight transfer: steering help catches a slide sooner and lowers the full-lock peak angle. Throttle, brake and steering move load across the car and change grip. Runs with steering help off keep the old balance.</li>
+    <li>Tandem ghost: pick a friend's code or ghost file in the Tandem ghost box on the Tandem track screen. Both cars start together and drift side by side on NEON DISTRICT, RAIN HARBOR or RAINLINE.</li>
+    <li>Lead gap: the race HUD shows a small Lead gap line with the track distance to your friend's ghost: Ahead, Behind or Even in metres.</li>
+    <li>Save your run: after a Tandem run use Get ghost code or Save ghost file on the results screen. Each sample stores the path, the speed and a timestamp, so a 60 second run is under 40 KB.</li>
+    <li>No network call: the code or file loads from your device. A bad, cut-off or wrong-track code shows a clear error and leaves the game alone. The friend ghost lives in memory for this visit.</li>
     <li>No model, card picture or preview file changed. All 16 car models are untouched.</li>
+    <li>Still in from v273: drift feel pass. The front wheels turn through a real steering lock that narrows with speed, a handbrake press on throttle gives a clutch kick, throttle holds the slide angle, weight transfer changes grip with steering help on, and counter-steer help catches a wide slide earlier.</li>
     <li>Still in from v272: clean itch release with real damage to the real GLB car bodies, one loose linked part on a hard hit, and all current bundles, guide and assets in the zip.</li>
     <li>Still in from v270: all 16 GLB cars show a soft headlamp halo at night and a tail-light glow that brightens when you brake.</li>
     <li>Still in from v269: faster glass, lower frame draws on Escort and Impreza, and the model triangle budget check.</li>
@@ -1256,7 +1285,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v273.js"></script>
+<script type="module" src="game-v274.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

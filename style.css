@@ -1532,3 +1532,16 @@ body.high-contrast #nitroPulse{display:none}
   #coach{top:250px}
   #coach.show~#toast{top:314px}
 }
+
+/* v274: async tandem ghost panel on the Tandem track screen. */
+.tandem-ghost-panel{margin:12px 0;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.tandem-ghost-head{display:flex;flex-direction:column;gap:4px}
+.tandem-ghost-head b{font-size:13px;line-height:1.35;color:var(--paper)}
+.tandem-ghost-panel .btn-row{display:flex;flex-wrap:wrap;gap:8px}
+.tandem-ghost-panel textarea.share-code{width:100%;min-height:46px;resize:vertical}
+.tandem-ghost-mine{padding-top:8px;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:8px}
+.tandem-ghost-panel .set-note.good,#screen-over .result-ghost-line.good{color:#4cc46a}
+.tandem-ghost-panel .set-note.bad,#screen-over .result-ghost-line.bad{color:var(--danger)}
+#screen-over #tandemGhostSaveRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#screen-over #tandemGhostSaveRow textarea.share-code{width:100%;min-height:44px}
+.tandem-ghost-file{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
