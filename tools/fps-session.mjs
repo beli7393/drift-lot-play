@@ -1,4 +1,4 @@
-/* SLIDE CITY v281 — fixed-session frame rate run.
+/* SLIDE CITY v282 — fixed-session frame rate run.
    Reports the average FPS and the 1% low FPS on the title screen and in a
    fixed free-ride race, on desktop and on an emulated mid-range phone with CPU
    throttling. The race holds gas for the whole sample and uses a fixed touch
@@ -6,7 +6,7 @@
 
    Usage (from the repo root, after bash build.sh):
      node tools/fps-session.mjs
-     node tools/fps-session.mjs --throttle 4 --seconds 6 --out fps-v281.json
+     node tools/fps-session.mjs --throttle 4 --seconds 6 --out fps-v282.json
      node tools/fps-session.mjs --url https://beli7393.github.io/drift-lot-play/
      node tools/fps-session.mjs --gpu swiftshader
 
@@ -187,7 +187,13 @@ async function runSession(browser, baseUrl, session) {
       const stats = fpsSummary(raw.deltas);
       return Object.assign(stats, { debugBadge: raw.debugBadge, canvas: raw.canvas });
     }));
-    await page.locator("#freeRideCard").click();
+    /* The card can sit below the fold on a 1280x720 title, so click the
+       button directly instead of failing a viewport hit test. */
+    await page.evaluate(() => {
+      const card = document.getElementById("freeRideCard");
+      if (!card) throw new Error("free ride card not found");
+      card.click();
+    });
     await waitRaceLive(page);
     if (WARMUP > 0) await page.waitForTimeout(WARMUP * 1000);
     await drive(page, "start");
@@ -270,8 +276,8 @@ async function main() {
   else {
     console.log(table(report));
     for (const r of report.results) {
-      console.log(r.id + " title: " + r.title.avgFps + " fps avg, " + r.title.low1Fps + " fps 1% low (" + r.title.frames + " frames)");
-      console.log(r.id + " race:  " + r.race.avgFps + " fps avg, " + r.race.low1Fps + " fps 1% low (" + r.race.frames + " frames, level " + r.race.level + ", effects " + r.race.effects + ")");
+      if (r.title) console.log(r.id + " title: " + r.title.avgFps + " fps avg, " + r.title.low1Fps + " fps 1% low (" + r.title.frames + " frames)");
+      if (r.race) console.log(r.id + " race:  " + r.race.avgFps + " fps avg, " + r.race.low1Fps + " fps 1% low (" + r.race.frames + " frames, level " + r.race.level + ", effects " + r.race.effects + ")");
     }
   }
   if (!report.ok) process.exit(1);
