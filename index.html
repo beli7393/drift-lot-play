@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v274.js">
+<link rel="modulepreload" href="game-v275.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -361,7 +361,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v274</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v275</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -860,16 +860,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v274</p>
-      <h2 id="whatsNewTitle">What's new in v274</h2>
+      <p class="kicker">v275</p>
+      <h2 id="whatsNewTitle">What's new in v275</h2>
     </div>
   </div>
-  <p class="wn-lede">v274 adds Tandem ghost: race a friend's recorded Tandem run side by side with no server. Finish a Tandem run and send it as a short DLT1- code or a small ghost file. In Tandem, load the code or file, then tap the track to race your friend's see-through car from the start line. A small Lead gap readout shows Ahead, Behind or Even in metres. A bad code shows a clear error, the ghost loads from your device with no network call, and a 60 second run stays under 40 KB.</p>
+  <p class="wn-lede">v275 adds damage repair. Damage now costs something: loose parts and hits stay on each car after a race until you pay credits to repair it in the garage. The garage shows the loose parts on the car preview and in a Damage panel. Repair one car or use Repair all for every damaged car. If credits are short, the button says how many more you need and stays disabled. Car models, card pictures and preview files are untouched.</p>
   <ul class="wn-list">
-    <li>Tandem ghost: pick a friend's code or ghost file in the Tandem ghost box on the Tandem track screen. Both cars start together and drift side by side on NEON DISTRICT, RAIN HARBOR or RAINLINE.</li>
-    <li>Lead gap: the race HUD shows a small Lead gap line with the track distance to your friend's ghost: Ahead, Behind or Even in metres.</li>
-    <li>Save your run: after a Tandem run use Get ghost code or Save ghost file on the results screen. Each sample stores the path, the speed and a timestamp, so a 60 second run is under 40 KB.</li>
-    <li>No network call: the code or file loads from your device. A bad, cut-off or wrong-track code shows a clear error and leaves the game alone. The friend ghost lives in memory for this visit.</li>
+    <li>Damage stays: after a race the save keeps each car's loose parts and hit count. The next race starts with those parts still off and the same grip and downforce penalties. The race-start reset clears only the current race state.</li>
+    <li>See it in the garage: the preview car shows a red tag on each loose part and hides the loose body part. The Damage panel lists the parts and hits.</li>
+    <li>Repair prices: 80 credits for one loose part, 150 for two, 220 for three and 300 for four. Repair fixes the selected car. Repair all fixes every damaged car in one payment.</li>
+    <li>Short on credits: when you cannot afford a repair, the button shows how many more credits you need and stays disabled. A visit to the garage never resets damage.</li>
+    <li>Still in from v274: Tandem ghost. Race a friend's recorded Tandem run side by side with no server. Use a short DLT1- code or a small ghost file, load it on the Tandem track screen, and follow the Lead gap line. No network call and a 60 second run stays under 40 KB.</li>
     <li>No model, card picture or preview file changed. All 16 car models are untouched.</li>
     <li>Still in from v273: drift feel pass. The front wheels turn through a real steering lock that narrows with speed, a handbrake press on throttle gives a clutch kick, throttle holds the slide angle, weight transfer changes grip with steering help on, and counter-steer help catches a wide slide earlier.</li>
     <li>Still in from v272: clean itch release with real damage to the real GLB car bodies, one loose linked part on a hard hit, and all current bundles, guide and assets in the zip.</li>
@@ -879,7 +880,7 @@
     <li>Still in from v264: race cars match their preview picture, with factory rim colours and clean day lamps.</li>
     <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look.</li>
     <li>Still in from v261: v261 adds damage: a hard hit can knock off the front bumper, rear bumper or a side mirror. Four detachable parts: both side mirrors, the rear bumper and the front bumper.</li>
-    <li>Impact energy follows hit speed and angle: a light wall scrape never detaches a part, a hard hit does. A lost rear wing cuts grip 12%, a lost front bumper cuts downforce 15%, and a lost mirror changes only the look. Debris is culled after 3 seconds. The pause card shows the current grip and downforce penalty. Damage resets at every race start.</li>
+    <li>Impact energy follows hit speed and angle: a light wall scrape never detaches a part, a hard hit does. A lost rear wing cuts grip 12%, a lost front bumper cuts downforce 15%, and a lost mirror changes only the look. Debris is culled after 3 seconds. The pause card shows the current grip and downforce penalty. Damage resets at every race start. That reset clears the current race only; saved loose parts and hits stay until repaired.</li>
   </ul>
 </div>
 
@@ -921,7 +922,7 @@
   <div class="garage-main">
     <section class="garage-card garage-hero-card" aria-label="Car details">
       <div class="garage-hero">
-        <div id="garagePreview" class="garage-preview" aria-hidden="true"><canvas id="showroom" class="showroom-canvas" aria-hidden="true"></canvas><div id="garagePreviewFallback" class="garage-preview-fallback"></div></div>
+        <div id="garagePreview" class="garage-preview" aria-hidden="true"><canvas id="showroom" class="showroom-canvas" aria-hidden="true"></canvas><div id="garagePreviewFallback" class="garage-preview-fallback"></div><div id="garageDamageMarkers" class="garage-damage-markers" hidden></div></div>
       </div>
       <p class="garage-pager"><span id="garageCounter" aria-live="polite"></span><span class="garage-pager-tools"><span class="garage-pager-label">Turntable</span><button id="garageResetView" class="garage-reset hidden" type="button" aria-label="Reset car view">Reset view</button></span></p>
       <div class="garage-name-row">
@@ -930,6 +931,16 @@
       </div>
       <div class="garage-price-row"><span id="garageCarPrice" class="garage-price">Free</span></div>
       <p id="garageRaceLine" class="garage-race-line" aria-live="polite"></p>
+      <section id="garageDamage" class="garage-damage" aria-label="Damage and repair">
+        <div class="garage-damage-head"><span class="label">Damage</span><b id="garageDamageStatus">No damage</b></div>
+        <p id="garageDamageParts" class="garage-damage-parts">All parts attached.</p>
+        <p class="garage-damage-prices">Repair prices: 1 part 80 · 2 parts 150 · 3 parts 220 · 4 parts 300 credits.</p>
+        <div class="btn-row garage-damage-actions">
+          <button id="garageRepairBtn" class="big" type="button" disabled>No repairs needed</button>
+          <button id="garageRepairAllBtn" class="big ghost" type="button" disabled>Repair all · all fixed</button>
+        </div>
+        <p id="garageDamageNote" class="garage-note" role="status" aria-live="polite"></p>
+      </section>
       <div id="garageQuickPaints" class="garage-quick-paints" role="group" aria-label="Quick paint colours"></div>
       <p id="garageBlurb" class="car-blurb"></p>
       <div id="garageStats" class="stat-list" aria-label="Quick stats"></div>
@@ -1285,7 +1296,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v274.js"></script>
+<script type="module" src="game-v275.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
