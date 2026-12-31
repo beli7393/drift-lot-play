@@ -16,7 +16,7 @@
    reset at every race start. */
 
 /* v261: old saves migrate once at load with a version tag, a backup key and a plain loss message. */
-const CACHE = "driftlot-v272";
+const CACHE = "driftlot-v273";
 const VERSION = CACHE.replace("driftlot-", "");
 const SCOPE = self.registration.scope;
 
@@ -87,25 +87,25 @@ const FILES = [
   "assets/sfx/crash.mp3",
   "assets/sfx/menu-click.ogg",
   "assets/sfx/menu-click.mp3",
-  "game-v272.js",
-  "game-v272-core.js",
-  "game-v272-showroom.js",
-  "game-v272-audio.js",
-  "game-v272-scenery.js",
-  "game-v272-runtime.js",
-  "game-v272-garage-screen.js",
-  "game-v272-stats-screen.js",
-  "game-v272-glb.js",
-  "game-v272-landmarks.js",
-  "game-v272-engine.js",
-  "game-v272-career.js",
-  "game-v272-hub.js",
-  "game-v272-modes.js",
-  "game-v272-tracks.js",
-  "game-v272-share.js",
-  "game-v272-ghost.js",
-  "game-v272-records.js",
-  "game-v272-weekly.js",
+  "game-v273.js",
+  "game-v273-core.js",
+  "game-v273-showroom.js",
+  "game-v273-audio.js",
+  "game-v273-scenery.js",
+  "game-v273-runtime.js",
+  "game-v273-garage-screen.js",
+  "game-v273-stats-screen.js",
+  "game-v273-glb.js",
+  "game-v273-landmarks.js",
+  "game-v273-engine.js",
+  "game-v273-career.js",
+  "game-v273-hub.js",
+  "game-v273-modes.js",
+  "game-v273-tracks.js",
+  "game-v273-share.js",
+  "game-v273-ghost.js",
+  "game-v273-records.js",
+  "game-v273-weekly.js",
   "quality-probe.js",
   "first-race-coach.js",
   "results-goal.js"

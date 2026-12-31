@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v272.js">
+<link rel="modulepreload" href="game-v273.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -832,16 +832,18 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v272</p>
-      <h2 id="whatsNewTitle">What's new in v272</h2>
+      <p class="kicker">v273</p>
+      <h2 id="whatsNewTitle">What's new in v273</h2>
     </div>
   </div>
-  <p class="wn-lede">v272 is the clean itch release of Slide City. It brings real damage to the real GLB car bodies, with one existing bumper, spoiler or mirror coming loose on a hard hit. The part swings on a short link, drops to the road and rests there until the next race reset.</p>
+  <p class="wn-lede">v273 is a drift feel pass. The front wheels now turn through a real steering lock that narrows with speed. A handbrake press on throttle gives a clutch kick, throttle holds the slide angle, and weight transfer changes grip for every driver with steering help on. Counter-steer help catches a wide slide earlier, so a full-lock drift stays in a readable band.</p>
   <ul class="wn-list">
-    <li>Itch release: this zip holds the full game for upload, with the page at the zip root, all current bundles, guide and assets. No upload or post is made for you.</li>
-    <li>Real body damage: each of the 16 GLB models gives up one existing part, picked from its own bumper, spoiler or mirror. The detached part keeps its paint and shape.</li>
-    <li>Linked, not floating: the part stays tied to the car anchor by a thin link, swings and drops, then settles flat on the ground. Existing debris boxes and sparks stay for the other lost parts.</li>
-    <li>Inside the budget: the part reuses its own model triangles and takes over an existing debris draw call when it comes loose. No new model, card picture or preview file changed. Handling, scoring and combo rules are unchanged.</li>
+    <li>Steering lock: the front wheels turn toward a real lock angle at a set rate and return to centre faster. The lock is wide at low speed and narrows with speed, so low-speed turns stay tight and fast inputs stay calm.</li>
+    <li>Handbrake clutch kick: pressing the handbrake while on the throttle snaps the tail out with a short yaw kick, a small drop in rear grip and a short drive push.</li>
+    <li>Throttle holds the angle: while sliding, more throttle keeps the rear tyres sliding and holds the car near the drift angle. Lifting off lets the car straighten for a clean exit.</li>
+    <li>Counter-steer assist and weight transfer: steering help catches a slide sooner and lowers the full-lock peak angle. Throttle, brake and steering move load across the car and change grip. Runs with steering help off keep the old balance.</li>
+    <li>No model, card picture or preview file changed. All 16 car models are untouched.</li>
+    <li>Still in from v272: clean itch release with real damage to the real GLB car bodies, one loose linked part on a hard hit, and all current bundles, guide and assets in the zip.</li>
     <li>Still in from v270: all 16 GLB cars show a soft headlamp halo at night and a tail-light glow that brightens when you brake.</li>
     <li>Still in from v269: faster glass, lower frame draws on Escort and Impreza, and the model triangle budget check.</li>
     <li>Still in from v267: the race look. Drift smoke is soft and light, tyre marks fade after about 6 seconds, speed streaks sit near the screen edges above about 90 km/h, and nitro adds a slow vignette pulse. The race HUD is redrawn in ink and yellow.</li>
@@ -1254,7 +1256,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v272.js"></script>
+<script type="module" src="game-v273.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
