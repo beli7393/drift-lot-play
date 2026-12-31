@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v276.js">
+<link rel="modulepreload" href="game-v277.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -361,7 +361,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v276</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v277</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -664,6 +664,11 @@
       <div id="careerEraNext" class="career-era next"></div>
       <div id="careerEraList" class="career-era-list"></div>
     </section>
+    <section class="career-eras fan-offers" aria-labelledby="fanOffersTitle">
+      <p class="career-section-label" id="fanOffersTitle">Fans &amp; sponsors</p>
+      <p id="fanOfferSummary" class="fan-offer-summary"></p>
+      <div id="fanOfferList" class="fan-offer-list"></div>
+    </section>
     <p class="career-section-label">Rival record</p>
     <section class="rival-record" aria-labelledby="rivalRecordTitle">
       <p id="rivalRecordTitle" class="rival-record-title">Your record against the rivals</p>
@@ -866,16 +871,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v276</p>
-      <h2 id="whatsNewTitle">What's new in v276</h2>
+      <p class="kicker">v277</p>
+      <h2 id="whatsNewTitle">What's new in v277</h2>
     </div>
   </div>
-  <p class="wn-lede">v276 adds career eras. Four named eras open in order. Each era needs credits or race wins and opens named tracks, cars for sale and modes. The Career screen shows your current era and the next one, with the exact requirement and how close you are. Locked tracks, cars and modes stay visible and name their era. An open era is saved and never closes again. The first era is open to every new player with no credits. Car models, card pictures and preview files are untouched.</p>
+  <p class="wn-lede">v277 adds fans and sponsors. Twelve named fans each bring a sponsor offer with an entry condition and a small effect: credits, a free car part, a repair discount or a track credit perk. All twelve cards sit on the Career screen in the same style as the era cards and stack in one column to fit small screens. A fan unlock is saved and never closes. Each sponsor effect applies once and cannot stack. Car models, card pictures and preview files are untouched.</p>
   <ul class="wn-list">
-    <li>Career eras: First Lot is open to all at 0 credits. Street Circuit opens at 1,500 credits earned. Night Circuit opens after 2 race wins. Pro Grid opens at 12,000 credits earned. Each era opens its own tracks, cars for sale and modes.</li>
-    <li>Current and next era: the Career screen shows both cards with the exact requirement, a progress bar and how many credits or wins remain. All locked eras stay listed with what they open.</li>
-    <li>Locked items name their era: tracks, cars and modes stay visible with a lock line such as Locked · Street Circuit era · Earn 1,500 credits. They open when that era opens.</li>
-    <li>Saved progress: an open era stays open after a reload. Spending credits or a lower win count never closes an era again.</li>
+    <li>Fans and sponsors: twelve cards cover Mika Rook with Night Owl Oil, Tess Vale with Corner Store Tires, Juno Park with Redline Fuel, Bo Cho with Chrome Alley, Sable Kane with Midnight Tire, Ravi Singh with Harbor Auto, Nia Bell with Sunset Signs, Otto Frame with Dockyard Parts, Cass Rivera with Canyon Cola, Yuki Sato with Neon District Customs, Lena Ortiz with Pro Grid Parts and Dex Marlowe with Grand Tour Motors.</li>
+    <li>Entry conditions: finish runs, win races, set a best score, earn credits, open career eras or finish different tracks. Every card shows the exact condition, a progress bar and how many remain.</li>
+    <li>Sponsor effects: four offers pay credits, three give a free Engine, Tyres or Weight part for KEI FLATBED, two give 10% or 15% off repairs, and three add 10% credits on NEON DISTRICT, SUNSET COAST or RIDGE PASS.</li>
+    <li>Applied once: the save ledger records each paid sponsor effect. A second sync never pays credits or gives a part again. Repair discounts show in the garage repair price. A track perk adds 10% to credits from a finished run on that track.</li>
+    <li>Still in from v276: Career eras. First Lot is open to all at 0 credits. Street Circuit opens at 1,500 credits earned. Night Circuit opens after 2 race wins. Pro Grid opens at 12,000 credits earned. The Career screen shows the current and next era with progress, and locked tracks, cars and modes name their era. An open era stays open after a reload.</li>
     <li>Still in from v275: damage repair. Damage stays: after a race the save keeps each car's loose parts and hit count. The next race starts with those parts still off and the same grip and downforce penalties. Repair costs 80 credits for one loose part, 150 for two, 220 for three and 300 for four. Repair all fixes every damaged car in one payment.</li>
     <li>Still in from v274: Tandem ghost. Race a friend's recorded Tandem run side by side with no server. Use a short DLT1- code or a small ghost file, load it on the Tandem track screen, and follow the Lead gap line. No network call and a 60 second run stays under 40 KB.</li>
     <li>No model, card picture or preview file changed. All 16 car models are untouched.</li>
@@ -1303,7 +1309,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v276.js"></script>
+<script type="module" src="game-v277.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

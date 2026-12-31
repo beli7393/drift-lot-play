@@ -1589,3 +1589,19 @@ body.high-contrast #nitroPulse{display:none}
 .mode-card.locked,.title-mode-card.locked{opacity:.62;filter:saturate(.45)}
 .mode-card-lock,.title-mode-lock{font-size:10px;line-height:1.25;color:var(--danger);font-weight:700}
 .car-chip.era-locked .chip-status{color:var(--accent-hot)}
+
+/* v277: fan and sponsor cards use the same era-card look and fit small screens. */
+.fan-offers{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+.fan-offer-summary{margin:0;font-size:12px;line-height:1.4;color:var(--paper);overflow-wrap:anywhere}
+.fan-offer-list{display:flex;flex-direction:column;gap:6px;width:100%;max-width:100%;min-width:0}
+.fan-offer-row{width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word}
+.fan-offer-row .era-row-head{flex-wrap:wrap;min-width:0}
+.fan-offer-row .era-row-head b{flex:1 1 160px;min-width:0}
+.fan-offer-row .era-req,.fan-offer-row .era-opens,.fan-offer-row .era-progress{display:block;min-width:0;overflow-wrap:anywhere}
+.fan-offer-row .era-bar{width:100%;max-width:100%}
+@media (max-width:420px){
+  .fan-offers{padding:10px;gap:6px}
+  .fan-offer-row{padding:7px}
+  .fan-offer-row .era-row-head b{font-size:12px;flex-basis:100%}
+  .fan-offer-summary{font-size:11px}
+}
