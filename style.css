@@ -1563,3 +1563,29 @@ body.high-contrast #nitroPulse{display:none}
 .garage-damage-actions{display:flex;flex-wrap:wrap;gap:8px}
 .garage-damage-actions .big{flex:1 1 160px}
 #garageDamage #garageDamageNote{min-height:16px}
+
+/* v276: career eras panel, era locks and progress bars. */
+.career-eras{margin:0 0 12px;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.career-era{display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:8px;background:rgba(6,9,17,.5);border:1px solid var(--line)}
+.career-era.current{border-color:rgba(255,183,3,.7)}
+.career-era.next{border-color:rgba(56,214,255,.55)}
+.era-kicker{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.era-name{font-size:16px;line-height:1.2;color:var(--paper)}
+.era-req{font-size:12px;line-height:1.4;color:var(--accent-hot);font-weight:700}
+.era-progress{font-size:12px;line-height:1.4;color:var(--paper)}
+.era-opens{font-size:11px;line-height:1.45;color:var(--dim)}
+.era-bar{display:block;height:8px;border-radius:4px;background:rgba(244,247,251,.14);overflow:hidden}
+.era-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--secondary),var(--accent))}
+.career-era-list{display:flex;flex-direction:column;gap:6px}
+.career-era-row{display:flex;flex-direction:column;gap:3px;padding:8px;border:1px dashed var(--line);border-radius:8px}
+.career-era-row.open{border-style:solid}
+.career-era-row.current{border-color:rgba(255,183,3,.65)}
+.career-era-row.locked{opacity:.9}
+.era-row-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.era-row-head b{font-size:13px;color:var(--paper)}
+.era-state{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.career-era-row.current .era-state,.career-era-row.open .era-state{color:var(--accent-hot)}
+.career-era-row.locked .era-state{color:var(--danger)}
+.mode-card.locked,.title-mode-card.locked{opacity:.62;filter:saturate(.45)}
+.mode-card-lock,.title-mode-lock{font-size:10px;line-height:1.25;color:var(--danger);font-weight:700}
+.car-chip.era-locked .chip-status{color:var(--accent-hot)}
