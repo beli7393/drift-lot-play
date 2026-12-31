@@ -1627,6 +1627,59 @@ body.high-contrast #nitroPulse{display:none}
   .config-chip{flex:1 1 100%;padding:9px 10px}
 }
 
+/* v280: landscape phone title fit. At 640x360 and 844x390 the older landscape rules were
+   overridden by later base rules, so the title became one tall clipped column. This block
+   is last, so it wins. Left column: title, Play row, mode rail. Right column: Today card,
+   What's new, Config, Settings. Free ride card spans the bottom. All taps stay 44px. */
+@media (orientation:landscape) and (max-height:480px) and (max-width:960px){
+  #screen-start{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36vw);grid-auto-rows:min-content;align-content:center;align-items:start;column-gap:14px;row-gap:5px;padding:36px 14px 8px 20px;overflow:hidden;overflow:clip;text-align:left}
+  #screen-start>#titleArt{position:absolute;inset:0;width:100%;height:100%}
+  #screen-start>.title-hero{position:absolute;z-index:0;inset:0 0 0 auto;left:auto;top:0;width:44vw;height:100%;aspect-ratio:auto;transform:none;opacity:.33;overflow:hidden;pointer-events:none}
+  #screen-start>.title-hero:before,#screen-start>.title-hero:after{display:none}
+  #screen-start .title-hero picture{display:block;width:100%;height:100%;aspect-ratio:auto}
+  #screen-start .title-hero img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:60% 50%;border:0;border-radius:0;box-shadow:none;background:transparent;transform:none;filter:none;mix-blend-mode:normal;-webkit-mask-image:none;mask-image:none;animation:none!important}
+  #screen-start>.kicker{top:8px;left:20px;padding:3px 8px 2px;font-size:10px;line-height:1.1;transform:none}
+  #screen-start>#rankBadge{top:8px;right:14px;padding:4px 8px 3px;font-size:10px;line-height:1.1;transform:none;box-shadow:2px 2px 0 var(--u-ink-deep)}
+  #screen-start>#fullscreenHint{display:none}
+  #screen-start>h1{grid-column:1;grid-row:1;z-index:3;position:relative;width:max-content;max-width:100%;margin:0;padding:0;font-size:clamp(32px,5.6vw,44px);line-height:.82;letter-spacing:-.03em;transform:none}
+  #screen-start>h1 .accent-word{padding:0 .16em .02em;border-width:2px;border-radius:9px;box-shadow:3px 3px 0 var(--u-pink),5px 5px 0 var(--u-ink-deep)}
+  #screen-start>.title-start-strip{display:none}
+  #screen-start>.lede{grid-column:1;grid-row:2;z-index:3;max-width:100%;margin:0;font-size:11px;line-height:1.2;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+  #screen-start>#todayCard{grid-column:2;grid-row:1;z-index:4;display:flex;flex-direction:column;gap:0;width:100%;max-width:none;min-height:44px;margin:0;padding:0;border-width:2px;border-left-width:4px;border-radius:9px;overflow:hidden}
+  #todayCard .today-top,#todayCard .today-body,#todayCard .today-foot,#todayCard .today-event{display:none!important}
+  #todayCard .today-compact{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;min-height:42px;padding:6px 8px;font-family:var(--mono);font-size:10px;line-height:1.15;color:var(--u-cream);box-sizing:border-box}
+  #screen-start>#titleRecords{grid-column:2;grid-row:2;position:static;z-index:4;display:flex;align-self:stretch;width:100%;max-width:none;margin:0;padding:0;background:none;border:0;box-shadow:none}
+  #screen-start>#titleRecords .title-records-top{display:flex;width:100%;height:auto;margin:0}
+  #screen-start>#titleRecords .title-records-head,#screen-start>#titleRecords .records-empty,#screen-start>#titleRecords .record-list{display:none}
+  #screen-start>#titleRecords .whats-new-btn{display:flex;align-items:center;justify-content:center;flex:1 1 auto;width:100%;min-height:44px;padding:4px 6px;font-size:10px;line-height:1.1}
+  #screen-start>.title-actions{grid-column:1;grid-row:3;z-index:3;display:grid;grid-template-columns:1.45fr 1fr 1fr 1fr 1fr;gap:4px;width:100%;max-width:none;margin:0;align-items:stretch}
+  #screen-start>.title-actions>#startBtn{grid-column:auto;min-height:44px;height:44px;margin:0;padding:2px 4px;font-family:var(--display);font-size:clamp(17px,2.8vw,24px);line-height:1;border-width:2px;border-radius:9px;box-shadow:2px 2px 0 var(--u-pink)}
+  #screen-start>.title-actions>#startBtn:after{margin-left:5px}
+  #screen-start>.title-actions>#titleFirstHint{display:none}
+  #screen-start>.title-actions>button:not(#startBtn){min-width:0;width:100%;min-height:44px;height:44px;margin:0;padding:2px 2px;font-family:var(--display);font-size:clamp(10px,1.6vw,12px);line-height:1;border-width:2px;border-radius:9px;box-shadow:2px 2px 0 #000}
+  #screen-start .title-modes-wrap{grid-column:1;grid-row:4;z-index:3;width:100%;max-width:none;min-width:0;margin:0}
+  #screen-start .title-modes-head{display:none}
+  #screen-start #titleModes.title-mode-rack{display:flex;flex-wrap:nowrap;gap:5px;width:100%;margin:0;padding:0 0 2px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 calc(100% - 14px),transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 calc(100% - 14px),transparent 100%)}
+  #screen-start .title-mode-rack::-webkit-scrollbar{display:none}
+  #screen-start .title-mode-card{display:grid;grid-template-columns:24px auto;grid-template-rows:auto auto;align-content:center;align-items:center;justify-content:start;column-gap:5px;row-gap:0;flex:0 0 auto;width:auto;min-width:86px;max-width:none;height:44px;min-height:44px!important;padding:3px 8px!important;text-align:left;border-width:2px;border-radius:9px;box-shadow:2px 2px 0 #000;scroll-snap-align:start}
+  #screen-start .title-mode-card:before,#screen-start .title-mode-card:after{content:none;display:none}
+  #screen-start .title-mode-card .title-mode-art{grid-column:1;grid-row:1 / span 2;align-self:center;width:24px;height:24px;border-radius:6px}
+  #screen-start .title-mode-card .title-mode-art svg{width:18px;height:18px}
+  #screen-start .title-mode-card .title-mode-label{grid-column:2;grid-row:1;overflow:visible;text-align:left;font-size:10px;line-height:1.05;text-overflow:clip}
+  #screen-start .title-mode-card .title-mode-lock{grid-column:2;grid-row:2;display:block;font-size:8.5px;line-height:1.05;color:var(--danger)}
+  #screen-start .title-mode-card .title-mode-lock[hidden]{display:none}
+  #screen-start>#configBtn{grid-column:2;grid-row:3;z-index:4;display:flex;align-items:center;justify-content:center;align-self:stretch;width:100%;max-width:none;min-height:44px;margin:0;padding:2px 6px;font-size:12px;line-height:1.1;white-space:normal}
+  #screen-start>#settingsBtn{grid-column:2;grid-row:4;z-index:4;display:flex;align-items:center;justify-content:center;align-self:stretch;width:100%;max-width:none;min-height:44px;margin:0;padding:2px 6px;font-size:12px;line-height:1.1;border-radius:9px}
+  #screen-start>#freeRideCard{grid-column:1/-1;grid-row:5;z-index:4;width:100%;max-width:none;min-height:44px;margin:0;padding:3px 10px;gap:8px;flex-wrap:nowrap;border-width:2px;border-radius:9px;box-shadow:2px 2px 0 var(--u-pink)}
+  #freeRideCard .free-ride-copy{flex-direction:row;align-items:baseline;gap:8px;overflow:hidden}
+  #freeRideCard .era-kicker{display:none}
+  #freeRideCard .era-name{flex:0 0 auto;font-size:14px;line-height:1.1}
+  #freeRideCard .era-opens{display:block;min-width:0;font-size:11px;line-height:1.15;overflow:hidden;text-overflow:ellipsis}
+  #freeRideCard .free-ride-go{padding:5px 9px;font-size:11px;line-height:1.1}
+  #screen-start>#installHint{display:none}
+  #screen-start>#controlsHint,#screen-start>#startBest,#screen-start>.promo-line{display:none}
+}
+
 /* v279: free ride title card and in-race bar, same card style as era/fan panels. */
 .free-ride-card{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;width:100%;max-width:100%;min-width:0;flex-shrink:0;box-sizing:border-box;margin:8px 0;padding:10px 12px;text-align:left;color:var(--paper);font:inherit;cursor:pointer}
 .free-ride-card:hover{border-color:var(--accent-hot)}
