@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v269.js">
+<link rel="modulepreload" href="game-v270.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -832,16 +832,16 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v269</p>
-      <h2 id="whatsNewTitle">What's new in v269</h2>
+      <p class="kicker">v270</p>
+      <h2 id="whatsNewTitle">What's new in v270</h2>
     </div>
   </div>
-  <p class="wn-lede">v269 keeps every car model, card picture and garage preview the same as v268. It removes a hidden extra render pass from glass, so the six new cars draw fewer triangles and draw calls and run faster on a phone. A new budget check fails if a new car model goes over about 30,000 triangles. Models still load over HTTP on demand, so the first load stays small.</p>
+  <p class="wn-lede">v270 adds night headlamp glow and brake-light glow to all real car models, not just the kei truck. A small lamp rig fits each model at load time, so every car lights up like the code cars without changing any model file, card picture or preview.</p>
   <ul class="wn-list">
-    <li>Faster glass: clear glass parts now use plain alpha blending instead of transmission, which made the renderer draw the whole scene a second time every frame.</li>
-    <li>Escort and Impreza cost: their frame draws fall from about 108 and 113 to about 56 and 60, and their triangles per frame drop by about half.</li>
-    <li>Budget check: the build check now fails when a new car model in assets/cars goes over about 30,000 triangles. The 17 existing models are measured at v268 size and may not grow.</li>
-    <li>No look changes: car models, card pictures, garage previews, the hub, the menus and the race look are unchanged from v268.</li>
+    <li>Real-car lamps: all 16 GLB cars now show a soft headlamp halo at night and a tail-light glow that brightens when you brake. Day glow stays subtle.</li>
+    <li>Fitted to the body: each rig reads the model bounds and body surface, then places two head and two tail glows at the nose and tail corners.</li>
+    <li>No draw-call cost: the new glows share the car glow batch that already exists. No model, card picture or preview file changed.</li>
+    <li>Still in from v269: faster glass, lower frame draws on Escort and Impreza, and the model triangle budget check.</li>
     <li>Still in from v267: the race look. Drift smoke is soft and light, tyre marks fade after about 6 seconds, speed streaks sit near the screen edges above about 90 km/h, and nitro adds a slow vignette pulse. The race HUD is redrawn in ink and yellow.</li>
     <li>Still in from v264: race cars match their preview picture, with factory rim colours and clean day lamps.</li>
     <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look.</li>
@@ -1252,7 +1252,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v269.js"></script>
+<script type="module" src="game-v270.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
