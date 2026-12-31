@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v268.js">
+<link rel="modulepreload" href="game-v269.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -832,16 +832,16 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v268</p>
-      <h2 id="whatsNewTitle">What's new in v268</h2>
+      <p class="kicker">v269</p>
+      <h2 id="whatsNewTitle">What's new in v269</h2>
     </div>
   </div>
-  <p class="wn-lede">v268 gives every car in Slide City its own 3D model file. No two cars share a model any more. Each shared car that fits its old model keeps it, and the other car gets its own free CC BY 4.0 model from the carros catalogue. Every card picture is rendered from its own car model, and the race, the garage and the card show the same car. Car models, the garage look, the hub, the menus and the race look are unchanged in style from v267.</p>
+  <p class="wn-lede">v269 keeps every car model, card picture and garage preview the same as v268. It removes a hidden extra render pass from glass, so the six new cars draw fewer triangles and draw calls and run faster on a phone. A new budget check fails if a new car model goes over about 30,000 triangles. Models still load over HTTP on demand, so the first load stays small.</p>
   <ul class="wn-list">
-    <li>One model per car: POCKET HATCH now drives a Honda Civic hatch, RENTAL ROCKET a Nissan March, SUNDAY COUPE a Volkswagen Fusca, PANEL VAN a VW Kombi van, TRACK HATCH a Subaru Impreza rally coupe, and TORQUE BOX a Dodge Challenger. WEDGE 86, TIRE WAGON, WHALE TAIL, GROUP B and RIG 18 keep the model they had.</li>
-    <li>Shared models split: the AE86, Volvo, Porsche, Capri and Mustang files are each used by one car only. The other shared car in each pair got its own file.</li>
-    <li>Same rules as before: factory paint and rims stay, the card picture, the garage turntable and the race car show the same body, and models load over HTTP on demand, so the first load stays small.</li>
-    <li>Model credits: each car model lists its author and licence in CREDITS.md. The six new files are CC BY 4.0 from the carros catalogue.</li>
+    <li>Faster glass: clear glass parts now use plain alpha blending instead of transmission, which made the renderer draw the whole scene a second time every frame.</li>
+    <li>Escort and Impreza cost: their frame draws fall from about 108 and 113 to about 56 and 60, and their triangles per frame drop by about half.</li>
+    <li>Budget check: the build check now fails when a new car model in assets/cars goes over about 30,000 triangles. The 17 existing models are measured at v268 size and may not grow.</li>
+    <li>No look changes: car models, card pictures, garage previews, the hub, the menus and the race look are unchanged from v268.</li>
     <li>Still in from v267: the race look. Drift smoke is soft and light, tyre marks fade after about 6 seconds, speed streaks sit near the screen edges above about 90 km/h, and nitro adds a slow vignette pulse. The race HUD is redrawn in ink and yellow.</li>
     <li>Still in from v264: race cars match their preview picture, with factory rim colours and clean day lamps.</li>
     <li>Still in from v262: the title, mode, garage, settings and pause screens keep their racing-poster look.</li>
@@ -1252,7 +1252,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v268.js"></script>
+<script type="module" src="game-v269.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

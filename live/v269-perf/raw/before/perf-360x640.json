@@ -1,0 +1,98 @@
+{
+ "label": "before",
+ "build": "v268",
+ "viewport": "360x640",
+ "browser": "26.0",
+ "cars": {
+  "pocket_hatch": {
+   "name": "POCKET HATCH",
+   "simTime": 7.64,
+   "frameMsMean": 136.335,
+   "frameMsP95": 246,
+   "drawCallsPerFrame": 51.09,
+   "trianglesPerFrame": 33161.794,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 18197,
+    "buckets": 9,
+    "wheelBuckets": 8
+   }
+  },
+  "rental_rocket": {
+   "name": "RENTAL ROCKET",
+   "simTime": 7.64,
+   "frameMsMean": 109.084,
+   "frameMsP95": 143,
+   "drawCallsPerFrame": 108.026,
+   "trianglesPerFrame": 61582.594,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 15740,
+    "buckets": 13,
+    "wheelBuckets": 12
+   }
+  },
+  "panel_van": {
+   "name": "PANEL VAN",
+   "simTime": 7.64,
+   "frameMsMean": 102.351,
+   "frameMsP95": 218,
+   "drawCallsPerFrame": 51.136,
+   "trianglesPerFrame": 26267.338,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 11294,
+    "buckets": 7,
+    "wheelBuckets": 16
+   }
+  },
+  "sunday_coupe": {
+   "name": "SUNDAY COUPE",
+   "simTime": 7.64,
+   "frameMsMean": 183.606,
+   "frameMsP95": 356,
+   "drawCallsPerFrame": 48.116,
+   "trianglesPerFrame": 28025.452,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 13062,
+    "buckets": 7,
+    "wheelBuckets": 4
+   }
+  },
+  "track_hatch": {
+   "name": "TRACK HATCH",
+   "simTime": 7.64,
+   "frameMsMean": 130.748,
+   "frameMsP95": 208,
+   "drawCallsPerFrame": 112.806,
+   "trianglesPerFrame": 114363.097,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 42128,
+    "buckets": 16,
+    "wheelBuckets": 16
+   }
+  },
+  "torque_box": {
+   "name": "TORQUE BOX",
+   "simTime": 7.64,
+   "frameMsMean": 118.529,
+   "frameMsP95": 217,
+   "drawCallsPerFrame": 65.239,
+   "trianglesPerFrame": 66719.323,
+   "model": {
+    "status": "ready",
+    "active": true,
+    "tris": 51130,
+    "buckets": 16,
+    "wheelBuckets": 28
+   }
+  }
+ }
+}

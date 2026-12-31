@@ -1,0 +1,473 @@
+{
+ "version": "v269",
+ "cache": "driftlot-v269",
+ "goal": "keep v268 car models, cards and previews unchanged; confirm phone frame cost and cut it without changing how the cars look",
+ "tests": {
+  "total": 993,
+  "pass": 993,
+  "fail": 0,
+  "new": "tests/v269-model-budget.test.js fails npm test when a new model in assets/cars goes over 30,000 triangles"
+ },
+ "gzip": {
+  "parts": [
+   "index.html",
+   "style.css",
+   "game-v269.js"
+  ],
+  "rawBytes": 594720,
+  "gzipBytes": 112220,
+  "gzipKB": 109.6,
+  "under1_5MB": true
+ },
+ "v267Reference": {
+  "source": "live/v267-race/report.json",
+  "defaultCar": "KEI FLATBED",
+  "viewports": {
+   "390x844": {
+    "frameMsMean": 238.0,
+    "frameMsP95": 529,
+    "drawCallsPerFrame": 53.07,
+    "trianglesPerFrame": 28533.5
+   },
+   "360x640": {
+    "frameMsMean": 190.9,
+    "frameMsP95": 484,
+    "drawCallsPerFrame": 47.56,
+    "trianglesPerFrame": 26686.2
+   }
+  }
+ },
+ "method": {
+  "harness": ".tmp-prof/v269-perf.mjs",
+  "browser": "headless WebKit 26.0, 390x844 and 360x640, mobile viewport",
+  "input": "fresh page per car; __driftStatsReset at race start; scripted drift 0.5-3.2 s, nitro 3.8-6.0 s, drift 6.0-8.0 s; snapshot at 7.64 s sim",
+  "paired": "v268 and v269 runs paired per car and viewport in one session with alternating order; 360x640 panel_van and torque_box re-paired once to check a host load burst",
+  "note": "the shared software-renderer VM load varies between runs; frame times move on unchanged cars too, while draw calls and triangles per frame are exact. Escort and Impreza cuts are the real change: glass transmission no longer forces a second full-scene pass."
+ },
+ "changes": [
+  "src/carGlb.js flattenGlass: zero KHR_materials_transmission on GLB glass materials before merge; glass keeps its alpha-blended tint (alpha 0.25) and the extra full-scene transmission render pass is gone",
+  "Escort and Impreza frame cost cut: draw calls per frame down 42-44%, triangles per frame down 48%",
+  "tests/v269-model-budget.test.js scans assets/cars/*.glb: a new model over 30,000 triangles fails npm test; the 17 v268 models are grandfathered at v268 size and may not grow",
+  "no car model file, card picture, preview, menu, hub, store or itch change; cache driftlot-v269"
+ ],
+ "viewports": {
+  "390x844": {
+   "browser": "26.0",
+   "cars": {
+    "pocket_hatch": {
+     "name": "POCKET HATCH",
+     "modelFile": "honda-civic.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "toyota-ae86.glb",
+      "tris": 25318
+     },
+     "modelTris": {
+      "old": 25318,
+      "v268": 18197,
+      "v269": 18197
+     },
+     "buckets": 9,
+     "wheelBuckets": 8,
+     "before": {
+      "frameMsMean": 162.181,
+      "frameMsP95": 301,
+      "drawCallsPerFrame": 50.994,
+      "trianglesPerFrame": 33158.065
+     },
+     "after": {
+      "frameMsMean": 116.845,
+      "frameMsP95": 188,
+      "drawCallsPerFrame": 51.0,
+      "trianglesPerFrame": 33158.684
+     },
+     "deltaPct": {
+      "frameMsMean": -28.0,
+      "frameMsP95": -37.5,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": 0.0
+     }
+    },
+    "rental_rocket": {
+     "name": "RENTAL ROCKET",
+     "modelFile": "ford-escort.glb",
+     "changed": "glass transmission pass removed",
+     "oldModel": {
+      "file": "toyota-ae86.glb",
+      "tris": 25318
+     },
+     "modelTris": {
+      "old": 25318,
+      "v268": 15740,
+      "v269": 15740
+     },
+     "buckets": 13,
+     "wheelBuckets": 12,
+     "before": {
+      "frameMsMean": 147.671,
+      "frameMsP95": 211,
+      "drawCallsPerFrame": 107.794,
+      "trianglesPerFrame": 61571.832
+     },
+     "after": {
+      "frameMsMean": 94.471,
+      "frameMsP95": 152,
+      "drawCallsPerFrame": 62.09,
+      "trianglesPerFrame": 31550.284
+     },
+     "deltaPct": {
+      "frameMsMean": -36.0,
+      "frameMsP95": -28.0,
+      "drawCallsPerFrame": -42.4,
+      "trianglesPerFrame": -48.8
+     }
+    },
+    "panel_van": {
+     "name": "PANEL VAN",
+     "modelFile": "vw-kombi.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "volvo-v40.glb",
+      "tris": 40508
+     },
+     "modelTris": {
+      "old": 40508,
+      "v268": 11294,
+      "v269": 11294
+     },
+     "buckets": 7,
+     "wheelBuckets": 16,
+     "before": {
+      "frameMsMean": 106.922,
+      "frameMsP95": 179,
+      "drawCallsPerFrame": 51.058,
+      "trianglesPerFrame": 26261.727
+     },
+     "after": {
+      "frameMsMean": 104.333,
+      "frameMsP95": 188,
+      "drawCallsPerFrame": 51.085,
+      "trianglesPerFrame": 26262.856
+     },
+     "deltaPct": {
+      "frameMsMean": -2.4,
+      "frameMsP95": 5.0,
+      "drawCallsPerFrame": 0.1,
+      "trianglesPerFrame": 0.0
+     }
+    },
+    "sunday_coupe": {
+     "name": "SUNDAY COUPE",
+     "modelFile": "volkswagen-fusca.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "porsche-911.glb",
+      "tris": 24749
+     },
+     "modelTris": {
+      "old": 24749,
+      "v268": 13062,
+      "v269": 13062
+     },
+     "buckets": 7,
+     "wheelBuckets": 4,
+     "before": {
+      "frameMsMean": 84.516,
+      "frameMsP95": 122,
+      "drawCallsPerFrame": 48.045,
+      "trianglesPerFrame": 28024.29
+     },
+     "after": {
+      "frameMsMean": 87.194,
+      "frameMsP95": 128,
+      "drawCallsPerFrame": 48.052,
+      "trianglesPerFrame": 28025.103
+     },
+     "deltaPct": {
+      "frameMsMean": 3.2,
+      "frameMsP95": 4.9,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": 0.0
+     }
+    },
+    "track_hatch": {
+     "name": "TRACK HATCH",
+     "modelFile": "subaru-impreza.glb",
+     "changed": "glass transmission pass removed",
+     "oldModel": {
+      "file": "ford-capri-group.glb",
+      "tris": 122881
+     },
+     "modelTris": {
+      "old": 122881,
+      "v268": 42128,
+      "v269": 42128
+     },
+     "buckets": 16,
+     "wheelBuckets": 16,
+     "before": {
+      "frameMsMean": 118.129,
+      "frameMsP95": 162,
+      "drawCallsPerFrame": 112.574,
+      "trianglesPerFrame": 114346.981
+     },
+     "after": {
+      "frameMsMean": 117.245,
+      "frameMsP95": 197,
+      "drawCallsPerFrame": 63.929,
+      "trianglesPerFrame": 59103.368
+     },
+     "deltaPct": {
+      "frameMsMean": -0.7,
+      "frameMsP95": 21.6,
+      "drawCallsPerFrame": -43.2,
+      "trianglesPerFrame": -48.3
+     }
+    },
+    "torque_box": {
+     "name": "TORQUE BOX",
+     "modelFile": "dodge-challenger.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "ford-mustang-gt3.glb",
+      "tris": 115555
+     },
+     "modelTris": {
+      "old": 115555,
+      "v268": 51130,
+      "v269": 51130
+     },
+     "buckets": 16,
+     "wheelBuckets": 28,
+     "before": {
+      "frameMsMean": 285.252,
+      "frameMsP95": 528,
+      "drawCallsPerFrame": 65.213,
+      "trianglesPerFrame": 66729.619
+     },
+     "after": {
+      "frameMsMean": 142.561,
+      "frameMsP95": 261,
+      "drawCallsPerFrame": 65.213,
+      "trianglesPerFrame": 66729.748
+     },
+     "deltaPct": {
+      "frameMsMean": -50.0,
+      "frameMsP95": -50.6,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": 0.0
+     }
+    }
+   }
+  },
+  "360x640": {
+   "browser": "26.0",
+   "cars": {
+    "pocket_hatch": {
+     "name": "POCKET HATCH",
+     "modelFile": "honda-civic.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "toyota-ae86.glb",
+      "tris": 25318
+     },
+     "modelTris": {
+      "old": 25318,
+      "v268": 18197,
+      "v269": 18197
+     },
+     "buckets": 9,
+     "wheelBuckets": 8,
+     "before": {
+      "frameMsMean": 136.335,
+      "frameMsP95": 246,
+      "drawCallsPerFrame": 51.09,
+      "trianglesPerFrame": 33161.794
+     },
+     "after": {
+      "frameMsMean": 72.02,
+      "frameMsP95": 108,
+      "drawCallsPerFrame": 51.137,
+      "trianglesPerFrame": 33166.026
+     },
+     "deltaPct": {
+      "frameMsMean": -47.2,
+      "frameMsP95": -56.1,
+      "drawCallsPerFrame": 0.1,
+      "trianglesPerFrame": 0.0
+     }
+    },
+    "rental_rocket": {
+     "name": "RENTAL ROCKET",
+     "modelFile": "ford-escort.glb",
+     "changed": "glass transmission pass removed",
+     "oldModel": {
+      "file": "toyota-ae86.glb",
+      "tris": 25318
+     },
+     "modelTris": {
+      "old": 25318,
+      "v268": 15740,
+      "v269": 15740
+     },
+     "buckets": 13,
+     "wheelBuckets": 12,
+     "before": {
+      "frameMsMean": 109.084,
+      "frameMsP95": 143,
+      "drawCallsPerFrame": 108.026,
+      "trianglesPerFrame": 61582.594
+     },
+     "after": {
+      "frameMsMean": 79.665,
+      "frameMsP95": 121,
+      "drawCallsPerFrame": 62.206,
+      "trianglesPerFrame": 31555.342
+     },
+     "deltaPct": {
+      "frameMsMean": -27.0,
+      "frameMsP95": -15.4,
+      "drawCallsPerFrame": -42.4,
+      "trianglesPerFrame": -48.8
+     }
+    },
+    "panel_van": {
+     "name": "PANEL VAN",
+     "modelFile": "vw-kombi.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "volvo-v40.glb",
+      "tris": 40508
+     },
+     "modelTris": {
+      "old": 40508,
+      "v268": 11294,
+      "v269": 11294
+     },
+     "buckets": 7,
+     "wheelBuckets": 16,
+     "before": {
+      "frameMsMean": 102.351,
+      "frameMsP95": 218,
+      "drawCallsPerFrame": 51.136,
+      "trianglesPerFrame": 26267.338
+     },
+     "after": {
+      "frameMsMean": 122.461,
+      "frameMsP95": 280,
+      "drawCallsPerFrame": 51.136,
+      "trianglesPerFrame": 26267.039
+     },
+     "deltaPct": {
+      "frameMsMean": 19.6,
+      "frameMsP95": 28.4,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": -0.0
+     }
+    },
+    "sunday_coupe": {
+     "name": "SUNDAY COUPE",
+     "modelFile": "volkswagen-fusca.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "porsche-911.glb",
+      "tris": 24749
+     },
+     "modelTris": {
+      "old": 24749,
+      "v268": 13062,
+      "v269": 13062
+     },
+     "buckets": 7,
+     "wheelBuckets": 4,
+     "before": {
+      "frameMsMean": 183.606,
+      "frameMsP95": 356,
+      "drawCallsPerFrame": 48.116,
+      "trianglesPerFrame": 28025.452
+     },
+     "after": {
+      "frameMsMean": 102.084,
+      "frameMsP95": 149,
+      "drawCallsPerFrame": 48.116,
+      "trianglesPerFrame": 28025.452
+     },
+     "deltaPct": {
+      "frameMsMean": -44.4,
+      "frameMsP95": -58.1,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": 0.0
+     }
+    },
+    "track_hatch": {
+     "name": "TRACK HATCH",
+     "modelFile": "subaru-impreza.glb",
+     "changed": "glass transmission pass removed",
+     "oldModel": {
+      "file": "ford-capri-group.glb",
+      "tris": 122881
+     },
+     "modelTris": {
+      "old": 122881,
+      "v268": 42128,
+      "v269": 42128
+     },
+     "buckets": 16,
+     "wheelBuckets": 16,
+     "before": {
+      "frameMsMean": 130.748,
+      "frameMsP95": 208,
+      "drawCallsPerFrame": 112.806,
+      "trianglesPerFrame": 114363.097
+     },
+     "after": {
+      "frameMsMean": 81.187,
+      "frameMsP95": 120,
+      "drawCallsPerFrame": 64.032,
+      "trianglesPerFrame": 59110.8
+     },
+     "deltaPct": {
+      "frameMsMean": -37.9,
+      "frameMsP95": -42.3,
+      "drawCallsPerFrame": -43.2,
+      "trianglesPerFrame": -48.3
+     }
+    },
+    "torque_box": {
+     "name": "TORQUE BOX",
+     "modelFile": "dodge-challenger.glb",
+     "changed": "none",
+     "oldModel": {
+      "file": "ford-mustang-gt3.glb",
+      "tris": 115555
+     },
+     "modelTris": {
+      "old": 115555,
+      "v268": 51130,
+      "v269": 51130
+     },
+     "buckets": 16,
+     "wheelBuckets": 28,
+     "before": {
+      "frameMsMean": 118.529,
+      "frameMsP95": 217,
+      "drawCallsPerFrame": 65.239,
+      "trianglesPerFrame": 66719.323
+     },
+     "after": {
+      "frameMsMean": 116.194,
+      "frameMsP95": 200,
+      "drawCallsPerFrame": 65.239,
+      "trianglesPerFrame": 66719.71
+     },
+     "deltaPct": {
+      "frameMsMean": -2.0,
+      "frameMsP95": -7.8,
+      "drawCallsPerFrame": 0.0,
+      "trianglesPerFrame": 0.0
+     }
+    }
+   }
+  }
+ }
+}
