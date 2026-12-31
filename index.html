@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v280.js">
+<link rel="modulepreload" href="game-v281.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -374,7 +374,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v280</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v281</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -885,16 +885,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v280</p>
-      <h2 id="whatsNewTitle">What's new in v280</h2>
+      <p class="kicker">v281</p>
+      <h2 id="whatsNewTitle">What's new in v281</h2>
     </div>
   </div>
-  <p class="wn-lede">v280 fixes the title screen on landscape phones. On a phone held sideways, the title used to become one tall column with Play, the mode list and the other buttons cut off below the screen. Now the title fits one screen with a two-column layout. Game rules, car art, car photos and save data are untouched.</p>
+  <p class="wn-lede">v281 adds a frame rate check and cuts two frame costs. Add ?fps=1 to the page address to see a small FPS and 1% low counter. A fixed-session tool measures the title screen and a race on desktop and on an emulated mid-range phone with CPU throttling. Speed streaks now draw in batches, and a very slow phone steps quality down sooner. Game rules, car art, car photos and save data are untouched.</p>
   <ul class="wn-list">
-    <li>Landscape title fit: on a phone held sideways, the title screen fits one screen at 640x360, 667x375 and 844x390. Play, Garage, Career, Stats, Help and the Free ride card stay on screen with 44px tap targets.</li>
-    <li>Mode list in one row: the eight race modes sit in one sideways-scrolling row under the Play buttons, so the list never pushes the card off screen.</li>
-    <li>Right column: the Today · Daily Run card is one tap line, with What's new, Config and Settings under it. The car art sits behind the column at low opacity.</li>
-    <li>Layout only: game rules, physics, saves, car models, card pictures and car photos are unchanged. This fix is a style change in style.css.</li>
+    <li>Debug FPS counter: add ?fps=1 or ?debug=1 to the page address to show a small FPS and 1% low readout. It is off by default.</li>
+    <li>Fixed-session FPS tool: node tools/fps-session.mjs reports average and 1% low FPS on the title screen and in a race on desktop and on an emulated phone with CPU throttling.</li>
+    <li>Faster speed streaks: the 2D speed-line overlay batches streaks by colour and alpha, so it strokes a few paths per frame instead of one per streak. Look and gameplay are unchanged.</li>
+    <li>Quicker slow-phone step down: two frames in a row over 50 ms (under 20 FPS) now lower the frame guard one step at once. The final quality levels are the same.</li>
+    <li>Still in from v280: landscape phones keep the one-screen two-column title at 640x360, 667x375 and 844x390, with 44px tap targets on Play, Garage, Career, Stats, Help and the Free ride card. Layout only: game rules, physics, saves, car models, card pictures and car photos are unchanged. This fix is a style change in style.css.</li>
     <li>Still in from v279: Free ride. Tap the free ride card on the title screen to drive the open track with no timer, no score and no rewards. Switch owned cars from the ride bar, or tap Exit to leave with no save change.</li>
     <li>Still in from v278: config editor. Paint colour, wheel style, assist level, sound and camera mode stay in the Config screen, and the chips wrap to fit small screens.</li>
     <li>Still in from v277: Fans and sponsors. All twelve cards for fans and sponsors stay on the Career screen. Each has an entry condition, progress and a once-only effect: credits, a free KEI FLATBED part, a repair discount or a track credit perk.</li>
@@ -1366,7 +1367,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v280.js"></script>
+<script type="module" src="game-v281.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
