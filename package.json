@@ -1,0 +1,20 @@
+{
+  "name": "drift-lot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SLIDE CITY \u2014 a 3D arcade drift game template for the browser",
+  "scripts": {
+    "test": "node tools/deploy-assets-check.js --root . && node --test tests/*.test.js",
+    "build": "bash build.sh",
+    "deploy": "bash deploy.sh",
+    "serve": "python3 -m http.server 3100",
+    "fps": "node tools/fps-session.mjs",
+    "pack": "bash pack.sh",
+    "build:jolt": "bash tools/build-jolt-proto.sh"
+  },
+  "devDependencies": {
+    "jolt-physics": "^1.1.2",
+    "playwright": "^1.49.0"
+  }
+}
