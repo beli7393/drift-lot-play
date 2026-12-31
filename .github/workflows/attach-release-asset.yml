@@ -1,0 +1,29 @@
+name: Attach release asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Public zip URL
+        required: true
+        type: string
+      sha256:
+        description: Expected zip sha256
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and check zip
+        run: |
+          curl -fsSL -A 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36' '${{ inputs.url }}' -o /tmp/slide-city-itch-v279.zip
+          echo '${{ inputs.sha256 }}  /tmp/slide-city-itch-v279.zip' | sha256sum -c -
+      - name: Upload asset to v279 release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload v279 /tmp/slide-city-itch-v279.zip --repo '${{ github.repository }}' --clobber
