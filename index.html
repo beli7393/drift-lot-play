@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v277.js">
+<link rel="modulepreload" href="game-v278.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -361,11 +361,12 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v277</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v278</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
   </section>
+  <button id="configBtn" class="ghost" type="button">Config</button>
   <button id="settingsBtn" class="ghost" type="button">Settings</button>
   <div id="installHint" class="install-hint hidden" role="region" aria-label="Add to home screen">
     <div class="install-copy">
@@ -871,16 +872,16 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v277</p>
-      <h2 id="whatsNewTitle">What's new in v277</h2>
+      <p class="kicker">v278</p>
+      <h2 id="whatsNewTitle">What's new in v278</h2>
     </div>
   </div>
-  <p class="wn-lede">v277 adds fans and sponsors. Twelve named fans each bring a sponsor offer with an entry condition and a small effect: credits, a free car part, a repair discount or a track credit perk. All twelve cards sit on the Career screen in the same style as the era cards and stack in one column to fit small screens. A fan unlock is saved and never closes. Each sponsor effect applies once and cannot stack. Car models, card pictures and preview files are untouched.</p>
+  <p class="wn-lede">v278 adds a config editor. Open CONFIG from the title screen to change your selected car's paint colour and wheel style, the assist level, sound on or off, and the camera mode. Every card uses the same style as the era and fan cards and stacks to fit small screens. Choices save in the same save file as progress and apply again after a reload. Car models, card pictures and preview files are untouched.</p>
   <ul class="wn-list">
-    <li>Fans and sponsors: twelve cards cover Mika Rook with Night Owl Oil, Tess Vale with Corner Store Tires, Juno Park with Redline Fuel, Bo Cho with Chrome Alley, Sable Kane with Midnight Tire, Ravi Singh with Harbor Auto, Nia Bell with Sunset Signs, Otto Frame with Dockyard Parts, Cass Rivera with Canyon Cola, Yuki Sato with Neon District Customs, Lena Ortiz with Pro Grid Parts and Dex Marlowe with Grand Tour Motors.</li>
-    <li>Entry conditions: finish runs, win races, set a best score, earn credits, open career eras or finish different tracks. Every card shows the exact condition, a progress bar and how many remain.</li>
-    <li>Sponsor effects: four offers pay credits, three give a free Engine, Tyres or Weight part for KEI FLATBED, two give 10% or 15% off repairs, and three add 10% credits on NEON DISTRICT, SUNSET COAST or RIDGE PASS.</li>
-    <li>Applied once: the save ledger records each paid sponsor effect. A second sync never pays credits or gives a part again. Repair discounts show in the garage repair price. A track perk adds 10% to credits from a finished run on that track.</li>
+    <li>Config editor: paint colour offers Factory plus twelve paints, wheel style offers Factory plus three rim styles, assist level offers Off, Steering help and Full assists, sound offers Off and On, and camera mode offers Chase and Hood.</li>
+    <li>Saved and applied: each tap writes to the progress save and changes the game at once. A reload reads the same save fields and applies paint, wheels, assists, sound and camera again.</li>
+    <li>Small screens: the config cards reuse the era and fan panel style. Chips wrap, stay inside the panel and use a 420 pixel breakpoint with full-width buttons.</li>
+    <li>Still in from v277: Fans and sponsors. All twelve cards for fans and sponsors stay on the Career screen. Each has an entry condition, progress and a once-only effect: credits, a free KEI FLATBED part, a repair discount or a track credit perk.</li>
     <li>Still in from v276: Career eras. First Lot is open to all at 0 credits. Street Circuit opens at 1,500 credits earned. Night Circuit opens after 2 race wins. Pro Grid opens at 12,000 credits earned. The Career screen shows the current and next era with progress, and locked tracks, cars and modes name their era. An open era stays open after a reload.</li>
     <li>Still in from v275: damage repair. Damage stays: after a race the save keeps each car's loose parts and hit count. The next race starts with those parts still off and the same grip and downforce penalties. Repair costs 80 credits for one loose part, 150 for two, 220 for three and 300 for four. Repair all fixes every damaged car in one payment.</li>
     <li>Still in from v274: Tandem ghost. Race a friend's recorded Tandem run side by side with no server. Use a short DLT1- code or a small ghost file, load it on the Tandem track screen, and follow the Lead gap line. No network call and a 60 second run stays under 40 KB.</li>
@@ -995,6 +996,46 @@
     <button id="photoShare" class="big ghost hidden" type="button">Share</button>
     <button id="photoSave" class="big" type="button">Save PNG</button>
     <button id="photoExit" class="big ghost" type="button">Exit</button>
+  </div>
+</div>
+
+<div id="screen-config" class="screen config-screen hidden" role="dialog" aria-modal="true" aria-labelledby="configTitle">
+  <div class="config-panel">
+    <div class="config-head flow-head">
+      <button id="configBack" class="flow-back" type="button">Back</button>
+      <div class="flow-title">
+        <p class="kicker">Config</p>
+        <h2 id="configTitle">Car and game options</h2>
+      </div>
+    </div>
+    <div class="config-scroll">
+      <section class="career-eras config-card" aria-labelledby="configCarTitle">
+        <p class="career-section-label" id="configCarTitle">Selected car</p>
+        <b id="configCarName" class="era-name"></b>
+        <p id="configNote" class="fan-offer-summary" role="status" aria-live="polite"></p>
+      </section>
+      <section class="career-eras config-card" aria-labelledby="configPaintTitle">
+        <p class="career-section-label" id="configPaintTitle">Paint colour</p>
+        <div id="configPaintList" class="config-chip-list" role="group" aria-label="Paint colour"></div>
+      </section>
+      <section class="career-eras config-card" aria-labelledby="configWheelTitle">
+        <p class="career-section-label" id="configWheelTitle">Wheel style</p>
+        <div id="configWheelList" class="config-chip-list" role="group" aria-label="Wheel style"></div>
+      </section>
+      <section class="career-eras config-card" aria-labelledby="configAssistTitle">
+        <p class="career-section-label" id="configAssistTitle">Assist level</p>
+        <div id="configAssistList" class="config-chip-list" role="group" aria-label="Assist level"></div>
+        <p id="configAssistNote" class="fan-offer-summary"></p>
+      </section>
+      <section class="career-eras config-card" aria-labelledby="configSoundTitle">
+        <p class="career-section-label" id="configSoundTitle">Sound</p>
+        <div id="configSoundList" class="config-chip-list" role="group" aria-label="Sound"></div>
+      </section>
+      <section class="career-eras config-card" aria-labelledby="configCameraTitle">
+        <p class="career-section-label" id="configCameraTitle">Camera mode</p>
+        <div id="configCameraList" class="config-chip-list" role="group" aria-label="Camera mode"></div>
+      </section>
+    </div>
   </div>
 </div>
 
@@ -1309,7 +1350,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v277.js"></script>
+<script type="module" src="game-v278.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

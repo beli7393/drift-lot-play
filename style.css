@@ -1605,3 +1605,24 @@ body.high-contrast #nitroPulse{display:none}
   .fan-offer-row .era-row-head b{font-size:12px;flex-basis:100%}
   .fan-offer-summary{font-size:11px}
 }
+
+/* v278: config editor panel uses the era/fan card style and fits small screens. */
+.config-screen{display:flex;align-items:stretch;justify-content:center;padding:10px;box-sizing:border-box}
+.config-panel{display:flex;flex-direction:column;width:100%;max-width:620px;min-width:0;max-height:100%;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.config-head{padding:10px 12px;border-bottom:1px solid var(--line)}
+.config-scroll{display:flex;flex-direction:column;gap:8px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;padding:10px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.config-card{width:100%;max-width:100%;min-width:0;box-sizing:border-box;margin:0;overflow-wrap:anywhere}
+.config-chip-list{display:flex;flex-wrap:wrap;gap:6px;width:100%;max-width:100%;min-width:0}
+.config-chip{display:inline-flex;align-items:center;gap:6px;flex:1 1 auto;min-width:0;max-width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(6,9,17,.5);color:var(--paper);font:inherit;font-size:12px;font-weight:700;line-height:1.3;overflow-wrap:anywhere;text-align:left;cursor:pointer}
+.config-chip.selected{border-color:var(--accent-hot);box-shadow:inset 0 0 0 1px var(--accent-hot)}
+.config-chip:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
+.config-swatch{display:inline-block;flex:0 0 16px;width:16px;height:16px;border-radius:50%;border:1px solid rgba(244,247,251,.6);box-sizing:border-box}
+.config-card .fan-offer-summary{display:block;min-width:0;overflow-wrap:anywhere}
+@media (max-width:420px){
+  .config-screen{padding:6px}
+  .config-panel{border-radius:10px}
+  .config-head{padding:8px 10px}
+  .config-scroll{padding:8px;gap:6px}
+  .config-card{padding:8px}
+  .config-chip{flex:1 1 100%;padding:9px 10px}
+}
