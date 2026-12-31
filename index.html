@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v278.js">
+<link rel="modulepreload" href="game-v279.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -208,6 +208,11 @@
 </div>
 </div>
 
+<div id="freeRideBar" class="free-ride-bar hidden" role="group" aria-label="Free ride controls">
+  <span class="free-ride-bar-label">Free ride · no timer</span>
+  <button id="freeRideCarBtn" class="free-ride-btn" type="button" aria-label="Switch car">Switch car <b id="freeRideCarName"></b></button>
+  <button id="freeRideExitBtn" class="free-ride-btn" type="button">Exit</button>
+</div>
 <button id="pauseBtn" class="pause-open hidden" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg></button>
 <button id="muteBtn" class="pause-open mute-open hidden" type="button" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="mute-wave" d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute-slash" d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <div id="pause" class="pause-menu hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" tabindex="-1">
@@ -358,10 +363,18 @@
     <button id="statsBtn" class="big ghost" type="button">Stats</button>
     <button id="helpBtn" class="big ghost" type="button">Help</button>
   </div>
+  <button id="freeRideCard" class="career-eras free-ride-card" type="button" aria-label="Free ride, no timer, no score, switch cars any time">
+    <span class="free-ride-copy">
+      <span class="era-kicker">Free ride</span>
+      <b class="era-name">Free ride</b>
+      <span id="freeRideCardLine" class="era-opens">Drive the open track. No timer, no score, no rewards. Switch cars any time.</span>
+    </span>
+    <span class="free-ride-go">Drive</span>
+  </button>
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v278</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v279</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -872,15 +885,17 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v278</p>
-      <h2 id="whatsNewTitle">What's new in v278</h2>
+      <p class="kicker">v279</p>
+      <h2 id="whatsNewTitle">What's new in v279</h2>
     </div>
   </div>
-  <p class="wn-lede">v278 adds a config editor. Open CONFIG from the title screen to change your selected car's paint colour and wheel style, the assist level, sound on or off, and the camera mode. Every card uses the same style as the era and fan cards and stacks to fit small screens. Choices save in the same save file as progress and apply again after a reload. Car models, card pictures and preview files are untouched.</p>
+  <p class="wn-lede">v279 adds free ride. Open FREE RIDE from the title screen to drive your open track with no timer, no score pressure and no rewards. It pays no credits and changes no career state. Switch to another owned car from the ride bar at any time. The free ride card uses the same style as the era and fan panels and fits small screens. Car models, card pictures and preview files are untouched.</p>
   <ul class="wn-list">
-    <li>Config editor: paint colour offers Factory plus twelve paints, wheel style offers Factory plus three rim styles, assist level offers Off, Steering help and Full assists, sound offers Off and On, and camera mode offers Chase and Hood.</li>
-    <li>Saved and applied: each tap writes to the progress save and changes the game at once. A reload reads the same save fields and applies paint, wheels, assists, sound and camera again.</li>
-    <li>Small screens: the config cards reuse the era and fan panel style. Chips wrap, stay inside the panel and use a 420 pixel breakpoint with full-width buttons.</li>
+    <li>Free ride: the title card has a clear name and one line that says what it is for. Tap it to drive the open track alone.</li>
+    <li>No timer or score: the HUD says Free ride · No timer, and the score panel is hidden. The drive continues until you tap Exit or quit from the pause card.</li>
+    <li>No rewards: free ride gives no credits, no best score, no stars, no stats and no career progress. Leaving it changes nothing in the save.</li>
+    <li>Switch cars: the Switch car button cycles owned cars in roster order and restarts free ride with the chosen car. The ride bar also has an Exit button.</li>
+    <li>Still in from v278: config editor. Paint colour, wheel style, assist level, sound and camera mode stay in the Config screen, and the chips wrap to fit small screens.</li>
     <li>Still in from v277: Fans and sponsors. All twelve cards for fans and sponsors stay on the Career screen. Each has an entry condition, progress and a once-only effect: credits, a free KEI FLATBED part, a repair discount or a track credit perk.</li>
     <li>Still in from v276: Career eras. First Lot is open to all at 0 credits. Street Circuit opens at 1,500 credits earned. Night Circuit opens after 2 race wins. Pro Grid opens at 12,000 credits earned. The Career screen shows the current and next era with progress, and locked tracks, cars and modes name their era. An open era stays open after a reload.</li>
     <li>Still in from v275: damage repair. Damage stays: after a race the save keeps each car's loose parts and hit count. The next race starts with those parts still off and the same grip and downforce penalties. Repair costs 80 credits for one loose part, 150 for two, 220 for three and 300 for four. Repair all fixes every damaged car in one payment.</li>
@@ -1350,7 +1365,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v278.js"></script>
+<script type="module" src="game-v279.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
