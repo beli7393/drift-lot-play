@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v283.js">
+<link rel="modulepreload" href="game-v284.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -374,7 +374,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v283</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v284</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -885,15 +885,19 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v283</p>
-      <h2 id="whatsNewTitle">What's new in v283</h2>
+      <p class="kicker">v284</p>
+      <h2 id="whatsNewTitle">What's new in v284</h2>
     </div>
   </div>
-  <p class="wn-lede">v283 makes every car match its preview card in lamps and wheels. The KEI FLATBED shows its wide factory work lamps; the WEDGE 86 shows its pop-up headlamps raised; the TIRE WAGON keeps its painted five-spoke alloys; and two-finish wheels such as the WHALE TAIL keep their silver barrels. Paint, body shapes, handling, race balance and performance settings are unchanged. Car photos and save data are untouched.</p>
+  <p class="wn-lede">v284 gives five garage cars new realistic bodies, each with its own silhouette: SUNDAY COUPE is an open-top Fiat 850 Spider, PANEL VAN a Chevrolet Express cargo van, RENTAL ROCKET a Toyota MR2 W20, POCKET HATCH a Volkswagen up! and TORQUE BOX a 1965 Chevrolet Malibu. Paint colours, handling and race balance are unchanged.</p>
   <ul class="wn-list">
-    <li>Lamps match the preview card: the KEI FLATBED no longer has square lamp boxes over its wide factory lamps, and the WEDGE 86 pop-up headlamps sit raised with white rectangular lenses, as on its card.</li>
-    <li>Wheels match the preview card: factory rim parts keep one material each, so the WHALE TAIL shows black Fuchs centres with silver barrels, and the TIRE WAGON shows its painted five-spoke alloys.</li>
-    <li>Still in from v282: faster first race start. The real car model loads and builds during the race loading card, and its shaders compile in the countdown. The visible body still swaps in at the green light, so the countdown look does not change.</li>
+    <li>SUNDAY COUPE: open-top roadster with round lamps, chrome trim and a low windscreen; replaces the VW Fusca.</li>
+    <li>PANEL VAN: long-wheelbase cargo van with a short nose, dark bumper and steel wheels; replaces the VW Kombi.</li>
+    <li>RENTAL ROCKET: mid-engine 1996 coupe with pop-up lamps and silver alloys; replaces the Ford Escort.</li>
+    <li>POCKET HATCH: city hatchback with round lamps, steel wheels and a short tail; replaces the Honda Civic.</li>
+    <li>TORQUE BOX: 1965 muscle coupe with stacked lamps, chrome bumpers and a long bonnet; replaces the Dodge Challenger.</li>
+    <li>Each preview card picture is re-rendered from its new model at the same 480x270 WebP size. The five new models total 2.2 MB, each is 30,000 triangles or less, and the first load stays under 1.5 MB gzip. Repeated trim materials are merged to keep draw calls near the old count.</li>
+<li>Still in from v282: faster first race start. The real car model loads and builds during the race loading card, and its shaders compile in the countdown. The visible body still swaps in at the green light, so the countdown look does not change.</li>
     <li>Still in from v281: debug FPS counter. Add ?fps=1 or ?debug=1 to the page address to show a small FPS and 1% low readout. It is off by default.</li>
     <li>Still in from v281: fixed-session FPS tool. node tools/fps-session.mjs reports average and 1% low FPS on the title screen and in a race on desktop and on an emulated phone with CPU throttling.</li>
     <li>Still in from v281: faster speed streaks. The 2D speed-line overlay batches streaks by colour and alpha, so it strokes a few paths per frame instead of one per streak. Look and gameplay are unchanged.</li>
@@ -905,7 +909,6 @@
     <li>Still in from v276: Career eras. First Lot is open to all at 0 credits. Street Circuit opens at 1,500 credits earned. Night Circuit opens after 2 race wins. Pro Grid opens at 12,000 credits earned. The Career screen shows the current and next era with progress, and locked tracks, cars and modes name their era. An open era stays open after a reload.</li>
     <li>Still in from v275: damage repair. Damage stays: after a race the save keeps each car's loose parts and hit count. The next race starts with those parts still off and the same grip and downforce penalties. Repair costs 80 credits for one loose part, 150 for two, 220 for three and 300 for four. Repair all fixes every damaged car in one payment.</li>
     <li>Still in from v274: Tandem ghost. Race a friend's recorded Tandem run side by side with no server. Use a short DLT1- code or a small ghost file, load it on the Tandem track screen, and follow the Lead gap line. No network call and a 60 second run stays under 40 KB.</li>
-    <li>No model, card picture or preview file changed. All 16 car models are untouched.</li>
     <li>Still in from v273: drift feel pass. The front wheels turn through a real steering lock that narrows with speed, a handbrake press on throttle gives a clutch kick, throttle holds the slide angle, weight transfer changes grip with steering help on, and counter-steer help catches a wide slide earlier.</li>
     <li>Still in from v272: clean itch release with real damage to the real GLB car bodies, one loose linked part on a hard hit, and all current bundles, guide and assets in the zip.</li>
     <li>Still in from v270: all 16 GLB cars show a soft headlamp halo at night and a tail-light glow that brightens when you brake.</li>
@@ -1370,7 +1373,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v283.js"></script>
+<script type="module" src="game-v284.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');

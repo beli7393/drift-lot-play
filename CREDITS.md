@@ -109,6 +109,77 @@ merged by material. Changes are noted under each model.
   recoloured by the game; wheels split into four wheel groups so they spin and
   steer; body and wheel meshes merged by material.
 
+## v284: five new realistic bodies (each with its own silhouette)
+
+v284 replaces the bodies of five cars so no two garage cars share a body shape.
+All five are free CC BY 4.0 models from the `carros` catalogue, each by a
+different author. Model files were reduced in size for the web: vertices
+welded, hierarchy pruned, meshes simplified, textures resized to 256 px (512 px
+for the Express) and recompressed as WebP, and geometry compressed with
+meshopt. Repeated trim materials were merged into fewer materials to keep
+draw calls near the old count. Body paint material is recoloured by the game;
+wheels are split into four wheel groups at runtime; the Toyota MR2 was turned
+to face the game's forward axis and its ground plane was removed. Paint,
+handling and race balance are unchanged.
+
+| Car | Model file | Model | Author | Licence | Source |
+|---|---|---|---|---|---|
+| POCKET HATCH | `vw-up.glb` | VolksWagen UP! (2014-2021) | esprit3d.website | CC BY 4.0 | https://sketchfab.com/3d-models/65d0be2f60fe49e6bb7a016efc8e5cb3 |
+| RENTAL ROCKET | `toyota-mr2-w20.glb` | 1996 Toyota MR2 W20 | _shobh19 | CC BY 4.0 | https://sketchfab.com/3d-models/none-f66020ee62d741ebb0adc1ba351300db |
+| PANEL VAN | `chevrolet-express.glb` | 2003 Chevrolet Express / GMC Savana 2500 Cargo Van | Ddiaz Design | CC BY 4.0 | https://sketchfab.com/3d-models/ed2a0b37a01e4e51ba5b82c35d4a9dae |
+| SUNDAY COUPE | `fiat-850-spider.glb` | Fiat 850 Spider | Lucas Soler | CC BY 4.0 | https://sketchfab.com/3d-models/none-8ea03b3cbb9f439ea82a68ddbeb5f6ae |
+| TORQUE BOX | `chevrolet-65-malibu.glb` | '65 Chevy Malibu | Joko_P | CC BY 4.0 | https://sketchfab.com/3d-models/none-170df9c498a84dcea040985871ee4e67 |
+
+### New in v284: POCKET HATCH - Volkswagen up!
+- Title: VolksWagen UP!
+- Author: esprit3d.website (https://sketchfab.com/Shogos_esprit)
+- Source: https://sketchfab.com/3d-models/65d0be2f60fe49e6bb7a016efc8e5cb3
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/vw-up.glb` (carros catalogue `vw-up`)
+- Changes: welded, pruned, simplified to 26,768 triangles, textures resized to
+  256 px WebP, meshopt; trim and interior materials merged; paint recoloured by
+  the game.
+
+### New in v284: RENTAL ROCKET - 1996 Toyota MR2 W20
+- Title: 1996 Toyota MR2 W20
+- Author: _shobh19 (https://sketchfab.com/s0h1o9b)
+- Source: https://sketchfab.com/3d-models/none-f66020ee62d741ebb0adc1ba351300db
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/toyota-mr2-w20.glb` (carros catalogue `toyota-mr2-w20`)
+- Changes: welded, pruned, simplified to 11,802 triangles, textures resized to
+  256 px WebP, meshopt; turned 90 degrees to face forward; ground plane removed;
+  alloy rim material brightened from dark gunmetal to silver; paint recoloured
+  by the game.
+
+### New in v284: PANEL VAN - Chevrolet Express 2500
+- Title: 2003 Chevrolet Express GMC Savana 2500 Cargo Van
+- Author: Ddiaz Design (https://sketchfab.com/ddiaz-design)
+- Source: https://sketchfab.com/3d-models/ed2a0b37a01e4e51ba5b82c35d4a9dae
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/chevrolet-express.glb` (carros catalogue `chevrolet-express`)
+- Changes: welded, pruned, simplified to 16,748 triangles, textures resized to
+  512 px WebP, meshopt; small trim materials merged; paint recoloured by the
+  game.
+
+### New in v284: SUNDAY COUPE - Fiat 850 Spider
+- Title: Fiat 850 Spider
+- Author: Lucas Soler (https://sketchfab.com/lucassoler)
+- Source: https://sketchfab.com/3d-models/none-8ea03b3cbb9f439ea82a68ddbeb5f6ae
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/fiat-850-spider.glb` (carros catalogue `fiat-850-spider`)
+- Changes: welded, pruned, simplified to 24,521 triangles, textures resized to
+  256 px WebP, meshopt; chrome, glass, rubber and trim materials merged to cut
+  draw calls; paint recoloured by the game.
+
+### New in v284: TORQUE BOX - 1965 Chevrolet Malibu
+- Title: '65 Chevy Malibu
+- Author: Joko_P (https://sketchfab.com/joko_p)
+- Source: https://sketchfab.com/3d-models/none-170df9c498a84dcea040985871ee4e67
+- Licence: CC Attribution 4.0 (CC BY 4.0)
+- File: `assets/cars/chevrolet-65-malibu.glb` (carros catalogue `chevrolet-65-malibu`)
+- Changes: welded, pruned, simplified to 26,997 triangles, textures resized to
+  256 px WebP, meshopt; paint recoloured by the game.
+
 ## v268: one model per car (all 16 cars)
 
 Every car in Slide City has its own model file. No GLB file is used by two
@@ -122,16 +193,16 @@ material. Textures are the original catalogue textures.
 | Car | Model file | Model | Author | Licence | Source |
 |---|---|---|---|---|---|
 | KEI FLATBED | `suzuki-carry-pickup-lite.glb` | Carry Pickup (lite copy) | by__Rx | CC BY 4.0 | https://sketchfab.com/3d-models/none-e1654a399b9d448a9a7ce200410ac91d |
-| POCKET HATCH | `honda-civic.glb` | 1991 Honda Civic EG6 | rifdanzz | CC BY 4.0 | https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251 |
-| RENTAL ROCKET | `ford-escort.glb` | 1986 Ford Escort XR3 | Ezo | CC BY 4.0 | https://sketchfab.com/3d-models/69eb711566834234b5dfbde3c6d4ee0a |
+| POCKET HATCH | `vw-up.glb` (v284) | VolksWagen UP! | esprit3d.website | CC BY 4.0 | https://sketchfab.com/3d-models/65d0be2f60fe49e6bb7a016efc8e5cb3 |
+| RENTAL ROCKET | `toyota-mr2-w20.glb` (v284) | 1996 Toyota MR2 W20 | _shobh19 | CC BY 4.0 | https://sketchfab.com/3d-models/none-f66020ee62d741ebb0adc1ba351300db |
 | WEDGE 86 | `toyota-ae86.glb` | 1980s Hot Hatch | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1980s-hot-hatch |
-| PANEL VAN | `vw-kombi.glb` | VW Kombi 1969 LowPoly | Scuderia Morello | CC BY 4.0 | https://sketchfab.com/3d-models/f6a7b54ec6d24d8e95992f68be6c930c |
-| SUNDAY COUPE | `volkswagen-fusca.glb` | VW Fusca / Beetle | cacatua | CC BY 4.0 | https://sketchfab.com/3d-models/2c7d8fc79824428b97ce5f56629d0ed1 |
+| PANEL VAN | `chevrolet-express.glb` (v284) | 2003 Chevrolet Express 2500 Cargo Van | Ddiaz Design | CC BY 4.0 | https://sketchfab.com/3d-models/ed2a0b37a01e4e51ba5b82c35d4a9dae |
+| SUNDAY COUPE | `fiat-850-spider.glb` (v284) | Fiat 850 Spider | Lucas Soler | CC BY 4.0 | https://sketchfab.com/3d-models/none-8ea03b3cbb9f439ea82a68ddbeb5f6ae |
 | TUBE KART | `mclaren-f1-mcl35m.glb` | Sports Car 01 | vinish.dev | CC BY 4.0 | https://vinish.dev/free-3d-models/low-poly-cars |
 | GROUP B | `ford-capri-group.glb` | Rally Car 01 | vinish.dev | CC BY 4.0 | https://vinish.dev/free-3d-models/low-poly-cars |
 | TRACK HATCH | `subaru-impreza.glb` | Subaru Impreza WRX STi 2004 Custom | MAC ULT ARTS | CC BY 4.0 | https://sketchfab.com/3d-models/08296bc950364621b6174a3078bb19e0 |
 | BLOWER ROD | `ford-model-v2.glb` | Ford Model T v2 Downloadable | Libau Media | CC BY 4.0 | https://sketchfab.com/3d-models/none-028ff3c03a284216801eb05623c5b2a3 |
-| TORQUE BOX | `dodge-challenger.glb` | (FREE) Dodge Challenger SRT | SDC PERFORMANCE | CC BY 4.0 | https://sketchfab.com/3d-models/38a1fd572beb433fa2d26d8c1070c8fa |
+| TORQUE BOX | `chevrolet-65-malibu.glb` (v284) | '65 Chevy Malibu | Joko_P | CC BY 4.0 | https://sketchfab.com/3d-models/none-170df9c498a84dcea040985871ee4e67 |
 | TIRE WAGON | `volvo-v40.glb` | 1990s Family Sedan | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1990s-family-sedan |
 | BOSO SEDAN | `nissan-cefiro-a31.glb` | 1990s Compact Hatchback | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1990s-compact-hatchback |
 | WHALE TAIL | `porsche-911.glb` | 1970s Japanese Coupe | Mint | CC0 1.0 | https://mint.gg/free-3d-models/1970s-japanese-coupe |
