@@ -1,4 +1,4 @@
-/* SLIDE CITY v282: debug FPS counter.
+/* SLIDE CITY v283: debug FPS counter.
    Off by default. Show it with ?fps=1 (or ?debug=1) in the page URL.
    The meter keeps a short rolling window of frame intervals and reports the
    average FPS and the 1% low FPS (the average of the slowest 1% frames).

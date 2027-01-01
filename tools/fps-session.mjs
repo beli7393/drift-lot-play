@@ -1,4 +1,4 @@
-/* SLIDE CITY v282 — fixed-session frame rate run.
+/* SLIDE CITY v283 — fixed-session frame rate run.
    Reports the average FPS and the 1% low FPS on the title screen and in a
    fixed free-ride race, on desktop and on an emulated mid-range phone with CPU
    throttling. The race holds gas for the whole sample and uses a fixed touch
@@ -6,7 +6,7 @@
 
    Usage (from the repo root, after bash build.sh):
      node tools/fps-session.mjs
-     node tools/fps-session.mjs --throttle 4 --seconds 6 --out fps-v282.json
+     node tools/fps-session.mjs --throttle 4 --seconds 6 --out fps-v283.json
      node tools/fps-session.mjs --url https://beli7393.github.io/drift-lot-play/
      node tools/fps-session.mjs --gpu swiftshader
 

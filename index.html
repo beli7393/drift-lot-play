@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="SLIDE CITY: a dark wedge drift car speeds down a night city track with blue nitro flames, beside the words SLIDE CITY and Hold the slide. Bank the combo.">
 <link rel="preload" as="font" type="font/woff2" href="assets/bungee-400.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/barlow-condensed-700.woff2" crossorigin>
-<link rel="modulepreload" href="game-v282.js">
+<link rel="modulepreload" href="game-v283.js">
 <link rel="stylesheet" href="style-boot.css">
 <style>
   #boot { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: #07041a; color: #fff7e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-align: center; transition: opacity 280ms ease-out; }
@@ -374,7 +374,7 @@
   <section id="titleRecords" class="title-records" aria-labelledby="titleRecordsHead">
     <div class="title-records-top">
       <h2 id="titleRecordsHead" class="title-records-head">Best runs</h2>
-      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v282</button>
+      <button id="whatsNewBtn" class="whats-new-btn" type="button">What's new in v283</button>
     </div>
     <div id="recordList" class="record-list" hidden></div>
     <p id="recordsEmpty" class="records-empty" role="status">No saved best runs yet. Finish a quick race to set one.</p>
@@ -885,13 +885,15 @@
   <div class="wn-head flow-head">
     <button id="whatsNewBack" class="flow-back" type="button">Back</button>
     <div class="flow-title">
-      <p class="kicker">v282</p>
-      <h2 id="whatsNewTitle">What's new in v282</h2>
+      <p class="kicker">v283</p>
+      <h2 id="whatsNewTitle">What's new in v283</h2>
     </div>
   </div>
-  <p class="wn-lede">v282 cuts the last start-of-race hitch on the first race. The real car body now loads while the race loading card is on screen, warms in one hidden off-screen draw, and its shaders compile during the countdown, so the green-light car swap does not stall play. The car, colours and countdown look are unchanged. Add ?fps=1 to the page address to see the FPS and 1% low counter, and run node tools/fps-session.mjs to measure the fixed sessions. Game rules, car art, car photos and save data are untouched.</p>
+  <p class="wn-lede">v283 makes every car match its preview card in lamps and wheels. The KEI FLATBED shows its wide factory work lamps; the WEDGE 86 shows its pop-up headlamps raised; the TIRE WAGON keeps its painted five-spoke alloys; and two-finish wheels such as the WHALE TAIL keep their silver barrels. Paint, body shapes, handling, race balance and performance settings are unchanged. Car photos and save data are untouched.</p>
   <ul class="wn-list">
-    <li>Faster first race start: the real car model loads and builds during the race loading card, and its shaders compile in the countdown. The visible body still swaps in at the green light, so the countdown look does not change.</li>
+    <li>Lamps match the preview card: the KEI FLATBED no longer has square lamp boxes over its wide factory lamps, and the WEDGE 86 pop-up headlamps sit raised with white rectangular lenses, as on its card.</li>
+    <li>Wheels match the preview card: factory rim parts keep one material each, so the WHALE TAIL shows black Fuchs centres with silver barrels, and the TIRE WAGON shows its painted five-spoke alloys.</li>
+    <li>Still in from v282: faster first race start. The real car model loads and builds during the race loading card, and its shaders compile in the countdown. The visible body still swaps in at the green light, so the countdown look does not change.</li>
     <li>Still in from v281: debug FPS counter. Add ?fps=1 or ?debug=1 to the page address to show a small FPS and 1% low readout. It is off by default.</li>
     <li>Still in from v281: fixed-session FPS tool. node tools/fps-session.mjs reports average and 1% low FPS on the title screen and in a race on desktop and on an emulated phone with CPU throttling.</li>
     <li>Still in from v281: faster speed streaks. The 2D speed-line overlay batches streaks by colour and alpha, so it strokes a few paths per frame instead of one per streak. Look and gameplay are unchanged.</li>
@@ -1368,7 +1370,7 @@
 <div id="achToast" class="ach-toast" role="status" aria-live="polite"><b class="ach-toast-name"></b><span class="ach-toast-sub"></span></div>
 <noscript><p class="fallback">SLIDE CITY needs JavaScript and WebGL.</p></noscript>
 
-<script type="module" src="game-v282.js"></script>
+<script type="module" src="game-v283.js"></script>
 <script>
   (function () {
     var hint = document.getElementById('fullscreenHint');
